@@ -1,0 +1,25 @@
+test_active_role_transfer_stop (test_mt00.TestMT00.test_active_role_transfer_stop) ... ok
+test_active_root_exclusion_and_same_bytes_reference (test_mt00.TestMT00.test_active_root_exclusion_and_same_bytes_reference) ... ok
+test_approved_resident (test_mt00.TestMT00.test_approved_resident) ... ok
+test_auth (test_mt00.TestMT00.test_auth) ... ok
+test_crc (test_mt00.TestMT00.test_crc) ... ok
+test_db_commit_unchanged (test_mt00.TestMT00.test_db_commit_unchanged) ... ok
+test_file_backed (test_mt00.TestMT00.test_file_backed) ... ok
+test_identity_nested_reference (test_mt00.TestMT00.test_identity_nested_reference) ... ok
+test_invalid_nested (test_mt00.TestMT00.test_invalid_nested) ... ok
+test_known_runtime_nested_reference (test_mt00.TestMT00.test_known_runtime_nested_reference) ... ok
+test_legacy_bytes_api_and_outer_manifest (test_mt00.TestMT00.test_legacy_bytes_api_and_outer_manifest) ... ok
+test_optional_external_archive_keeps_verified_bytes (test_mt00.TestMT00.test_optional_external_archive_keeps_verified_bytes) ... ok
+test_relayout_and_transfer (test_mt00.TestMT00.test_relayout_and_transfer) ... ok
+test_relayout_asset_in_gate_stop (test_mt00.TestMT00.test_relayout_asset_in_gate_stop) ... ok
+test_relayout_c_destination_stop (test_mt00.TestMT00.test_relayout_c_destination_stop) ... ok
+test_relayout_missing_link_stop (test_mt00.TestMT00.test_relayout_missing_link_stop) ... ok
+test_relayout_reference_review_stop (test_mt00.TestMT00.test_relayout_reference_review_stop) ... ok
+test_relayout_unclassified_stop (test_mt00.TestMT00.test_relayout_unclassified_stop) ... ok
+test_stale_scope (test_mt00.TestMT00.test_stale_scope) ... ok
+test_unsafe (test_mt00.TestMT00.test_unsafe) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.060s
+
+OK

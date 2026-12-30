@@ -1,0 +1,20 @@
+{
+  "schema": "KC90_RUNTIME_RELEASE_STATUS_V001",
+  "formal_name": "構成工房 Runtime",
+  "short_id": "KC90",
+  "release_id": "KC90_RUNTIME_v001",
+  "runtime_id": "KOUSEI_KOUBOU",
+  "version": "v001",
+  "status": "FORMAL_RELEASE",
+  "authorized_by": "USER_EXPLICIT_IN_CURRENT_CONVERSATION",
+  "authorization_date": "2026-12-07",
+  "source_lineage": "KOUSEI_KOUBOU_RUNTIME_BETA_v015_NOTION_HOST_INTEGRATION_CANDIDATE_v001",
+  "project_installation": "NOT_PERFORMED",
+  "independent_semantic_audit": "UNVERIFIED",
+  "known_limits": [
+    "No independent model/domain semantic certification is claimed",
+    "Host approval and permission enforcement are not cryptographically authenticated by Runtime code",
+    "Notion create/update actions were not executed during release verification",
+    "Project mount replacement and CURRENT pointer update are separate operations"
+  ]
+}

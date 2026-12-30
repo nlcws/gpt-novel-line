@@ -1,0 +1,13 @@
+{
+  "title": "Chat AI Runtime Overlay LOOP DRILL",
+  "version": "v001",
+  "format": "chat-drop ZIP",
+  "language": "ja",
+  "kind": "perpetual one-question drill",
+  "entrypoint": "000_START_HERE.md",
+  "boot": "999_AI_BOOT.md",
+  "canon_source": "Chat AI Runtime Overlay Foundations v003",
+  "canon_folder": "CANON_FOUNDATIONS_v003",
+  "self_contained": true,
+  "generated_from_source_manifest_sha256": "c620ac22c39329cf309e837596d843cd20423a3fec8852e2f74a536c3ec611cf"
+}

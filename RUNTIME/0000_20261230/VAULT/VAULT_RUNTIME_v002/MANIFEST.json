@@ -1,0 +1,101 @@
+{
+  "schema": "VAULT_RUNTIME_MANIFEST_v002",
+  "runtime_id": "VAULT_RUNTIME_v002",
+  "files": [
+    {
+      "path": "00_READ_FIRST.md",
+      "bytes": 662,
+      "sha256": "8f1d00aaaeaf92e843bb233d13fc44e12af0f49d8cb9fda59ee7291484914a11"
+    },
+    {
+      "path": "01_SCOPE.md",
+      "bytes": 405,
+      "sha256": "6ace878be527a2e9c6eeadc349821984cfa0916b9d051d586c6211366030ecfc"
+    },
+    {
+      "path": "02_AUTHORITY.md",
+      "bytes": 1298,
+      "sha256": "8d1eb082f4a6837db56b118ccfd24fddc5db35ace2f064a2c412994e113c09a8"
+    },
+    {
+      "path": "03_STATE_MACHINE.md",
+      "bytes": 467,
+      "sha256": "b3f0f36d41575e7c3eeb4ec6a706f85fb1cafc830e8833966c16fe75f795cb22"
+    },
+    {
+      "path": "04_TRANSACTION.md",
+      "bytes": 547,
+      "sha256": "a3433123a788071dddbae323271e7896bab6456ffe7d35c24a2b16a1c3684aa1"
+    },
+    {
+      "path": "05_VALIDATION.md",
+      "bytes": 491,
+      "sha256": "76bd519993dd53ebe536cd68f82f741d0007b555ae64660e6931e7670b7f7b38"
+    },
+    {
+      "path": "06_RECOVERY.md",
+      "bytes": 346,
+      "sha256": "9bdf227b373ab39c01773554134826500a06325039c0d70e7d6a53cb69b4eef8"
+    },
+    {
+      "path": "07_PORTABILITY.md",
+      "bytes": 410,
+      "sha256": "288533627b3f31a638906fd70ccd6a79f2dc92c927537ef0c2c4c8b284a98a72"
+    },
+    {
+      "path": "README.md",
+      "bytes": 464,
+      "sha256": "5b23de0c888ee295e3281a6e88d7f9e7624a8a82441e9479a055de9d5d6840d1"
+    },
+    {
+      "path": "examples/AUTHORITY_GRANT_EXAMPLE.json",
+      "bytes": 215,
+      "sha256": "e2577cb8c398045531ebd1a3dae271310d5bf1d8b0c422e4d7ccff1ae5d19dae"
+    },
+    {
+      "path": "examples/VAULT_PROFILE_EXAMPLE.json",
+      "bytes": 194,
+      "sha256": "689c4d42b35a1854309f7a9c507066f0fd4385c59276ab5ed2e37e4f920b097d"
+    },
+    {
+      "path": "schemas/VAULT_AUTHORITY_GRANT_SCHEMA_v001.json",
+      "bytes": 328,
+      "sha256": "67067fba1cee97233a3d5be0ec85e0ee4c268bb5e067d381611f0e4985093cec"
+    },
+    {
+      "path": "schemas/VAULT_AUTHORITY_SOURCE_SCHEMA_v002.json",
+      "bytes": 341,
+      "sha256": "0aec44801fff8608838172a9c433a21cb243bafcacd0d01b8223fe59298043b3"
+    },
+    {
+      "path": "schemas/VAULT_PROFILE_SCHEMA_v001.json",
+      "bytes": 350,
+      "sha256": "86f5d62001bd4b8e6dd97ec57e51cead4eb90cc5d471dc28110e75e2da3d96dc"
+    },
+    {
+      "path": "tests/test_vault.py",
+      "bytes": 4787,
+      "sha256": "b3b392640fd8406ae167e2ed4597b207645b09d544e52eedabbec1c2582a9f0f"
+    },
+    {
+      "path": "tests/test_vault_debug.py",
+      "bytes": 4342,
+      "sha256": "f69c3d714c1696c8f9adf9135665098d4f9b86d59329f7d9d332d80771cb224d"
+    },
+    {
+      "path": "tools/__pycache__/vault.cpython-313.pyc",
+      "bytes": 24918,
+      "sha256": "1a7e08ebc362dee43e2db8bc5a5a28d5207e9db7a7ecbe1f34a16aa69a9fbe40"
+    },
+    {
+      "path": "tools/validate_vault_runtime.py",
+      "bytes": 707,
+      "sha256": "75051ecb2c5307a53ef7f10bf2c14b6218f3a8fbfe5c9d7ec958e180d0d05482"
+    },
+    {
+      "path": "tools/vault.py",
+      "bytes": 12045,
+      "sha256": "6d2c15d99ef43ee5ac3999fb7ee96c8adbe8c952429a4b2e278ff00cce7de23e"
+    }
+  ]
+}

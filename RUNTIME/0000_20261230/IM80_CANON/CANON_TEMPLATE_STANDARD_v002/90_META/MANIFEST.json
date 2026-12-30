@@ -1,0 +1,97 @@
+{
+  "package_id": "CANON_TEMPLATE_STANDARD_v002",
+  "layout_version": "v001",
+  "schema": "GENERIC_LAYOUT_PACK_MANIFEST_v001",
+  "files": [
+    {
+      "path": "00_READ_FIRST/README.md",
+      "bytes": 1589,
+      "sha256": "b515feb94db0f156f3ced1935a51f7f26d99e08abf54e155e541597491b00449"
+    },
+    {
+      "path": "10_TEMPLATES/BODY_PROFILE_TEMPLATE_v001.json",
+      "bytes": 1805,
+      "sha256": "9e79b3ea1d4fd5b3647032bde63bbde2e863e9afcdac3824cc77fbe90e5add91"
+    },
+    {
+      "path": "10_TEMPLATES/BODY_PROFILE_TEMPLATE_v001.png",
+      "bytes": 113283,
+      "sha256": "1bfb2bad5304a52f9b6fffd9aefff2887164c060173da8cd51950bfe5321d03a"
+    },
+    {
+      "path": "10_TEMPLATES/EXPRESSION_PROFILE_TEMPLATE_v001.json",
+      "bytes": 1566,
+      "sha256": "fe54bf929cfdeccec1a1adb900d0283451bfecb8759ddc6e9e6415f934caeacf"
+    },
+    {
+      "path": "10_TEMPLATES/EXPRESSION_PROFILE_TEMPLATE_v001.png",
+      "bytes": 114088,
+      "sha256": "085ffefdfff038eaf5b4a4099646eb7f779586595bd7aa077d4915de8374bbf2"
+    },
+    {
+      "path": "10_TEMPLATES/REACTION_BODY_LANGUAGE_TEMPLATE_v001.json",
+      "bytes": 2076,
+      "sha256": "a2e385c4aecd3d069e81104ff63310fbdf516451a5b5ec982932451267d7a836"
+    },
+    {
+      "path": "10_TEMPLATES/REACTION_BODY_LANGUAGE_TEMPLATE_v001.png",
+      "bytes": 110698,
+      "sha256": "431cbb3c37b4915c46df9b3e2c444fc0ea23a6495b53d8257669f66683fec029"
+    },
+    {
+      "path": "20_RULES/BODY_CANON_GUIDE.md",
+      "bytes": 726,
+      "sha256": "deb63a1e18dd2eba3166e60c32018daf48e82b2383d6da4f44c9f8f23fc49e14"
+    },
+    {
+      "path": "20_RULES/EXPRESSION_CANON_GUIDE.md",
+      "bytes": 539,
+      "sha256": "cd63d1ca272a423bf70168fa3bda11660bdd557e5a7cd07f59586744966dc104"
+    },
+    {
+      "path": "20_RULES/EXTENSION_POLICY.md",
+      "bytes": 970,
+      "sha256": "9df7a0a018208a665b4a3912ccba5606e8a0255b13f99bff79c654df9df4c7f2"
+    },
+    {
+      "path": "20_RULES/GENERATION_BINDING_CONTRACT.md",
+      "bytes": 1671,
+      "sha256": "2c630a2f2eb6c1e18976c394600b42e6e14e12941dc5b6c8710b05b301e98b74"
+    },
+    {
+      "path": "20_RULES/INDEPENDENT_USE.md",
+      "bytes": 804,
+      "sha256": "be24a310cf5ae29eda2ff7bd6f4b28c386a72dcba3c2cd8a43e3f266378a38f7"
+    },
+    {
+      "path": "20_RULES/NAMING_CONVENTION.md",
+      "bytes": 474,
+      "sha256": "383d5b1d56544545241d2b4aa39c7aa75d3ba32a5018ee05da1831d6ce189dd6"
+    },
+    {
+      "path": "20_RULES/PERSON_ZIP_LAYOUT.md",
+      "bytes": 825,
+      "sha256": "84a98e16116ac2b30f9e6c193b16eb25cc68bfab28e89f3f8a63301581fe39e8"
+    },
+    {
+      "path": "20_RULES/REACTION_CANON_GUIDE.md",
+      "bytes": 1767,
+      "sha256": "c2679554d0f0de50ec4e2e97ff9d2a69c6acd8d9b78e53e44aa7d08f7df2976e"
+    },
+    {
+      "path": "30_CHECKLIST/POST_GENERATION_CHECKLIST.md",
+      "bytes": 658,
+      "sha256": "03841e48c7b4df38101ff5d67300f30b87e5bdfb350cbf4decedf7ca89044b5c"
+    },
+    {
+      "path": "30_CHECKLIST/PRE_GENERATION_CHECKLIST.md",
+      "bytes": 704,
+      "sha256": "306f35ee97e71737d2cecd59157aaf4e137df64cb6169f4cffa83b12f17738b0"
+    },
+    {
+      "path": "90_META/PACKAGE.json",
+      "bytes": 929,
+      "sha256": "45fbc931808ae3252d14e52d4aaf826a8afcbd0956c40c2b18f26637838a950e"
+    }
+  ]
+}

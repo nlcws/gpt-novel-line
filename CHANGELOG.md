@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-30
+
+- 施主指定の0000 安定版17 ZIPを公開ミラーに追加し、優先導線を更新。ZIP・展開実体・SHA-256・公開索引を同期。旧版は保存。内部状態の正式化や実行検証は行わない。
+- 詳細: [年末安定版](STABLE_RELEASE_20261230.md)。
+
+
 ## 2026-09-07 / Runtime family catalog and PDF removal
 
 - GitHub公開棚に [RUNTIME_FAMILY_CATALOG.md](RUNTIME_FAMILY_CATALOG.md) を追加。

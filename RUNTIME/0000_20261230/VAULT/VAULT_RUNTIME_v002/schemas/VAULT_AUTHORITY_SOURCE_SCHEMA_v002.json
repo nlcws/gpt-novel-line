@@ -1,0 +1,14 @@
+{
+  "schema": "VAULT_AUTHORITY_SOURCE_SCHEMA_v002",
+  "accepted_sources": [
+    "VAULT_AUTHORITY_GRANT_v001",
+    "PROJECT_MAINTENANCE_AUTHORITY_PROFILE_v002"
+  ],
+  "project_profile_target_scope": "PROFILE_PARENT_RECURSIVE",
+  "standing_key_requires": [
+    "actor",
+    "purpose",
+    "operation",
+    "target_within_profile_parent"
+  ]
+}

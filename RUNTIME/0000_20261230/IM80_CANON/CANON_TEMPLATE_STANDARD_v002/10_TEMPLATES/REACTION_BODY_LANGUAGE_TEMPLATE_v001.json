@@ -1,0 +1,132 @@
+{
+  "asset_type": "CANON_ASSET_TEMPLATE",
+  "status": "LAYOUT_TEMPLATE_CANDIDATE",
+  "project_scope": "GENERIC",
+  "role": "REACTION_BODY_LANGUAGE_CANON_TEMPLATE",
+  "identity_source": false,
+  "style_source": false,
+  "canvas": {
+    "width": 1536,
+    "height": 1024
+  },
+  "authority_scope": [
+    "reaction_intensity",
+    "whole_body_expression",
+    "movement_energy",
+    "posture_tendency",
+    "hand_shoulders_tendency",
+    "social_distance",
+    "recovery_tendency",
+    "allowed_range"
+  ],
+  "must_not_authorize": [
+    "exact_pose",
+    "exact_limb_angle",
+    "outfit",
+    "accessory",
+    "background",
+    "camera"
+  ],
+  "required_reaction_slots": [
+    "neutral",
+    "small_positive",
+    "large_positive",
+    "thinking",
+    "surprise",
+    "negative_restrained",
+    "negative_max",
+    "social_distance",
+    "relaxed_off",
+    "movement_energy"
+  ],
+  "required_blocks": [
+    "reaction_slots",
+    "amplitude",
+    "behavior_notes",
+    "limit_ng"
+  ],
+  "layout_coordinate_system": "pixel_xyxy",
+  "regions": {
+    "neutral": [
+      12,
+      58,
+      308,
+      416
+    ],
+    "small_positive": [
+      316,
+      58,
+      612,
+      416
+    ],
+    "large_positive": [
+      620,
+      58,
+      916,
+      416
+    ],
+    "thinking": [
+      924,
+      58,
+      1220,
+      416
+    ],
+    "surprise": [
+      1228,
+      58,
+      1524,
+      416
+    ],
+    "negative_restrained": [
+      12,
+      424,
+      308,
+      782
+    ],
+    "negative_max": [
+      316,
+      424,
+      612,
+      782
+    ],
+    "social_distance": [
+      620,
+      424,
+      916,
+      782
+    ],
+    "relaxed_off": [
+      924,
+      424,
+      1220,
+      782
+    ],
+    "movement_energy": [
+      1228,
+      424,
+      1524,
+      782
+    ],
+    "reaction_amplitude": [
+      12,
+      790,
+      800,
+      1012
+    ],
+    "behavior_notes": [
+      808,
+      790,
+      1160,
+      1012
+    ],
+    "limit_ng": [
+      1168,
+      790,
+      1524,
+      1012
+    ]
+  },
+  "standalone_usable": true,
+  "requires_runtime": false,
+  "role_name": "REACTION"
+}

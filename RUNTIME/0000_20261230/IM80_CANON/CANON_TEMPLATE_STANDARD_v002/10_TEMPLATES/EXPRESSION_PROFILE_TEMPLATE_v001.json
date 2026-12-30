@@ -1,0 +1,103 @@
+{
+  "asset_type": "CANON_ASSET_TEMPLATE",
+  "status": "LAYOUT_TEMPLATE_CANDIDATE",
+  "project_scope": "GENERIC",
+  "role": "EXPRESSION_CANON_TEMPLATE",
+  "identity_source": false,
+  "style_source": false,
+  "canvas": {
+    "width": 1536,
+    "height": 1024
+  },
+  "authority_scope": [
+    "facial_expression_range",
+    "eye_brow_mouth_change",
+    "expression_intensity"
+  ],
+  "must_not_authorize": [
+    "body_pose",
+    "body_reaction",
+    "outfit",
+    "accessory",
+    "background",
+    "camera"
+  ],
+  "required_blocks": [
+    "basic",
+    "positive",
+    "negative",
+    "variation",
+    "binding",
+    "feature_details",
+    "intensity",
+    "angle_check",
+    "negative_lock",
+    "sheet_note"
+  ],
+  "layout_coordinate_system": "pixel_xyxy",
+  "regions": {
+    "basic": [
+      12,
+      58,
+      1032,
+      353
+    ],
+    "positive": [
+      12,
+      361,
+      510,
+      620
+    ],
+    "negative": [
+      518,
+      361,
+      1032,
+      620
+    ],
+    "variation": [
+      12,
+      628,
+      1032,
+      899
+    ],
+    "binding": [
+      1040,
+      58,
+      1524,
+      174
+    ],
+    "feature_details": [
+      1040,
+      182,
+      1524,
+      472
+    ],
+    "intensity": [
+      1040,
+      480,
+      1524,
+      642
+    ],
+    "angle_check": [
+      1040,
+      650,
+      1524,
+      820
+    ],
+    "negative_lock": [
+      1040,
+      828,
+      1524,
+      1012
+    ],
+    "sheet_note": [
+      12,
+      907,
+      1032,
+      1012
+    ]
+  },
+  "standalone_usable": true,
+  "requires_runtime": false,
+  "role_name": "EXPRESSION"
+}

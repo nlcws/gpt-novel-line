@@ -1,0 +1,34 @@
+{
+  "profile_id": "EXAMPLE_IM80_IMAGE_ROOT",
+  "status": "EXAMPLE_ONLY_NOT_ACTIVE_CONFIG",
+  "required_archives": [
+    "000_IC_*",
+    "011_G_*",
+    "012_CA_HIYORI_*",
+    "012_CA_MIKOTO_*",
+    "012_CA_KIRARA_*",
+    "012_CA_LUCA_*",
+    "012_CA_TSUBASA_*"
+  ],
+  "protected_root_ids": [
+    "000_IC"
+  ],
+  "route_prefixes": [
+    "00_READ_FIRST/",
+    "00_START/",
+    "10_GATE/",
+    "90_INDEX/"
+  ],
+  "reference_docs": [
+    "../references/COMMON_DESIGN_FREEZE_CANDIDATE_v001.md"
+  ],
+  "required_members": {
+    "000_IC_*": [
+      "00_READ_FIRST/IM80_START_GATE.json",
+      "05_POLICY/PARALLEL_ROOT_RUNTIME_GUARD.md"
+    ],
+    "011_G_*": [
+      "*/10_GATE/IMAGE_SHELF_GATE.json"
+    ]
+  }
+}

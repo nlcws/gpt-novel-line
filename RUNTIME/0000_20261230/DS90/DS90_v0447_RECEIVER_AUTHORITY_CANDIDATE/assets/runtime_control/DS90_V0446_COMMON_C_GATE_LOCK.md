@@ -1,0 +1,10 @@
+# DS90 v0446 | CURRENT G / COMMON C boot compatibility candidate
+STATUS: CANDIDATE / ALWAYS_READ WHEN ADOPTED
+
+Current common C dispatch id `COMMON_C_DIRECT_RUNTIME_DISPATCH` selects the G-owned gate route. Resolve the current G from actual mounted scope and explicit Project/Runtime identity; its `00_START/DS90_START_GATE.md` and JSON schema v002 must be read. The host verifies actual G archive and gate bytes, binds project_id and runtime_id=DS90, reads maintenance + resolution policy and validates the common C manifest and dispatch targets. The gate receipt carries archive/member, actual hashes, read flags and identities. The existing legacy C-local v001 route is retained only for legacy dispatch. Host evidence must come from actual reads; arbitrary receipt booleans are not independent proof. A missing or conflicting G is STOP, not a fallback to a legacy gate. No Project identity or peer release version is fixed in Runtime.
+
+Original portable origin 5000 ACTIVE logical-id lookup, actual SOURCE materialization, read and SHA proof, K01/K04/K02 boundaries and PKDB validation remain mandatory for mounted DS90. No external keys, Paper, Notion, BL90, knowledge-mode or CONNECTED state is needed for boot or ordinary production. DS90 v0445 design responsibility lock remains active. No automatic tag review or new downstream size instruction.
+
+The common C supplies the currently advertised EA payload, including local-only assembly where declared; an external Ea distribution is resolved only for the legacy resident-core route. Local package PASS is not host boot, transfer or commit success. MT00 remains separate, and DS90 does not auto-start it. DS90's internal legacy transfer fallback is not qualified for common C; do not execute it there until separately implemented. Real host receipt collection and real transfer remain separate gates.
+
+This lock takes precedence only over older C-local START_GATE placement statements in the inherited docs; specialist roles, origin and creative design rules remain unchanged.

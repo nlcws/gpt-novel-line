@@ -1,0 +1,71 @@
+{
+  "standard": "v0406",
+  "status": "ACTIVE",
+  "scope": "NEW_STORY_DESIGN",
+  "defaults": {
+    "newProjectDesignGeneration": "NEW",
+    "guidelineCapacityRatio": 1.25,
+    "hardMinimumRatio": null,
+    "hardMaxProseChars": null,
+    "hardSceneCount": null,
+    "legacyAutoMigration": false,
+    "expansionCoefficient": 0.8,
+    "defaultDesignBasisChars": 20000,
+    "capacityScope": "DS90_INTERNAL_ONLY"
+  },
+  "activation": [
+    "card.designGeneration=NEW",
+    "card.constructionStandard=v0406",
+    "card.constructionUnit.present",
+    "episodePack.designGeneration=NEW"
+  ],
+  "constructionUnitRequired": [
+    "standard",
+    "parentArc",
+    "episodeQuestion",
+    "divisionReason",
+    "episodeClosure",
+    "entryState",
+    "exitState",
+    "capacityBasis",
+    "threads",
+    "scenes",
+    "worldConstraints",
+    "characterConstraints",
+    "layerBindings",
+    "carryoverConditions",
+    "materialScopeIds",
+    "materialUse"
+  ],
+  "sceneRequired": [
+    "id",
+    "entry",
+    "friction",
+    "choice",
+    "consequence",
+    "exit",
+    "nextTransfer",
+    "physicalContext",
+    "heatDirection",
+    "threadIds"
+  ],
+  "threadRequired": [
+    "id",
+    "entryPressure",
+    "actorChoice",
+    "affectedParty",
+    "consequence",
+    "exitPressure",
+    "sceneIds"
+  ],
+  "materialUseAllowed": [
+    "ON_PAGE",
+    "OFF_PAGE_CAUSAL",
+    "DEFERRED_ACTIVE"
+  ],
+  "evidenceBounds": [
+    "structural_only",
+    "no_prose_quality_certificate",
+    "no_output_length_guarantee"
+  ]
+}

@@ -1,5 +1,15 @@
 # RUNTIME_ZIP
 
+## 2026-12-30 年末安定版（現行配布）
+
+[年末安定版17 ZIP・版・SHA-256](../STABLE_RELEASE_20261230.md) / [JSON](../STABLE_RELEASE_20261230.json)。
+
+17指定ZIPをバイト同一で配布。内部のCANDIDATE・beta・HOLDは変更しない。旧公開層のTS90、MT00、SP00、EA等の単体ZIPは今回の指定棚になく、履歴・既存配布として保持。独立のIM80/BL90ポータルは今回の更新対象外。
+
+以下は従来の公開案内・過去の配布記録です。『現行』『400番台』の記述は当時の状態であり、現在の優先導線は上の年末安定版です。
+
+---
+
 GPT小説執筆ラインのRuntime ZIP置き場です。
 
 このディレクトリは、2026-09-01にGitHub側へ差し替えた小説制作ラインのRuntime束です。オンラインの [Runtime Public Shelf](https://runtime-public-archive.harmoniets.chatgpt.site/) を優先導線としつつ、GitHubにも同じ用途で読める公開ミラーを置いています。

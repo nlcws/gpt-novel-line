@@ -1,0 +1,25 @@
+{
+  "status": "BUILT_CANDIDATE_ONLY",
+  "artifact": "/mnt/data/kousei_work/forge_project_smoke/SAMPLE_PROJECT_v001.zip",
+  "sha256": "24041c96ca1e44ac7235c2215d3f8716809a99afd961234f92fc30e7ac86dd25",
+  "verification": {
+    "status": "STRUCTURAL_PASS",
+    "target": "/mnt/data/kousei_work/forge_project_smoke/SAMPLE_PROJECT_v001.zip",
+    "issues": [],
+    "scope": "MANIFEST_CONTENT_HASH_ZIP_LAYOUT_CRC_ONLY",
+    "not_verified": [
+      "runtime capability",
+      "Project execution",
+      "semantic requirements",
+      "independent quality",
+      "adoption"
+    ]
+  },
+  "not_verified": [
+    "domain behavior",
+    "semantic correctness",
+    "actual Project boot",
+    "user adoption",
+    "external audit"
+  ]
+}

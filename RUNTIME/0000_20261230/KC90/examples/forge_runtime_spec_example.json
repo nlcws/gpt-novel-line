@@ -1,0 +1,12 @@
+{
+  "schema_version": "KOSEI_FORGE_SPEC_v001",
+  "kind": "runtime",
+  "artifact_id": "SAMPLE_RUNTIME",
+  "version": 1,
+  "purpose": "Explicitly scoped demonstration for a new Runtime candidate",
+  "operations": ["run", "check"],
+  "requirements": [
+    "User-supplied domain requirements must be implemented and validated separately",
+    "Default output must never claim domain completion"
+  ]
+}

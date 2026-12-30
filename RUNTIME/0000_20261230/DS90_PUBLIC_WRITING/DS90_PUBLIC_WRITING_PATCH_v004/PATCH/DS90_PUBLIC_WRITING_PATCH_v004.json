@@ -1,0 +1,93 @@
+{
+  "schema_version": "DS90_PUBLIC_WRITING_PATCH_v004",
+  "status": "CANDIDATE",
+  "type": "EXTERNAL_COMPANION_PATCH",
+  "base_runtime": {
+    "family": "DS90",
+    "required": true,
+    "version_binding": "NONE",
+    "sha256_binding": "NONE",
+    "compatibility_requirements": [
+      "DS90_ROLE_IDENTITY",
+      "TURN_GATE_BOUNDARY",
+      "FICTION_WRITING_TO_PW90",
+      "FICTION_REVISION_TO_TS90"
+    ]
+  },
+  "activation": {
+    "model": "ATOMIC_SAME_TURN_COLOAD_ONLY",
+    "same_user_turn_required": true,
+    "same_attachment_batch_required": true,
+    "mounted_presence_is_not_activation_evidence": true,
+    "retroactive_activation_forbidden": true,
+    "patch_alone_active": false,
+    "runtime_alone_enables_patch": false,
+    "base_mismatch_policy": "STOP_PATCH_BASE_INCOMPATIBLE",
+    "unknown_atomic_evidence_policy": "INACTIVE",
+    "recovery_after_nonatomic_delivery": "REUPLOAD_BOTH_TOGETHER_IN_ONE_NEW_TURN",
+    "session_latch": "ONLY_AFTER_VALID_ATOMIC_COLOAD",
+    "runtime_version_not_a_binding_key": true,
+    "runtime_sha_not_a_binding_key": true
+  },
+  "lineage_effect": "NONE",
+  "active_role": "DS90",
+  "forbidden_identity_changes": [
+    "NEW_RUNTIME_LINE",
+    "DERIVED_RUNTIME_VERSION",
+    "NEW_ROLE_IDENTITY",
+    "MODE_IN_BASE_RUNTIME",
+    "BASE_RUNTIME_BYTE_MUTATION"
+  ],
+  "scope": {
+    "class": "NON_NOVEL_PUBLIC_WRITING",
+    "initial_targets": [
+      "NOTE_ARTICLE",
+      "ZENN_ARTICLE",
+      "AIPEN_PROGRESS_NOTE",
+      "NAROU_ACTIVITY_REPORT"
+    ],
+    "user_explicit_non_novel_public_target_extension": true
+  },
+  "permissions": [
+    "SOURCE_READ_AND_BOUNDARY_CHECK",
+    "AUDIENCE_AND_PURPOSE_DESIGN",
+    "ARTICLE_STRUCTURE_DESIGN",
+    "ROUNDTABLE_CAST_SELECTION",
+    "CHARACTER_VOICE_AS_EDITORIAL_PRESENTATION",
+    "FINAL_NON_NOVEL_TEXT_GENERATION",
+    "FINAL_NON_NOVEL_TEXT_REVISION",
+    "TITLE_LEAD_HEADING_TAG_CANDIDATES",
+    "EXPLICIT_TARGET_MEDIA_ADAPTATION"
+  ],
+  "fiction_boundary": {
+    "new_fiction_text": "PW90",
+    "fiction_revision": "TS90",
+    "publication_destination_does_not_override_fiction_deliverable": true
+  },
+  "business_boundary": {
+    "non_creative_business_organization": "BL90_LINE",
+    "ds90_must_not_absorb_business_librarian_role": true
+  },
+  "source_policy": {
+    "provided_sources_must_be_read_before_use": true,
+    "unknown_fact_must_not_be_filled": true,
+    "character_dialogue_must_not_fabricate_fact": true,
+    "editorial_expression_creation_allowed": true,
+    "fact_creation_forbidden": true
+  },
+  "integration": {
+    "gate": "PRE_TURN_GATE",
+    "position": "AFTER_BASE_FAMILY_AND_COMPATIBILITY_VERIFICATION_AND_BEFORE_DS90_TURN_GATE",
+    "allow_decision": "ALLOW_DS90_PUBLIC_WRITING",
+    "otherwise": "RETURN_TO_BASE_DS90_BOUNDARIES"
+  },
+  "patch_key_id": "DS90.PUBLIC_WRITING.CORE",
+  "project_policy_access": {
+    "patch_key_id": "DS90.PUBLIC_WRITING.CORE",
+    "read_only_when_patch_active": true,
+    "project_policy_can_activate_patch": false,
+    "project_policy_can_expand_patch_ceiling": false,
+    "missing_policy": "USE_PATCH_DEFAULTS_OR_USER_SETUP",
+    "user_owned_after_initialization": true
+  }
+}

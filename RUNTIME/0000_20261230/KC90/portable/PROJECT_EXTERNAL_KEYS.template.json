@@ -1,0 +1,22 @@
+{
+  "schema_version": "PROJECT_EXTERNAL_KEYS_v002",
+  "project_id": "REPLACE_WITH_EXACT_PROJECT_ID",
+  "services": {
+    "dropbox": {
+      "enabled": false,
+      "runtime_folders": {}
+    },
+    "paper": {
+      "enabled": false,
+      "document_id": null
+    },
+    "notion": {
+      "enabled": false,
+      "page_id": null
+    },
+    "slack": {
+      "enabled": false,
+      "channel_id": null
+    }
+  }
+}
