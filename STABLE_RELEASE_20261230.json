@@ -31,6 +31,19 @@
       "expanded": "RUNTIME/0000_20261230/PW90/"
     },
     {
+      "series": "TS90",
+      "id": "ts90-0000",
+      "name": "修正刃さま TS90",
+      "kind": "main",
+      "filename": "TMP_TS90_v002_13_EDITORIAL_WORKBENCH.zip",
+      "note": "2027-01-01配布追加・RELEASED_RUNTIME_CANON_UNCHANGED（v003未昇格）",
+      "sha256": "ecd30175a39382ddc0e0e3ed25efdf5e310240774e217826153d29592656e0e1",
+      "bytes": 381393,
+      "site_path": "/runtime-archive/downloads/0000/TMP_TS90_v002_13_EDITORIAL_WORKBENCH.zip",
+      "git_path": "RUNTIME_ZIP/TMP_TS90_v002_13_EDITORIAL_WORKBENCH.zip",
+      "expanded": "RUNTIME/0000_20261230/TS90/"
+    },
+    {
       "series": "NW22",
       "id": "nw22-0000",
       "name": "野良ちゃん NW22",
@@ -226,5 +239,6 @@
       "expanded": "RUNTIME/0000_20261230/FAILURE_LAB/"
     }
   ],
-  "scope_note": "17指定ZIPをバイト同一で配布。内部のCANDIDATE・beta・HOLDは変更しない。旧公開層のTS90、MT00、SP00、EA等の単体ZIPは今回の指定棚になく、履歴・既存配布として保持。独立のIM80/BL90ポータルは今回の更新対象外。"
+  "scope_note": "2026-12-30選定17 ZIPに2027-01-01 TS90 v002.13を追加、計18 ZIPをバイト同一で配布。内部のCANDIDATE・beta・HOLD・RELEASED_RUNTIME_CANON_UNCHANGEDは変更しない。旧公開層のMT00、SP00、EA等の単体ZIPは今回の指定棚になく、履歴・既存配布として保持。独立のIM80/BL90ポータルは今回の更新対象外。",
+  "updated": "2027-01-01"
 }

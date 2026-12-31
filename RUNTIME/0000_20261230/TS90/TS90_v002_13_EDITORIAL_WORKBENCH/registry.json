@@ -1,0 +1,72 @@
+{
+  "runtimeVersion": "ts90-v002.13-editorial-workbench",
+  "packageVersion": "TS90_v002_13_EDITORIAL_WORKBENCH",
+  "skills": {
+    "SOURCE_PRECHECK": [],
+    "SECOND_PASS_SELECT": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "SECOND_PASS_AUDIT": [
+      "SECOND_PASS_SELECT"
+    ],
+    "WHOLE_TEXT_SCENE_MAP": [
+      "SOURCE_PRECHECK"
+    ],
+    "LAYERS_REVERSE_TRACE": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "CONTRADICTION_AUDIT": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "CHARACTER_VOICE_AUDIT": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "CONTINUITY_AUDIT": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "INERTIA_AUDIT": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "PROSE_MOTION_AUDIT": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "GLOBAL_REASSEMBLY": [
+      "CONTRADICTION_AUDIT"
+    ],
+    "EDIT_PATCH": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "COOLING": [
+      "INERTIA_AUDIT"
+    ],
+    "POST_EDIT_RECHECK": [
+      "EDIT_PATCH"
+    ],
+    "DIFF_LOSS_AUDIT": [
+      "EDIT_PATCH"
+    ],
+    "TITLE_DECISION": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "VISUAL_REFLOW": [
+      "TITLE_DECISION"
+    ],
+    "INDEPENDENT_REVIEW_BOUNDARY": [
+      "VISUAL_REFLOW"
+    ],
+    "FINAL_EDITOR_GATE": [
+      "INDEPENDENT_REVIEW_BOUNDARY"
+    ],
+    "SECOND_PASS_POSSIBILITY_MAP": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "SURFACE_JUDGMENT": [
+      "WHOLE_TEXT_SCENE_MAP"
+    ],
+    "DISPLAY_STYLE_AUDIT": [
+      "VISUAL_REFLOW"
+    ]
+  },
+  "soleTerminalAuthority": "FINAL_EDITOR_GATE",
+  "qualityAuthority": "HOST_ATTESTED_SEPARATE_FROM_RUNTIME_EVIDENCE"
+}
