@@ -101,7 +101,12 @@ def finish(out):
     if dest.is_dir():dest=dest/'index.html'
     if not dest.is_file():broken.append((str(p.relative_to(out)),href))
  if broken:raise RuntimeError('mirror local link missing: '+str(broken[:30]))
- print(f'validated {len(rows)} mirrored URL paths, original raw bytes, archive SHA-256, and local HTML href/src targets')
+ # Check that both portable artifacts and their exact source manifest survived.
+ for origin,(mf,asset) in __import__('sync').PORTABLE_ASSETS.items():
+  m=json.loads((out/relpath(origin+'/'+mf)).read_bytes());b=(out/relpath(origin+asset)).read_bytes()
+  assert sha(b)==m['sha256'] and len(b)==m['bytes'],asset
+  assert rows[origin+asset]['sha256']==m['sha256'],asset
+ print(f'validated {len(rows)} mirrored URL paths, original raw bytes, archive SHA-256, portable UI SHA-256, and local HTML href/src targets')
 if __name__=='__main__':
  import sys
  finish(sys.argv[1])

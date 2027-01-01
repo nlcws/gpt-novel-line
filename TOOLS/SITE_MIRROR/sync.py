@@ -3,18 +3,32 @@
 
 No credentials, private Sites API, external writes, or model requests are used.
 Canonical source bytes (TXT/JSON/ZIP etc.) are preserved. Published HTML is
-adapted to static hosting and is not the original interactive application.
+adapted to static hosting; primary-source portable UI bundles are copied exactly.
 """
 import argparse, concurrent.futures, hashlib, json, mimetypes, os, pathlib
 import re, shutil, sys, urllib.parse as U, urllib.request as R, urllib.error as E
 import xml.etree.ElementTree as ET
 from lxml import html, etree
 
-SLUGS = ('ai-agent-operations','gpt-novel-line-portal','runtime-public-archive',
-         'business-librarian-runtime','ai-image-runtime')
-ORIGINS = {f'https://{s}.harmoniets.chatgpt.site':s for s in SLUGS}
-ROOT='/gpt-novel-line/'
-ARCH='https://runtime-public-archive.harmoniets.chatgpt.site'
+HOSTS=json.loads(pathlib.Path(__file__).with_name('portable-hosts.json').read_text(encoding='utf-8'))
+SLUGS=tuple(x['slug'] for x in HOSTS['sites'])
+ORIGINS={x['primary']:x['slug'] for x in HOSTS['sites']}
+ROOT=U.urlsplit(HOSTS['mirror_base']).path
+SITE_KEYS={x['slug']:x['key'] for x in HOSTS['sites']}
+ARCH=next(x['primary'] for x in HOSTS['sites'] if x['key']=='archive')
+OPS=next(x['primary'] for x in HOSTS['sites'] if x['key']=='ops')
+PORTABLE_ASSETS={
+ OPS:('portable-ui-manifest.json','/portable-ui.js'),
+ ARCH:('portable-archive-manifest.json','/portable-archive.js'),
+}
+def portable_config(url):
+    p=U.urlsplit(url)
+    origin=f'{p.scheme}://{p.netloc}'
+    return {'schema':'GPT_NL_MIRROR_CONFIG_V1','mode':'mirror',
+            'site':SITE_KEYS[ORIGINS[origin]],
+            'roots':{SITE_KEYS[slug]:ROOT+slug for slug in SLUGS},
+            'origins':{SITE_KEYS[slug]:source for source,slug in ORIGINS.items()}}
+
 HDR={'User-Agent':'GPT-Novel-Line-Public-Standby-Mirror/1.0','Accept-Encoding':'identity'}
 MAX_BYTES=80*1024*1024
 MAX_FILES=10000
@@ -125,7 +139,13 @@ def make_html(doc,url,out,known):
     for e in doc.xpath('//input|//select|//textarea'):
         e.set('disabled','disabled')
     style=etree.SubElement(head,'style');style.text='.mirror-note{padding:8px 16px;text-align:center;background:#fff7dc;color:#3a2f16;font:13px/1.65 system-ui,sans-serif;border-bottom:1px solid #eadca7}.mirror-note a{margin-left:12px;color:#1459a0;text-decoration:underline}.mirror-note a:focus{outline:2px solid #1459a0}'
-    etree.SubElement(body,'script',src=ROOT+'mirror.js',defer='defer')
+    config=etree.SubElement(body,'script',id='gpt-nl-portable-config',type='application/json')
+    config.text=json.dumps(portable_config(url),ensure_ascii=False,separators=(',',':'))
+    # The public portable bundle is built from the original Site components.
+    # It is copied byte-for-byte, never rewritten or reimplemented by the mirror.
+    etree.SubElement(body,'script',src=local_url(OPS+'/portable-ui.js'),defer='defer')
+    if url==ARCH+'/':
+        etree.SubElement(body,'script',src=local_url(ARCH+'/portable-archive.js'),defer='defer')
     write(out,url,etree.tostring(doc,encoding='utf-8',method='html',doctype='<!doctype html>'))
 def page(title,body):
     return ('<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>'+title+'</title><style>body{font:16px/1.65 system-ui,sans-serif;background:#f7f9fc;color:#20304b;margin:0}main{max-width:1000px;margin:auto;padding:36px 22px}a{color:#1356a5;overflow-wrap:anywhere}li{margin:7px 0}input{width:min(100%,550px);padding:12px;font:inherit}details{background:white;border:1px solid #d8e0eb;border-radius:8px;padding:12px 16px;margin:12px 0}summary{cursor:pointer;font-weight:700}.muted{color:#54647c}</style><main>'+body+'</main></html>').encode()
@@ -134,7 +154,7 @@ def esc(s):
     return h.escape(str(s),quote=True)
 def index_pages(out,known,records,labels):
     (out/'index.html').write_bytes(page('GPT小説執筆ライン・予備公開ミラー',
-      '<h1>GPT小説執筆ライン・予備公開ミラー</h1><p>原サイト群は現在も本来のURLで運用しています。この予備公開先は公開内容の静的ミラーです。配布資料の現物を保持し、原サイトへ依存せず閲覧できます。動的な検索・体験画面は原サイトと同一ではありません。</p><ul>'+
+      '<h1>GPT小説執筆ライン・予備公開ミラー</h1><p>原サイト群は現在も本来のURLで運用しています。この予備公開先は公開内容の静的ミラーです。配布資料の現物を保持し、原サイトへ依存せず閲覧できます。本文・絞り込み、教材の検索・コピー、共有には本家と同じソースから製造されたポータブルUIを使用します。</p><ul>'+
       ''.join(f'<li><a href="{ROOT+s+"/"}">{esc(labels[s])}</a></li>' for s in SLUGS)+
       f'</ul><p><a href="{ROOT}mirror-index.html">公開資料・本文の横断索引</a>　<a href="https://github.com/nlcws/gpt-novel-line">正本の公開リポジトリ</a></p><p class="muted">検索登録は行わない予備公開先です。</p>'))
     by={s:[] for s in SLUGS}
@@ -169,7 +189,16 @@ def main():
             u=norm(ARCH+a['contentPath']);expected[u]=a['contentSha256'];records[u]={'label':a['displayPath']+' | '+a['runtimeLayer']}
     # Only five explicitly approved public hosts, discovered through their sitemaps
     # and their visible static links, may enter the mirror.
-    wanted=set(expected)|{checksum_url}
+    # Bind the same-source UI artifacts to the primary build manifests before copying.
+    for origin,(filename,asset) in PORTABLE_ASSETS.items():
+        mu=origin+'/'+filename
+        mb,mt,*_=fetch(mu)
+        m=json.loads(mb)
+        if m.get('schema')!='GPT_NL_PORTABLE_UI_V1' or m.get('asset')!=asset or not re.fullmatch(r'[0-9a-f]{64}',m.get('sha256','')) or not isinstance(m.get('bytes'),int):
+            raise RuntimeError('invalid portable manifest '+mu)
+        pre[mu]=(mb,mt,None,None)
+        expected[origin+asset]=m['sha256']
+    wanted=set(expected)|set(pre)|{checksum_url}
     for origin in ORIGINS:
         u=origin+'/sitemap.xml';s,*_=fetch(u);pre[u]=(s,'application/xml',None,None);wanted.add(u)
         for e in ET.fromstring(s).iter():
@@ -239,8 +268,7 @@ def main():
     index_pages(out,known,records,labels)
     (out/'.nojekyll').write_text('')
     (out/'robots.txt').write_text('User-agent: *\nAllow: /\n')
-    script=pathlib.Path(__file__).with_name('mirror.js')
-    shutil.copyfile(script,out/'mirror.js')
+    # No mirror-side runtime implementation; the portable assets above are exact copies.
     # original data identifiers/checksums preserved; separate mirror map is explicit.
     (out/'mirror-manifest.json').write_text(json.dumps({'schema':'GPT_NOVEL_LINE_STATIC_MIRROR_v1','original_to_mirror':{u:dict(done[u],mirror_path=local_url(u)) for u in sorted(known)},'warnings':failed,'counts':{'published':len(done),'git_exact':gitcount,'network_or_cache':networkcount}},ensure_ascii=False,indent=2)+'\n')
     total=sum(p.stat().st_size for p in out.rglob('*') if p.is_file())

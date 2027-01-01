@@ -23,6 +23,18 @@ class TestMirror(unittest.TestCase):
             self.assertIn('noindex,follow',result);self.assertNotIn('bad()',result)
             self.assertIn('/gpt-novel-line/ai-agent-operations/downloads/file.txt',result)
             self.assertIn(url,result);self.assertIn(news,result);self.assertIn('disabled',result)
+    def test_single_configured_ui(self):
+        url='https://runtime-public-archive.harmoniets.chatgpt.site/'
+        doc=html.fromstring('<html><head><title>test</title></head><body><main>test</main></body></html>')
+        with tempfile.TemporaryDirectory() as d:
+            out=pathlib.Path(d);sync.make_html(doc,url,out,{url})
+            result=html.fromstring((out/sync.relpath(url)).read_bytes())
+            import json
+            config=json.loads(result.xpath('//script[@id="gpt-nl-portable-config"]')[0].text)
+            self.assertEqual(config['site'],'archive')
+            self.assertEqual(config['roots']['ops'],'/gpt-novel-line/ai-agent-operations')
+            self.assertEqual(result.xpath('//script[@src]/@src'),['/gpt-novel-line/ai-agent-operations/portable-ui.js','/gpt-novel-line/runtime-public-archive/portable-archive.js'])
+            self.assertNotIn('mirror.js',' '.join(result.xpath('//script[@src]/@src')))
     def test_write_bytes(self):
         url='https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/a.txt'
         with tempfile.TemporaryDirectory() as d:

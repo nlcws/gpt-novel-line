@@ -1,0 +1,31 @@
+{
+  "schema": "GPT_NL_PORTABLE_HOSTS_V1",
+  "mirror_base": "https://nlcws.github.io/gpt-novel-line/",
+  "sites": [
+    {
+      "key": "ops",
+      "slug": "ai-agent-operations",
+      "primary": "https://ai-agent-operations.harmoniets.chatgpt.site"
+    },
+    {
+      "key": "novel",
+      "slug": "gpt-novel-line-portal",
+      "primary": "https://gpt-novel-line-portal.harmoniets.chatgpt.site"
+    },
+    {
+      "key": "archive",
+      "slug": "runtime-public-archive",
+      "primary": "https://runtime-public-archive.harmoniets.chatgpt.site"
+    },
+    {
+      "key": "librarian",
+      "slug": "business-librarian-runtime",
+      "primary": "https://business-librarian-runtime.harmoniets.chatgpt.site"
+    },
+    {
+      "key": "image",
+      "slug": "ai-image-runtime",
+      "primary": "https://ai-image-runtime.harmoniets.chatgpt.site"
+    }
+  ]
+}
