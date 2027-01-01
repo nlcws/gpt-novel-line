@@ -1,0 +1,92 @@
+{
+  "manifest_version": 3,
+  "name": "AI Split Workbench",
+  "version": "1.1.7",
+  "description": "Chromeの分割表示で右側のAIを切り替え、左側の参照情報を転送する作業台",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "scripting",
+    "storage",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "https://google.com/*",
+    "https://www.google.com/*",
+    "https://google.co.jp/*",
+    "https://www.google.co.jp/*",
+    "https://chatgpt.com/*",
+    "https://grok.com/*",
+    "https://claude.ai/*",
+    "https://gemini.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "AI Split Workbench",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "open_google_split": {
+      "suggested_key": {
+        "default": "Alt+W"
+      },
+      "description": "呼び出し枠 W を開く・切替"
+    },
+    "open_dot_split": {
+      "suggested_key": {
+        "default": "Alt+S"
+      },
+      "description": "呼び出し枠 S を開く・切替"
+    },
+    "open_gpt_split": {
+      "suggested_key": {
+        "default": "Alt+A"
+      },
+      "description": "呼び出し枠 A を開く・切替"
+    },
+    "clear_ai_split": {
+      "description": "分割解除（右タブの閉鎖は設定に従う）"
+    },
+    "transfer_reference": {
+      "suggested_key": {
+        "default": "Alt+Q"
+      },
+      "description": "URL＋選択テキストを転送（従来の Alt+Q）"
+    },
+    "transfer_url": {
+      "description": "URLのみを転送"
+    },
+    "transfer_text": {
+      "description": "選択テキストのみを転送"
+    },
+    "transfer_image": {
+      "description": "スクリーンショットを準備"
+    },
+    "transfer_bundle": {
+      "description": "URL・選択テキスト・スクリーンショットを準備"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "minimum_chrome_version": "155",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
+}
