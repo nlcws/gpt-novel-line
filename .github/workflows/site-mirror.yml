@@ -1,0 +1,73 @@
+name: Update public-site standby mirror
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'RUNTIME/**'
+      - 'RUNTIME_ZIP/**'
+      - 'STABLE_RELEASE_20261230.json'
+      - 'TOOLS/AI_SPLIT_WORKBENCH/**'
+      - 'TOOLS/SITE_MIRROR/**'
+      - '.github/workflows/site-mirror.yml'
+  schedule:
+    - cron: '20 18 * * 0'
+concurrency:
+  group: gpt-novel-line-pages-mirror
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: pages-standby
+          path: previous
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned parser
+        run: python -m pip install lxml==6.1.1
+      - name: Build and validate static mirror
+        run: |
+          python source/TOOLS/SITE_MIRROR/test_sync.py
+          python source/TOOLS/SITE_MIRROR/sync.py --repo source --previous previous --out output --workers 12
+          python source/TOOLS/SITE_MIRROR/enhance.py output
+          test -s output/index.html
+          test -s output/mirror-index.html
+          test -s output/mirror-manifest.json
+          test -f output/.nojekyll
+      - name: Keep last verified mirror in standby branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          rsync -a --delete --exclude='.git' output/ previous/
+          git -C previous add -A
+          if ! git -C previous diff --cached --quiet; then
+            git -C previous -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Sync verified public-site standby mirror'
+            git -C previous push origin HEAD:pages-standby
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: output
+  deploy:
+    needs: snapshot
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

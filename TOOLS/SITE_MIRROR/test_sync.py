@@ -1,0 +1,35 @@
+"""Offline checks for the static mirror path and public-scope gates."""
+import pathlib,tempfile,unittest
+from lxml import html
+import sync
+class TestMirror(unittest.TestCase):
+    def test_allowlist(self):
+        self.assertIsNone(sync.norm('https://example.com/private'))
+        self.assertIsNone(sync.norm('https://ai-agent-operations.harmoniets.chatgpt.site/%2e%2e/x'))
+        self.assertIsNone(sync.norm('https://ai-agent-operations.harmoniets.chatgpt.site/%5cfile'))
+    def test_paths(self):
+        source='https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials'
+        self.assertEqual(str(sync.relpath(source)),'gpt-novel-line-portal/works/verification-materials/index.html')
+        self.assertEqual(sync.local_url(source+'#index'),'/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/#index')
+        self.assertEqual(sync.norm(source+'?x=1#fragment'),source)
+    def test_no_hydration_and_provenance(self):
+        url='https://ai-agent-operations.harmoniets.chatgpt.site/education'
+        pdf='https://ai-agent-operations.harmoniets.chatgpt.site/downloads/file.txt'
+        news='https://example.com/n'
+        doc=html.fromstring(('<html><head><title>試験</title><link rel="canonical" href="'+url+'"><script>bad()</script></head><body><a href="/downloads/file.txt">TXT</a><a href="'+news+'">External</a><button>進む</button></body></html>').encode(),parser=html.HTMLParser(encoding='utf-8'))
+        with tempfile.TemporaryDirectory() as d:
+            out=pathlib.Path(d);sync.make_html(doc,url,out,{url,pdf})
+            result=(out/sync.relpath(url)).read_text()
+            self.assertIn('noindex,follow',result);self.assertNotIn('bad()',result)
+            self.assertIn('/gpt-novel-line/ai-agent-operations/downloads/file.txt',result)
+            self.assertIn(url,result);self.assertIn(news,result);self.assertIn('disabled',result)
+    def test_write_bytes(self):
+        url='https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/a.txt'
+        with tempfile.TemporaryDirectory() as d:
+            out=pathlib.Path(d);b=b'\xef\xbb\xbfabc\r\n';sync.write(out,url,b)
+            self.assertEqual((out/sync.relpath(url)).read_bytes(),b)
+    def test_path_space(self):
+        url='https://ai-agent-operations.harmoniets.chatgpt.site/a%20b.txt'
+        self.assertEqual(str(sync.relpath(url)),'ai-agent-operations/a b.txt')
+        self.assertEqual(sync.local_url(url),'/gpt-novel-line/ai-agent-operations/a%20b.txt')
+if __name__=='__main__':unittest.main()
