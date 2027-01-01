@@ -1,5 +1,7 @@
 # GPT小説執筆ライン
 
+**ブラウザ拡張：** [AI Split Workbench（Chrome分割表示・参照転送）](TOOLS/AI_SPLIT_WORKBENCH/)
+
 ## 2026-12-30 年末安定版（現行配布）
 
 [年末安定版＋TS90追加18 ZIP・版・SHA-256](STABLE_RELEASE_20261230.md) / [JSON](STABLE_RELEASE_20261230.json)。
