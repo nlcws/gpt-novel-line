@@ -70,6 +70,14 @@ def main():
             if args.previous:command+=['--previous',str(pathlib.Path(args.previous).resolve())]
             run(command,env=env)
             run([sys.executable,str(ROOT/'enhance.py'),str(out)],env=env)
+            # Bind the verified artifact to the actual immutable Git input, not
+            # to the most recent main head at an arbitrary later time.
+            manifest=out/'mirror-manifest.json'
+            data=json.loads(manifest.read_text())
+            def revision(ref):return subprocess.check_output(['git','-C',str(repo),'rev-parse',ref],text=True).strip()
+            data['git_source']={'commit':revision('HEAD'),'site_source_tree':revision('HEAD:SITE_SOURCE'),'sites':{s['slug']:revision('HEAD:SITE_SOURCE/'+s['slug']) for s in HOSTS}}
+            manifest.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+
         finally:
             for proc in processes:
                 if proc.poll() is None:proc.terminate()

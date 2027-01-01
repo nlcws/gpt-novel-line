@@ -10,6 +10,7 @@ on:
       - 'TOOLS/AI_SPLIT_WORKBENCH/**'
       - 'TOOLS/SITE_MIRROR/**'
       - 'SITE_SOURCE/**'
+      - '!SITE_SOURCE/published-state.json'
       - '.github/workflows/site-mirror.yml'
   schedule:
     - cron: '20 18 * * 0'
@@ -25,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
           path: source
           persist-credentials: false
       - uses: actions/checkout@v4
@@ -56,7 +57,7 @@ jobs:
           rsync -a --delete --exclude='.git' output/ previous/
           git -C previous add -A
           if ! git -C previous diff --cached --quiet; then
-            git -C previous -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish verified Git source mirror'
+            git -C previous -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Publish verified Git source mirror from ${{ github.sha }}"
             git -C previous push origin HEAD:pages-standby
           fi
       - uses: actions/upload-pages-artifact@v3
