@@ -1,0 +1,10 @@
+{
+  "schema": "VAULT_AUTHORITY_GRANT_v001",
+  "grant_id": "EXAMPLE_GRANT",
+  "issued_by": "USER",
+  "delegate": "PROJECT_APPROVED_ACTOR",
+  "target": "/replace/with/exact/target",
+  "operations": [
+    "SEAL"
+  ]
+}

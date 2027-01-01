@@ -1,0 +1,56 @@
+TITLE: 00_疑似GPTs設計さんへ_最初に読む.md
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 02-021_G_v002-3-.zip
+SOURCE_PATH: 021_G_v002/00_START/00_疑似GPTs設計さんへ_最初に読む.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# 021_GATE｜GPT小説執筆ライン公開棚マウント
+
+タグ棚: 作業LOG / 読み順 / 移管入口
+関連タグ棚: 022_B_v002 / 024_V_v002 / 028_H_v002
+検索タグ: #DS:ゲート #SHELF:021 #STATE:移管済み #SOURCE:USER_CHAT #PROJECT:GPT小説執筆ライン
+検索索引: TAG_INDEX.txt / GATE-002
+
+## 現在地
+
+GPT小説執筆ライン公開棚のマウント移管 v002。
+実行キーはユーザー発話「マウント移管しろ」。
+DS90_v020_NLCORE_STABLE_LOCKED(4).zip を読み、MOUNT_TRANSFER_BACKPACK の棚移管として処理した。
+
+## 目的地
+
+次個体が、ユーザーに再説明させずに、021から公開棚の手入れと検証素材の分解を再開できること。
+
+## 正本導線
+
+1. この 021_GATE を読む。
+2. `021_G_v002/TAG_INDEX.txt` を読む。
+3. `022_B_v002/10_BONE/GPT_NOVEL_LINE_PUBLIC_SHELF_BONE.md` で固定骨を読む。
+4. `024_V_v002/10_VARIABLE/CURRENT_OPERATION.md` で現在作業と同梱実体を読む。
+5. `024_V_v002/20_TRANSFER_REPORT/MOUNT_TRANSFER_COMPLETION_REPORT.md` で今回の移管結果を読む。
+6. `028_H_v002/10_HOLD/REJECTED_AND_PENDING_DECISIONS.md` で却下済みと判定待ちを確認する。
+
+## v002の反映概要
+
+- 既存4棚を v002 へ版上げ。
+- サイトソース v032 を 024 に同梱。
+- 作品本文ミラー 1417件を索引化し、UTF-8として確認。
+- ユーザー投入済みの本文ZIPを 024 に同梱。
+- 検証/運用/話レイヤー素材を 024 に同梱し、判定待ち一覧へ載せた。
+- 旧却下物と v001 の不成立理由を 028 に隔離。
+- 022へ固定骨、名称正規化、禁止線を配置。
+
+## 採用済み判断
+
+- 出力は1つのベース配布ZIP。
+- ベース配布ZIPのルート直下は、021/022/024/028 の棚ZIPだけ。
+- DS90は実行根拠として読むが、作品棚には混ぜない。
+- サイトはオンラインランタイム本体ではなく、人間側・知識側・作品側ポータルとして扱う。
+- 検証素材は本文正本と混ぜず、024で判定待ち素材として扱う。
+
+## 次個体の第一応答方針
+
+「021を読みました。024に同梱済みのサイトソース、本文索引、検証素材から作業を続行します。まず検証素材を SOURCE_BODY / GPT_COMMENT / GPT_INSTRUCTION / CODEX_COMMENT / ACTION に分けます。」

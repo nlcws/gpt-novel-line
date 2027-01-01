@@ -1,0 +1,31 @@
+{
+  "status": "UNVERIFIED",
+  "structural_status": "PASS",
+  "target": "/mnt/data/kousei_work/forge_runtime_smoke/SAMPLE_RUNTIME_v001.zip",
+  "sha256": "94d8803f9bfc78d5f5a52263d620c1f4d9488776e881c29ae9a7bd75eede3bb6",
+  "audit_policy": {
+    "runtime": "ROBUSTNESS_AUDIT_RUNTIME_v002",
+    "source_sha256": "e8dc7e72431d80a64ce9dd31b75c025f8c1d075febf9aa428427dd69716ab262",
+    "issues": [],
+    "note": "Integrity is relative to the supplied audit ZIP, not an external trust anchor"
+  },
+  "reproduced_claims": [
+    "ALL_MEMBER_CRC_PASS",
+    "MANIFEST_CONTENT_HASHES_PASS"
+  ],
+  "new_findings": [],
+  "false_positive_exclusions": [
+    "No assumptions about business semantics or live permissions"
+  ],
+  "trust_boundary": "Read-only ZIP/package inspection, separate policy file, same execution environment",
+  "not_verified": [
+    "independent model reasoning",
+    "domain semantics",
+    "live Project boot",
+    "user approval/adoption",
+    "runtime operation behavior"
+  ],
+  "notes": [
+    "UNVERIFIED overall is intentional: structural PASS is not a full independent quality PASS"
+  ]
+}

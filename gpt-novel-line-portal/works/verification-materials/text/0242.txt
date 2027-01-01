@@ -1,0 +1,29 @@
+TITLE: WORKS_STATUS_INDEX.md
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 05-024_V_v002-3-.zip
+SOURCE_PATH: 024_V_v002/31_WORK_TEXTS/WORKS_STATUS_INDEX.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# WORKS_STATUS_INDEX
+
+タグ棚: 作品本文 / サイトソース / 反映根拠
+検索タグ: #DS:作品棚 #SHELF:024 #STATE:移管済み #PROJECT:GPT小説執筆ライン
+
+| slug | 正式名称 | 状態 | 登録TXT | 本文配置 | pending | 通称 |
+| --- | --- | --- | ---: | ---: | ---: | --- |
+| short-collection-2 | 2027日めくり月号短編集 第二期 | receiving_shelf_ready |  |  |  | 短編集2期 |
+| kei | 契の外 | receiving_shelf_ready |  |  |  | 契 |
+| nt90-workshop | GPT小説執筆ライン 小説工房 | receiving_shelf_ready |  |  |  | NT90 / 小説工房 |
+| judgement-series | 判断シリーズ | canonical_text_mirrored | 697 | 696 | 1 | 判断 / 街 / 新判断 |
+| tsuishin | 追伸は必ず。 | canonical_text_mirrored | 121 | 121 | 0 | 追伸 |
+| sis-project | 泣かせない係のおねぇちゃん、世界を盛りすぎる | canonical_text_mirrored | 80 | 80 | 0 | おねぇちゃん / SIS_PROJECT |
+| hope-return | ちゃんと戻る、っていう希望 | canonical_text_mirrored | 168 | 168 | 0 |  |
+| ss-collection | SS短編集 | canonical_text_mirrored | 167 | 167 | 0 |  |
+| still-here-tomorrow | 明日は、まだここにある | canonical_text_mirrored | 10 | 10 | 0 |  |
+| kz-series | 風待町シリーズ | canonical_text_mirrored | 62 | 62 | 0 | 寺 / 猫 / 雪 / KZ_SERIES |
+| tension | テンション値、未達 | canonical_text_mirrored | 31 | 31 | 0 |  |
+| verification-materials | 検証素材棚 | verification_materials_mirrored | 82 | 82 | 0 |  |
+| other | その他作品・未分類棚 | receiving_shelf_ready |  |  |  | 寺 / その他 |

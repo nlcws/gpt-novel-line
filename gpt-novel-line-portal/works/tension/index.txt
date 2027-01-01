@@ -1,0 +1,43 @@
+# ROLE: INDEX_TXT
+# SITE: GPT_NOVEL_LINE_PORTAL
+# WORK_SLUG: tension
+# CONTENT_TYPE: work_index
+# DO_NOT_TREAT_AS_BODY: true
+WORK_LOCAL_INDEX	テンション値、未達
+SOURCE_URL	https://ncode.syosetu.com/n9825lr/
+TOTAL_SOURCE_EPISODES	31
+INCLUDED_TXT	31
+PENDING_SOURCE_FETCH	0
+POLICY	全31話を本文本体として反映済み。0030-0031はMarkdown Reader経由で取得。
+ID	STATUS	CATEGORY	TITLE	RAW_PATH	SOURCE_URL	EXTRACTION_METHOD
+0001	mirrored_text_body	narou-episode	第1話 テンションが足りません	/works/tension/text/0001.txt	https://ncode.syosetu.com/n9825lr/1/	narou_html
+0002	mirrored_text_body	narou-episode	第2話 即興ステージと謎サークル	/works/tension/text/0002.txt	https://ncode.syosetu.com/n9825lr/2/	narou_html
+0003	mirrored_text_body	narou-episode	第3話 学園祭委員会、開幕前から閉幕寸前	/works/tension/text/0003.txt	https://ncode.syosetu.com/n9825lr/3/	narou_html
+0004	mirrored_text_body	narou-episode	第4話 パーティー禁止令と、言い換え地獄	/works/tension/text/0004.txt	https://ncode.syosetu.com/n9825lr/4/	narou_html
+0005	mirrored_text_body	narou-episode	第5話 企画書という名の呪文	/works/tension/text/0005.txt	https://ncode.syosetu.com/n9825lr/5/	narou_html
+0006	mirrored_text_body	narou-episode	第6話 ミニ未来絵巻、試作にしては大惨事	/works/tension/text/0006.txt	https://ncode.syosetu.com/n9825lr/6/	narou_html
+0007	mirrored_text_body	narou-episode	第7話 固定台詞の朝、固定できない人生	/works/tension/text/0007.txt	https://ncode.syosetu.com/n9825lr/7/	narou_html
+0008	mirrored_text_body	narou-episode	第8話 暗転は演出じゃない	/works/tension/text/0008.txt	https://ncode.syosetu.com/n9825lr/8/	narou_html
+0009	mirrored_text_body	narou-episode	第9話 盛り上げAIのルール改稿	/works/tension/text/0009.txt	https://ncode.syosetu.com/n9825lr/9/	narou_html
+0010	mirrored_text_body	narou-episode	第10話 期待生成、学内が勝手に前のめり	/works/tension/text/0010.txt	https://ncode.syosetu.com/n9825lr/10/	narou_html
+0011	mirrored_text_body	narou-episode	第11話 申請フォームが勝手にドラマを生む	/works/tension/text/0011.txt	https://ncode.syosetu.com/n9825lr/11/	narou_html
+0012	mirrored_text_body	narou-episode	第12話 十人の席と、門柱の参加希望	/works/tension/text/0012.txt	https://ncode.syosetu.com/n9825lr/12/	narou_html
+0013	mirrored_text_body	narou-episode	第13話 未来絵巻β、十人の静かな熱	/works/tension/text/0013.txt	https://ncode.syosetu.com/n9825lr/13/	narou_html
+0014	mirrored_text_body	narou-episode	第14話 成功のあとに来る、最悪に明るい増殖	/works/tension/text/0014.txt	https://ncode.syosetu.com/n9825lr/14/	narou_html
+0015	mirrored_text_body	narou-episode	第15話 二十人βと、引きの正体が「宣言」だった件	/works/tension/text/0015.txt	https://ncode.syosetu.com/n9825lr/15/	narou_html
+0016	mirrored_text_body	narou-episode	第16話 三日目テーマ争奪戦、門柱が最強の候補を出す	/works/tension/text/0016.txt	https://ncode.syosetu.com/n9825lr/16/	narou_html
+0017	mirrored_text_body	narou-episode	第17話 三日目候補テスト、雨が優しくて入場がずるい	/works/tension/text/0017.txt	https://ncode.syosetu.com/n9825lr/17/	narou_html
+0018	mirrored_text_body	narou-episode	第18話 三日目「入場」決定、でも門柱が主役は許さない	/works/tension/text/0018.txt	https://ncode.syosetu.com/n9825lr/18/	narou_html
+0019	mirrored_text_body	narou-episode	第19話 三日目リハーサル、入口が渋滞して門柱が詩人になる	/works/tension/text/0019.txt	https://ncode.syosetu.com/n9825lr/19/	narou_html
+0020	mirrored_text_body	narou-episode	第20話 学園祭初日、星が空に刺さる	/works/tension/text/0020.txt	https://ncode.syosetu.com/n9825lr/20/	narou_html
+0021	mirrored_text_body	narou-episode	第21話 学園祭二日目、花が暴走しかけて香りが復活しかける	/works/tension/text/0021.txt	https://ncode.syosetu.com/n9825lr/21/	narou_html
+0022	mirrored_text_body	narou-episode	第22話 学園祭最終日、入場で泣かせに来る門柱を止めろ	/works/tension/text/0022.txt	https://ncode.syosetu.com/n9825lr/22/	narou_html
+0023	mirrored_text_body	narou-episode	第23話 打ち上げは打ち上げ	/works/tension/text/0023.txt	https://ncode.syosetu.com/n9825lr/23/	narou_html
+0024	mirrored_text_body	narou-episode	第24話 余韻会、たった一時間で伝説を作りかける	/works/tension/text/0024.txt	https://ncode.syosetu.com/n9825lr/24/	narou_html
+0025	mirrored_text_body	narou-episode	第25話 理事会へ提出、文章が固くて門柱が柔らかい	/works/tension/text/0025.txt	https://ncode.syosetu.com/n9825lr/25/	narou_html
+0026	mirrored_text_body	narou-episode	第26話 公式になりたい門柱と、監査担当が笑わない	/works/tension/text/0026.txt	https://ncode.syosetu.com/n9825lr/26/	narou_html
+0027	mirrored_text_body	narou-episode	第27話 新入生歓迎mini当日、監査の目が光って門柱が黙りすぎる	/works/tension/text/0027.txt	https://ncode.syosetu.com/n9825lr/27/	narou_html
+0028	mirrored_text_body	narou-episode	第28話 監査報告、合格。なのに門柱が“成長”を宣言しようとする	/works/tension/text/0028.txt	https://ncode.syosetu.com/n9825lr/28/	narou_html
+0029	mirrored_text_body	narou-episode	第29話 理事会・本承認、そして「恒例化」の誘惑が来る	/works/tension/text/0029.txt	https://ncode.syosetu.com/n9825lr/29/	narou_html
+0030	mirrored_text_body	narou-episode	第30話 恒例化会議、未来の「入口文化」を作るとか言い出すな	/works/tension/text/0030.txt	https://ncode.syosetu.com/n9825lr/30/	jina_reader_markdown_from_narou_url
+0031	mirrored_text_body	narou-episode	第31話 最終回、入口はいつも開いてる	/works/tension/text/0031.txt	https://ncode.syosetu.com/n9825lr/31/	jina_reader_markdown_from_narou_url

@@ -1,0 +1,26 @@
+TITLE: LINK_PLACEMENT_AUDIT.md
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 05-024_V_v002-3-.zip
+SOURCE_PATH: 024_V_v002/33_LINK_AUDIT/LINK_PLACEMENT_AUDIT.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# LINK_PLACEMENT_AUDIT
+
+タグ棚: サイト導線 / リンク確認
+検索タグ: #DS:LINK確認 #SHELF:024 #STATE:確認済み #PROJECT:GPT小説執筆ライン
+
+## 判定
+
+- TOP / 作品棚 / 作品詳細 / 本文本体_INDEX / 作品内_INDEX の設置導線を静的確認。
+- `activeIndexes` に記載された内部導線は、Next route または index-data 実体に接続済み。
+- 本文 `rawPath` は route と text-data 実体の両方を確認。
+- 本文 rawPath 確認数: 1417
+- rawPath 不足: 0
+- 外部リンクは mount transfer 内では通信確認せず、外部導線として保持。
+
+## 注意
+
+ここでの確認は、404だけではなく「設置されるべき場所に入口が存在するか」を対象にした。

@@ -1,0 +1,29 @@
+TITLE: 00_README.md
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 05-024_V_v002-3-.zip
+SOURCE_PATH: 024_V_v002/00_README.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# 024_V_v002
+
+話・章・運用更新の主戦場。
+
+構築時点では空でよい。
+棚内の仕分けは疑似GPTs設計さんが行う。
+
+置く候補：
+
+- 章構成
+- 話カード
+- 既存プロット
+- 本文後LOG
+- 更新メモ
+- 実働前整理
+- 変更候補
+- 可変状態
+
+薄いカードを執筆へ回さない。
+必要なら設計側で止める。

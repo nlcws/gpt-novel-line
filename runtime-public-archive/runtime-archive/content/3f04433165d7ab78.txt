@@ -1,0 +1,325 @@
+import {
+  ABOUT_SECTIONS,
+  ALWAYS_READ,
+  CANONICAL_SAMPLE_ZIPS,
+  EPISODE_SECTIONS,
+  IGNORED_EXTENSIONS,
+  IGNORE_PATTERNS,
+  SOURCE_EXTENSIONS,
+  VERSION
+} from "./policy.js";
+
+const stop = (code, path, message) => ({ code, path, message, severity: "STOP" });
+
+function hasValue(value) {
+  return value != null && value !== "" && !(Array.isArray(value) && value.length === 0);
+}
+
+function normalizePath(path) {
+  return String(path ?? "").replaceAll("\\", "/");
+}
+
+function extensionOf(path) {
+  const normalized = normalizePath(path);
+  const index = normalized.lastIndexOf(".");
+  return index >= 0 ? normalized.slice(index).toLowerCase() : "";
+}
+
+function shouldIgnore(path) {
+  const normalized = normalizePath(path);
+  if (IGNORE_PATTERNS.some((pattern) => normalized.includes(pattern))) return true;
+  return IGNORED_EXTENSIONS.includes(extensionOf(normalized));
+}
+
+function naturalKey(value) {
+  return normalizePath(value).toLowerCase().split(/(\d+)/).map((part) => {
+    return /^\d+$/.test(part) ? part.padStart(12, "0") : part;
+  }).join("");
+}
+
+function stripExt(path) {
+  const name = normalizePath(path).split("/").pop() ?? "episode";
+  return name.replace(/\.[^.]+$/, "");
+}
+
+function countTextChars(text) {
+  return [...String(text ?? "").replace(/[\r\n 　]/g, "")].length;
+}
+
+function countBodyLines(text) {
+  const normalized = String(text ?? "").replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+  if (normalized === "") return 0;
+  return normalized.endsWith("\n")
+    ? normalized.slice(0, -1).split("\n").length
+    : normalized.split("\n").length;
+}
+
+function formatDate(value, fallback) {
+  const raw = String(value ?? fallback ?? "").trim();
+  const match = raw.match(/(\d{4})[\/-](\d{1,2})[\/-](\d{1,2})(?:[ T](\d{1,2}):(\d{2})(?::(\d{2}))?)?/);
+  if (!match) return fallback;
+  const [, y, mo, d, h = "00", mi = "00", s = "00"] = match;
+  return `${y}-${mo.padStart(2, "0")}-${d.padStart(2, "0")} ${h.padStart(2, "0")}:${mi}:${s.padStart(2, "0")}（+09:00）`;
+}
+
+function removeFrontMatter(lines) {
+  if (lines[0]?.trim() !== "---") return { lines, removed: [] };
+  const end = lines.slice(1).findIndex((line) => line.trim() === "---");
+  if (end < 0) return { lines, removed: [] };
+  const cut = end + 2;
+  return { lines: lines.slice(cut), removed: lines.slice(0, cut) };
+}
+
+function parseDateCandidate(lines) {
+  for (const line of lines.slice(0, 20)) {
+    const match = line.match(/^(投稿|公開|予約|作成|更新)[:：]\s*(\d{4}[\/-]\d{1,2}[\/-]\d{1,2}(?:\s+\d{1,2}:\d{2}(?::\d{2})?)?)/);
+    if (match) return match[2];
+  }
+  return null;
+}
+
+function isAdminLine(line) {
+  return /^(作品名|作者|ジャンル|タグ|メモ|備考|投稿|更新|予約|公開状態|URL|カクヨムURL|文字数|章メモ|プロット|TODO|タイトル)[:：]/.test(line.trim()) ||
+    /^(下書き|公開済み)$/.test(line.trim());
+}
+
+function titleFromFile(path) {
+  const base = stripExt(path);
+  const numeric = base.match(/^0*(\d+)$/);
+  return numeric ? `第${Number(numeric[1])}話` : base;
+}
+
+function parseManuscript(file, fallbackDate) {
+  const warnings = [];
+  const raw = String(file.content ?? "").replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+  let lines = raw.split("\n");
+  while (lines.length > 0 && lines[0].trim() === "") lines.shift();
+  const front = removeFrontMatter(lines);
+  lines = front.lines;
+  const dateCandidate = parseDateCandidate(lines);
+  let title = null;
+  let bodyStart = 0;
+  const titleBlock = lines.findIndex((line) => line.trim() === "【タイトル】");
+  if (titleBlock >= 0 && hasValue(lines[titleBlock + 1])) {
+    title = lines[titleBlock + 1].trim();
+  }
+  const bodyMarker = lines.findIndex((line) =>
+    /^【本文(?:（\d+行）)?】$/.test(line.trim()) || /^本文[:：]?$/.test(line.trim())
+  );
+  if (bodyMarker >= 0) {
+    bodyStart = bodyMarker + 1;
+  } else {
+    const headingIndex = lines.findIndex((line) =>
+      /^(第?\d+話[ 　].+|#{1,2} .+)$/.test(line.trim())
+    );
+    if (headingIndex >= 0) {
+      title ??= lines[headingIndex].replace(/^#{1,2}\s*/, "").trim();
+      bodyStart = headingIndex + 1;
+    } else {
+      let cursor = 0;
+      while (cursor < lines.length && (isAdminLine(lines[cursor]) || lines[cursor].trim() === "")) cursor += 1;
+      bodyStart = cursor;
+      if (cursor > 0) warnings.push(`${file.path}: removed probable admin header`);
+    }
+  }
+  title ??= titleFromFile(file.path);
+  const bodyLines = lines.slice(bodyStart);
+  while (bodyLines.length > 0 && bodyLines[0].trim() === "") bodyLines.shift();
+  const body = bodyLines.join("\n").replace(/\n$/, "");
+  if (!hasValue(body)) warnings.push(`${file.path}: body is empty or undecidable`);
+  return {
+    sourcePath: file.path,
+    title,
+    date: formatDate(dateCandidate, fallbackDate),
+    body,
+    charCount: countTextChars(body),
+    lineCount: countBodyLines(body),
+    warnings
+  };
+}
+
+function episodeText(episode) {
+  return [
+    "【タイトル】",
+    episode.title,
+    "",
+    "【公開状態】",
+    "下書き",
+    "",
+    "【作成日時】",
+    episode.date,
+    "",
+    "【更新日時】",
+    episode.date,
+    "",
+    "【文字数】",
+    `${episode.charCount}文字`,
+    "",
+    `【本文（${episode.lineCount}行）】`,
+    episode.body
+  ].join("\n");
+}
+
+function aboutText({ title, author, status, genre, color, createdAt, updatedAt, totalChars, episodes }) {
+  return [
+    "【タイトル】",
+    title,
+    "",
+    "【作者名】",
+    author,
+    "",
+    "【連載状態】",
+    status,
+    "",
+    "【ジャンル】",
+    genre,
+    "",
+    "【イメージカラー】",
+    color,
+    "",
+    "【作成日時】",
+    createdAt,
+    "",
+    "【更新日時】",
+    updatedAt,
+    "",
+    "【文字数】",
+    "- 公開済のみ: 0文字",
+    `- 下書き含む: ${totalChars}文字`,
+    "",
+    "【目次】",
+    ...episodes.map((episode, index) => `${index + 1}. ${episode.title}`)
+  ].join("\n");
+}
+
+function validateInput(input) {
+  const issues = [];
+  const ledger = input.readLedger ?? [];
+  for (const path of ALWAYS_READ) {
+    const entry = ledger.find((item) => item.path === path);
+    if (entry?.exists !== true || entry?.read !== true) {
+      issues.push(stop("ALWAYS_READ_MISSING", "readLedger", `${path} must be read`));
+    }
+  }
+  if (input.outputKind !== "zip") {
+    issues.push(stop("OUTPUT_KIND_MUST_BE_ZIP", "outputKind", "output must be zip"));
+  }
+  if (input.targetExplicit !== true) {
+    issues.push(stop("TARGET_NOT_EXPLICIT", "targetExplicit", "user must explicitly select target manuscripts"));
+  }
+  if (CANONICAL_SAMPLE_ZIPS.includes(input.inputName) && input.sampleUse !== "target_explicit") {
+    issues.push(stop("CANONICAL_SAMPLE_NOT_TARGET", "inputName", "canonical samples are reference only"));
+  }
+  if (!Array.isArray(input.files)) {
+    issues.push(stop("FILES_REQUIRED", "files", "files array required"));
+  }
+  return issues;
+}
+
+function build(input) {
+  const ignoredFiles = [];
+  const ambiguous = [];
+  const sourceFiles = [];
+  for (const file of input.files ?? []) {
+    const path = normalizePath(file.path);
+    if (shouldIgnore(path)) {
+      ignoredFiles.push(path);
+      continue;
+    }
+    if (!SOURCE_EXTENSIONS.includes(extensionOf(path))) {
+      ignoredFiles.push(path);
+      continue;
+    }
+    if (file.referenceOnly === true) {
+      ignoredFiles.push(path);
+      continue;
+    }
+    sourceFiles.push({ ...file, path });
+  }
+  sourceFiles.sort((a, b) => naturalKey(a.path).localeCompare(naturalKey(b.path)));
+  if (sourceFiles.length === 0) {
+    return { issues: [stop("NO_SOURCE_MANUSCRIPTS", "files", "no txt/md manuscripts found")] };
+  }
+  const now = input.now ?? "2026-06-21 00:00:00（+09:00）";
+  const episodes = sourceFiles.map((file) => parseManuscript(file, now));
+  for (const episode of episodes) ambiguous.push(...episode.warnings);
+  const title = input.title ?? titleFromFile(input.inputName ?? sourceFiles[0].path);
+  const totalChars = episodes.reduce((sum, episode) => sum + episode.charCount, 0);
+  const files = [{
+    path: "about.txt",
+    content: aboutText({
+      title,
+      author: input.author ?? "@harmoniets",
+      status: input.status ?? "連載中",
+      genre: input.genre ?? "現代ドラマ",
+      color: input.color ?? "#000000",
+      createdAt: episodes[0].date ?? now,
+      updatedAt: episodes.at(-1)?.date ?? now,
+      totalChars,
+      episodes
+    })
+  }];
+  episodes.forEach((episode, index) => {
+    files.push({
+      path: `episode_${String(index + 1).padStart(4, "0")}.txt`,
+      content: episodeText(episode)
+    });
+  });
+  return { issues: [], ignoredFiles, ambiguous, episodes, totalChars, files, title };
+}
+
+function validateOutput(output) {
+  const issues = [];
+  const paths = output.files.map((file) => file.path);
+  if (!paths.includes("about.txt")) issues.push(stop("ABOUT_MISSING", "output.files", "about.txt required"));
+  output.files.forEach((file) => {
+    if (file.path.includes("/")) issues.push(stop("OUTPUT_FOLDER_FORBIDDEN", file.path, "zip root only"));
+  });
+  const episodeFiles = paths.filter((path) => /^episode_\d{4}\.txt$/.test(path));
+  episodeFiles.forEach((path, index) => {
+    const expected = `episode_${String(index + 1).padStart(4, "0")}.txt`;
+    if (path !== expected) issues.push(stop("EPISODE_SEQUENCE_BROKEN", path, "episode files must be contiguous"));
+  });
+  const about = output.files.find((file) => file.path === "about.txt")?.content ?? "";
+  for (const section of ABOUT_SECTIONS) {
+    if (!about.includes(section)) issues.push(stop("ABOUT_SECTION_MISSING", "about.txt", `${section} missing`));
+  }
+  if (/episode_\d{4}\.txt/.test(about)) {
+    issues.push(stop("TOC_USES_FILENAMES", "about.txt", "toc must use titles, not filenames"));
+  }
+  for (const file of output.files.filter((entry) => entry.path.startsWith("episode_"))) {
+    for (const section of EPISODE_SECTIONS) {
+      if (!file.content.includes(section)) {
+        issues.push(stop("EPISODE_SECTION_MISSING", file.path, `${section} missing`));
+      }
+    }
+  }
+  return issues;
+}
+
+export function execute(input) {
+  if (input == null || typeof input !== "object" || Array.isArray(input)) {
+    return { version: VERSION, decision: "STOP", issues: [stop("INVALID_INPUT", "$", "object required")] };
+  }
+  const inputIssues = validateInput(input);
+  if (inputIssues.length > 0) return { version: VERSION, decision: "STOP", issues: inputIssues };
+  const built = build(input);
+  if (built.issues.length > 0) return { version: VERSION, decision: "STOP", issues: built.issues };
+  const outputIssues = validateOutput(built);
+  return {
+    version: VERSION,
+    decision: outputIssues.length > 0 ? "STOP" : "ZIP_READY",
+    issues: outputIssues,
+    outputZipName: `aipen_kakuyomu_import_${String(built.title).replace(/[\\/:*?"<>|]/g, "_")}.zip`,
+    files: outputIssues.length > 0 ? [] : built.files,
+    report: {
+      episodeCount: built.episodes.length,
+      totalChars: built.totalChars,
+      title: built.title,
+      episodeTitles: built.episodes.map((episode) => episode.title),
+      ignoredFiles: built.ignoredFiles,
+      ambiguous: built.ambiguous,
+      canonicalSamplesTreatedAsReference: true
+    }
+  };
+}

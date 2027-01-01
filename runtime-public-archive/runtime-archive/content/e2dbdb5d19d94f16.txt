@@ -1,0 +1,117 @@
+{
+  "asset_type": "CANON_ASSET_TEMPLATE",
+  "status": "LAYOUT_TEMPLATE_CANDIDATE",
+  "project_scope": "GENERIC",
+  "role": "BODY_CANON_TEMPLATE",
+  "identity_source": false,
+  "style_source": false,
+  "canvas": {
+    "width": 1536,
+    "height": 1024
+  },
+  "authority_scope": [
+    "face_identity",
+    "hair_core",
+    "eye_core",
+    "skin_core",
+    "body_proportion",
+    "body_silhouette",
+    "age_impression",
+    "height_impression",
+    "stable_body_details"
+  ],
+  "must_not_authorize": [
+    "outfit",
+    "accessory",
+    "expression",
+    "reaction",
+    "pose",
+    "background",
+    "camera"
+  ],
+  "required_blocks": [
+    "full_body_three_view",
+    "face_three_view",
+    "hair_three_view",
+    "eye",
+    "body_details",
+    "measurements",
+    "body_balance",
+    "color_palette",
+    "feature_points",
+    "negative_lock",
+    "notes"
+  ],
+  "layout_coordinate_system": "pixel_xyxy",
+  "regions": {
+    "full_body_three_view": [
+      12,
+      58,
+      562,
+      650
+    ],
+    "face_three_view": [
+      570,
+      58,
+      1060,
+      333
+    ],
+    "hair_three_view": [
+      570,
+      341,
+      1060,
+      650
+    ],
+    "eye": [
+      1068,
+      58,
+      1524,
+      278
+    ],
+    "body_details": [
+      1068,
+      286,
+      1524,
+      650
+    ],
+    "measurements": [
+      12,
+      658,
+      300,
+      858
+    ],
+    "body_balance": [
+      308,
+      658,
+      600,
+      858
+    ],
+    "color_palette": [
+      608,
+      658,
+      900,
+      858
+    ],
+    "feature_points": [
+      908,
+      658,
+      1524,
+      858
+    ],
+    "negative_lock": [
+      12,
+      866,
+      900,
+      1012
+    ],
+    "notes": [
+      908,
+      866,
+      1524,
+      1012
+    ]
+  },
+  "standalone_usable": true,
+  "requires_runtime": false,
+  "role_name": "BODY"
+}

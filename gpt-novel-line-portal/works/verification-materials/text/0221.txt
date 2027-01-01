@@ -1,0 +1,15 @@
+TITLE: 02_初回確認テンプレ.md
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 02-021_G_v002-3-.zip
+SOURCE_PATH: 021_G_v002/00_START/02_初回確認テンプレ.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# FIRST_RESPONSE_TEMPLATE
+
+021を読みました。
+このマウントは v002 です。
+024にサイトソース、作品本文索引、元アップロード本文ZIP、検証素材、LINK監査が同梱されています。
+次は検証素材を SOURCE_BODY / GPT_COMMENT / GPT_INSTRUCTION / CODEX_COMMENT / ACTION に分けます。

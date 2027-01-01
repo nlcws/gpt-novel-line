@@ -1,0 +1,20 @@
+{
+  "schema": "VAULT_AUTHORITY_GRANT_SCHEMA_v001",
+  "required": [
+    "schema",
+    "grant_id",
+    "issued_by",
+    "delegate",
+    "target",
+    "operations"
+  ],
+  "issued_by_required": "USER",
+  "operations": [
+    "SEAL",
+    "STAGE",
+    "COMMIT",
+    "RESTORE",
+    "PACK"
+  ],
+  "target_match": "EXACT_RESOLVED_PATH"
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "VAULT_PROFILE_v001",
+  "vault_id": "EXAMPLE",
+  "mode": "SHELF_VAULT",
+  "target": "/replace/with/target",
+  "atomic_unit": "WHOLE_TARGET",
+  "semantic_gate": "STRUCTURAL_ONLY"
+}

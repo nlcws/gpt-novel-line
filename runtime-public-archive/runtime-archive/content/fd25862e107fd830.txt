@@ -1,0 +1,13 @@
+{
+  "schema": "BL90_NOVEL_KNOWLEDGE_MODE_v001",
+  "enabled": true,
+  "contributors": [
+    "PW90",
+    "IM80"
+  ],
+  "primary_registration": "REQUIRED",
+  "source": "CURRENT_PROJECT_MOUNT",
+  "canon_authority": false,
+  "db_commit": "MT00_ONLY",
+  "optional": true
+}

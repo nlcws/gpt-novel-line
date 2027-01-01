@@ -1,0 +1,17 @@
+TITLE: 300_README.md
+CATEGORY: operation-mount
+CATEGORY_LABEL: 統一マウント運用
+SOURCE_CONTAINER: NOVEL_OPERATION_MOUNT_V1_20260424.zip
+SOURCE_PATH: NOVEL_OPERATION_MOUNT_V1_20260424/30_REFERENCE_LOGS/300_README.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# 30_REFERENCE_LOGS
+
+ここは raw / log / 成立経緯の保管場所です。  
+熱量と原文を削らないために残しています。  
+ただし、**現行運用の正本ではありません**。
+
+- 使い道：成立経緯の確認、熱量の源泉確認、改版理由の遡及
+- 使わないこと：現行 canon の上書き根拠にすること

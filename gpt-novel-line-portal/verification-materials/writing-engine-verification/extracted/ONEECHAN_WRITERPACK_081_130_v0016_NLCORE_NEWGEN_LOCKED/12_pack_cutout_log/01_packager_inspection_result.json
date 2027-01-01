@@ -1,0 +1,18 @@
+{
+  "item_id": "ONEE-081130-v0016-PACKAGER-INSPECTION-RESULT",
+  "decision": "PASS",
+  "zipSafe": true,
+  "rootShapeOk": true,
+  "episodeShapeOk": true,
+  "jsonParseOk": true,
+  "sourceLineRefsOk": true,
+  "bodySourceRolesSeparated": true,
+  "layerManifestSafe": true,
+  "internalSourceRecordPolicyDeclared": true,
+  "sourceMountPolicyDeclared": true,
+  "writerGateTarget": "V2_FOLDER_PROJECTLOCKED_REAL_PACK_GATE",
+  "episode_count": 50,
+  "episode_required_files_per_episode": 9,
+  "materialMapRequired": false,
+  "old_pack_inputs_used": false
+}

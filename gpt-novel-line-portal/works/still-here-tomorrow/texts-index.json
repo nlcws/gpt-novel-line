@@ -1,0 +1,126 @@
+{
+  "siteTitle": "GPT小説執筆ライン ポータル",
+  "work": {
+    "slug": "still-here-tomorrow",
+    "title": "明日は、まだここにある",
+    "label": "SHORT_CANON",
+    "sourceZip": "003_明日は、まだここにある.zip"
+  },
+  "purpose": "明日は、まだここにあるのF0本文本体へ直接到達するための棚。",
+  "sourceIndex": null,
+  "importPolicy": [
+    "TXT本文本体だけをサイト側へミラーする。",
+    "README、制作ログ、サマリ、レポート、MD、内包ZIPは今回の本文投入から除外する。",
+    "本文TXT以外は本文本体として扱わない。"
+  ],
+  "totals": {
+    "indexedTxt": 10,
+    "mirroredTextBodies": 10,
+    "pendingTextBodies": 0,
+    "excluded": 3,
+    "sourceTxtEntries": 13
+  },
+  "categories": [
+    {
+      "category": "f0-body",
+      "label": "F0本文",
+      "count": 10,
+      "mirroredTextBodies": 10,
+      "pendingTextBodies": 0,
+      "itemIds": [
+        "0001",
+        "0002",
+        "0003",
+        "0004",
+        "0005",
+        "0006",
+        "0007",
+        "0008",
+        "0009",
+        "0010"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "0001",
+      "title": "F0_20260126_01.txt",
+      "category": "f0-body",
+      "categoryLabel": "F0本文",
+      "rawPath": "/works/still-here-tomorrow/text/0001.txt",
+      "sourceZipPath": "/003_明日は、まだここにある/F0_20260126_01.txt"
+    },
+    {
+      "id": "0002",
+      "title": "F0_20260126_02.txt",
+      "category": "f0-body",
+      "categoryLabel": "F0本文",
+      "rawPath": "/works/still-here-tomorrow/text/0002.txt",
+      "sourceZipPath": "/003_明日は、まだここにある/F0_20260126_02.txt"
+    },
+    {
+      "id": "0003",
+      "title": "F0_20260126_03.txt",
+      "category": "f0-body",
+      "categoryLabel": "F0本文",
+      "rawPath": "/works/still-here-tomorrow/text/0003.txt",
+      "sourceZipPath": "/003_明日は、まだここにある/F0_20260126_03.txt"
+    },
+    {
+      "id": "0004",
+      "title": "F0_20260126_04.txt",
+      "category": "f0-body",
+      "categoryLabel": "F0本文",
+      "rawPath": "/works/still-here-tomorrow/text/0004.txt",
+      "sourceZipPath": "/003_明日は、まだここにある/F0_20260126_04.txt"
+    },
+    {
+      "id": "0005",
+      "title": "F0_20260126_05.txt",
+      "category": "f0-body",
+      "categoryLabel": "F0本文",
+      "rawPath": "/works/still-here-tomorrow/text/0005.txt",
+      "sourceZipPath": "/003_明日は、まだここにある/F0_20260126_05.txt"
+    },
+    {
+      "id": "0006",
+      "title": "F0_20260126_06.txt",
+      "category": "f0-body",
+      "categoryLabel": "F0本文",
+      "rawPath": "/works/still-here-tomorrow/text/0006.txt",
+      "sourceZipPath": "/003_明日は、まだここにある/F0_20260126_06.txt"
+    },
+    {
+      "id": "0007",
+      "title": "F0_20260126_07.txt",
+      "category": "f0-body",
+      "categoryLabel": "F0本文",
+      "rawPath": "/works/still-here-tomorrow/text/0007.txt",
+      "sourceZipPath": "/003_明日は、まだここにある/F0_20260126_07.txt"
+    },
+    {
+      "id": "0008",
+      "title": "F0_20260126_08.txt",
+      "category": "f0-body",
+      "categoryLabel": "F0本文",
+      "rawPath": "/works/still-here-tomorrow/text/0008.txt",
+      "sourceZipPath": "/003_明日は、まだここにある/F0_20260126_08.txt"
+    },
+    {
+      "id": "0009",
+      "title": "F0_20260126_09.txt",
+      "category": "f0-body",
+      "categoryLabel": "F0本文",
+      "rawPath": "/works/still-here-tomorrow/text/0009.txt",
+      "sourceZipPath": "/003_明日は、まだここにある/F0_20260126_09.txt"
+    },
+    {
+      "id": "0010",
+      "title": "F0_20260126_10.txt",
+      "category": "f0-body",
+      "categoryLabel": "F0本文",
+      "rawPath": "/works/still-here-tomorrow/text/0010.txt",
+      "sourceZipPath": "/003_明日は、まだここにある/F0_20260126_10.txt"
+    }
+  ]
+}

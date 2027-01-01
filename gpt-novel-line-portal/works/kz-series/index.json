@@ -1,0 +1,481 @@
+{
+  "siteTitle": "GPT小説執筆ライン ポータル",
+  "work": {
+    "slug": "kz-series",
+    "title": "風待町シリーズ",
+    "label": "KZ_BODY_ONLY",
+    "sourceZip": "0400_KZ_SERIES.zip",
+    "aka": "寺 / 猫 / 雪 / KZ_SERIES"
+  },
+  "sourceIndex": "/0400_KZ_SERIES/_INDEX.txt",
+  "totals": {
+    "zipTxtEntries": 67,
+    "includedTxt": 62,
+    "excludedTxt": 5,
+    "mirroredTextBodies": 62,
+    "pendingTextBodies": 0
+  },
+  "included": [
+    {
+      "id": "0001",
+      "title": "0001.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0001.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0001.txt"
+    },
+    {
+      "id": "0002",
+      "title": "0002.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0002.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0002.txt"
+    },
+    {
+      "id": "0003",
+      "title": "0003.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0003.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0003.txt"
+    },
+    {
+      "id": "0004",
+      "title": "0004.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0004.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0004.txt"
+    },
+    {
+      "id": "0005",
+      "title": "0005.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0005.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0005.txt"
+    },
+    {
+      "id": "0006",
+      "title": "0006.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0006.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0006.txt"
+    },
+    {
+      "id": "0007",
+      "title": "0007.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0007.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0007.txt"
+    },
+    {
+      "id": "0008",
+      "title": "0008.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0008.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0008.txt"
+    },
+    {
+      "id": "0009",
+      "title": "0009.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0009.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0009.txt"
+    },
+    {
+      "id": "0010",
+      "title": "0010.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0010.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0010.txt"
+    },
+    {
+      "id": "0011",
+      "title": "0011.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0011.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0011.txt"
+    },
+    {
+      "id": "0012",
+      "title": "0012.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0012.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0012.txt"
+    },
+    {
+      "id": "0013",
+      "title": "0013.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0013.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0013.txt"
+    },
+    {
+      "id": "0014",
+      "title": "0014.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0014.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0014.txt"
+    },
+    {
+      "id": "0015",
+      "title": "0015.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0015.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0015.txt"
+    },
+    {
+      "id": "0016",
+      "title": "0016.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0016.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0016.txt"
+    },
+    {
+      "id": "0017",
+      "title": "0017.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0017.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0017.txt"
+    },
+    {
+      "id": "0018",
+      "title": "0018.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0018.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0018.txt"
+    },
+    {
+      "id": "0019",
+      "title": "0019.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0019.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0019.txt"
+    },
+    {
+      "id": "0020",
+      "title": "0020.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0020.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0020.txt"
+    },
+    {
+      "id": "0021",
+      "title": "0021.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0021.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0021.txt"
+    },
+    {
+      "id": "0022",
+      "title": "0022.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0022.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0022.txt"
+    },
+    {
+      "id": "0023",
+      "title": "0023.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0023.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0023.txt"
+    },
+    {
+      "id": "0024",
+      "title": "0024.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0024.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0024.txt"
+    },
+    {
+      "id": "0025",
+      "title": "0025.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0025.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0025.txt"
+    },
+    {
+      "id": "0026",
+      "title": "0026.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0026.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0026.txt"
+    },
+    {
+      "id": "0027",
+      "title": "0027.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0027.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0027.txt"
+    },
+    {
+      "id": "0028",
+      "title": "0028.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0028.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0028.txt"
+    },
+    {
+      "id": "0029",
+      "title": "0029.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0029.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0029.txt"
+    },
+    {
+      "id": "0030",
+      "title": "0030.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0030.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0030.txt"
+    },
+    {
+      "id": "0031",
+      "title": "0031.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0031.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0031.txt"
+    },
+    {
+      "id": "0032",
+      "title": "0032.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0032.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0032.txt"
+    },
+    {
+      "id": "0033",
+      "title": "0033.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0033.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0033.txt"
+    },
+    {
+      "id": "0034",
+      "title": "0034.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0034.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0034.txt"
+    },
+    {
+      "id": "0035",
+      "title": "0035.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0035.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0035.txt"
+    },
+    {
+      "id": "0036",
+      "title": "0036.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0036.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0036.txt"
+    },
+    {
+      "id": "0037",
+      "title": "0037.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0037.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0037.txt"
+    },
+    {
+      "id": "0038",
+      "title": "0038.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0038.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0038.txt"
+    },
+    {
+      "id": "0039",
+      "title": "0039.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0039.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0039.txt"
+    },
+    {
+      "id": "0040",
+      "title": "0040.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0040.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0040.txt"
+    },
+    {
+      "id": "0041",
+      "title": "0041.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0041.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0041.txt"
+    },
+    {
+      "id": "0042",
+      "title": "0042.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0042.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0042.txt"
+    },
+    {
+      "id": "0043",
+      "title": "0043.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0043.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0043.txt"
+    },
+    {
+      "id": "0044",
+      "title": "0044.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0044.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0044.txt"
+    },
+    {
+      "id": "0045",
+      "title": "0045.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0045.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0045.txt"
+    },
+    {
+      "id": "0046",
+      "title": "0046.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0046.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0046.txt"
+    },
+    {
+      "id": "0047",
+      "title": "0047.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0047.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0047.txt"
+    },
+    {
+      "id": "0048",
+      "title": "0048.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0048.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0048.txt"
+    },
+    {
+      "id": "0049",
+      "title": "0049.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0049.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0049.txt"
+    },
+    {
+      "id": "0050",
+      "title": "0050.txt",
+      "category": "kz-061-ep",
+      "rawPath": "/works/kz-series/text/0050.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/061_EP/0050.txt"
+    },
+    {
+      "id": "0051",
+      "title": "0001_うちに増える1.txt",
+      "category": "kz-062-epng",
+      "rawPath": "/works/kz-series/text/0051.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/062_EPNG/0001_うちに増える1.txt"
+    },
+    {
+      "id": "0052",
+      "title": "0001_うちに増える2.txt",
+      "category": "kz-062-epng",
+      "rawPath": "/works/kz-series/text/0052.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/062_EPNG/0001_うちに増える2.txt"
+    },
+    {
+      "id": "0053",
+      "title": "0001_風の通る日.txt",
+      "category": "kz-072-nepng",
+      "rawPath": "/works/kz-series/text/0053.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/072_NEPNG/0001_風の通る日.txt"
+    },
+    {
+      "id": "0054",
+      "title": "0002_プリンはひとつ.txt",
+      "category": "kz-072-nepng",
+      "rawPath": "/works/kz-series/text/0054.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/072_NEPNG/0002_プリンはひとつ.txt"
+    },
+    {
+      "id": "0055",
+      "title": "0003_夕方によく来る子.txt",
+      "category": "kz-072-nepng",
+      "rawPath": "/works/kz-series/text/0055.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/072_NEPNG/0003_夕方によく来る子.txt"
+    },
+    {
+      "id": "0056",
+      "title": "0004_窓辺が足りない.txt",
+      "category": "kz-072-nepng",
+      "rawPath": "/works/kz-series/text/0056.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/072_NEPNG/0004_窓辺が足りない.txt"
+    },
+    {
+      "id": "0057",
+      "title": "0005_レジ横の招き猫.txt",
+      "category": "kz-072-nepng",
+      "rawPath": "/works/kz-series/text/0057.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/072_NEPNG/0005_レジ横の招き猫.txt"
+    },
+    {
+      "id": "0058",
+      "title": "0006_ミルクはあったかい.txt",
+      "category": "kz-072-nepng",
+      "rawPath": "/works/kz-series/text/0058.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/072_NEPNG/0006_ミルクはあったかい.txt"
+    },
+    {
+      "id": "0059",
+      "title": "0007_閉店前の丸い影.txt",
+      "category": "kz-072-nepng",
+      "rawPath": "/works/kz-series/text/0059.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/072_NEPNG/0007_閉店前の丸い影.txt"
+    },
+    {
+      "id": "0060",
+      "title": "0008_たまごサンドの端.txt",
+      "category": "kz-072-nepng",
+      "rawPath": "/works/kz-series/text/0060.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/072_NEPNG/0008_たまごサンドの端.txt"
+    },
+    {
+      "id": "0061",
+      "title": "0009_雨宿りの席.txt",
+      "category": "kz-072-nepng",
+      "rawPath": "/works/kz-series/text/0061.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/072_NEPNG/0009_雨宿りの席.txt"
+    },
+    {
+      "id": "0062",
+      "title": "0010_本棚の前.txt",
+      "category": "kz-072-nepng",
+      "rawPath": "/works/kz-series/text/0062.txt",
+      "sourceZipPath": "/0400_KZ_SERIES/072_NEPNG/0010_本棚の前.txt"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "/0400_KZ_SERIES/005_W/寺箱_引継ぎ文_20260401 (1).txt",
+      "reason": "BODY_ONLY_IMPORT_EXCLUDED"
+    },
+    {
+      "path": "/0400_KZ_SERIES/006_S/話レイヤー/今回は_実際に001050を書いた執筆さん視点_で、.txt",
+      "reason": "BODY_ONLY_IMPORT_EXCLUDED"
+    },
+    {
+      "path": "/0400_KZ_SERIES/006_S/話レイヤー/執筆さん視点で、今回の「話レイヤー」使用後レポートをまとめます。.txt",
+      "reason": "BODY_ONLY_IMPORT_EXCLUDED"
+    },
+    {
+      "path": "/0400_KZ_SERIES/006_S/話レイヤー/話レイヤー.txt",
+      "reason": "BODY_ONLY_IMPORT_EXCLUDED"
+    },
+    {
+      "path": "/0400_KZ_SERIES/_INDEX.txt",
+      "reason": "BODY_ONLY_IMPORT_EXCLUDED"
+    }
+  ],
+  "policy": [
+    "TXT本文本体だけを作品棚へミラーする。",
+    "README、制作ログ、サマリ、レポート、MD、内包ZIPは今回の本文投入から除外する。",
+    "一覧・分類だけで本文内容を推測しない。リンク先TXT本体を正として読む。"
+  ]
+}

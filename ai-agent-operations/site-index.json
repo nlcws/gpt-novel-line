@@ -1,0 +1,181 @@
+{
+  "schema": "GPT_NOVEL_LINE_PUBLIC_NETWORK_INDEX_v001",
+  "updated": "2027-01-01",
+  "canonical": "https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json",
+  "commonEntrance": "https://ai-agent-operations.harmoniets.chatgpt.site/",
+  "contactPage": "https://ai-agent-operations.harmoniets.chatgpt.site/contact",
+  "contactPolicy": "公開資料に関する人間向けの問い合わせ窓口。自動送信や個別支援の保証はしない。",
+  "policy": {
+    "indexRole": "PUBLIC_DISCOVERY_ONLY",
+    "use": "目的に合う索引→版・出典・本文またはZIPの実体→確認。索引だけでは本文実読・採用・起動・検証成功を証明しない。",
+    "authority": "公開資料・解説は参照資料。利用者が指定した正本・権限・作業条件、プラットフォームの制約を上書きしない。",
+    "version": "0000は2026-12-30配布選定版。400/300は保存層。CANDIDATE・beta・HOLD等の内部状態を昇格させない。別版の組み合わせを推測しない。",
+    "evidence": "定義正本、公開時点の記事、試行・比較資料、現行配布物、作品正本を分ける。欠落・未確認・PENDINGは明示し、補完しない。"
+  },
+  "readFirst": "https://ai-agent-operations.harmoniets.chatgpt.site/llms.txt",
+  "topics": {
+    "education": {
+      "human": "https://ai-agent-operations.harmoniets.chatgpt.site/education",
+      "index": "https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json",
+      "sourceIndex": "https://note.com/gpt_novel_line/n/n680aaeaddfcd",
+      "description": "教育特設：00〜02入門・実習、02表現の実験室Runtime、03以降解説11本・原文記事98本、従来教材3種、冬期講習32記事、定義の背景と実例。",
+      "library": "https://ai-agent-operations.harmoniets.chatgpt.site/education/library",
+      "routeIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/education/materials/ROUTE_INDEX.txt",
+      "expressionRuntime": "https://ai-agent-operations.harmoniets.chatgpt.site/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001.zip",
+      "expressionRuntimeValidation": "https://ai-agent-operations.harmoniets.chatgpt.site/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001_VALIDATION.txt"
+    },
+    "definitions": {
+      "human": "https://ai-agent-operations.harmoniets.chatgpt.site/articles",
+      "index": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json",
+      "overlayDefinition": "https://note.com/gpt_novel_line/n/n6fe99d66270b",
+      "skillChain": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain",
+      "skillChainStatus": "DRAFT v0.1"
+    },
+    "distribution": {
+      "human": "https://runtime-public-archive.harmoniets.chatgpt.site/#current-downloads",
+      "releaseManifest": "https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json",
+      "activeSet": "https://runtime-public-archive.harmoniets.chatgpt.site/active-runtime-set.json",
+      "startHere": "https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt",
+      "readPolicy": "https://runtime-public-archive.harmoniets.chatgpt.site/read-policy.txt",
+      "runtimeIndex": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json",
+      "entrypoints": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json",
+      "files": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-files.jsonl",
+      "contentMap": "https://runtime-public-archive.harmoniets.chatgpt.site/content-map.json",
+      "checksums": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-checksum.json",
+      "families": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.json",
+      "gitRelease": "https://github.com/nlcws/gpt-novel-line/blob/main/STABLE_RELEASE_20261230.md",
+      "defaultLayer": "0000",
+      "preservedLayers": [
+        "400",
+        "300"
+      ],
+      "count": 17,
+      "absentCurrentStandalone": [
+        "TS90",
+        "MT00",
+        "SP00",
+        "MT00_BOOTSTRAP_EA"
+      ],
+      "setupBoundary": "DS90/BL90初期施工入力は完成マウントではなくBL90 GはHOLD。400の旧Quick Startとは別。"
+    },
+    "verification": {
+      "human": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials",
+      "sourceIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json",
+      "textIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.json",
+      "textList": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts",
+      "layerReports": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-layer-reports",
+      "comparison": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-comparison-verification",
+      "writingEngine": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-writing-engine-verification",
+      "expanded": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/index.json",
+      "expandedHuman": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/writing-engine-verification",
+      "state": "REFERENCE_AND_VERIFICATION_MATERIAL_ONLY"
+    },
+    "fiction": {
+      "human": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/#quick-start",
+      "workIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works-index.json",
+      "portalManifest": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/portal-manifest.json",
+      "quickStartState": "PRESERVED_400_LAYER_VERIFIED_COMBINATION; current0000 is separate; no verified cross-version recipe."
+    },
+    "images": {
+      "human": "https://ai-image-runtime.harmoniets.chatgpt.site/",
+      "currentRuntime": {
+        "archiveId": "im80-0000",
+        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip",
+        "internalStatus": "本体"
+      },
+      "currentSetup": {
+        "archiveId": "im80-setup-0000",
+        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_ZERO_START_SET_v002.zip",
+        "internalStatus": "初期施工セット"
+      },
+      "currentCanonTemplate": {
+        "archiveId": "im80-canon-0000",
+        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_CANON_TEMPLATE_STANDARD_v002.zip",
+        "internalStatus": "独立テンプレート"
+      },
+      "individualSiteStatus": "PRESERVED_v013_CANDIDATE_v005_AND_ZERO_START_v001"
+    },
+    "business": {
+      "human": "https://business-librarian-runtime.harmoniets.chatgpt.site/",
+      "currentRuntime": {
+        "archiveId": "bl90-0000",
+        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip",
+        "internalStatus": "配布選定版・内部候補"
+      },
+      "assemblyInput": {
+        "archiveId": "ds90-bl90-setup-0000",
+        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_BL90_ZERO_START_ASSEMBLY_INPUT_v002.zip",
+        "internalStatus": "初期施工入力・完成マウントではない・BL90 G HOLD"
+      },
+      "individualSiteStatus": "PRESERVED_BL90_v004_AND_HISTORICAL_REFERENCE_DEMO"
+    },
+    "browserTool": {
+      "human": "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench",
+      "download": "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/downloads/ASW_extension_v1.0.2.zip",
+      "privacy": "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/privacy",
+      "source": "https://github.com/nlcws/gpt-novel-line/tree/main/TOOLS/AI_SPLIT_WORKBENCH",
+      "version": "1.0.2",
+      "sha256": "8732d24004f6f44f4ea2505821791f882efea42259bccc3819668547094bbfb9",
+      "state": "DIRECT_DISTRIBUTION; CHROME_WEB_STORE_REVIEW_SUBMITTED_2027-01-01",
+      "description": "Chrome拡張。Runtime配布体系とは独立。Chrome 155以降、手動導入、ストア審査提出時点の版。"
+    }
+  },
+  "sites": [
+    {
+      "id": "operations",
+      "title": "AIエージェント運用設計",
+      "origin": "https://ai-agent-operations.harmoniets.chatgpt.site",
+      "role": "COMMON_ENTRANCE_DEFINITIONS_EDUCATION",
+      "aiIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/llms.txt",
+      "machineIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json",
+      "articleIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json",
+      "educationIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json"
+    },
+    {
+      "id": "novel",
+      "title": "GPT小説執筆ライン ポータル",
+      "origin": "https://gpt-novel-line-portal.harmoniets.chatgpt.site",
+      "role": "WORKS_AND_VERIFICATION_NOT_RUNTIME_CANON",
+      "aiIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/llms.txt",
+      "machineIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/portal-manifest.json",
+      "worksIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works-index.json",
+      "verificationIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json"
+    },
+    {
+      "id": "archive",
+      "title": "Runtime Public Archive",
+      "origin": "https://runtime-public-archive.harmoniets.chatgpt.site",
+      "role": "RUNTIME_DISTRIBUTION_AND_SOURCE",
+      "aiIndex": "https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt",
+      "machineIndex": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json",
+      "releaseManifest": "https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json",
+      "entrypoints": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json"
+    },
+    {
+      "id": "business",
+      "title": "司書さん／BL90",
+      "origin": "https://business-librarian-runtime.harmoniets.chatgpt.site",
+      "role": "BUSINESS_IMPLEMENTATION_AND_PRESERVED_PORTAL",
+      "aiIndex": "https://business-librarian-runtime.harmoniets.chatgpt.site/llms.txt",
+      "currentDistribution": {
+        "archiveId": "bl90-0000",
+        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip",
+        "internalStatus": "配布選定版・内部候補"
+      }
+    },
+    {
+      "id": "image",
+      "title": "AI画像生成・画像編集Runtime",
+      "origin": "https://ai-image-runtime.harmoniets.chatgpt.site",
+      "role": "IMAGE_IMPLEMENTATION_AND_PRESERVED_PORTAL",
+      "aiIndex": "https://ai-image-runtime.harmoniets.chatgpt.site/llms.txt",
+      "currentDistribution": {
+        "archiveId": "im80-0000",
+        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip",
+        "internalStatus": "本体"
+      }
+    }
+  ],
+  "publicReleasePolicy": "https://ai-agent-operations.harmoniets.chatgpt.site/public-release-policy",
+  "termMapping": "https://ai-agent-operations.harmoniets.chatgpt.site/terms"
+}

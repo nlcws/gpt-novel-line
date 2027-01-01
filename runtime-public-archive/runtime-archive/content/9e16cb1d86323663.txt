@@ -1,0 +1,17 @@
+{
+  "name": "ts90-editorial-workbench",
+  "version": "2.13.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test --test-reporter=tap legacy/test/runtime.test.js legacy/test/runtime-engine.test.js test/*.test.js",
+    "test:legacy": "node --test --test-reporter=tap legacy/test/runtime.test.js legacy/test/runtime-engine.test.js",
+    "verify": "node src/verify.js",
+    "verify:package": "node src/verify-package.js",
+    "workbench": "node src/workbench-cli.js"
+  }
+}

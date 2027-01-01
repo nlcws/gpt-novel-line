@@ -1,0 +1,674 @@
+{
+  "siteTitle": "GPT小説執筆ライン ポータル",
+  "work": {
+    "slug": "sis-project",
+    "title": "泣かせない係のおねぇちゃん、世界を盛りすぎる",
+    "label": "SIS_CANON",
+    "sourceZip": "0300_SIS_PROJECT.zip",
+    "aka": "おねぇちゃん / SIS_PROJECT"
+  },
+  "sourceIndex": "/0300_SIS_PROJECT/_INDEX.txt",
+  "totals": {
+    "zipEntries": 82,
+    "indexRows": 81,
+    "includedTxt": 80,
+    "excluded": 2,
+    "listedInSourceIndex": 80,
+    "missingFromSourceIndex": 0
+  },
+  "included": [
+    {
+      "id": "0001",
+      "title": "tensei_F0_20260201_01.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260201_01.txt",
+      "rawPath": "/works/sis-project/text/0001.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0002",
+      "title": "tensei_F0_20260201_02.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260201_02.txt",
+      "rawPath": "/works/sis-project/text/0002.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0003",
+      "title": "tensei_F0_20260201_03.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260201_03.txt",
+      "rawPath": "/works/sis-project/text/0003.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0004",
+      "title": "tensei_F0_20260201_04.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260201_04.txt",
+      "rawPath": "/works/sis-project/text/0004.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0005",
+      "title": "tensei_F0_20260201_05.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260201_05.txt",
+      "rawPath": "/works/sis-project/text/0005.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0006",
+      "title": "tensei_F0_20260201_06.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260201_06.txt",
+      "rawPath": "/works/sis-project/text/0006.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0007",
+      "title": "tensei_F0_20260201_07.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260201_07.txt",
+      "rawPath": "/works/sis-project/text/0007.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0008",
+      "title": "tensei_F0_20260201_08.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260201_08.txt",
+      "rawPath": "/works/sis-project/text/0008.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0009",
+      "title": "tensei_F0_20260202_09.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260202_09.txt",
+      "rawPath": "/works/sis-project/text/0009.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0010",
+      "title": "tensei_F0_20260208_10.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260208_10.txt",
+      "rawPath": "/works/sis-project/text/0010.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0011",
+      "title": "tensei_F0_20260208_11.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260208_11.txt",
+      "rawPath": "/works/sis-project/text/0011.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0012",
+      "title": "tensei_F0_20260208_12.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260208_12.txt",
+      "rawPath": "/works/sis-project/text/0012.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0013",
+      "title": "tensei_F0_20260208_13.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260208_13.txt",
+      "rawPath": "/works/sis-project/text/0013.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0014",
+      "title": "tensei_F0_20260208_14.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260208_14.txt",
+      "rawPath": "/works/sis-project/text/0014.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0015",
+      "title": "tensei_F0_20260208_15.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260208_15.txt",
+      "rawPath": "/works/sis-project/text/0015.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0016",
+      "title": "tensei_F0_20260214_16.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_16.txt",
+      "rawPath": "/works/sis-project/text/0016.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0017",
+      "title": "tensei_F0_20260214_17.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_17.txt",
+      "rawPath": "/works/sis-project/text/0017.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0018",
+      "title": "tensei_F0_20260214_18.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_18.txt",
+      "rawPath": "/works/sis-project/text/0018.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0019",
+      "title": "tensei_F0_20260214_19.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_19.txt",
+      "rawPath": "/works/sis-project/text/0019.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0020",
+      "title": "tensei_F0_20260214_20.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_20.txt",
+      "rawPath": "/works/sis-project/text/0020.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0021",
+      "title": "tensei_F0_20260214_21.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_21.txt",
+      "rawPath": "/works/sis-project/text/0021.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0022",
+      "title": "tensei_F0_20260214_22.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_22.txt",
+      "rawPath": "/works/sis-project/text/0022.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0023",
+      "title": "tensei_F0_20260214_23.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_23.txt",
+      "rawPath": "/works/sis-project/text/0023.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0024",
+      "title": "tensei_F0_20260214_24.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_24.txt",
+      "rawPath": "/works/sis-project/text/0024.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0025",
+      "title": "tensei_F0_20260214_25.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_25.txt",
+      "rawPath": "/works/sis-project/text/0025.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0026",
+      "title": "tensei_F0_20260214_26.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_26.txt",
+      "rawPath": "/works/sis-project/text/0026.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0027",
+      "title": "tensei_F0_20260214_27.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_27.txt",
+      "rawPath": "/works/sis-project/text/0027.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0028",
+      "title": "tensei_F0_20260214_28.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_28.txt",
+      "rawPath": "/works/sis-project/text/0028.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0029",
+      "title": "tensei_F0_20260214_29.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_29.txt",
+      "rawPath": "/works/sis-project/text/0029.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0030",
+      "title": "tensei_F0_20260214_30.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_30.txt",
+      "rawPath": "/works/sis-project/text/0030.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0031",
+      "title": "tensei_F0_20260214_31.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_31.txt",
+      "rawPath": "/works/sis-project/text/0031.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0032",
+      "title": "tensei_F0_20260214_32.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_32.txt",
+      "rawPath": "/works/sis-project/text/0032.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0033",
+      "title": "tensei_F0_20260214_33.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_33.txt",
+      "rawPath": "/works/sis-project/text/0033.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0034",
+      "title": "tensei_F0_20260214_34.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_34.txt",
+      "rawPath": "/works/sis-project/text/0034.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0035",
+      "title": "tensei_F0_20260214_35.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_35.txt",
+      "rawPath": "/works/sis-project/text/0035.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0036",
+      "title": "tensei_F0_20260214_36.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_36.txt",
+      "rawPath": "/works/sis-project/text/0036.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0037",
+      "title": "tensei_F0_20260214_37.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_37.txt",
+      "rawPath": "/works/sis-project/text/0037.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0038",
+      "title": "tensei_F0_20260214_38.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_38.txt",
+      "rawPath": "/works/sis-project/text/0038.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0039",
+      "title": "tensei_F0_20260214_39.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_39.txt",
+      "rawPath": "/works/sis-project/text/0039.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0040",
+      "title": "tensei_F0_20260214_40.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_40.txt",
+      "rawPath": "/works/sis-project/text/0040.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0041",
+      "title": "tensei_F0_20260214_41.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_41.txt",
+      "rawPath": "/works/sis-project/text/0041.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0042",
+      "title": "tensei_F0_20260214_42.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_42.txt",
+      "rawPath": "/works/sis-project/text/0042.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0043",
+      "title": "tensei_F0_20260214_43.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_43.txt",
+      "rawPath": "/works/sis-project/text/0043.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0044",
+      "title": "tensei_F0_20260214_44.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_44.txt",
+      "rawPath": "/works/sis-project/text/0044.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0045",
+      "title": "tensei_F0_20260214_45.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_45.txt",
+      "rawPath": "/works/sis-project/text/0045.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0046",
+      "title": "tensei_F0_20260214_46.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_46.txt",
+      "rawPath": "/works/sis-project/text/0046.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0047",
+      "title": "tensei_F0_20260214_47.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_47.txt",
+      "rawPath": "/works/sis-project/text/0047.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0048",
+      "title": "tensei_F0_20260214_48.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_48.txt",
+      "rawPath": "/works/sis-project/text/0048.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0049",
+      "title": "tensei_F0_20260214_49.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_49.txt",
+      "rawPath": "/works/sis-project/text/0049.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0050",
+      "title": "tensei_F0_20260214_50.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_50.txt",
+      "rawPath": "/works/sis-project/text/0050.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0051",
+      "title": "tensei_F0_20260214_51.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_51.txt",
+      "rawPath": "/works/sis-project/text/0051.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0052",
+      "title": "tensei_F0_20260214_52.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_52.txt",
+      "rawPath": "/works/sis-project/text/0052.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0053",
+      "title": "tensei_F0_20260214_53.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_53.txt",
+      "rawPath": "/works/sis-project/text/0053.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0054",
+      "title": "tensei_F0_20260214_54.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_54.txt",
+      "rawPath": "/works/sis-project/text/0054.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0055",
+      "title": "tensei_F0_20260214_55.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_55.txt",
+      "rawPath": "/works/sis-project/text/0055.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0056",
+      "title": "tensei_F0_20260214_56.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_56.txt",
+      "rawPath": "/works/sis-project/text/0056.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0057",
+      "title": "tensei_F0_20260214_57.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_57.txt",
+      "rawPath": "/works/sis-project/text/0057.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0058",
+      "title": "tensei_F0_20260214_58.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_58.txt",
+      "rawPath": "/works/sis-project/text/0058.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0059",
+      "title": "tensei_F0_20260214_59.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_59.txt",
+      "rawPath": "/works/sis-project/text/0059.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0060",
+      "title": "tensei_F0_20260214_60.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_60.txt",
+      "rawPath": "/works/sis-project/text/0060.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0061",
+      "title": "tensei_F0_20260214_61.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_61.txt",
+      "rawPath": "/works/sis-project/text/0061.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0062",
+      "title": "tensei_F0_20260214_62.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_62.txt",
+      "rawPath": "/works/sis-project/text/0062.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0063",
+      "title": "tensei_F0_20260214_63.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_63.txt",
+      "rawPath": "/works/sis-project/text/0063.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0064",
+      "title": "tensei_F0_20260214_64.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_64.txt",
+      "rawPath": "/works/sis-project/text/0064.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0065",
+      "title": "tensei_F0_20260214_65.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_65.txt",
+      "rawPath": "/works/sis-project/text/0065.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0066",
+      "title": "tensei_F0_20260214_66.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_66.txt",
+      "rawPath": "/works/sis-project/text/0066.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0067",
+      "title": "tensei_F0_20260214_67.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_67.txt",
+      "rawPath": "/works/sis-project/text/0067.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0068",
+      "title": "tensei_F0_20260214_68.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_68.txt",
+      "rawPath": "/works/sis-project/text/0068.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0069",
+      "title": "tensei_F0_20260214_69.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_69.txt",
+      "rawPath": "/works/sis-project/text/0069.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0070",
+      "title": "tensei_F0_20260214_70.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_70.txt",
+      "rawPath": "/works/sis-project/text/0070.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0071",
+      "title": "tensei_F0_20260214_71.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_71.txt",
+      "rawPath": "/works/sis-project/text/0071.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0072",
+      "title": "tensei_F0_20260214_72.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_72.txt",
+      "rawPath": "/works/sis-project/text/0072.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0073",
+      "title": "tensei_F0_20260214_73.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_73.txt",
+      "rawPath": "/works/sis-project/text/0073.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0074",
+      "title": "tensei_F0_20260214_74.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_74.txt",
+      "rawPath": "/works/sis-project/text/0074.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0075",
+      "title": "tensei_F0_20260214_75.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_75.txt",
+      "rawPath": "/works/sis-project/text/0075.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0076",
+      "title": "tensei_F0_20260214_76.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_76.txt",
+      "rawPath": "/works/sis-project/text/0076.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0077",
+      "title": "tensei_F0_20260214_77.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_77.txt",
+      "rawPath": "/works/sis-project/text/0077.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0078",
+      "title": "tensei_F0_20260214_78.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_78.txt",
+      "rawPath": "/works/sis-project/text/0078.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0079",
+      "title": "tensei_F0_20260214_79.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_79.txt",
+      "rawPath": "/works/sis-project/text/0079.txt",
+      "listedInSourceIndex": true
+    },
+    {
+      "id": "0080",
+      "title": "tensei_F0_20260214_80.txt",
+      "category": "oneechan-canon",
+      "sourceZipPath": "/0300_SIS_PROJECT/0001_no_おねぇちゃん/tensei_F0_20260214_80.txt",
+      "rawPath": "/works/sis-project/text/0080.txt",
+      "listedInSourceIndex": true
+    }
+  ],
+  "excluded": [
+    {
+      "sourceZipPath": "/0300_SIS_PROJECT/o8.zip",
+      "listedInSourceIndex": true,
+      "reason": "non_text_zip_excluded_from_body_mirror"
+    },
+    {
+      "sourceZipPath": "/0300_SIS_PROJECT/_INDEX.txt",
+      "listedInSourceIndex": false,
+      "reason": "non_body_index_or_non_text"
+    }
+  ],
+  "generatedAt": "2026-07-19T02:18:02.477Z"
+}

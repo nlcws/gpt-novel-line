@@ -1,0 +1,96 @@
+GPT_NOVEL_LINE_VERIFICATION_MATERIAL
+ID: 0042
+TITLE: 3. 作品プロファイル・テンプレ.txt
+CATEGORY: templates
+CATEGORY_LABEL: テンプレート
+SOURCE_KIND: zip_entry
+SOURCE_CONTAINER: 単話readyカード・空欄テンプレ.zip
+SOURCE_PATH: 単話readyカード・空欄テンプレ/3. 作品プロファイル・テンプレ.txt
+SOURCE_ENCODING: utf-8-sig
+CANON_STATUS: verification_material_not_canonical_body
+POLICY: This is a verification, operation, report, template, or comparison material. Do not treat it as work canon or runtime canon.
+
+--- BODY ---
+
+3. 作品プロファイル・テンプレ
+# 作品プロファイル
+
+## 0. 基本情報
+
+- 作品名：
+- 作品略称：
+- 対象パック：
+- 作成日：
+- 更新日：
+
+---
+
+## 1. 標準レイヤー値
+
+- 主の標準値：
+- 副の標準値：
+- 地の文語彙の標準値：
+- 地の文温度の標準値：
+- 地の文観測の標準値：
+- 内面の標準値：
+- 話者札の標準値：
+- 主語札の標準値：
+- 発話動詞制限：
+- 地の文接続：
+- 主名反復：
+- 主の自名地の文：
+- 主の動き：
+- 向かう方向：
+- 構文変奏：
+- 焦点移動：
+- 比喩：
+- 説明量：
+- 禁止群：
+
+---
+
+## 2. 作品共通の禁止群
+
+- 
+- 
+- 
+
+---
+
+## 3. 常用する新設項目
+
+- 前景：
+- 背景降格：
+- 導入手型：
+- 初動担当：
+- 受け手：
+- 線引き手：
+- 生活落とし手：
+- 戻し先：
+- 残留点：
+- 薄回補強点：
+
+---
+
+## 4. 非常用の新設項目
+
+普段は使わず、必要回のみ使う。
+
+- 
+- 
+
+---
+
+## 5. 作品全体で痩せやすい箇所
+
+- 
+- 
+- 
+
+---
+
+## 6. 作品全体で厚く見る箇所
+
+- 
+- 
+- 

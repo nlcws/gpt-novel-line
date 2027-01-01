@@ -1,0 +1,276 @@
+# ROLE: TEXTS_INDEX_TXT
+# SITE: GPT_NOVEL_LINE_PORTAL
+# WORK_SLUG: verification-materials
+# CONTENT_TYPE: text_body_index
+# DO_NOT_TREAT_AS_BODY: true
+id	title	category	categoryLabel	rawPath	mirrorStatus
+0001	おねぇちゃん運用.txt	operation-reports	運用レポート	/works/verification-materials/text/0001.txt	mirrored
+0002	判断シリーズ.txt	operation-reports	運用レポート	/works/verification-materials/text/0002.txt	mirrored
+0003	契運用.txt	operation-reports	運用レポート	/works/verification-materials/text/0003.txt	mirrored
+0004	短編集運用.txt	operation-reports	運用レポート	/works/verification-materials/text/0004.txt	mirrored
+0005	追伸.txt	operation-reports	運用レポート	/works/verification-materials/text/0005.txt	mirrored
+0006	風運用.md	operation-reports	運用レポート	/works/verification-materials/text/0006.txt	mirrored
+0007	新規プロジェクト流し込み用_共通運用雛型_v_1.md	operation-reports	運用レポート	/works/verification-materials/text/0007.txt	mirrored
+0008	話レイヤー.txt	layer-reports	話レイヤー検証	/works/verification-materials/text/0008.txt	mirrored
+0009	今回は_実際に001050を書いた執筆さん視点_で、.txt	layer-reports	話レイヤー検証	/works/verification-materials/text/0009.txt	mirrored
+0010	執筆さん視点で、今回の「話レイヤー」使用後レポートをまとめます。.txt	layer-reports	話レイヤー検証	/works/verification-materials/text/0010.txt	mirrored
+0011	話レイヤーの使用後レポート.md	layer-reports	話レイヤー検証	/works/verification-materials/text/0011.txt	mirrored
+0012	話レイヤー総合レポート_使用前版.md	layer-reports	話レイヤー検証	/works/verification-materials/text/0012.txt	mirrored
+0013	# 【話カード v2：走行レーン型】猫１話.txt	comparison-verification	比較検証	/works/verification-materials/text/0013.txt	mirrored
+0014	# 【話カード v2：走行レーン型】猫４９話.txt	comparison-verification	比較検証	/works/verification-materials/text/0014.txt	mirrored
+0015	【話カードV2運用方針】.txt	comparison-verification	比較検証	/works/verification-materials/text/0015.txt	mirrored
+0016	パックNOMフルマウント猫１話V2.txt	comparison-verification	比較検証	/works/verification-materials/text/0016.txt	mirrored
+0017	パックNOMフルマウント猫１話現行執筆パック.txt	comparison-verification	比較検証	/works/verification-materials/text/0017.txt	mirrored
+0018	パックNOMフルマウント猫４９話V2.txt	comparison-verification	比較検証	/works/verification-materials/text/0018.txt	mirrored
+0019	パックNOMフルマウント猫４９話現行執筆パック.txt	comparison-verification	比較検証	/works/verification-materials/text/0019.txt	mirrored
+0020	パック猫１話V2.txt	comparison-verification	比較検証	/works/verification-materials/text/0020.txt	mirrored
+0021	パック猫１話現行執筆パック.txt	comparison-verification	比較検証	/works/verification-materials/text/0021.txt	mirrored
+0022	パック猫４９話V2.txt	comparison-verification	比較検証	/works/verification-materials/text/0022.txt	mirrored
+0023	パック猫４９話現行執筆パック.txt	comparison-verification	比較検証	/works/verification-materials/text/0023.txt	mirrored
+0024	マルチNOM猫１話V2.txt	comparison-verification	比較検証	/works/verification-materials/text/0024.txt	mirrored
+0025	マルチNOM猫４９話V2.txt	comparison-verification	比較検証	/works/verification-materials/text/0025.txt	mirrored
+0026	マルチ猫１話V2.txt	comparison-verification	比較検証	/works/verification-materials/text/0026.txt	mirrored
+0027	マルチ猫４９話V2.txt	comparison-verification	比較検証	/works/verification-materials/text/0027.txt	mirrored
+0028	現行執筆パック話カード猫１話.md	comparison-verification	比較検証	/works/verification-materials/text/0028.txt	mirrored
+0029	現行執筆パック話カード猫４９話.md	comparison-verification	比較検証	/works/verification-materials/text/0029.txt	mirrored
+0030	話カード v2：走行レーン型 サンプル.txt	comparison-verification	比較検証	/works/verification-materials/text/0030.txt	mirrored
+0031	話カード v2：走行レーン型.txt	comparison-verification	比較検証	/works/verification-materials/text/0031.txt	mirrored
+0032	野良ちゃん猫１話V2.txt	comparison-verification	比較検証	/works/verification-materials/text/0032.txt	mirrored
+0033	野良ちゃん猫１話現行執筆パック.txt	comparison-verification	比較検証	/works/verification-materials/text/0033.txt	mirrored
+0034	野良ちゃん猫４９話V2.txt	comparison-verification	比較検証	/works/verification-materials/text/0034.txt	mirrored
+0035	野良ちゃん猫４９話現行執筆パック.txt	comparison-verification	比較検証	/works/verification-materials/text/0035.txt	mirrored
+0036	話レイヤー再定義版_マルチ運用_v18_心理内圧追加.md	layer-reports	話レイヤー検証	/works/verification-materials/text/0036.txt	mirrored
+0037	話レイヤー再定義版_マルチ運用_v19_心理内圧_年齢性別候補棚追加.md	layer-reports	話レイヤー検証	/works/verification-materials/text/0037.txt	mirrored
+0038	話レイヤー再定義版_マルチ運用_v20_心理内圧_年齢性別_描写没入快感追加.md	layer-reports	話レイヤー検証	/works/verification-materials/text/0038.txt	mirrored
+0039	話レイヤー再定義版_マルチ運用_v21_既存例統合_心理内圧_年齢性別_描写没入快感.md	layer-reports	話レイヤー検証	/works/verification-materials/text/0039.txt	mirrored
+0040	1. 単話readyカード・空欄テンプレ.txt	templates	テンプレート	/works/verification-materials/text/0040.txt	mirrored
+0041	2. 単話readyカード・記入見本.txt	templates	テンプレート	/works/verification-materials/text/0041.txt	mirrored
+0042	3. 作品プロファイル・テンプレ.txt	templates	テンプレート	/works/verification-materials/text/0042.txt	mirrored
+0043	4. 帯プロファイル・テンプレ.txt	templates	テンプレート	/works/verification-materials/text/0043.txt	mirrored
+0044	5. 接続カード・テンプレ.txt	templates	テンプレート	/works/verification-materials/text/0044.txt	mirrored
+0045	6. 執筆へ渡す最小カード.txt	templates	テンプレート	/works/verification-materials/text/0045.txt	mirrored
+0046	7. 項目管理用テーブル.txt	templates	テンプレート	/works/verification-materials/text/0046.txt	mirrored
+0047	8. ZIP内ファイル構成の見本.txt	templates	テンプレート	/works/verification-materials/text/0047.txt	mirrored
+0048	82話二稿　21a一時Chat.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0048.txt	mirrored
+0049	82話初稿　21a一時Chat.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0049.txt	mirrored
+0050	PW21cOv1681稿分岐二稿テスト1.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0050.txt	mirrored
+0051	PW21cOv1681稿分岐二稿テスト2.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0051.txt	mirrored
+0052	PW21cOv1681稿分岐二稿テスト3AtoB作業報告.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0052.txt	mirrored
+0053	PW21cOv1681稿分岐二稿テスト3通し修正版.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0053.txt	mirrored
+0054	PW21cOv1681稿分岐二稿テスト4E5修正刃フルスタック.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0054.txt	mirrored
+0055	PW21cOv1681稿分岐二稿テスト4E5修正刃フルスタック_作業報告.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0055.txt	mirrored
+0056	PW21cOv1681稿分岐二稿テスト5AB作業報告.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0056.txt	mirrored
+0057	PW21cOv1681稿分岐二稿テスト5AB適応編集.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0057.txt	mirrored
+0058	「全力でやれば出る」のに素で出ない理由は、全力が“生成の初期値”になっ.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0058.txt	mirrored
+0059	あなたは話パック本文変換器1。.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0059.txt	mirrored
+0060	あなたは話パック本文変換器2。.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0060.txt	mirrored
+0061	ねぇ全力の方が　文字数関係なく文章的にいいんだけど？ 毎回全力で出来な.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0061.txt	mirrored
+0062	全力執筆エンジンとは、気合い文でも、ロック文でも、検査項目でもない。.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0062.txt	mirrored
+0063	執筆さん　教えて？.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0063.txt	mirrored
+0064	執筆さんと野良ちゃん　中身的にそんなに違う？.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0064.txt	mirrored
+0065	第081話　白い息の苦情.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0065.txt	mirrored
+0066	第081話　白い息の苦情PW90_v004_17_beta_NLCORE_NORA_GUARDED_FULLBURNノーマル.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0066.txt	mirrored
+0067	第081話　白い息の苦情PW90_v004_17_beta_NLCORE_NORA_GUARDED_FULLBURN全力.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0067.txt	mirrored
+0068	第081話　白い息の苦情PW90_v004_21_beta_NLCORE_NORA_GUARDED_DEFAULT_FULLBURN_NEW_EPISODE_BRIDGE_NO_CHAT_COMPRESSIONノーマル.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0068.txt	mirrored
+0069	第081話　白い息の苦情PW90_v004_21_beta_NLCORE_NORA_GUARDED_DEFAULT_FULLBURN_NEW_EPISODE_BRIDGE_NO_CHAT_COMPRESSION全力.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0069.txt	mirrored
+0070	第081話　白い息の苦情PW90_v004_24_beta_NLCORE_NORA_GUARDED_DEFAULT_FULLBURN_NEW_EPISODE_BRIDGE_NO_CHAT_COMPRESSION_DYNAMIC_CARD_SCALE_PREWRITE_APPROVALノーマル.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0070.txt	mirrored
+0071	第081話　白い息の苦情PWbeta１回目.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0071.txt	mirrored
+0072	第081話　白い息の苦情PW普通.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0072.txt	mirrored
+0073	第081話　白い息の苦情PW突っ込み後.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0073.txt	mirrored
+0074	第081話　白い息の苦情野良全力試走.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0074.txt	mirrored
+0075	第081話　白い息の苦情野良本文試走.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0075.txt	mirrored
+0076	第81話_白い息の苦情_PhaseB作業結果_AI臭補修.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0076.txt	mirrored
+0077	第81話_白い息の苦情_PhaseB修正版_本文のみ.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0077.txt	mirrored
+0078	第81話_白い息の苦情_二稿_修正刃渡しパック.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0078.txt	mirrored
+0079	第81話_白い息の苦情_二稿_本文のみ.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0079.txt	mirrored
+0080	野良ちゃん　教えて？.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0080.txt	mirrored
+0081	１００話　PW90_v004_24初稿　一時Chat　.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0081.txt	mirrored
+0082	８２話　21b一時Chat初稿.txt	writing-engine-verification	執筆エンジン検証	/works/verification-materials/text/0082.txt	mirrored
+0083	000_START_HERE.md	operation-mount	統一マウント運用	/works/verification-materials/text/0083.txt	mirrored
+0084	010_REQUIRED_READING.md	operation-mount	統一マウント運用	/works/verification-materials/text/0084.txt	mirrored
+0085	020_REFERENCE_PRIORITY.md	operation-mount	統一マウント運用	/works/verification-materials/text/0085.txt	mirrored
+0086	030_VERSION_STATUS.md	operation-mount	統一マウント運用	/works/verification-materials/text/0086.txt	mirrored
+0087	040_FILE_MAP.md	operation-mount	統一マウント運用	/works/verification-materials/text/0087.txt	mirrored
+0088	050_MANIFEST.md	operation-mount	統一マウント運用	/works/verification-materials/text/0088.txt	mirrored
+0089	060_REVISION_POLICY.md	operation-mount	統一マウント運用	/works/verification-materials/text/0089.txt	mirrored
+0090	070_CHANGELOG_V1.md	operation-mount	統一マウント運用	/works/verification-materials/text/0090.txt	mirrored
+0091	070_CHANGELOG_v0002.md	operation-mount	統一マウント運用	/works/verification-materials/text/0091.txt	mirrored
+0092	070_CHANGELOG_v0003.md	operation-mount	統一マウント運用	/works/verification-materials/text/0092.txt	mirrored
+0093	070_CHANGELOG_v0004.md	operation-mount	統一マウント運用	/works/verification-materials/text/0093.txt	mirrored
+0094	070_CHANGELOG_v0005.md	operation-mount	統一マウント運用	/works/verification-materials/text/0094.txt	mirrored
+0095	080_WRITING_SIDE_ACCEPTANCE_V1.md	operation-mount	統一マウント運用	/works/verification-materials/text/0095.txt	mirrored
+0096	081_DESIGN_SIDE_ACCEPTANCE_V1.md	operation-mount	統一マウント運用	/works/verification-materials/text/0096.txt	mirrored
+0097	082_JOINT_FINAL_ACCEPTANCE_V1.md	operation-mount	統一マウント運用	/works/verification-materials/text/0097.txt	mirrored
+0098	999_FILELIST_V1.tsv	operation-mount	統一マウント運用	/works/verification-materials/text/0098.txt	mirrored
+0099	999_FILELIST_v0003.tsv	operation-mount	統一マウント運用	/works/verification-materials/text/0099.txt	mirrored
+0100	999_FILELIST_v0004.tsv	operation-mount	統一マウント運用	/works/verification-materials/text/0100.txt	mirrored
+0101	999_FILELIST_v0005.tsv	operation-mount	統一マウント運用	/works/verification-materials/text/0101.txt	mirrored
+0102	100_SHARED_ABSOLUTE_GUIDELINE.md	operation-mount	統一マウント運用	/works/verification-materials/text/0102.txt	mirrored
+0103	105_USER_DECLARATION.md	operation-mount	統一マウント運用	/works/verification-materials/text/0103.txt	mirrored
+0104	110_JOINT_DECLARATION.md	operation-mount	統一マウント運用	/works/verification-materials/text/0104.txt	mirrored
+0105	120_SHARED_PROCESS_CONTRACT.md	operation-mount	統一マウント運用	/works/verification-materials/text/0105.txt	mirrored
+0106	125_WRITING_SIDE_VERIFICATION_LANE.md	operation-mount	統一マウント運用	/works/verification-materials/text/0106.txt	mirrored
+0107	130_DESIGN_AND_WRITING_ROLES.md	operation-mount	統一マウント運用	/works/verification-materials/text/0107.txt	mirrored
+0108	140_MOUNT_REQUIREMENTS.md	operation-mount	統一マウント運用	/works/verification-materials/text/0108.txt	mirrored
+0109	150_STANDARD_CARD_SPEC.md	operation-mount	統一マウント運用	/works/verification-materials/text/0109.txt	mirrored
+0110	151_STANDARD_CARD_TEMPLATE.md	operation-mount	統一マウント運用	/works/verification-materials/text/0110.txt	mirrored
+0111	210_WRITER_DECLARATION.md	operation-mount	統一マウント運用	/works/verification-materials/text/0111.txt	mirrored
+0112	220_DESIGN_DECLARATION.md	operation-mount	統一マウント運用	/works/verification-materials/text/0112.txt	mirrored
+0113	230_DESIGN_NECESSARY_CONDITIONS.md	operation-mount	統一マウント運用	/works/verification-materials/text/0113.txt	mirrored
+0114	240_CARD_TEMPLATE_UNIFICATION_REQUEST.md	operation-mount	統一マウント運用	/works/verification-materials/text/0114.txt	mirrored
+0115	250_LAYER_REDEFINITION_REFERENCE.md	operation-mount	統一マウント運用	/works/verification-materials/text/0115.txt	mirrored
+0116	300_README.md	operation-mount	統一マウント運用	/works/verification-materials/text/0116.txt	mirrored
+0117	310_【絶対指針】原文.txt	operation-mount	統一マウント運用	/works/verification-materials/text/0117.txt	mirrored
+0118	311_【絶対指針】成立LOG.txt	operation-mount	統一マウント運用	/works/verification-materials/text/0118.txt	mirrored
+0119	320_ちょっと_業務外だよ_付き合ってね.txt	operation-mount	統一マウント運用	/works/verification-materials/text/0119.txt	mirrored
+0120	321_パック専用・執筆さん_条文化案です.txt	operation-mount	統一マウント運用	/works/verification-materials/text/0120.txt	mirrored
+0121	322_執筆様_起動_固定.txt	operation-mount	統一マウント運用	/works/verification-materials/text/0121.txt	mirrored
+0122	99_README.md	operation-mount	統一マウント運用	/works/verification-materials/text/0122.txt	mirrored
+0123	03_花言葉短編種.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0123.txt	mirrored
+0124	04_色言葉短編種.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0124.txt	mirrored
+0125	05_主体リスト短編種.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0125.txt	mirrored
+0126	きっかけ札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0126.txt	mirrored
+0127	しぐさ札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0127.txt	mirrored
+0128	すれ違い札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0128.txt	mirrored
+0129	ためらい札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0129.txt	mirrored
+0130	主体リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0130.txt	mirrored
+0131	主体リスト_短編MIX用_拡張版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0131.txt	mirrored
+0132	会話打ち切り札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0132.txt	mirrored
+0133	会話温度札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0133.txt	mirrored
+0134	会話開始札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0134.txt	mirrored
+0135	余白札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0135.txt	mirrored
+0136	光札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0136.txt	mirrored
+0137	再会札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0137.txt	mirrored
+0138	冒頭起動札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0138.txt	mirrored
+0139	動作リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0139.txt	mirrored
+0140	動作リスト_短編MIX用_拡張版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0140.txt	mirrored
+0141	匂い札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0141.txt	mirrored
+0142	口癖札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0142.txt	mirrored
+0143	呼び方札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0143.txt	mirrored
+0144	呼び止め札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0144.txt	mirrored
+0145	場リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0145.txt	mirrored
+0146	場リスト_短編MIX用_拡張版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0146.txt	mirrored
+0147	境界札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0147.txt	mirrored
+0148	天候細分化札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0148.txt	mirrored
+0149	天気札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0149.txt	mirrored
+0150	季節の食べ物札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0150.txt	mirrored
+0151	季節偏り補正札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0151.txt	mirrored
+0152	季節行事札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0152.txt	mirrored
+0153	小物札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0153.txt	mirrored
+0154	居場所の音札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0154.txt	mirrored
+0155	帰り道札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0155.txt	mirrored
+0156	待ち時間札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0156.txt	mirrored
+0157	手元作業札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0157.txt	mirrored
+0158	手札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0158.txt	mirrored
+0159	手紙メモ札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0159.txt	mirrored
+0160	手触りのある場所札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0160.txt	mirrored
+0161	既読未読札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0161.txt	mirrored
+0162	時間札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0162.txt	mirrored
+0163	曜日札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0163.txt	mirrored
+0164	月札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0164.txt	mirrored
+0165	服装札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0165.txt	mirrored
+0166	沈黙札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0166.txt	mirrored
+0167	温度札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0167.txt	mirrored
+0168	癖札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0168.txt	mirrored
+0169	短編MIX_使い方メモ.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0169.txt	mirrored
+0170	短編ガチャ_PACK一覧.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0170.txt	mirrored
+0171	短編ガチャ_おすすめ起動順.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0171.txt	mirrored
+0172	短編ガチャ_拡張候補メモ.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0172.txt	mirrored
+0173	短編ガチャ_札レーン整理ガイド.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0173.txt	mirrored
+0174	短編ガチャ_札運用拡張メモ.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0174.txt	mirrored
+0175	短編ガチャ_設計メモ_季節会話編.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0175.txt	mirrored
+0176	短編ガチャ_設計補助チェックリスト.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0176.txt	mirrored
+0177	短編ガチャ_設計運用ルール.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0177.txt	mirrored
+0178	短編ガチャ_話カードテンプレ.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0178.txt	mirrored
+0179	短編ガチャ_話カードテンプレ_拡張版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0179.txt	mirrored
+0180	短編ガチャ_軽中重タグ表.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0180.txt	mirrored
+0181	短編ガチャ_追加PACK一覧.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0181.txt	mirrored
+0182	短編ガチャ素材パック_目次.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0182.txt	mirrored
+0183	短編ガチャ素材パック_総目次_v0004.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0183.txt	mirrored
+0184	短編ガチャ素材パック_総目次_v0005.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0184.txt	mirrored
+0185	短編ガチャ素材パック_総目次_v0006.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0185.txt	mirrored
+0186	短編ガチャ素材パック_総目次_v0007.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0186.txt	mirrored
+0187	短編ガチャ素材パック_総目次_v0008.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0187.txt	mirrored
+0188	短編ガチャ素材パック_総目次_v0009.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0188.txt	mirrored
+0189	短編ガチャ素材パック_総目次_更新版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0189.txt	mirrored
+0190	短編ガチャ素材パック_総目次_追加更新版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0190.txt	mirrored
+0191	禁則補助札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0191.txt	mirrored
+0192	秘密札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0192.txt	mirrored
+0193	移動札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0193.txt	mirrored
+0194	約束札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0194.txt	mirrored
+0195	終着札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0195.txt	mirrored
+0196	結末後味札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0196.txt	mirrored
+0197	職業気配札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0197.txt	mirrored
+0198	色言葉リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0198.txt	mirrored
+0199	色言葉リスト_短編MIX用_大拡張版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0199.txt	mirrored
+0200	色言葉リスト_短編MIX用_拡張版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0200.txt	mirrored
+0201	花言葉リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0201.txt	mirrored
+0202	花言葉リスト_短編MIX用_大拡張版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0202.txt	mirrored
+0203	花言葉リスト_短編MIX用_拡張版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0203.txt	mirrored
+0204	補正札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0204.txt	mirrored
+0205	補正札リスト_短編MIX用_完全版.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0205.txt	mirrored
+0206	見送り札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0206.txt	mirrored
+0207	視線札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0207.txt	mirrored
+0208	触感札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0208.txt	mirrored
+0209	言い訳札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0209.txt	mirrored
+0210	話法札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0210.txt	mirrored
+0211	贈り物札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0211.txt	mirrored
+0212	返答癖札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0212.txt	mirrored
+0213	連作ばらし札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0213.txt	mirrored
+0214	間札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0214.txt	mirrored
+0215	関係位相札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0215.txt	mirrored
+0216	音札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0216.txt	mirrored
+0217	食札リスト_短編MIX用.md	gacha-materials	短編ガチャ素材	/works/verification-materials/text/0217.txt	mirrored
+0218	RESTART_HANDOFF.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0218.txt	mirrored
+0219	00_疑似GPTs設計さんへ_最初に読む.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0219.txt	mirrored
+0220	01_読み順.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0220.txt	mirrored
+0221	02_初回確認テンプレ.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0221.txt	mirrored
+0222	03_同梱資料一覧.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0222.txt	mirrored
+0223	00_このZIPをプロジェクト知識にUP.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0223.txt	mirrored
+0224	EDITOR_design_sample_shelf_v1.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0224.txt	mirrored
+0225	EDITOR_mount_clean_v8.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0225.txt	mirrored
+0226	GPT導線レジストリ v1.0.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0226.txt	mirrored
+0227	PACK_REMOUNT_OPERATION_v1.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0227.txt	mirrored
+0228	話レイヤー再定義版_マルチ運用.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0228.txt	mirrored
+0229	00_構築時点の固定.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0229.txt	mirrored
+0230	01_枝GPTs_初回表示テンプレート.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0230.txt	mirrored
+0231	02_v000_release_check.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0231.txt	mirrored
+0232	TAG_INDEX.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0232.txt	mirrored
+0233	00_README.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0233.txt	mirrored
+0234	GPT_NOVEL_LINE_PUBLIC_SHELF_BONE.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0234.txt	mirrored
+0235	00_README.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0235.txt	mirrored
+0236	REJECTED_AND_PENDING_DECISIONS.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0236.txt	mirrored
+0237	00_README.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0237.txt	mirrored
+0238	CURRENT_OPERATION.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0238.txt	mirrored
+0239	MOUNT_TRANSFER_COMPLETION_REPORT.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0239.txt	mirrored
+0240	judan_index.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0240.txt	mirrored
+0241	ORIGINAL_BODY_UPLOADS_MANIFEST.tsv	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0241.txt	mirrored
+0242	WORKS_STATUS_INDEX.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0242.txt	mirrored
+0243	WORK_TEXTS_INVENTORY.tsv	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0243.txt	mirrored
+0244	おねぇちゃん運用.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0244.txt	mirrored
+0245	今回は_実際に001050を書いた執筆さん視点_で、.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0245.txt	mirrored
+0246	判断シリーズ.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0246.txt	mirrored
+0247	執筆さん視点で、今回の「話レイヤー」使用後レポートをまとめます。.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0247.txt	mirrored
+0248	契運用.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0248.txt	mirrored
+0249	新規プロジェクト流し込み用_共通運用雛型_v_1.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0249.txt	mirrored
+0250	短編集運用.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0250.txt	mirrored
+0251	話レイヤー.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0251.txt	mirrored
+0252	話レイヤーの使用後レポート.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0252.txt	mirrored
+0253	話レイヤー総合レポート_使用前版.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0253.txt	mirrored
+0254	追伸.txt	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0254.txt	mirrored
+0255	風運用.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0255.txt	mirrored
+0256	VERIFICATION_MATERIALS_INVENTORY.tsv	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0256.txt	mirrored
+0257	LINK_PLACEMENT_AUDIT.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0257.txt	mirrored
+0258	LINK_PLACEMENT_AUDIT.tsv	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0258.txt	mirrored
+0259	UTF8_TEXT_AUDIT.md	portal-transfer-shelves	公開棚移管セット	/works/verification-materials/text/0259.txt	mirrored
+0260	AI側から見た現状との齟齬	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0260.txt	mirrored
+0261	AI側から見た共存・共栄	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0261.txt	mirrored
+0262	AIを工程部品として使う運用評価	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0262.txt	mirrored
+0263	日本語長期創作AI運用としての評価	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0263.txt	mirrored
+0264	ユーザー側の運用注意	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0264.txt	mirrored
+0265	DS90｜設計さん視点の解説	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0265.txt	mirrored
+0266	PW90｜執筆さん視点の解説	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0266.txt	mirrored
+0267	TS90｜修正刃さま視点の解説	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0267.txt	mirrored
+0268	NW22｜野良ちゃん視点の解説	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0268.txt	mirrored
+0269	MT00｜梱包さん視点の解説	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0269.txt	mirrored
+0270	SP00｜話パックさん視点の解説	runtime-commentary	Runtime Commentary	/works/verification-materials/text/0270.txt	mirrored

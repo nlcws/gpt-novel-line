@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "scope": "STRUCTURAL_PREFLIGHT_ONLY",
+  "archives": [
+    {
+      "pattern": "000_IC_*",
+      "file": "000_IC_v012.zip",
+      "bytes": 77555,
+      "sha256": "20bec68672920c6c1d52eade2259ef37e1bccd42456abd9e47a1e788ff6dbdc6",
+      "id": "000_IC",
+      "version": 12,
+      "versioned": true
+    },
+    {
+      "pattern": "011_G_*",
+      "file": "011_G_v011.zip",
+      "bytes": 4711,
+      "sha256": "4a03a8df4db2fd5cddbc7b5799d63c6fec4ca5222aa11506a4528bc05f295659",
+      "id": "011_G",
+      "version": 11,
+      "versioned": true
+    },
+    {
+      "pattern": "012_CA_HIYORI_*",
+      "file": "012_CA_HIYORI_v004.zip",
+      "bytes": 34892262,
+      "sha256": "ceade2f867fff49e30dacac98f723c5ee36cfe788f2e3b8373d9028c89f5f6c0",
+      "id": "012_CA_HIYORI",
+      "version": 4,
+      "versioned": true
+    },
+    {
+      "pattern": "012_CA_MIKOTO_*",
+      "file": "012_CA_MIKOTO_v010.zip",
+      "bytes": 16969902,
+      "sha256": "3e7b14b7a1240e7f4b14760b822b37b55db6c25e41eed5dba775666d39fd8229",
+      "id": "012_CA_MIKOTO",
+      "version": 10,
+      "versioned": true
+    },
+    {
+      "pattern": "012_CA_KIRARA_*",
+      "file": "012_CA_KIRARA_v007.zip",
+      "bytes": 17956283,
+      "sha256": "1cd8f75d950cfebcfec4a82624acfc87d52c4c1660030a8adf1fc632de5da51f",
+      "id": "012_CA_KIRARA",
+      "version": 7,
+      "versioned": true
+    },
+    {
+      "pattern": "012_CA_LUCA_*",
+      "file": "012_CA_LUCA_v005.zip",
+      "bytes": 20346092,
+      "sha256": "5e89669911a32e81f924e2d06cd3178fc9c21c093a9d5b4b67f10c0f8d63bfd5",
+      "id": "012_CA_LUCA",
+      "version": 5,
+      "versioned": true
+    },
+    {
+      "pattern": "012_CA_TSUBASA_*",
+      "file": "012_CA_TSUBASA_v003.zip",
+      "bytes": 17908860,
+      "sha256": "9696a50e10097604992e74f0d1f8d7e900871ebf76ae495fc43a498ba1ca02c6",
+      "id": "012_CA_TSUBASA",
+      "version": 3,
+      "versioned": true
+    }
+  ],
+  "references": [
+    {
+      "path": "../references/COMMON_DESIGN_FREEZE_CANDIDATE_v001.md",
+      "sha256": "d4e865d8ce4bd63369e877bc387fae0e5030459b8a637b91498e35d82d02f1db",
+      "bytes": 9820
+    }
+  ],
+  "issues": [],
+  "not_verified": [
+    "semantic SOURCE adequacy",
+    "full runtime execution",
+    "user permission",
+    "canon adoption",
+    "other chat reproduction"
+  ]
+}

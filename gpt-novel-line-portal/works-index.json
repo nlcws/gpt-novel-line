@@ -1,0 +1,468 @@
+{
+  "siteTitle": "GPT小説執筆ライン ポータル",
+  "indexType": "WORKS_INDEX",
+  "policy": [
+    "Works are stored in the portal, not in the runtime public shelf.",
+    "Do not merge canonical text, revisions, verification notes, rejected drafts, and public cards without labels.",
+    "If a shelf is empty, treat it as empty; do not infer hidden contents.",
+    "Runtime canon remains at the runtime public shelf."
+  ],
+  "runtimeShelf": "https://runtime-public-archive.harmoniets.chatgpt.site",
+  "works": [
+    {
+      "slug": "short-collection-2",
+      "title": "2027日めくり月号短編集 第二期",
+      "label": "MAIN_2027",
+      "status": "receiving_shelf_ready",
+      "slots": [
+        "canonical",
+        "revisions",
+        "verification",
+        "public-cards",
+        "rejected"
+      ],
+      "aka": "短編集2期"
+    },
+    {
+      "slug": "kei",
+      "title": "契の外",
+      "label": "LONG_FORM",
+      "status": "receiving_shelf_ready",
+      "slots": [
+        "canonical",
+        "chapter-plans",
+        "layer-checks",
+        "transfer-logs",
+        "revisions"
+      ],
+      "aka": "契"
+    },
+    {
+      "slug": "nt90-workshop",
+      "title": "GPT小説執筆ライン 小説工房",
+      "label": "WORLD_SIM",
+      "status": "receiving_shelf_ready",
+      "slots": [
+        "world",
+        "characters",
+        "episodes",
+        "notes",
+        "verification"
+      ],
+      "aka": "NT90 / 小説工房"
+    },
+    {
+      "slug": "judgement-series",
+      "title": "判断シリーズ",
+      "label": "TRANSFER_SOURCE",
+      "status": "canonical_text_mirrored",
+      "slots": [
+        "canonical",
+        "city",
+        "transfer",
+        "verification",
+        "notes"
+      ],
+      "localIndex": {
+        "source": "/works/judgement-series/index.json",
+        "json": "/works/judgement-series/index.json",
+        "text": "/works/judgement-series/index.txt",
+        "textsJson": "/works/judgement-series/texts-index.json",
+        "textsText": "/works/judgement-series/texts-index.txt",
+        "textsPage": "/works/judgement-series/texts",
+        "total": 697,
+        "includedTxt": 697,
+        "excluded": 0,
+        "mirroredTextBodies": 696,
+        "pendingTextBodies": 1,
+        "policy": "作品別_INDEXを正として扱う。 画像は現段階では無視する。 プロジェクトマウントZIP、運営ZIP、運営素材は本文棚へ載せない。 TXT本文の実体公開はplannedRawPathへ配置する。 mirrorStatusがindexed_pending_text_bodyの項目は、所在と分類のみ確定で本文実体は未配置。 街三版は未完結・改稿継続中として扱う。"
+      },
+      "aka": "判断 / 街 / 新判断",
+      "subWorks": [
+        {
+          "label": "判断",
+          "title": "判断は正しさではないただ引き受け続けることだ"
+        },
+        {
+          "label": "街",
+          "title": "引き受けない日が続く街"
+        },
+        {
+          "label": "新判断",
+          "title": "誰が決めたか。引き受けたか。"
+        }
+      ]
+    },
+    {
+      "slug": "tsuishin",
+      "title": "追伸は必ず。",
+      "label": "SEASONAL_CANON",
+      "status": "canonical_text_mirrored",
+      "slots": [
+        "canonical",
+        "revisions",
+        "transfer-logs",
+        "published",
+        "notes"
+      ],
+      "localIndex": {
+        "source": "0100_PS_PROJECT/_INDEX.txt",
+        "json": "/works/tsuishin/index.json",
+        "text": "/works/tsuishin/index.txt",
+        "textsJson": "/works/tsuishin/texts-index.json",
+        "textsText": "/works/tsuishin/texts-index.txt",
+        "textsPage": "/works/tsuishin/texts",
+        "total": 121,
+        "includedTxt": 121,
+        "excluded": 1,
+        "mirroredTextBodies": 121,
+        "pendingTextBodies": 0,
+        "policy": "TXT本文本体はサイト側へミラーする。 一覧・分類だけで本文内容を推測しない。 本文TXT以外は本文本体として扱わない。_INDEXに未記載でもZIP内TXT本体は正本として取り込む。"
+      },
+      "aka": "追伸"
+    },
+    {
+      "slug": "sis-project",
+      "title": "泣かせない係のおねぇちゃん、世界を盛りすぎる",
+      "label": "SIS_CANON",
+      "status": "canonical_text_mirrored",
+      "slots": [
+        "canonical",
+        "episodes",
+        "notes",
+        "verification"
+      ],
+      "localIndex": {
+        "source": "0300_SIS_PROJECT/_INDEX.txt",
+        "json": "/works/sis-project/index.json",
+        "text": "/works/sis-project/index.txt",
+        "textsJson": "/works/sis-project/texts-index.json",
+        "textsText": "/works/sis-project/texts-index.txt",
+        "textsPage": "/works/sis-project/texts",
+        "total": 80,
+        "includedTxt": 80,
+        "excluded": 2,
+        "mirroredTextBodies": 80,
+        "pendingTextBodies": 0,
+        "policy": "TXT本文本体はサイト側へミラーする。 一覧・分類だけで本文内容を推測しない。 o8.zip は本文TXT本体ではないため、現段階では除外記録に留める。"
+      },
+      "aka": "おねぇちゃん / SIS_PROJECT"
+    },
+    {
+      "slug": "hope-return",
+      "title": "ちゃんと戻る、っていう希望",
+      "label": "SS_CANON",
+      "status": "canonical_text_mirrored",
+      "slots": [
+        "canonical",
+        "notes",
+        "verification"
+      ],
+      "localIndex": {
+        "source": null,
+        "json": "/works/hope-return/index.json",
+        "text": "/works/hope-return/index.txt",
+        "textsJson": "/works/hope-return/texts-index.json",
+        "textsText": "/works/hope-return/texts-index.txt",
+        "textsPage": "/works/hope-return/texts",
+        "total": 168,
+        "includedTxt": 168,
+        "excluded": 0,
+        "mirroredTextBodies": 168,
+        "pendingTextBodies": 0,
+        "policy": "TXT本文本体だけをサイト側へミラーする。 README、制作ログ、サマリ、レポート、MD、内包ZIPは今回の本文投入から除外する。 本文TXT以外は本文本体として扱わない。"
+      }
+    },
+    {
+      "slug": "ss-collection",
+      "title": "SS短編集",
+      "label": "SS_CANON",
+      "status": "canonical_text_mirrored",
+      "slots": [
+        "canonical",
+        "notes",
+        "verification"
+      ],
+      "localIndex": {
+        "source": null,
+        "json": "/works/ss-collection/index.json",
+        "text": "/works/ss-collection/index.txt",
+        "textsJson": "/works/ss-collection/texts-index.json",
+        "textsText": "/works/ss-collection/texts-index.txt",
+        "textsPage": "/works/ss-collection/texts",
+        "total": 167,
+        "includedTxt": 167,
+        "excluded": 0,
+        "mirroredTextBodies": 167,
+        "pendingTextBodies": 0,
+        "policy": "TXT本文本体だけをサイト側へミラーする。 README、制作ログ、サマリ、レポート、MD、内包ZIPは今回の本文投入から除外する。 本文TXT以外は本文本体として扱わない。"
+      }
+    },
+    {
+      "slug": "still-here-tomorrow",
+      "title": "明日は、まだここにある",
+      "label": "SHORT_CANON",
+      "status": "canonical_text_mirrored",
+      "slots": [
+        "canonical",
+        "notes",
+        "verification"
+      ],
+      "localIndex": {
+        "source": null,
+        "json": "/works/still-here-tomorrow/index.json",
+        "text": "/works/still-here-tomorrow/index.txt",
+        "textsJson": "/works/still-here-tomorrow/texts-index.json",
+        "textsText": "/works/still-here-tomorrow/texts-index.txt",
+        "textsPage": "/works/still-here-tomorrow/texts",
+        "total": 13,
+        "includedTxt": 10,
+        "excluded": 3,
+        "mirroredTextBodies": 10,
+        "pendingTextBodies": 0,
+        "policy": "TXT本文本体だけをサイト側へミラーする。 README、制作ログ、サマリ、レポート、MD、内包ZIPは今回の本文投入から除外する。 本文TXT以外は本文本体として扱わない。"
+      }
+    },
+    {
+      "slug": "kz-series",
+      "title": "風待町シリーズ",
+      "label": "KZ_BODY_ONLY",
+      "status": "canonical_text_mirrored",
+      "slots": [
+        "canonical",
+        "notes",
+        "verification"
+      ],
+      "localIndex": {
+        "source": "0400_KZ_SERIES/_INDEX.txt",
+        "json": "/works/kz-series/index.json",
+        "text": "/works/kz-series/index.txt",
+        "textsJson": "/works/kz-series/texts-index.json",
+        "textsText": "/works/kz-series/texts-index.txt",
+        "textsPage": "/works/kz-series/texts",
+        "total": 67,
+        "includedTxt": 62,
+        "excluded": 5,
+        "mirroredTextBodies": 62,
+        "pendingTextBodies": 0,
+        "policy": "TXT本文本体だけをサイト側へミラーする。 README、制作ログ、サマリ、レポート、MD、内包ZIPは今回の本文投入から除外する。 本文TXT以外は本文本体として扱わない。"
+      },
+      "aka": "寺 / 猫 / 雪 / KZ_SERIES"
+    },
+    {
+      "slug": "paradice",
+      "title": "PARA:DICE",
+      "label": "FOUNDATION_001_012",
+      "status": "published_source_linked",
+      "slots": [
+        "published",
+        "foundation",
+        "episodes",
+        "notes"
+      ],
+      "localIndex": {
+        "source": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b",
+        "json": "/works/paradice/index.json",
+        "text": "/works/paradice/index.txt",
+        "textsJson": "/works/paradice/texts-index.json",
+        "textsText": "/works/paradice/texts-index.txt",
+        "total": 12,
+        "includedTxt": 0,
+        "excluded": 0,
+        "mirroredTextBodies": 0,
+        "linkedPublishedEpisodes": 12,
+        "pendingTextBodies": 0,
+        "policy": "EP001〜EP012はTALES掲載稿を公開先として扱う。ポータルには本文を複製せず、各話への正規リンクを保持する。EP000は作品紹介でありFoundation全12話には含めない。"
+      },
+      "aka": "パラダイス"
+    },
+    {
+      "slug": "tension",
+      "title": "テンション値、未達",
+      "label": "NAROU_CANON",
+      "status": "canonical_text_mirrored",
+      "slots": [
+        "canonical",
+        "published",
+        "notes",
+        "verification"
+      ],
+      "localIndex": {
+        "source": "https://ncode.syosetu.com/n9825lr/",
+        "json": "/works/tension/index.json",
+        "text": "/works/tension/index.txt",
+        "textsJson": "/works/tension/texts-index.json",
+        "textsText": "/works/tension/texts-index.txt",
+        "textsPage": "/works/tension/texts",
+        "total": 31,
+        "includedTxt": 31,
+        "excluded": 0,
+        "mirroredTextBodies": 31,
+        "pendingTextBodies": 0,
+        "policy": "小説家になろう掲載稿を正ソースとして扱う。全31話を本文本体として反映済み。0030-0031は直HTML接続タイムアウトのためMarkdown Reader経由で取得。"
+      }
+    },
+    {
+      "slug": "verification-materials",
+      "title": "検証素材棚",
+      "label": "VERIFICATION_MATERIALS",
+      "status": "verification_materials_mirrored",
+      "slots": [
+        "verification",
+        "operation-reports",
+        "layer-reports",
+        "comparison-verification",
+        "writing-engine-verification",
+        "templates",
+        "operation-mount",
+        "gacha-materials",
+        "portal-transfer-shelves",
+        "runtime-commentary"
+      ],
+      "localIndex": {
+        "source": "uploaded verification / operation materials",
+        "json": "/works/verification-materials/index.json",
+        "text": "/works/verification-materials/index.txt",
+        "textsJson": "/works/verification-materials/texts-index.json",
+        "textsText": "/works/verification-materials/texts-index.txt",
+        "textsPage": "/works/verification-materials/texts",
+        "total": 270,
+        "includedTxt": 270,
+        "excluded": 26,
+        "mirroredTextBodies": 270,
+        "pendingTextBodies": 0,
+        "policy": "検証素材、運用レポート、話レイヤー、比較検証、執筆エンジン検証、テンプレートを本文正本とは分離して公開。ZIP/PDF/diff/json、NOVEL_OPERATION_MOUNTと重複ZIPは除外記録のみ。",
+        "writingEngineVerificationExtractedPage": "/works/verification-materials/writing-engine-verification",
+        "writingEngineVerificationExtractedIndex": "/verification-materials/writing-engine-verification/index.json",
+        "writingEngineVerificationExtractedFilelist": "/verification-materials/writing-engine-verification/filelist.tsv"
+      },
+      "summary": "運用レポート、話レイヤー、比較検証、執筆エンジン検証、展開済み話パック、テンプレート、統一マウント、短編ガチャ素材、公開棚移管セット、Runtime Commentary各ランタイム分を本文正本から分離して置く知識・概念・検証側の素材棚。",
+      "shelfRole": "knowledge",
+      "commentarySchema": {
+        "gptComment": "PENDING: 検証内容の意味、創作運用上の読み方、関係する作品または工程を後段で判定する。",
+        "codexComment": "PENDING: 再現性、入力/出力/判定条件、構造化、リンク、索引、保守性、自動チェック化の可否を後段で判定する。",
+        "action": "PENDING: 反映する / 保留 / 分離 / 再検証 / 破棄 のいずれかを後段で確定する。",
+        "policy": "本文、GPTコメント、GPT指示、Codexコメント、反映判断を混ぜない。未判定のものは未判定として扱う。"
+      },
+      "indexStats": {
+        "total": 270,
+        "includedTxt": 270,
+        "excluded": 68,
+        "note": "単体TXT/MD、比較検証ZIP、話レイヤー新版ZIP、単話readyテンプレZIP、検証用(1).zip、NOVEL_OPERATION_MOUNT、短編ガチャ素材、公開棚移管セット、Runtime Commentaryから読めるTXT/MDを反映。ZIP/PDF/diff/jsonは除外記録のみ。"
+      },
+      "runtimeCommentaryPage": "/runtime-commentary",
+      "runtimeCommentaryCategory": "/works/verification-materials/texts#category-runtime-commentary",
+      "runtimeCommentaryRuntimeSpecific": {
+        "page": "/runtime-commentary",
+        "items": [
+          "/works/verification-materials/text/0265.txt",
+          "/works/verification-materials/text/0266.txt",
+          "/works/verification-materials/text/0267.txt",
+          "/works/verification-materials/text/0268.txt",
+          "/works/verification-materials/text/0269.txt",
+          "/works/verification-materials/text/0270.txt"
+        ],
+        "runtimes": [
+          "DS90",
+          "PW90",
+          "TS90",
+          "NW22",
+          "MT00",
+          "SP00"
+        ]
+      },
+      "writingEngineVerificationExtracted": {
+        "page": "/works/verification-materials/writing-engine-verification",
+        "indexJson": "/verification-materials/writing-engine-verification/index.json",
+        "filelistTsv": "/verification-materials/writing-engine-verification/filelist.tsv",
+        "staticRoot": "/verification-materials/writing-engine-verification/extracted/",
+        "rootCount": 1,
+        "fileCount": 472,
+        "policy": "展開済み話パック棚はONEECHAN writer-pack rootのみ。000_C/021/022/024/028等の移管・制御棚は除外済み。作品本文正本、ランタイム正本、確定仕様として扱わない。"
+      }
+    },
+    {
+      "slug": "runtime-infra",
+      "title": "切り出しインフラ棚",
+      "label": "RUNTIME_INFRA",
+      "status": "ヌル / ナル入口あり",
+      "slots": [
+        "mount-transfer-infra",
+        "story-pack-cutout-infra",
+        "runtime-boundary",
+        "notes"
+      ],
+      "aka": "ヌル / ナル / MT00 / SP00",
+      "summary": "DS90から切り出して独立させた補助インフラの棚。ヌル / MT00はマウント移管専用、ナル / SP00は話パック切り出し専用として扱い、メインランタイムやサブランタイムとは混ぜない。",
+      "shelfRole": "knowledge",
+      "subWorks": [
+        {
+          "label": "ヌル / MT00",
+          "title": "マウント移管だけを実行・検査する独立インフラ"
+        },
+        {
+          "label": "ナル / SP00",
+          "title": "話パック切り出しと執筆渡し可否を検査する独立インフラ"
+        }
+      ],
+      "indexLinks": [
+        {
+          "label": "ヌル / MT00 解説",
+          "href": "/works/verification-materials/text/0269.txt",
+          "description": "梱包さん / MT00 のRuntime Commentaryへ直接接続します。"
+        },
+        {
+          "label": "ナル / SP00 解説",
+          "href": "/works/verification-materials/text/0270.txt",
+          "description": "話パックさん / SP00 のRuntime Commentaryへ直接接続します。"
+        },
+        {
+          "label": "Runtime Commentary",
+          "href": "/runtime-commentary",
+          "description": "総論と各ランタイム分の補助解説棚へ接続します。"
+        }
+      ],
+      "slotTargets": {
+        "mount-transfer-infra": "/works/verification-materials/text/0269.txt",
+        "story-pack-cutout-infra": "/works/verification-materials/text/0270.txt",
+        "runtime-boundary": "/runtime-commentary",
+        "notes": "/works/runtime-infra"
+      },
+      "runtimeBoundary": {
+        "classification": "independent_cutout_infra",
+        "notMainRuntime": true,
+        "notSubRuntime": true,
+        "notWorkBody": true,
+        "source": "DS90から切り出して独立",
+        "mt00": "MOUNT_TRANSFER専用。作成・編集・要約・校正ではなく、現行マウントの分類、棚ZIP収容、manifest、sha256、再開導線、validator PASSを扱う。",
+        "sp00": "PACK_CUTOUT / STORY_PACK_CUTOUT専用。既存設計素材からwriter-readyな話パック切り出しを検査し、弱いパックは停止する。本文執筆や設定修復はしない。"
+      }
+    },
+    {
+      "slug": "other",
+      "title": "その他作品・未分類棚",
+      "label": "HOLDING",
+      "status": "receiving_shelf_ready",
+      "slots": [
+        "incoming",
+        "canonical",
+        "revisions",
+        "verification",
+        "notes"
+      ],
+      "aka": "寺 / その他"
+    }
+  ],
+  "runtimeCommentaryPage": "/runtime-commentary",
+  "helperRuntimePage": "/works/runtime-infra",
+  "helperRuntimes": {
+    "nul": {
+      "label": "ヌル / MT00",
+      "href": "/works/verification-materials/text/0269.txt"
+    },
+    "nal": {
+      "label": "ナル / SP00",
+      "href": "/works/verification-materials/text/0270.txt"
+    }
+  }
+}

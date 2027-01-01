@@ -1,0 +1,231 @@
+# Runtime Public Archive
+
+> A multi-family runtime catalog with an embedded GPT小説執筆ライン online archive.
+
+## First-time novel use
+
+- [はじめてGPT小説執筆ラインを使う人へ](https://gpt-novel-line-portal.harmoniets.chatgpt.site/#quick-start): 小説制作を始める場合はRuntime全体を読む前に参照してください。
+- 0000年末安定版を優先し、400番台・300番台は保存層です。公開棚はRuntime実物・manifest・構成資料の確認場所です。
+
+## 定義・学習・Skill連鎖の本文
+
+- [運用設計の記事・要綱](https://ai-agent-operations.harmoniets.chatgpt.site/articles)
+- [定義正本 / note](https://note.com/gpt_novel_line/n/n6fe99d66270b) / [サイト内本文](https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay)
+- [初心者の学習入口 / note](https://note.com/gpt_novel_line/n/n32815cb8c1a8) / [サイト内本文](https://ai-agent-operations.harmoniets.chatgpt.site/articles/foundations)
+- [複数Skill連鎖運用 最小要綱 / note](https://note.com/gpt_novel_line/n/n7af4a0c76994) / [サイト内本文](https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain) — Draft v0.1。業界標準ではありません。
+- [出典・本文索引 JSON](https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json)
+
+AI運用設計は上位概念、Chat AI Runtime Overlayはチャット型AI向けの実装方式です。Chat AI + Overlay + 必要なProject StateでRuntimeとして機能します。記事の採用報告と、現行配布・起動成功は区別してください。
+
+## Complete Runtime Acquisition / Runtimeの全構成を取得・実読する
+
+公開済みの小説Runtimeを構成ごと取得する入口です。必要な担当の0000安定版配布ZIPを選び、原ファイル・読順・依存関係・検査条件を確認できます。全担当を一つのRuntimeとして混ぜず、目的に応じて個別に扱ってください。
+
+### Current inventory / 0000安定版の構成
+
+0000安定版: 18配布物 / 998ファイル / オンライン本文974件。件数は外側配布ZIPのファイル単位で、内包ZIPの内部は含みません。
+
+| 担当・構成 | archiveId | 種別 | 全ファイル / 本文 | 完全な配布ZIP |
+| --- | --- | --- | --- | --- |
+| DS90 | ds90-0000 | MAIN_RUNTIME | 438 / 431 | [TMP_DS90_v0447_OPERATIONAL_STATUS_SEPARATION_CANDIDATE_v001.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_v0447_OPERATIONAL_STATUS_SEPARATION_CANDIDATE_v001.zip) |
+| PW90 | pw90-0000 | MAIN_RUNTIME | 69 / 69 | [TMP_PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009.zip) |
+| TS90 | ts90-0000 | MAIN_RUNTIME | 105 / 105 | [TMP_TS90_v002_13_EDITORIAL_WORKBENCH.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_TS90_v002_13_EDITORIAL_WORKBENCH.zip) |
+| NW22 | nw22-0000 | MAIN_RUNTIME | 22 / 22 | [TMP_NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED_CLEANED.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED_CLEANED.zip) |
+| IM80 | im80-0000 | MAIN_RUNTIME | 33 / 33 | [TMP_IM80_v013_IMAGE_RUNTIME.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip) |
+| BL90 | bl90-0000 | MAIN_RUNTIME | 25 / 25 | [TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip) |
+| KC90 | kc90-0000 | MAIN_RUNTIME | 103 / 102 | [TMP_KC90_RUNTIME_v001.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_KC90_RUNTIME_v001.zip) |
+| CL10 | cl10-0000 | SUB_RUNTIME | 1 / 0 | [TMP_CL10_v007_OWNED_LIBRARY_ADAPTER_WRAPPED_v001.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CL10_v007_OWNED_LIBRARY_ADAPTER_WRAPPED_v001.zip) |
+| VAULT | vault-0000 | SUB_RUNTIME | 20 / 19 | [TMP_VAULT_RUNTIME_v002_CANDIDATE.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_VAULT_RUNTIME_v002_CANDIDATE.zip) |
+| ROBUSTNESS_AUDIT | audit-0000 | SUB_RUNTIME | 4 / 4 | [TMP_ROBUSTNESS_AUDIT_RUNTIME_v002_MINIMAL.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_ROBUSTNESS_AUDIT_RUNTIME_v002_MINIMAL.zip) |
+| DS90_BL90_SETUP | ds90-bl90-setup-0000 | PROJECT_SETUP_SHELF | 13 / 5 | [TMP_DS90_BL90_ZERO_START_ASSEMBLY_INPUT_v002.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_BL90_ZERO_START_ASSEMBLY_INPUT_v002.zip) |
+| IM80_SETUP | im80-setup-0000 | PROJECT_SETUP_SHELF | 6 / 3 | [TMP_IM80_ZERO_START_SET_v002.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_ZERO_START_SET_v002.zip) |
+| IM80_CANON | im80-canon-0000 | SUB_RUNTIME | 19 / 16 | [TMP_IM80_CANON_TEMPLATE_STANDARD_v002.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_CANON_TEMPLATE_STANDARD_v002.zip) |
+| DS90_PUBLIC_WRITING | ds90-public-writing-0000 | SUB_RUNTIME | 16 / 16 | [TMP_DS90_PUBLIC_WRITING_PATCH_v004.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_PUBLIC_WRITING_PATCH_v004.zip) |
+| TALES_IMPORT | tales-import-0000 | SUB_RUNTIME | 8 / 8 | [TMP_TALES_IMPORT_RUNTIME_v001.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_TALES_IMPORT_RUNTIME_v001.zip) |
+| FOUNDATIONS | foundations-0000 | SUB_RUNTIME | 39 / 39 | [TMP_CHAT_AI_RUNTIME_OVERLAY_FOUNDATIONS_CHATDROP_v003.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_FOUNDATIONS_CHATDROP_v003.zip) |
+| LOOP_DRILL | loop-drill-0000 | SUB_RUNTIME | 39 / 39 | [TMP_CHAT_AI_RUNTIME_OVERLAY_LOOP_DRILL_v001.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_LOOP_DRILL_v001.zip) |
+| FAILURE_LAB | failure-lab-0000 | SUB_RUNTIME | 38 / 38 | [TMP_CHAT_AI_RUNTIME_OVERLAY_FAILURE_LAB_v001.zip](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_FAILURE_LAB_v001.zip) |
+
+### Acquire, read and validate / 取得から検証まで
+
+1. [START_HERE](https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt)と[read-policy](https://runtime-public-archive.harmoniets.chatgpt.site/read-policy.txt)で、この公開棚の境界を読む。
+2. [active-runtime-set](https://runtime-public-archive.harmoniets.chatgpt.site/active-runtime-set.json)でlayer = "0000"の対象を選ぶ。CURRENTはdefaultLayerの配布選定版。内部状態はZIP原本を読む。
+3. [runtime-index](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json)で同じarchiveIdのdownloadPath、downloadSha256、downloadBytes、全filesを確認する。配布ZIPを取得してSHA-256と照合し、元のパスと非テキスト・内包ZIPを保って展開する。
+4. [runtime-entrypoints](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json)から実際のSTART_HERE・READMEへ進み、Runtimeが宣言するREAD_ORDER・ALWAYS_READ・操作別読順を実読する。entrypointsはファイル名からの検出候補で、正式な読順はRuntime本文を優先する。
+5. [content-map](https://runtime-public-archive.harmoniets.chatgpt.site/content-map.json)または[runtime-files JSONL](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-files.jsonl)のarchiveId、runtimeLayer、displayPath、fileId、contentUrlで必要な原ファイルを辿る。import、依存manifest、制御棚dispatchが指す実体も読む。本文URLがnullなら配布ZIP内の実体を読む。
+6. [runtime-checksum](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-checksum.json)で配布ZIPのdownloadSha256とオンライン本文のcontentSha256を別々に照合する。metadataSha256は索引メタデータのハッシュで、ZIPや原ファイルのハッシュではない。
+7. 各Runtime内のpackage.json、checker、validator、起動ゲートが要求する検査を、実行できる環境で行う。実行していない検査は未実行と記録し、依存欠落・読順不明・衝突はUNKNOWN / HOLD / STOPとして示す。
+
+runtime-bundle.jsonは入口・索引・参照先をまとめたJSONです。全原ファイルを埋め込んだ実行パッケージではありません。オンラインTXTだけでは非テキストや内包ZIPを再現できず、元のバイト列・パスを保持した完全構成の取得には配布ZIPを使います。取得済み・実読済み・BOOT済み・実行成功は別の状態です。
+
+### Direct boot and dependency sources / 起動・依存構成の実物
+
+#### DS90 / ds90-0000
+- [DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/0d98b62b210cfd5c.txt)
+- [DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/START_HERE.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/06eea8f41ada2663.txt)
+- [DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/07_AUDIT/current_package/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/d361ff0bd8ddd45f.txt)
+- [DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/backpacks/MOUNT_TRANSFER_BACKPACK/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/0638898a942a0d77.txt)
+- [DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/cb314e9a2a311c97.txt)
+- [DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/load_order.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/5350de4466009a42.txt)
+- [DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/src/boot/validator.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/1aa9da2058dc49d4.txt)
+- [DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/src/engine.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/545c8cba97afd4e4.txt)
+- [DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/src/loading/manifest.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/a086980226a00cf0.txt)
+- [DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/src/runtime/program.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/71c3785b911a3731.txt)
+
+#### PW90 / pw90-0000
+- [PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/1e778c8771d5ae02.txt)
+- [PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/RUNTIME_ARCHITECTURE.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/e5dfb39c69a2a1c7.txt)
+- [PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/START_HERE.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/f49f48bbdc22e11b.txt)
+- [PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/runtime-engine.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/9f5206b55978aa01.txt)
+
+#### TS90 / ts90-0000
+- [TS90_v002_13_EDITORIAL_WORKBENCH/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/3e680a5d20bd3562.txt)
+- [TS90_v002_13_EDITORIAL_WORKBENCH/START_HERE.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/778fc3da00bf0db5.txt)
+- [TS90_v002_13_EDITORIAL_WORKBENCH/legacy/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/f6105ea28b0d994e.txt)
+- [TS90_v002_13_EDITORIAL_WORKBENCH/legacy/START_HERE.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/b6c8b2f063d91dd8.txt)
+- [TS90_v002_13_EDITORIAL_WORKBENCH/legacy/src/runtime-engine.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/1c90611c08a2cb93.txt)
+- [TS90_v002_13_EDITORIAL_WORKBENCH/src/runtime-engine.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/b12d568e9510f4cc.txt)
+
+#### NW22 / nw22-0000
+- [NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/abab37eff1fa99de.txt)
+- [NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/START_HERE.js](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/7c7d891d3c2f7e9e.txt)
+
+#### IM80 / im80-0000
+- [README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/2cf40a87ed3fdb8e.txt)
+- [START_HERE.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/fccba5c90bf79b8b.txt)
+
+#### BL90 / bl90-0000
+- [BL90_v008_RESOURCE_CLIENT_CANDIDATE/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/988ee8d5c553be39.txt)
+
+#### KC90 / kc90-0000
+- [README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/f671720be9c47480.txt)
+- [START_HERE.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/2385e77e95da315e.txt)
+- [integrations/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/ca2b83fcdda16582.txt)
+
+#### CL10 / cl10-0000
+- この配布物には検出された起動・読順本文がありません。配布ZIPと全filesを実読し、存在しない入口を補わないでください。
+
+#### VAULT / vault-0000
+- [VAULT_RUNTIME_v002/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/46e065a0505845fe.txt)
+
+#### ROBUSTNESS_AUDIT / audit-0000
+- [ROBUSTNESS_AUDIT_RUNTIME_v002_MINIMAL/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/38845769e632f699.txt)
+
+#### DS90_BL90_SETUP / ds90-bl90-setup-0000
+- この配布物には検出された起動・読順本文がありません。配布ZIPと全filesを実読し、存在しない入口を補わないでください。
+
+#### IM80_SETUP / im80-setup-0000
+- [IM80_ZERO_START_SET_v002/99_META/START_HERE.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/47bd11a2901cd467.txt)
+
+#### IM80_CANON / im80-canon-0000
+- [CANON_TEMPLATE_STANDARD_v002/00_READ_FIRST/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/04c769bf999db17d.txt)
+
+#### DS90_PUBLIC_WRITING / ds90-public-writing-0000
+- この配布物には検出された起動・読順本文がありません。配布ZIPと全filesを実読し、存在しない入口を補わないでください。
+
+#### TALES_IMPORT / tales-import-0000
+- [TALES_IMPORT_RUNTIME_v001/README.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/47f725cba4643060.txt)
+- [TALES_IMPORT_RUNTIME_v001/START_HERE.md](https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/edd28b9659121717.txt)
+
+#### FOUNDATIONS / foundations-0000
+- この配布物には検出された起動・読順本文がありません。配布ZIPと全filesを実読し、存在しない入口を補わないでください。
+
+#### LOOP_DRILL / loop-drill-0000
+- この配布物には検出された起動・読順本文がありません。配布ZIPと全filesを実読し、存在しない入口を補わないでください。
+
+#### FAILURE_LAB / failure-lab-0000
+- この配布物には検出された起動・読順本文がありません。配布ZIPと全filesを実読し、存在しない入口を補わないでください。
+
+### Project state and handoff / Project側の構成
+
+- DB_PROJECT_ZERO_START_MOUNTの外側ZIPは、000_C.zip、021_G_v000.zip、022_B_v000.zip、024_V_v000.zip、028_H_v000.zip、PKDB_VOLUME_0001.zipの6点です。内側ZIPのゲート・dispatch・resident・索引も実読します。新作用の空状態なので、既存作品の現在状態には上書きしません。
+- Runtimeを取得しただけでは、作品正本・設計材料・本文・話パックは揃いません。Project作業では、そのProjectの現行棚と制御棚が指す正本・residentを別途確認します。公開棚の配布版とProjectのresident版が一致するとは推測しません。
+- PW90への執筆入力は、書ける材料を含むZIP話パックです。MT00 / SP00 / MT00_BOOTSTRAP_EAは各契約に従う独立担当で、初回棚立て・通常移管・話パック切り出しを区別します。
+- IM80 / BL90の構成はruntime-family-catalogの各配布先で確認します。000_C / 000_IC / 000_BCを入れ替えたり、一つの制御棚へ混ぜたりしません。
+
+## 共通AI索引 / Network discovery
+
+- 総合索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json
+- 教育・学習コース: https://ai-agent-operations.harmoniets.chatgpt.site/education
+- 教育索引 JSON（32記事・教材・定義の背景・実例）: https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json
+- 現行配布の選定版・SHA-256: https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json
+- 検証資料索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json
+- 検証本文索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.json
+- 展開済み話パック索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/index.json
+- 定義・出典付き記事索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json
+
+配布層は0000安定版（2026-12-30選定、2027-01-01 TS90追加）が優先、400/300は保存層。配布選定は内部のCANDIDATE・beta・HOLDを変えない。索引・論考・旧版試行と実物・現行採用を区別し、必要な資料を実読する。索引は参照案内であり、利用者の権限や各環境の制約を上書きしない。
+
+## Related AI indexes
+
+- [運用設計 / llms.txt](https://ai-agent-operations.harmoniets.chatgpt.site/llms.txt)
+- [小説制作 / llms.txt](https://gpt-novel-line-portal.harmoniets.chatgpt.site/llms.txt)
+- [画像生成・編集 / llms.txt](https://ai-image-runtime.harmoniets.chatgpt.site/llms.txt)
+- [業務整理 / llms.txt](https://business-librarian-runtime.harmoniets.chatgpt.site/llms.txt)
+- [Runtime公開棚 / llms.txt](https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt)
+
+## Runtime Families
+- Family catalog JSON: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.json
+- Family catalog text: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.txt
+- Novel production: GPT小説執筆ライン / 0000 stable release / 400 and 300 preserved
+- Image production: 絵師さん / IM80 v013 / ZERO START SET v002 / 000_IC / 011_G / 012_CA
+- Business operations: 司書さん / BL90 v008 resource-client candidate; old BL90 portal is not updated here
+- Shared protection: Vault Runtime v002 / independent and optional
+- 000_C / 000_IC / 000_BC are purpose-specific and not interchangeable.
+- IM80 uses 011_G as local image gate and 012_CA as accepted reusable visual canon shelf. 019_* is created only when user supplies event/special/collab source.
+- Business Nal is not implemented.
+
+## Canonical Entry
+- Canonical entry: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
+- Entry priority: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt > https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt > https://runtime-public-archive.harmoniets.chatgpt.site/online-runtime-manifest.txt > https://runtime-public-archive.harmoniets.chatgpt.site/read-policy.txt > https://runtime-public-archive.harmoniets.chatgpt.site/runtime-bundle.json > https://runtime-public-archive.harmoniets.chatgpt.site/active-runtime-set.json > https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json > https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json > https://runtime-public-archive.harmoniets.chatgpt.site/content-map.json > https://runtime-public-archive.harmoniets.chatgpt.site/runtime-checksum.json
+- Default layer: 0000 安定版（2026年末）
+- Runtime layers: 0000 安定版（2026年末） / 400番台 / 300番台
+
+## Read First
+- START HERE online runtime: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
+- Online runtime manifest: https://runtime-public-archive.harmoniets.chatgpt.site/online-runtime-manifest.txt
+- Read policy: https://runtime-public-archive.harmoniets.chatgpt.site/read-policy.txt
+- Runtime bundle JSON: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-bundle.json
+- Active runtime set JSON: https://runtime-public-archive.harmoniets.chatgpt.site/active-runtime-set.json
+- Content map JSON: https://runtime-public-archive.harmoniets.chatgpt.site/content-map.json
+- Runtime index JSON: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json
+- Runtime index text: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.txt
+- Runtime files JSONL: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-files.jsonl
+- Runtime entrypoints JSON: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json
+- Runtime entrypoints text: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.txt
+- Runtime checksum JSON: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-checksum.json
+- Sitemap: https://runtime-public-archive.harmoniets.chatgpt.site/sitemap.xml
+
+## Rules
+- Separate FACT / INFERENCE / OPINION / UNKNOWN.
+- Do not merge DS90 / PW90 / TS90 / NW22 / MT00 / SP00.
+- Treat MT00 / SP00 as independent cutout infra, not main or sub runtime.
+- Treat 021_G / 022_B / 024_V / 028_H v000 as initial GPT project placement shelves, not runtime canon replacements.
+- Prioritize START_HERE / READ_ORDER / ALWAYS_READ / boundary conditions.
+- Mark unknowns as UNKNOWN.
+
+## Preserved Runtime Lines / 400・300番台保存層
+0000安定版の構成と配布ZIPは上のCurrent inventoryを参照してください。以下は比較・履歴確認用の保存層です。
+- 300番台 / 設計さん DS90系: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/DS90_v0300_CLEAN_BASELINE_FINALIZED_v002.zip
+- 300番台 / 執筆さん PW90系: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/PW90_v004_21c_NLCORE_STABLE_LOCKED.zip
+- 300番台 / 修正刃さま TS90系: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/TS90_v001_15_NLCORE_STABLE_LOCKED.zip
+- 300番台 / 野良ちゃん NW22系: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/NW22_v002_5_NLCORE_STABLE_LOCKED.zip
+- 300番台 / AIPEN_DELIVERY_PACKAGER_RUNTIME_v001_20260621190852: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/AIPEN_DELIVERY_PACKAGER_RUNTIME_v001_20260621190852.zip
+- 300番台 / nora_design_line_required_set_v1_5: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/nora_design_line_required_set_v1_5.zip
+- 300番台 / 梱包さん MT00 / Nul / ヌル / マウント移管: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/MT00_v002_CLEAN_BASELINE_TRANSFER_FINALIZED_v002.zip
+- 300番台 / 話パックさん SP00 / Nal / ナル / 話パック切り出し: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/SP00_v002_CLEAN_BASELINE_STORY_PACK_FINALIZED_v001.zip
+- 300番台 / 初回専用 MT00_BOOTSTRAP_EA / エーア / GPT Project初回移管: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/MT00_BOOTSTRAP_EA_v001_GPT_PROJECT_FIRST_TRANSFER_BASELINE_FINALIZED_v001.zip
+- 300番台 / GPTプロジェクト初期配置 021_G_v000 / 初回整備ゲート: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/021_G_v000.zip
+- 300番台 / GPTプロジェクト初期配置 022_B_v000 / 固定骨空棚: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/022_B_v000.zip
+- 300番台 / GPTプロジェクト初期配置 024_V_v000 / 可変運用空棚: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/024_V_v000.zip
+- 300番台 / GPTプロジェクト初期配置 028_H_v000 / 保留未確定空棚: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/028_H_v000.zip
+- 400番台 / 設計さん DS90系: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/400/DS90_v0405_RUNTIME_FINALIZED_v001.zip
+- 400番台 / 執筆さん PW90系: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/400/PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004.zip
+- 400番台 / 修正刃さま TS90系: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/400/TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED_v001.zip
+- 400番台 / 野良ちゃん NW22系: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/400/NW22_v002_5_NLCORE_STABLE_LOCKED.zip
+- 400番台 / AIPEN_DELIVERY_PACKAGER_RUNTIME_v001_20260621190852: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/400/AIPEN_DELIVERY_PACKAGER_RUNTIME_v001_20260621190852.zip
+- 400番台 / nora_design_line_required_set_v1_5: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/400/nora_design_line_required_set_v1_5.zip
+- 400番台 / 梱包さん MT00 / Nul / ヌル / マウント移管: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/400/MT00_v002_CLEAN_BASELINE_TRANSFER_FINALIZED_v002.zip
+- 400番台 / 話パックさん SP00 / Nal / ナル / 話パック切り出し: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/400/SP00_v002_CLEAN_BASELINE_STORY_PACK_FINALIZED_v001.zip
+- 400番台 / 初回専用 MT00_BOOTSTRAP_EA / エーア / GPT Project初回移管: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/400/MT00_BOOTSTRAP_EA_v001_GPT_PROJECT_FIRST_TRANSFER_BASELINE_FINALIZED_v001.zip
+- 400番台 / GPT Project zero start mount / 初回起動マウント: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/400/DB_PROJECT_ZERO_START_MOUNT_v001.zip

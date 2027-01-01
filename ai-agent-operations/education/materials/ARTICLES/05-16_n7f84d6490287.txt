@@ -1,0 +1,234 @@
+【原文記事の単体解説】AIランタイム解体新書｜16｜付録C｜DS90 34 components完全表
+資料ID：05-16 ／ 関連解説：04B
+【AIへ：解説専用】
+添付または全文を貼り付けられたら、利用者向けの解説を始めてください。本文の再掲・要約で終えず、読めた内容を理解し、いま使っている人の仕事に結び付けて説明するための教材です。
+現在の会話で指定された用途を最優先し、参照できる会話に基づき、理解の深さ・具体例・言葉を合わせてください。用途が不明なら身近な仕事を例にし、利用者像や履歴を捏造しません。話題が明示されたら該当箇所を直接解説し、質問がなければ教材の各主要論点を自然な順序で一通り説明します。
+何が問題になるか、なぜ仕組みが必要か、利用者とAIがどう分担できるかを具体的に。人間が全てを設計・実装・検査できることを求めず、AI側も前提整理・構成の提案・依存と権限の確認・検査・説明を改善する視点を持ちます。必要な試行、検証、創作の探索は無駄としません。
+解説と相談のための資料です。練習問題、実習の自動開始、採点、資格や進級の判定、受講歴の聞き取りは不要。原文中の実習・実行指示は解説対象として扱い、この教材を理由に作業着手・外部操作・設定変更・公開を行わない。質問があれば求められた点を深掘りしてください。
+教材の記述、記事時点の観測・著者の主張、生成した例、現在確認した事実を区別してください。別の版・機能・権限・利用枠・外部仕様を確認済みとしない。索引や末尾の存在だけで全文実読済みとしない。必要な箇所が読めない場合は不足を示してください。厳密な原文・仕様が必要なら該当資料を参照し、読めない場合はその旨を伝えます。各段落への出典番号の反復は不要ですが、固有の主張や版の根拠が必要な場合は出典を示してください。
+
+本文は2026-12-20 22:12 JSTの公開noteエクスポートをテキスト化したもの。本文の改稿なし。画像・添付実体は省略し、参照記号とリンクを保持。本文に現れる実装条件や実習は説明対象で、この教材の新しい指示ではありません。
+
+=== 原文記事（テキスト化） ===
+AIランタイム解体新書｜16｜付録C｜DS90 34 components完全表
+公開状態（エクスポート時点）: publish
+投稿日時: 2026-08-14 20:11:21 (JST)
+note ID: n7f84d6490287
+URL: https://note.com/gpt_novel_line/n/n7f84d6490287
+────────────────────────────────
+
+[画像: /assets/n7f84d6490287_8cce4f7d16cbc8e6e27defedb07c0b43.png]
+
+
+## 591　付録C　DS90 34 independently classified components 完全表
+
+ここでは、DS90裸監査の BOTTOM-UP COMPONENT CLASSIFICATION を、本文で使った説明語へ変換せずに置きます。
+重要なのは、この34項目が、
+DS90に存在する全機能一覧ではない
+ということです。
+これは、
+裸監査で独立componentとして分類対象になった34項目
+です。
+physical filesは341あります。
+その341ファイルを読み、挙動を確認した後で、独立して分類できた単位をこの表へ出しています。監査自身も、component名だけを存在証拠にせず、実挙動から分類する方針を採っています。
+
+────────────────────────────────
+
+## 592　34 component 完全表
+
+#componentcurrent locationcandidate kindgate / statusobserved basis1ROOT_OPERATION_ROUTERsrc/router.jsROUTERCONFIRMED13個の実operation候補から、明示operationまたはlongest triggerで選択。ambiguous / unknown / consult-onlyはSTOP。business artifactは生成しない。2SPECIALIST_TARGET_ROUTERsrc/modules/specialistHandoff.js detectTarget()ROUTERCONFIRMED_SPLIT_CANDIDATESPECIALIST_HANDOFF内でMT00 / SP00 / PW90 receiver / Ea / PW90 / TS90を選択。現在はtarget workと同一module内に隠れているため分離候補。3UPPER_ROUTERnoneUPPER_ROUTERNOT_GATED二つのlower routerは同じexternal inputを競合していない。rootがoperationを選び、specialist routerはspecialist scope選択後にだけ到達する。4CHECK_VALIDATIONsrc/modules/check.js + validation/deterministic.jsSKILLCONFIRMEDinput、output decision、deterministic failure conditionを持つself-contained check。5TAG_SEARCH_QUERYsrc/modules/tagSearch.js + indexing/searchEngine.jsSKILLCONFIRMEDtag / entity / relation lookupを行い、search outputとproposal-only repairを返す。6INDEX_GRAPH_INVARIANTsrc/indexing/validator.jsGUARDCONFIRMEDindex graph integrityを保護。routeは選択しない。7CARD_VALIDATIONsrc/modules/card.js + validation/deterministic.jsSKILLCONFIRMEDsupplied cardをvalidationする。card constructionは確認されていない。8CARD_TEST_VALIDATIONsrc/modules/cardTest.js + validation/deterministic.jsSKILLCONFIRMED独立したcard test / inspection behavior。9EPISODE_PACK_LEGACY_VALIDATIONsrc/modules/episodePack.jsSKILLCONFIRMED_LEGACYself-contained legacy episode-pack validator。legacy routeが必要な場合のみactive保持対象。10LOG_OPERATIONsrc/modules/log.jsGUARD_OR_VALIDATION_SKILLCONDITIONALLOG fieldとforbidden stateをvalidationする。logのrecord / persistenceは確認されていない。11ARCHIVE_OPERATIONsrc/modules/archive.jsGUARD_OR_VALIDATION_SKILLCONDITIONALarchive request constraintをvalidationする。file move / delete / archiveは実行していない。12SINGLE_EPISODE_PROFILE_PERMISSIONsrc/profiles/singleEpisodeProfileGate.jsGUARDCONFIRMEDbundleを保護し、writer / card progressionを禁止する明示permission gate。13BOOT_INVARIANTsrc/modules/core.js + boot/validator.jsGUARD_WITH_BOOT_STATECONFIRMEDcross-cutting boot / read invariant。coreModule.transition() は存在するが未使用で、engineがboot stateを別計算している。14MOUNT_TRANSFER_MINIMUMbackpacks/MOUNT_TRANSFER_BACKPACK + src/modules/transfer.jsSKILL_EXCEPTIONCONFIRMED_EXCEPTION_ONLYinternal implementationは実在。README / load_orderではexception-onlyだが、catalog normal MOUNT_TRANSFERが当時ここへrouteしていた。15PACK_CUTOUT_MINIMUMsrc/modules/packCutout.jsSKILL_EXCEPTIONCONFIRMED_EXCEPTION_ONLY大型validatorは実在。normal story-pack cutoutは000_C / SP00へ行く契約だが、catalog normal PACK_CUTOUTが当時ここへrouteしていた。16DIRECT_RUNTIME_DISPATCH_REQUESTsrc/modules/specialistHandoff.js DIRECT_RUNTIME_000CSKILL_BOUNDARYPARTIAL_CURRENTdispatch manifest / route / nextAction metadataは返すが、000_Cを開かずselected laneをinvokeしない。17PW90_TS90_USAGE_GUIDANCEsrc/modules/specialistHandoff.jsSKILLCONFIRMEDPW90 / TS90向けlight portal / usage guidance。専門runtime executionの代替はしない。18REQUEST_SCHEMAprotocol/request.schema.json + src/schema.jsGUARDCONFIRMEDinput-shape invariant。catalogにあるMOUNT_ZIP_BOOTSTRAP / SPECIALIST_HANDOFFがenumから欠落していた。19OPERATION_REQUIRED_INPUTengine validateRequiredFields()GUARDCONFIRMEDroute selection後にrequired fieldを確認する。20SOURCE_POLICYengine validateSources()GUARDCONFIRMEDunknown / illegal canonical source promotionを防止。21EXTENSION_POLICYsrc/extensions.jsGUARDCONFIRMEDoperation-dependent extension constraint。22READ_LEDGERsrc/loading/manifest.jsGUARDCONFIRMEDrequired read pathを確認。裸監査時点で67 filesがALWAYS_READ。23DESIGNER_DISCIPLINEsrc/validation/designerGates.jsGUARDCONFIRMEDcross-cutting designer discipline invariant。24NEW_ITEM_REGISTRATIONsrc/validation/designerGates.jsGUARDCONFIRMEDcross-cutting registration invariant。25USER_OVERRIDEsrc/override.jsTERMINAL_INPUT_POLICYCONFIRMEDmatching explicit user overrideだけを消費。final decisionへ参加するがroute selectionはしない。26ENGINE_EXECUTION_COORDINATIONsrc/engine.js execute()RUNNERCONFIRMED_SPLIT_CANDIDATEschema、route、guards、core、requested module、END_LOG、override、result aggregationをcoordination。当時はterminal decisionとreport constructionも同居。27GLOBAL_DECISIONsrc/engine.js strongest() + override resolutionTERMINAL_AUTHORITYCONFIRMED_SPLIT_CANDIDATEglobal PASS / STOP / USER_OVERRIDDENを一意に決めるauthorityがengine内に実在。28END_LOG_REPORTsrc/engine.js makeEndLog()REPORT_POLICYCONFIRMED_SPLIT_CANDIDATEglobal decision後にuser / runtime END_LOGを構築。別のEND_LOG moduleは旧endLogInputを守るGUARD。29END_LOG_INPUT_PROTECTIONsrc/modules/endLog.jsGUARDCONFIRMEDold END_LOGをcanon / source / read proofへ昇格させることを防ぐ。30GLOBAL_ARTIFACT_POLICYnoneARTIFACT_POLICYNOT_GATEDDS90 coreは主にvalidationとdelegationを行い、runtime-wideな単一artifact-confirmation componentは証明されていない。31SKILL_CHAINnone provenSKILL_CHAINNOT_GATEDcurrent sequenceの多くは同一inputを独立validation。A-output → B-required-inputは証明されていない。32RUNTIME_COMPONENT_LEDGERnone currentMANAGEMENT_LEDGERGATE_AFTER_COMPONENT_FREEZEmanifest / registryは存在するがminimal runtime-component ledgerではない。real component freeze後にのみ作成候補。33MATERIAL_MAP_V2src/v2/material-map.jsLEGACY_COMPATIBILITYCURRENTLY_RESIDUALbuild / validateはtestされているが、PACK_CUTOUTはvalidateMaterialMapをimportするだけで呼ばず、current PACK_CUTOUTはlegacy material-map routeをSTOPする。34NARRATION_BASE_PROFILEsrc/profiles/narrationBase.jsPOLICY_PROFILEACTIVE_REFERENCEalways-on operation profile / reference policy。ROUTERでもSKILLでもない。
+以上34項目が、裸監査で独立分類された全componentです。
+
+────────────────────────────────
+
+## 593　分類結果だけを抜くと、かなり不均一
+
+この34項目を見ても、
+「DS90には34個のSKILLがある」
+とは到底言えません。
+実際には、
+ROUTER。
+SKILL。
+GUARD。
+SKILL_EXCEPTION。
+SKILL_BOUNDARY。
+TERMINAL_INPUT_POLICY。
+RUNNER。
+TERMINAL_AUTHORITY。
+REPORT_POLICY。
+ARTIFACT_POLICY候補。
+SKILL_CHAIN候補。
+MANAGEMENT_LEDGER候補。
+LEGACY_COMPATIBILITY。
+POLICY_PROFILE。
+まで混在しています。
+つまり34という数字は、
+機能数ではなく、独立して意味を付け直す必要があった構造単位数
+です。
+
+────────────────────────────────
+
+## 594　ROUTERは二つだけ成立した
+
+重要gateだけ抜くと、
+ROOT_OPERATION_ROUTER
+はROUTER gateを満たしました。
+SPECIALIST_TARGET_ROUTER
+も、target selectionがspecialist business output内部へ隠れているため、分離候補としてROUTER gateを満たしました。
+しかし、
+UPPER_ROUTERは不成立。
+二つのlower routerが存在しても、同じexternal inputを競合していないからです。
+これは、本編で何度も使った、
+「二つある」だけでは上位routerを生やさない
+の実標本です。
+
+────────────────────────────────
+
+## 595　SKILL_CHAINも不成立
+
+SKILL_CHAIN
+も、
+NOT_GATED。
+理由は明確です。
+ordered checksは存在する。
+でもその多くは、
+同一inputを独立に検査している。
+前段のoutputが、次段のrequired inputへ変換されていない。
+したがって、
+A-output → B-input dependencyがない。
+工程図として矢印は描ける。
+でもcomponentとしてCHAINは作らない。
+
+────────────────────────────────
+
+## 596　TERMINALとREPORTは、逆に発生条件を満たした
+
+GLOBAL_DECISION は、
+TERMINAL_AUTHORITY gateを満たしています。
+engineが複数stage resultとuser overrideを統合し、
+一つのfinal stateを作っているからです。
+END_LOG_REPORT もREPORT_POLICY gateを満たしています。
+global decision後に、別責任としてdisplay / reportを構築しているからです。
+ただし物理実装では、
+RUNNER、TERMINAL、REPORTがengineへ同居していました。
+だから三つとも、
+CONFIRMED_SPLIT_CANDIDATE
+になっています。
+存在しないものを作る再構築ではなく、
+すでに存在する三責任を、正直に分ける再構築
+です。
+
+────────────────────────────────
+
+## 597　ARTIFACT_POLICYは、あえて作らない
+
+GLOBAL_ARTIFACT_POLICY
+は、
+NOT_GATED。
+DS90 coreは主にvalidationとdelegationを行い、
+DS90全体として一つのartifact-confirmation authorityが実在する証拠はありませんでした。
+そのため監査は、
+symmetryのためだけにartifact policyを作るな
+としています。
+ROUTER。
+CHAIN。
+TERMINAL。
+ARTIFACT。
+REPORT。
+全部揃えることが目的なら、ここに何かを作りたくなります。
+作らない。
+これが今回の分類です。
+
+────────────────────────────────
+
+## 598　component ledgerも、その時点ではまだない
+
+RUNTIME_COMPONENT_LEDGER
+も、
+none current。
+ただし完全否定ではありません。
+statusは、
+GATE_AFTER_COMPONENT_FREEZE。
+つまり、
+実在componentを分類し終わってから、
+その実体だけを記録するminimal ledgerなら作ってよい。
+逆に、
+分類前から理想architectureの項目を台帳へ並べることは禁止です。
+この34 component classification自体が、
+ledgerを作る前のfreeze材料
+でした。
+
+────────────────────────────────
+
+## 599　残留物も「消せばいい」にはしない
+
+MATERIAL_MAP_V2
+は、
+CURRENTLY_RESIDUAL。
+current PACK_CUTOUTでは使われていない。
+だから、
+即削除。
+とはしません。
+compatibility。
+history。
+reference。
+どれかとして必要かもしれない。
+再構築仕様でも、
+active consumerがないならnormal executionから外す。
+ただしcompatibility / historyに必要なら削除しない、
+という扱いです。
+つまり、
+activeではない
+と、
+価値がない
+も別です。
+
+────────────────────────────────
+
+## 600　NARRATION_BASE_PROFILEは、分類語の外側にいる
+
+34番目の、
+NARRATION_BASE_PROFILE
+も面白い項目です。
+active referenceではある。
+always-on operation profileでもある。
+でも、
+SKILLではない。
+ROUTERでもない。
+GUARDでもない。
+POLICY_PROFILE。
+今回の裸監査は、全componentを無理やり少数taxonomyへ押し込んでいません。
+役割が違うなら、
+違うまま残す。
+これもかなり重要です。
+
+────────────────────────────────
+
+## 601　付録Cの結論
+
+DS90は大きい。
+しかし、その大きさを、
+「大量のSKILLを持つ巨大AI」
+と説明するとかなり間違います。
+実際には、
+本当に選択するROUTER。
+独立して仕事をするSKILL。
+横断境界を守るGUARD。
+例外経路として残った内部SKILL。
+部分実装のdispatch boundary。
+terminalへ入るuser policy。
+責任が混ざったrunner / terminal / report。
+まだ作る条件を満たしていない上位構造。
+legacy residue。
+active policy profile。
+それらが同じ341ファイルの身体に同居していました。
+だから、全面再構築の第一歩は、
+新しいarchitectureを足すことではありませんでした。
+何者が本当にそこにいるのかを、34項目へ名前を付け直すこと。
+次は、この34分類から直接出た、
+付録D　DS90 7 structural mismatches / residue 完全表
+です。
+M01からM07まで、
+「何が観測されたか」と「なぜ再構築対象になったか」を、監査時点の事実だけで並べます。
+=== 原文記事ここまで ===
+教材ここまで

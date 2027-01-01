@@ -1,0 +1,58 @@
+GPT_NOVEL_LINE_VERIFICATION_MATERIAL
+ID: 0045
+TITLE: 6. 執筆へ渡す最小カード.txt
+CATEGORY: templates
+CATEGORY_LABEL: テンプレート
+SOURCE_KIND: zip_entry
+SOURCE_CONTAINER: 単話readyカード・空欄テンプレ.zip
+SOURCE_PATH: 単話readyカード・空欄テンプレ/6. 執筆へ渡す最小カード.txt
+SOURCE_ENCODING: utf-8-sig
+CANON_STATUS: verification_material_not_canonical_body
+POLICY: This is a verification, operation, report, template, or comparison material. Do not treat it as work canon or runtime canon.
+
+--- BODY ---
+
+6. 執筆へ渡す最小カード
+# 執筆渡しカード 第__話
+
+- 入力源：
+- レイヤー：ON / OFF
+
+## 今回使う項目
+
+- 
+- 
+- 
+
+## 今回の値
+
+- 主：
+- 副：
+- 前景：
+- 背景降格：
+- 導入手型：
+- 初動担当：
+- 受け手：
+- 線引き手：
+- 生活落とし手：
+- 戻し先：
+- 残留点：
+- 薄回補強点：
+
+## 今回前景に出すもの
+
+- 
+
+## 今回背景へ降格するもの
+
+- 
+
+## 今回の戻し先
+
+- 
+
+## 必要なら新設項目
+
+- 項目名：
+- 制御対象：
+- 今回限定 / 常設候補：

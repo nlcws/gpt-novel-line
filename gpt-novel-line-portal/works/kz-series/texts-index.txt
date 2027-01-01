@@ -1,0 +1,72 @@
+# ROLE: TEXTS_INDEX_TXT
+# SITE: GPT_NOVEL_LINE_PORTAL
+# WORK_SLUG: kz-series
+# CONTENT_TYPE: text_body_index
+# DO_NOT_TREAT_AS_BODY: true
+TEXT_BODY_INDEX	風待町シリーズ
+SOURCE_ZIP	0400_KZ_SERIES.zip
+TOTAL	62
+EXCLUDED	5
+ID	CATEGORY	TITLE	RAW_PATH	SOURCE_ZIP_PATH
+0001	kz-061-ep	0001.txt	/works/kz-series/text/0001.txt	/0400_KZ_SERIES/061_EP/0001.txt
+0002	kz-061-ep	0002.txt	/works/kz-series/text/0002.txt	/0400_KZ_SERIES/061_EP/0002.txt
+0003	kz-061-ep	0003.txt	/works/kz-series/text/0003.txt	/0400_KZ_SERIES/061_EP/0003.txt
+0004	kz-061-ep	0004.txt	/works/kz-series/text/0004.txt	/0400_KZ_SERIES/061_EP/0004.txt
+0005	kz-061-ep	0005.txt	/works/kz-series/text/0005.txt	/0400_KZ_SERIES/061_EP/0005.txt
+0006	kz-061-ep	0006.txt	/works/kz-series/text/0006.txt	/0400_KZ_SERIES/061_EP/0006.txt
+0007	kz-061-ep	0007.txt	/works/kz-series/text/0007.txt	/0400_KZ_SERIES/061_EP/0007.txt
+0008	kz-061-ep	0008.txt	/works/kz-series/text/0008.txt	/0400_KZ_SERIES/061_EP/0008.txt
+0009	kz-061-ep	0009.txt	/works/kz-series/text/0009.txt	/0400_KZ_SERIES/061_EP/0009.txt
+0010	kz-061-ep	0010.txt	/works/kz-series/text/0010.txt	/0400_KZ_SERIES/061_EP/0010.txt
+0011	kz-061-ep	0011.txt	/works/kz-series/text/0011.txt	/0400_KZ_SERIES/061_EP/0011.txt
+0012	kz-061-ep	0012.txt	/works/kz-series/text/0012.txt	/0400_KZ_SERIES/061_EP/0012.txt
+0013	kz-061-ep	0013.txt	/works/kz-series/text/0013.txt	/0400_KZ_SERIES/061_EP/0013.txt
+0014	kz-061-ep	0014.txt	/works/kz-series/text/0014.txt	/0400_KZ_SERIES/061_EP/0014.txt
+0015	kz-061-ep	0015.txt	/works/kz-series/text/0015.txt	/0400_KZ_SERIES/061_EP/0015.txt
+0016	kz-061-ep	0016.txt	/works/kz-series/text/0016.txt	/0400_KZ_SERIES/061_EP/0016.txt
+0017	kz-061-ep	0017.txt	/works/kz-series/text/0017.txt	/0400_KZ_SERIES/061_EP/0017.txt
+0018	kz-061-ep	0018.txt	/works/kz-series/text/0018.txt	/0400_KZ_SERIES/061_EP/0018.txt
+0019	kz-061-ep	0019.txt	/works/kz-series/text/0019.txt	/0400_KZ_SERIES/061_EP/0019.txt
+0020	kz-061-ep	0020.txt	/works/kz-series/text/0020.txt	/0400_KZ_SERIES/061_EP/0020.txt
+0021	kz-061-ep	0021.txt	/works/kz-series/text/0021.txt	/0400_KZ_SERIES/061_EP/0021.txt
+0022	kz-061-ep	0022.txt	/works/kz-series/text/0022.txt	/0400_KZ_SERIES/061_EP/0022.txt
+0023	kz-061-ep	0023.txt	/works/kz-series/text/0023.txt	/0400_KZ_SERIES/061_EP/0023.txt
+0024	kz-061-ep	0024.txt	/works/kz-series/text/0024.txt	/0400_KZ_SERIES/061_EP/0024.txt
+0025	kz-061-ep	0025.txt	/works/kz-series/text/0025.txt	/0400_KZ_SERIES/061_EP/0025.txt
+0026	kz-061-ep	0026.txt	/works/kz-series/text/0026.txt	/0400_KZ_SERIES/061_EP/0026.txt
+0027	kz-061-ep	0027.txt	/works/kz-series/text/0027.txt	/0400_KZ_SERIES/061_EP/0027.txt
+0028	kz-061-ep	0028.txt	/works/kz-series/text/0028.txt	/0400_KZ_SERIES/061_EP/0028.txt
+0029	kz-061-ep	0029.txt	/works/kz-series/text/0029.txt	/0400_KZ_SERIES/061_EP/0029.txt
+0030	kz-061-ep	0030.txt	/works/kz-series/text/0030.txt	/0400_KZ_SERIES/061_EP/0030.txt
+0031	kz-061-ep	0031.txt	/works/kz-series/text/0031.txt	/0400_KZ_SERIES/061_EP/0031.txt
+0032	kz-061-ep	0032.txt	/works/kz-series/text/0032.txt	/0400_KZ_SERIES/061_EP/0032.txt
+0033	kz-061-ep	0033.txt	/works/kz-series/text/0033.txt	/0400_KZ_SERIES/061_EP/0033.txt
+0034	kz-061-ep	0034.txt	/works/kz-series/text/0034.txt	/0400_KZ_SERIES/061_EP/0034.txt
+0035	kz-061-ep	0035.txt	/works/kz-series/text/0035.txt	/0400_KZ_SERIES/061_EP/0035.txt
+0036	kz-061-ep	0036.txt	/works/kz-series/text/0036.txt	/0400_KZ_SERIES/061_EP/0036.txt
+0037	kz-061-ep	0037.txt	/works/kz-series/text/0037.txt	/0400_KZ_SERIES/061_EP/0037.txt
+0038	kz-061-ep	0038.txt	/works/kz-series/text/0038.txt	/0400_KZ_SERIES/061_EP/0038.txt
+0039	kz-061-ep	0039.txt	/works/kz-series/text/0039.txt	/0400_KZ_SERIES/061_EP/0039.txt
+0040	kz-061-ep	0040.txt	/works/kz-series/text/0040.txt	/0400_KZ_SERIES/061_EP/0040.txt
+0041	kz-061-ep	0041.txt	/works/kz-series/text/0041.txt	/0400_KZ_SERIES/061_EP/0041.txt
+0042	kz-061-ep	0042.txt	/works/kz-series/text/0042.txt	/0400_KZ_SERIES/061_EP/0042.txt
+0043	kz-061-ep	0043.txt	/works/kz-series/text/0043.txt	/0400_KZ_SERIES/061_EP/0043.txt
+0044	kz-061-ep	0044.txt	/works/kz-series/text/0044.txt	/0400_KZ_SERIES/061_EP/0044.txt
+0045	kz-061-ep	0045.txt	/works/kz-series/text/0045.txt	/0400_KZ_SERIES/061_EP/0045.txt
+0046	kz-061-ep	0046.txt	/works/kz-series/text/0046.txt	/0400_KZ_SERIES/061_EP/0046.txt
+0047	kz-061-ep	0047.txt	/works/kz-series/text/0047.txt	/0400_KZ_SERIES/061_EP/0047.txt
+0048	kz-061-ep	0048.txt	/works/kz-series/text/0048.txt	/0400_KZ_SERIES/061_EP/0048.txt
+0049	kz-061-ep	0049.txt	/works/kz-series/text/0049.txt	/0400_KZ_SERIES/061_EP/0049.txt
+0050	kz-061-ep	0050.txt	/works/kz-series/text/0050.txt	/0400_KZ_SERIES/061_EP/0050.txt
+0051	kz-062-epng	0001_うちに増える1.txt	/works/kz-series/text/0051.txt	/0400_KZ_SERIES/062_EPNG/0001_うちに増える1.txt
+0052	kz-062-epng	0001_うちに増える2.txt	/works/kz-series/text/0052.txt	/0400_KZ_SERIES/062_EPNG/0001_うちに増える2.txt
+0053	kz-072-nepng	0001_風の通る日.txt	/works/kz-series/text/0053.txt	/0400_KZ_SERIES/072_NEPNG/0001_風の通る日.txt
+0054	kz-072-nepng	0002_プリンはひとつ.txt	/works/kz-series/text/0054.txt	/0400_KZ_SERIES/072_NEPNG/0002_プリンはひとつ.txt
+0055	kz-072-nepng	0003_夕方によく来る子.txt	/works/kz-series/text/0055.txt	/0400_KZ_SERIES/072_NEPNG/0003_夕方によく来る子.txt
+0056	kz-072-nepng	0004_窓辺が足りない.txt	/works/kz-series/text/0056.txt	/0400_KZ_SERIES/072_NEPNG/0004_窓辺が足りない.txt
+0057	kz-072-nepng	0005_レジ横の招き猫.txt	/works/kz-series/text/0057.txt	/0400_KZ_SERIES/072_NEPNG/0005_レジ横の招き猫.txt
+0058	kz-072-nepng	0006_ミルクはあったかい.txt	/works/kz-series/text/0058.txt	/0400_KZ_SERIES/072_NEPNG/0006_ミルクはあったかい.txt
+0059	kz-072-nepng	0007_閉店前の丸い影.txt	/works/kz-series/text/0059.txt	/0400_KZ_SERIES/072_NEPNG/0007_閉店前の丸い影.txt
+0060	kz-072-nepng	0008_たまごサンドの端.txt	/works/kz-series/text/0060.txt	/0400_KZ_SERIES/072_NEPNG/0008_たまごサンドの端.txt
+0061	kz-072-nepng	0009_雨宿りの席.txt	/works/kz-series/text/0061.txt	/0400_KZ_SERIES/072_NEPNG/0009_雨宿りの席.txt
+0062	kz-072-nepng	0010_本棚の前.txt	/works/kz-series/text/0062.txt	/0400_KZ_SERIES/072_NEPNG/0010_本棚の前.txt

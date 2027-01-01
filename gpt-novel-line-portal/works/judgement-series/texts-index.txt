@@ -1,0 +1,727 @@
+# ROLE: TEXTS_INDEX_TXT
+# SITE: GPT_NOVEL_LINE_PORTAL
+# WORK_SLUG: judgement-series
+# CONTENT_TYPE: text_body_index
+# DO_NOT_TREAT_AS_BODY: true
+GPT小説執筆ライン ポータル / 判断シリーズ TXT INDEX
+
+indexedTxt: 697
+mirroredTextBodies: 696
+pendingTextBodies: 1
+
+[settings] 判断設定 (4/4 mirrored)
+0001	mirrored_text_body_available	/works/judgement-series/text/0001.txt	判断は、正しさではない。ただ、引き受け続けることだ。最終盤・確定稿.txt	/0000_JUDAN_SERIES/0001_j_s_判断設定/判断は、正しさではない。ただ、引き受け続けることだ。最終盤・確定稿.txt
+0002	mirrored_text_body_available	/works/judgement-series/text/0002.txt	判断は、正しさではない。ただ、引き受け続けることだ。書き始めからラスト.txt	/0000_JUDAN_SERIES/0001_j_s_判断設定/判断は、正しさではない。ただ、引き受け続けることだ。書き始めからラスト.txt
+0003	mirrored_text_body_available	/works/judgement-series/text/0003.txt	判断は、正しさではない。ただ、引き受け続けることだ。人物相関図.txt	/0000_JUDAN_SERIES/0001_j_s_判断設定/判断は、正しさではない。ただ、引き受け続けることだ。人物相関図.txt
+0004	mirrored_text_body_available	/works/judgement-series/text/0004.txt	判断は、正しさではない。ただ、引き受け続けることだ。設定資料.txt	/0000_JUDAN_SERIES/0001_j_s_判断設定/判断は、正しさではない。ただ、引き受け続けることだ。設定資料.txt
+
+[old-judgement] 旧判断 (37/37 mirrored)
+0005	mirrored_text_body_available	/works/judgement-series/text/0005.txt	序章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/序章.txt
+0006	mirrored_text_body_available	/works/judgement-series/text/0006.txt	第Ⅲ部 19=20幕間1.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅲ部 19=20幕間1.txt
+0007	mirrored_text_body_available	/works/judgement-series/text/0007.txt	第Ⅲ部 第19章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅲ部 第19章.txt
+0008	mirrored_text_body_available	/works/judgement-series/text/0008.txt	第Ⅲ部 第20章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅲ部 第20章.txt
+0009	mirrored_text_body_available	/works/judgement-series/text/0009.txt	第Ⅲ部 第21章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅲ部 第21章.txt
+0010	mirrored_text_body_available	/works/judgement-series/text/0010.txt	第Ⅲ部 第22章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅲ部 第22章.txt
+0011	mirrored_text_body_available	/works/judgement-series/text/0011.txt	第Ⅲ部 第23章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅲ部 第23章.txt
+0012	mirrored_text_body_available	/works/judgement-series/text/0012.txt	第Ⅲ部 第24章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅲ部 第24章.txt
+0013	mirrored_text_body_available	/works/judgement-series/text/0013.txt	第Ⅲ部 第24章に行く前に.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅲ部 第24章に行く前に.txt
+0014	mirrored_text_body_available	/works/judgement-series/text/0014.txt	第Ⅲ部 第25章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅲ部 第25章.txt
+0015	mirrored_text_body_available	/works/judgement-series/text/0015.txt	第Ⅱ部 第11章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅱ部 第11章.txt
+0016	mirrored_text_body_available	/works/judgement-series/text/0016.txt	第Ⅱ部 第12章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅱ部 第12章.txt
+0017	mirrored_text_body_available	/works/judgement-series/text/0017.txt	第Ⅱ部 第13章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅱ部 第13章.txt
+0018	mirrored_text_body_available	/works/judgement-series/text/0018.txt	第Ⅱ部 第14章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅱ部 第14章.txt
+0019	mirrored_text_body_available	/works/judgement-series/text/0019.txt	第Ⅱ部 第15章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅱ部 第15章.txt
+0020	mirrored_text_body_available	/works/judgement-series/text/0020.txt	第Ⅱ部 第16章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅱ部 第16章.txt
+0021	mirrored_text_body_available	/works/judgement-series/text/0021.txt	第Ⅱ部 第17章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅱ部 第17章.txt
+0022	mirrored_text_body_available	/works/judgement-series/text/0022.txt	第Ⅱ部 第18章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅱ部 第18章.txt
+0023	mirrored_text_body_available	/works/judgement-series/text/0023.txt	第Ⅱ部 幕間.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅱ部 幕間.txt
+0024	mirrored_text_body_available	/works/judgement-series/text/0024.txt	第Ⅱ部 幕間2.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅱ部 幕間2.txt
+0025	mirrored_text_body_available	/works/judgement-series/text/0025.txt	第Ⅳ部 第1章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅳ部 第1章.txt
+0026	mirrored_text_body_available	/works/judgement-series/text/0026.txt	第Ⅳ部 第2章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅳ部 第2章.txt
+0027	mirrored_text_body_available	/works/judgement-series/text/0027.txt	第Ⅳ部 第3章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅳ部 第3章.txt
+0028	mirrored_text_body_available	/works/judgement-series/text/0028.txt	第Ⅳ部 第4章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅳ部 第4章.txt
+0029	mirrored_text_body_available	/works/judgement-series/text/0029.txt	第Ⅳ部 第5章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅳ部 第5章.txt
+0030	mirrored_text_body_available	/works/judgement-series/text/0030.txt	第Ⅳ部 第6章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅳ部 第6章.txt
+0031	mirrored_text_body_available	/works/judgement-series/text/0031.txt	第Ⅳ部 第7章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅳ部 第7章.txt
+0032	mirrored_text_body_available	/works/judgement-series/text/0032.txt	第Ⅰ部 第10章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅰ部 第10章.txt
+0033	mirrored_text_body_available	/works/judgement-series/text/0033.txt	第Ⅰ部 第1章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅰ部 第1章.txt
+0034	mirrored_text_body_available	/works/judgement-series/text/0034.txt	第Ⅰ部 第2章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅰ部 第2章.txt
+0035	mirrored_text_body_available	/works/judgement-series/text/0035.txt	第Ⅰ部 第3章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅰ部 第3章.txt
+0036	mirrored_text_body_available	/works/judgement-series/text/0036.txt	第Ⅰ部 第4章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅰ部 第4章.txt
+0037	mirrored_text_body_available	/works/judgement-series/text/0037.txt	第Ⅰ部 第5章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅰ部 第5章.txt
+0038	mirrored_text_body_available	/works/judgement-series/text/0038.txt	第Ⅰ部 第6章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅰ部 第6章.txt
+0039	mirrored_text_body_available	/works/judgement-series/text/0039.txt	第Ⅰ部 第7章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅰ部 第7章.txt
+0040	mirrored_text_body_available	/works/judgement-series/text/0040.txt	第Ⅰ部 第8章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅰ部 第8章.txt
+0041	mirrored_text_body_available	/works/judgement-series/text/0041.txt	第Ⅰ部 第9章.txt	/0000_JUDAN_SERIES/0002_j_1_旧判断/第Ⅰ部 第9章.txt
+
+[pre-revision] 改稿前判断 (22/22 mirrored)
+0042	mirrored_text_body_available	/works/judgement-series/text/0042.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅲ部 第11章　座っている人.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅲ部 第11章　座っている人.txt
+0043	mirrored_text_body_available	/works/judgement-series/text/0043.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅲ部 第12章　代わりはいない.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅲ部 第12章　代わりはいない.txt
+0044	mirrored_text_body_available	/works/judgement-series/text/0044.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅲ部 第13章　引き受ける、ということ.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅲ部 第13章　引き受ける、ということ.txt
+0045	mirrored_text_body_available	/works/judgement-series/text/0045.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅲ部 第14章　失敗は、起きる.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅲ部 第14章　失敗は、起きる.txt
+0046	mirrored_text_body_available	/works/judgement-series/text/0046.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅲ部 第15章　それでも、席に座る.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅲ部 第15章　それでも、席に座る.txt
+0047	mirrored_text_body_available	/works/judgement-series/text/0047.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第10章　便利だったはずのもの.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第10章　便利だったはずのもの.txt
+0048	mirrored_text_body_available	/works/judgement-series/text/0048.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第5章　便利という判断.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第5章　便利という判断.txt
+0049	mirrored_text_body_available	/works/judgement-series/text/0049.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第6章　任せるという選択.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第6章　任せるという選択.txt
+0050	mirrored_text_body_available	/works/judgement-series/text/0050.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第7章　前例になるということ.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第7章　前例になるということ.txt
+0051	mirrored_text_body_available	/works/judgement-series/text/0051.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第8章　記録されるもの、されないもの.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第8章　記録されるもの、されないもの.txt
+0052	mirrored_text_body_available	/works/judgement-series/text/0052.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第9章　誰が判断したか.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部 第9章　誰が判断したか.txt
+0053	mirrored_text_body_available	/works/judgement-series/text/0053.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部-第Ⅲ部 幕間 少しだけ、外へ.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅱ部-第Ⅲ部 幕間 少しだけ、外へ.txt
+0054	mirrored_text_body_available	/works/judgement-series/text/0054.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅳ部 第16章　当たり前になったこと.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅳ部 第16章　当たり前になったこと.txt
+0055	mirrored_text_body_available	/works/judgement-series/text/0055.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅳ部 第17章　言い切る.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅳ部 第17章　言い切る.txt
+0056	mirrored_text_body_available	/works/judgement-series/text/0056.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅳ部 第18章　それでも、刻印は残る.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅳ部 第18章　それでも、刻印は残る.txt
+0057	mirrored_text_body_available	/works/judgement-series/text/0057.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅰ部 第1章　刻印盤の前で.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅰ部 第1章　刻印盤の前で.txt
+0058	mirrored_text_body_available	/works/judgement-series/text/0058.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅰ部 第2章　同じ扱いで？.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅰ部 第2章　同じ扱いで？.txt
+0059	mirrored_text_body_available	/works/judgement-series/text/0059.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅰ部 第3章　理由はいらない.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅰ部 第3章　理由はいらない.txt
+0060	mirrored_text_body_available	/works/judgement-series/text/0060.txt	判断は、正しさではない。ただ、引き受け続けることだ。第Ⅰ部 第4章　扱われ方.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。第Ⅰ部 第4章　扱われ方.txt
+0061	mirrored_text_body_available	/works/judgement-series/text/0061.txt	判断は、正しさではない。ただ、引き受け続けることだ。番外 読み切り『判断者、連れ出される』.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。番外 読み切り『判断者、連れ出される』.txt
+0062	mirrored_text_body_available	/works/judgement-series/text/0062.txt	判断は、正しさではない。ただ、引き受け続けることだ。番外 読み切り1.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。番外 読み切り1.txt
+0063	mirrored_text_body_available	/works/judgement-series/text/0063.txt	判断は、正しさではない。ただ、引き受け続けることだ。番外 読み切り2（桐生視点）.txt	/0000_JUDAN_SERIES/0003_j_2_改稿前判断/判断は、正しさではない。ただ、引き受け続けることだ。番外 読み切り2（桐生視点）.txt
+
+[post-revision-v3] 改稿後判断 v3 (20/20 mirrored)
+0064	mirrored_text_body_available	/works/judgement-series/text/0064.txt	01_第1章_刻印盤の前で.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/01_第1章_刻印盤の前で.txt
+0065	mirrored_text_body_available	/works/judgement-series/text/0065.txt	02_第2章_同じ扱いで？.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/02_第2章_同じ扱いで？.txt
+0066	mirrored_text_body_available	/works/judgement-series/text/0066.txt	03_第3章_理由はいらない.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/03_第3章_理由はいらない.txt
+0067	mirrored_text_body_available	/works/judgement-series/text/0067.txt	04_第4章_扱われ方.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/04_第4章_扱われ方.txt
+0068	mirrored_text_body_available	/works/judgement-series/text/0068.txt	05_第5章_便利という判断.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/05_第5章_便利という判断.txt
+0069	mirrored_text_body_available	/works/judgement-series/text/0069.txt	06_第6章_任せるという選択.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/06_第6章_任せるという選択.txt
+0070	mirrored_text_body_available	/works/judgement-series/text/0070.txt	07_第7章_前例になるということ.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/07_第7章_前例になるということ.txt
+0071	mirrored_text_body_available	/works/judgement-series/text/0071.txt	08_第8章_記録されるもの、されないもの.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/08_第8章_記録されるもの、されないもの.txt
+0072	mirrored_text_body_available	/works/judgement-series/text/0072.txt	09_第9章_誰が判断したか.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/09_第9章_誰が判断したか.txt
+0073	mirrored_text_body_available	/works/judgement-series/text/0073.txt	10_5_幕間_少しだけ、外へ.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/10_5_幕間_少しだけ、外へ.txt
+0074	mirrored_text_body_available	/works/judgement-series/text/0074.txt	10_第10章_便利だったはずのもの.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/10_第10章_便利だったはずのもの.txt
+0075	mirrored_text_body_available	/works/judgement-series/text/0075.txt	11_第11章_座っている人.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/11_第11章_座っている人.txt
+0076	mirrored_text_body_available	/works/judgement-series/text/0076.txt	12_第12章_代わりはいない.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/12_第12章_代わりはいない.txt
+0077	mirrored_text_body_available	/works/judgement-series/text/0077.txt	13_第13章_引き受ける、ということ.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/13_第13章_引き受ける、ということ.txt
+0078	mirrored_text_body_available	/works/judgement-series/text/0078.txt	14_第14章_失敗は、起きる.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/14_第14章_失敗は、起きる.txt
+0079	mirrored_text_body_available	/works/judgement-series/text/0079.txt	15_第15章_それでも、席に座る.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/15_第15章_それでも、席に座る.txt
+0080	mirrored_text_body_available	/works/judgement-series/text/0080.txt	16_第16章_当たり前になったこと.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/16_第16章_当たり前になったこと.txt
+0081	mirrored_text_body_available	/works/judgement-series/text/0081.txt	17_第17章_言い切る.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/17_第17章_言い切る.txt
+0082	mirrored_text_body_available	/works/judgement-series/text/0082.txt	18_第18章_それでも、刻印は残る.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/18_第18章_それでも、刻印は残る.txt
+0083	mirrored_text_body_available	/works/judgement-series/text/0083.txt	番外_読み切り_原文.txt	/0000_JUDAN_SERIES/0004_j_3_改稿後判断_v3/番外_原文/番外_読み切り_原文.txt
+
+[city-settings] 街設定 (3/3 mirrored)
+0084	mirrored_text_body_available	/works/judgement-series/text/0084.txt	「引き受けない日が続く街」私から次回案のご提案～.txt	/0000_JUDAN_SERIES/0011_m_s_街設定/「引き受けない日が続く街」私から次回案のご提案～.txt
+0085	mirrored_text_body_available	/works/judgement-series/text/0085.txt	「引き受けない日が続く街」設定.txt	/0000_JUDAN_SERIES/0011_m_s_街設定/「引き受けない日が続く街」設定.txt
+0086	mirrored_text_body_available	/works/judgement-series/text/0086.txt	仮称：「引き受けない日が続く街」私から次回案のご提案～.txt	/0000_JUDAN_SERIES/0011_m_s_街設定/仮称：「引き受けない日が続く街」私から次回案のご提案～.txt
+
+[city-initial] 初期街 (61/61 mirrored)
+0087	mirrored_text_body_available	/works/judgement-series/text/0087.txt	「引き受けない日が続く街」フェーズ0：第1話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ0：第1話.txt
+0088	mirrored_text_body_available	/works/judgement-series/text/0088.txt	「引き受けない日が続く街」フェーズ0：第2話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ0：第2話.txt
+0089	mirrored_text_body_available	/works/judgement-series/text/0089.txt	「引き受けない日が続く街」フェーズ0：第3話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ0：第3話.txt
+0090	mirrored_text_body_available	/works/judgement-series/text/0090.txt	「引き受けない日が続く街」フェーズ1：第10話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第10話.txt
+0091	mirrored_text_body_available	/works/judgement-series/text/0091.txt	「引き受けない日が続く街」フェーズ1：第11話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第11話.txt
+0092	mirrored_text_body_available	/works/judgement-series/text/0092.txt	「引き受けない日が続く街」フェーズ1：第12話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第12話.txt
+0093	mirrored_text_body_available	/works/judgement-series/text/0093.txt	「引き受けない日が続く街」フェーズ1：第13話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第13話.txt
+0094	mirrored_text_body_available	/works/judgement-series/text/0094.txt	「引き受けない日が続く街」フェーズ1：第14話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第14話.txt
+0095	mirrored_text_body_available	/works/judgement-series/text/0095.txt	「引き受けない日が続く街」フェーズ1：第15話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第15話.txt
+0096	mirrored_text_body_available	/works/judgement-series/text/0096.txt	「引き受けない日が続く街」フェーズ1：第1話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第1話.txt
+0097	mirrored_text_body_available	/works/judgement-series/text/0097.txt	「引き受けない日が続く街」フェーズ1：第2話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第2話.txt
+0098	mirrored_text_body_available	/works/judgement-series/text/0098.txt	「引き受けない日が続く街」フェーズ1：第3話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第3話.txt
+0099	mirrored_text_body_available	/works/judgement-series/text/0099.txt	「引き受けない日が続く街」フェーズ1：第4話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第4話.txt
+0100	mirrored_text_body_available	/works/judgement-series/text/0100.txt	「引き受けない日が続く街」フェーズ1：第5話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第5話.txt
+0101	mirrored_text_body_available	/works/judgement-series/text/0101.txt	「引き受けない日が続く街」フェーズ1：第6話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第6話.txt
+0102	mirrored_text_body_available	/works/judgement-series/text/0102.txt	「引き受けない日が続く街」フェーズ1：第7話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第7話.txt
+0103	mirrored_text_body_available	/works/judgement-series/text/0103.txt	「引き受けない日が続く街」フェーズ1：第8話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第8話.txt
+0104	mirrored_text_body_available	/works/judgement-series/text/0104.txt	「引き受けない日が続く街」フェーズ1：第9話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ1：第9話.txt
+0105	mirrored_text_body_available	/works/judgement-series/text/0105.txt	「引き受けない日が続く街」フェーズ2：第10話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第10話.txt
+0106	mirrored_text_body_available	/works/judgement-series/text/0106.txt	「引き受けない日が続く街」フェーズ2：第11話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第11話.txt
+0107	mirrored_text_body_available	/works/judgement-series/text/0107.txt	「引き受けない日が続く街」フェーズ2：第12話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第12話.txt
+0108	mirrored_text_body_available	/works/judgement-series/text/0108.txt	「引き受けない日が続く街」フェーズ2：第13話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第13話.txt
+0109	mirrored_text_body_available	/works/judgement-series/text/0109.txt	「引き受けない日が続く街」フェーズ2：第14話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第14話.txt
+0110	mirrored_text_body_available	/works/judgement-series/text/0110.txt	「引き受けない日が続く街」フェーズ2：第15話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第15話.txt
+0111	mirrored_text_body_available	/works/judgement-series/text/0111.txt	「引き受けない日が続く街」フェーズ2：第16話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第16話.txt
+0112	mirrored_text_body_available	/works/judgement-series/text/0112.txt	「引き受けない日が続く街」フェーズ2：第17話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第17話.txt
+0113	mirrored_text_body_available	/works/judgement-series/text/0113.txt	「引き受けない日が続く街」フェーズ2：第18話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第18話.txt
+0114	mirrored_text_body_available	/works/judgement-series/text/0114.txt	「引き受けない日が続く街」フェーズ2：第19話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第19話.txt
+0115	mirrored_text_body_available	/works/judgement-series/text/0115.txt	「引き受けない日が続く街」フェーズ2：第1話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第1話.txt
+0116	mirrored_text_body_available	/works/judgement-series/text/0116.txt	「引き受けない日が続く街」フェーズ2：第20話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第20話.txt
+0117	mirrored_text_body_available	/works/judgement-series/text/0117.txt	「引き受けない日が続く街」フェーズ2：第21話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第21話.txt
+0118	mirrored_text_body_available	/works/judgement-series/text/0118.txt	「引き受けない日が続く街」フェーズ2：第22話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第22話.txt
+0119	mirrored_text_body_available	/works/judgement-series/text/0119.txt	「引き受けない日が続く街」フェーズ2：第23話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第23話.txt
+0120	mirrored_text_body_available	/works/judgement-series/text/0120.txt	「引き受けない日が続く街」フェーズ2：第24話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第24話.txt
+0121	mirrored_text_body_available	/works/judgement-series/text/0121.txt	「引き受けない日が続く街」フェーズ2：第25話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第25話.txt
+0122	mirrored_text_body_available	/works/judgement-series/text/0122.txt	「引き受けない日が続く街」フェーズ2：第26話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第26話.txt
+0123	mirrored_text_body_available	/works/judgement-series/text/0123.txt	「引き受けない日が続く街」フェーズ2：第27話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第27話.txt
+0124	mirrored_text_body_available	/works/judgement-series/text/0124.txt	「引き受けない日が続く街」フェーズ2：第28話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第28話.txt
+0125	mirrored_text_body_available	/works/judgement-series/text/0125.txt	「引き受けない日が続く街」フェーズ2：第2話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第2話.txt
+0126	mirrored_text_body_available	/works/judgement-series/text/0126.txt	「引き受けない日が続く街」フェーズ2：第3話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第3話.txt
+0127	mirrored_text_body_available	/works/judgement-series/text/0127.txt	「引き受けない日が続く街」フェーズ2：第4話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第4話.txt
+0128	mirrored_text_body_available	/works/judgement-series/text/0128.txt	「引き受けない日が続く街」フェーズ2：第5話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第5話.txt
+0129	mirrored_text_body_available	/works/judgement-series/text/0129.txt	「引き受けない日が続く街」フェーズ2：第6話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第6話.txt
+0130	mirrored_text_body_available	/works/judgement-series/text/0130.txt	「引き受けない日が続く街」フェーズ2：第7話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第7話.txt
+0131	mirrored_text_body_available	/works/judgement-series/text/0131.txt	「引き受けない日が続く街」フェーズ2：第8話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第8話.txt
+0132	mirrored_text_body_available	/works/judgement-series/text/0132.txt	「引き受けない日が続く街」フェーズ2：第9話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ2：第9話.txt
+0133	mirrored_text_body_available	/works/judgement-series/text/0133.txt	「引き受けない日が続く街」フェーズ3：第1話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ3：第1話.txt
+0134	mirrored_text_body_available	/works/judgement-series/text/0134.txt	「引き受けない日が続く街」フェーズ3：第2話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ3：第2話.txt
+0135	mirrored_text_body_available	/works/judgement-series/text/0135.txt	「引き受けない日が続く街」フェーズ3：第3話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ3：第3話.txt
+0136	mirrored_text_body_available	/works/judgement-series/text/0136.txt	「引き受けない日が続く街」フェーズ3：第4話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ3：第4話.txt
+0137	mirrored_text_body_available	/works/judgement-series/text/0137.txt	「引き受けない日が続く街」フェーズ4：第1話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ4：第1話.txt
+0138	mirrored_text_body_available	/works/judgement-series/text/0138.txt	「引き受けない日が続く街」フェーズ4：第2話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ4：第2話.txt
+0139	mirrored_text_body_available	/works/judgement-series/text/0139.txt	「引き受けない日が続く街」フェーズ4：第3話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ4：第3話.txt
+0140	mirrored_text_body_available	/works/judgement-series/text/0140.txt	「引き受けない日が続く街」フェーズ4：第4話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ4：第4話.txt
+0141	mirrored_text_body_available	/works/judgement-series/text/0141.txt	「引き受けない日が続く街」フェーズ4：第5話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ4：第5話.txt
+0142	mirrored_text_body_available	/works/judgement-series/text/0142.txt	「引き受けない日が続く街」フェーズ4：第6話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ4：第6話.txt
+0143	mirrored_text_body_available	/works/judgement-series/text/0143.txt	「引き受けない日が続く街」フェーズ5：第1話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ5：第1話.txt
+0144	mirrored_text_body_available	/works/judgement-series/text/0144.txt	「引き受けない日が続く街」フェーズ5：第2話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ5：第2話.txt
+0145	mirrored_text_body_available	/works/judgement-series/text/0145.txt	「引き受けない日が続く街」フェーズ5：第3話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ5：第3話.txt
+0146	mirrored_text_body_available	/works/judgement-series/text/0146.txt	「引き受けない日が続く街」フェーズ5：第4話.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ5：第4話.txt
+0147	mirrored_text_body_available	/works/judgement-series/text/0147.txt	「引き受けない日が続く街」フェーズ番外：予告読み切り.txt	/0000_JUDAN_SERIES/0012_m_1_初期街/「引き受けない日が続く街」フェーズ番外：予告読み切り.txt
+
+[city-initial-revision] 初期街改稿 (16/16 mirrored)
+0148	mirrored_text_body_available	/works/judgement-series/text/0148.txt	F1_01_start_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_01_start_20260125.txt
+0149	mirrored_text_body_available	/works/judgement-series/text/0149.txt	F1_02_walk_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_02_walk_20260125.txt
+0150	mirrored_text_body_available	/works/judgement-series/text/0150.txt	F1_03_order_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_03_order_20260125.txt
+0151	mirrored_text_body_available	/works/judgement-series/text/0151.txt	F1_04_lines_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_04_lines_20260125.txt
+0152	mirrored_text_body_available	/works/judgement-series/text/0152.txt	F1_05_name_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_05_name_20260125.txt
+0153	mirrored_text_body_available	/works/judgement-series/text/0153.txt	F1_06_guide_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_06_guide_20260125.txt
+0154	mirrored_text_body_available	/works/judgement-series/text/0154.txt	F1_07_holiday_rio_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_07_holiday_rio_20260125.txt
+0155	mirrored_text_body_available	/works/judgement-series/text/0155.txt	F1_08_holiday_mirei_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_08_holiday_mirei_20260125.txt
+0156	mirrored_text_body_available	/works/judgement-series/text/0156.txt	F1_09_holiday_fio_mirei_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_09_holiday_fio_mirei_20260125.txt
+0157	mirrored_text_body_available	/works/judgement-series/text/0157.txt	F1_10_holiday_riina_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_10_holiday_riina_20260125.txt
+0158	mirrored_text_body_available	/works/judgement-series/text/0158.txt	F1_11_holiday_nextday_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_11_holiday_nextday_20260125.txt
+0159	mirrored_text_body_available	/works/judgement-series/text/0159.txt	F1_12_guest_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_12_guest_20260125.txt
+0160	mirrored_text_body_available	/works/judgement-series/text/0160.txt	F1_13_scale_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_13_scale_20260125.txt
+0161	mirrored_text_body_available	/works/judgement-series/text/0161.txt	F1_14_settle_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_14_settle_20260125.txt
+0162	mirrored_text_body_available	/works/judgement-series/text/0162.txt	F1_15_f0reshadow_20260125.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/F1_15_f0reshadow_20260125.txt
+0163	mirrored_text_body_available	/works/judgement-series/text/0163.txt	付録：倉庫メモ（抜粋）「雑談・設定工具箱」.txt	/0000_JUDAN_SERIES/0013_m_2_初期街改稿/付録：倉庫メモ（抜粋）「雑談・設定工具箱」.txt
+
+[city-v2] 街二版 (99/99 mirrored)
+0164	mirrored_text_body_available	/works/judgement-series/text/0164.txt	machi_extra_20260217_yomikiri01.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/machi_extra_20260217_yomikiri01.txt
+0165	mirrored_text_body_available	/works/judgement-series/text/0165.txt	第001話（受け取り／止める（判断強め））_20260401.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第001話（受け取り／止める（判断強め））_20260401.txt
+0166	mirrored_text_body_available	/works/judgement-series/text/0166.txt	第002話（保留／移し替え（判断・街ハーフ））_20260402.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第002話（保留／移し替え（判断・街ハーフ））_20260402.txt
+0167	mirrored_text_body_available	/works/judgement-series/text/0167.txt	第003話（生活／信用づくり（街強め））_20260403.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第003話（生活／信用づくり（街強め））_20260403.txt
+0168	mirrored_text_body_available	/works/judgement-series/text/0168.txt	第004話（湯気の入口）_20260404.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第004話（湯気の入口）_20260404.txt
+0169	mirrored_text_body_available	/works/judgement-series/text/0169.txt	第005話（空席は空けたまま）_20260405.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第005話（空席は空けたまま）_20260405.txt
+0170	mirrored_text_body_available	/works/judgement-series/text/0170.txt	第006話（先に湯、後で言葉）_20260406.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第006話（先に湯、後で言葉）_20260406.txt
+0171	mirrored_text_body_available	/works/judgement-series/text/0171.txt	第007話（近すぎる椅子、遠すぎる椅子）_20260407.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第007話（近すぎる椅子、遠すぎる椅子）_20260407.txt
+0172	mirrored_text_body_available	/works/judgement-series/text/0172.txt	第008話（今日は座るだけ）_20260408.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第008話（今日は座るだけ）_20260408.txt
+0173	mirrored_text_body_available	/works/judgement-series/text/0173.txt	第009話（皿の端の静けさ）_20260409.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第009話（皿の端の静けさ）_20260409.txt
+0174	mirrored_text_body_available	/works/judgement-series/text/0174.txt	第010話（「聞く前に出す」）_20260410.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第010話（「聞く前に出す」）_20260410.txt
+0175	mirrored_text_body_available	/works/judgement-series/text/0175.txt	第011話（返事のいらない席）_20260411.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第011話（返事のいらない席）_20260411.txt
+0176	mirrored_text_body_available	/works/judgement-series/text/0176.txt	第012話（おかわりの権利）_20260412.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第012話（おかわりの権利）_20260412.txt
+0177	mirrored_text_body_available	/works/judgement-series/text/0177.txt	第013話（窓際の空白）_20260413.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第013話（窓際の空白）_20260413.txt
+0178	mirrored_text_body_available	/works/judgement-series/text/0178.txt	第014話（湯呑みの置き方）_20260414.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第014話（湯呑みの置き方）_20260414.txt
+0179	mirrored_text_body_available	/works/judgement-series/text/0179.txt	第015話（入口の信用）_20260415.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第015話（入口の信用）_20260415.txt
+0180	mirrored_text_body_available	/works/judgement-series/text/0180.txt	第016話（開けないで預かる）_20260416.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第016話（開けないで預かる）_20260416.txt
+0181	mirrored_text_body_available	/works/judgement-series/text/0181.txt	第017話（折り目のまま）_20260417.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第017話（折り目のまま）_20260417.txt
+0182	mirrored_text_body_available	/works/judgement-series/text/0182.txt	第018話（触って確かめる）_20260418.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第018話（触って確かめる）_20260418.txt
+0183	mirrored_text_body_available	/works/judgement-series/text/0183.txt	第019話（置き場所だけ決める）_20260419.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第019話（置き場所だけ決める）_20260419.txt
+0184	mirrored_text_body_available	/works/judgement-series/text/0184.txt	第020話（今日は見ない）_20260420.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第020話（今日は見ない）_20260420.txt
+0185	mirrored_text_body_available	/works/judgement-series/text/0185.txt	第021話（しおりの位置）_20260421.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第021話（しおりの位置）_20260421.txt
+0186	mirrored_text_body_available	/works/judgement-series/text/0186.txt	第022話（押し跡が残る）_20260422.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第022話（押し跡が残る）_20260422.txt
+0187	mirrored_text_body_available	/works/judgement-series/text/0187.txt	第023話（綴じたままの話）_20260423.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第023話（綴じたままの話）_20260423.txt
+0188	mirrored_text_body_available	/works/judgement-series/text/0188.txt	第024話（角の癖）_20260424.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第024話（角の癖）_20260424.txt
+0189	mirrored_text_body_available	/works/judgement-series/text/0189.txt	第025話（返さない、捨てない）_20260425.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第025話（返さない、捨てない）_20260425.txt
+0190	mirrored_text_body_available	/works/judgement-series/text/0190.txt	第026話（いまはそれでいい）_20260426.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第026話（いまはそれでいい）_20260426.txt
+0191	mirrored_text_body_available	/works/judgement-series/text/0191.txt	第027話（箱を置くだけ）_20260427.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第027話（箱を置くだけ）_20260427.txt
+0192	mirrored_text_body_available	/works/judgement-series/text/0192.txt	第028話（先に並ぶ理由）_20260428.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第028話（先に並ぶ理由）_20260428.txt
+0193	mirrored_text_body_available	/works/judgement-series/text/0193.txt	第029話（座ってから決める）_20260429.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第029話（座ってから決める）_20260429.txt
+0194	mirrored_text_body_available	/works/judgement-series/text/0194.txt	第030話（横入りしない日）_20260430.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第030話（横入りしない日）_20260430.txt
+0195	mirrored_text_body_available	/works/judgement-series/text/0195.txt	第031話（順番を作る）_20260501.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第031話（順番を作る）_20260501.txt
+0196	mirrored_text_body_available	/works/judgement-series/text/0196.txt	第032話（空席の使い道）_20260502.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第032話（空席の使い道）_20260502.txt
+0197	mirrored_text_body_available	/works/judgement-series/text/0197.txt	第033話（椅子を引く手）_20260503.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第033話（椅子を引く手）_20260503.txt
+0198	mirrored_text_body_available	/works/judgement-series/text/0198.txt	第034話（先に譲る）_20260504.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第034話（先に譲る）_20260504.txt
+0199	mirrored_text_body_available	/works/judgement-series/text/0199.txt	第035話（譲り過ぎない）_20260505.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第035話（譲り過ぎない）_20260505.txt
+0200	mirrored_text_body_available	/works/judgement-series/text/0200.txt	第036話（自分の分）_20260506.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第036話（自分の分）_20260506.txt
+0201	mirrored_text_body_available	/works/judgement-series/text/0201.txt	第037話（先に水、後で事情）_20260507.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第037話（先に水、後で事情）_20260507.txt
+0202	mirrored_text_body_available	/works/judgement-series/text/0202.txt	第038話（水の席、湯の席）_20260508.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第038話（水の席、湯の席）_20260508.txt
+0203	mirrored_text_body_available	/works/judgement-series/text/0203.txt	第039話（札を貼らない）_20260509.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第039話（札を貼らない）_20260509.txt
+0204	mirrored_text_body_available	/works/judgement-series/text/0204.txt	第040話（矢印だけ）_20260510.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第040話（矢印だけ）_20260510.txt
+0205	mirrored_text_body_available	/works/judgement-series/text/0205.txt	第041話（戻る矢印）_20260511.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第041話（戻る矢印）_20260511.txt
+0206	mirrored_text_body_available	/works/judgement-series/text/0206.txt	第042話（湯が先の合図）_20260512.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第042話（湯が先の合図）_20260512.txt
+0207	mirrored_text_body_available	/works/judgement-series/text/0207.txt	第043話（受け取った合図）_20260513.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第043話（受け取った合図）_20260513.txt
+0208	mirrored_text_body_available	/works/judgement-series/text/0208.txt	第044話（言い切らない報せ）_20260514.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第044話（言い切らない報せ）_20260514.txt
+0209	mirrored_text_body_available	/works/judgement-series/text/0209.txt	第045話（かもしれない席）_20260515.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第045話（かもしれない席）_20260515.txt
+0210	mirrored_text_body_available	/works/judgement-series/text/0210.txt	第046話（来たら湯）_20260516.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第046話（来たら湯）_20260516.txt
+0211	mirrored_text_body_available	/works/judgement-series/text/0211.txt	第047話（伝言の温度）_20260517.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第047話（伝言の温度）_20260517.txt
+0212	mirrored_text_body_available	/works/judgement-series/text/0212.txt	第048話（短い札）_20260518.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第048話（短い札）_20260518.txt
+0213	mirrored_text_body_available	/works/judgement-series/text/0213.txt	第049話（折り目が増えるとき）_20260519.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第049話（折り目が増えるとき）_20260519.txt
+0214	mirrored_text_body_available	/works/judgement-series/text/0214.txt	第050話（湯気の返事）_20260520.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第050話（湯気の返事）_20260520.txt
+0215	mirrored_text_body_available	/works/judgement-series/text/0215.txt	第051話（返事は一拍）_20260521.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第051話（返事は一拍）_20260521.txt
+0216	mirrored_text_body_available	/works/judgement-series/text/0216.txt	第052話（返しすぎない）_20260522.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第052話（返しすぎない）_20260522.txt
+0217	mirrored_text_body_available	/works/judgement-series/text/0217.txt	第053話（黙る場所）_20260523.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第053話（黙る場所）_20260523.txt
+0218	mirrored_text_body_available	/works/judgement-series/text/0218.txt	第054話（言わない約束）_20260524.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第054話（言わない約束）_20260524.txt
+0219	mirrored_text_body_available	/works/judgement-series/text/0219.txt	第055話（来てもいい、の代わり）_20260525.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第055話（来てもいい、の代わり）_20260525.txt
+0220	mirrored_text_body_available	/works/judgement-series/text/0220.txt	第056話（入る前に湯）_20260526.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第056話（入る前に湯）_20260526.txt
+0221	mirrored_text_body_available	/works/judgement-series/text/0221.txt	第057話（門の代わりに器）_20260527.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第057話（門の代わりに器）_20260527.txt
+0222	mirrored_text_body_available	/works/judgement-series/text/0222.txt	第058話（入口の椅子）_20260528.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第058話（入口の椅子）_20260528.txt
+0223	mirrored_text_body_available	/works/judgement-series/text/0223.txt	第059話（入口から先へ）_20260529.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第059話（入口から先へ）_20260529.txt
+0224	mirrored_text_body_available	/works/judgement-series/text/0224.txt	第060話（入口の癖を畳む）_20260530.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第060話（入口の癖を畳む）_20260530.txt
+0225	mirrored_text_body_available	/works/judgement-series/text/0225.txt	第061話（入口を渡す）_20260531.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第061話（入口を渡す）_20260531.txt
+0226	mirrored_text_body_available	/works/judgement-series/text/0226.txt	第062話（入口の返礼）_20260601.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第062話（入口の返礼）_20260601.txt
+0227	mirrored_text_body_available	/works/judgement-series/text/0227.txt	第063話（どうぞ、を折る）_20260602.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第063話（どうぞ、を折る）_20260602.txt
+0228	mirrored_text_body_available	/works/judgement-series/text/0228.txt	第064話（湯気は届く）_20260603.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第064話（湯気は届く）_20260603.txt
+0229	mirrored_text_body_available	/works/judgement-series/text/0229.txt	第065話（伝言と湯）_20260604.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第065話（伝言と湯）_20260604.txt
+0230	mirrored_text_body_available	/works/judgement-series/text/0230.txt	第066話（先に温める）_20260605.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第066話（先に温める）_20260605.txt
+0231	mirrored_text_body_available	/works/judgement-series/text/0231.txt	第067話（走って帰る）_20260606.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第067話（走って帰る）_20260606.txt
+0232	mirrored_text_body_available	/works/judgement-series/text/0232.txt	第068話（湯呑みの目印）_20260607.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第068話（湯呑みの目印）_20260607.txt
+0233	mirrored_text_body_available	/works/judgement-series/text/0233.txt	第069話（言わないで伝える）_20260608.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第069話（言わないで伝える）_20260608.txt
+0234	mirrored_text_body_available	/works/judgement-series/text/0234.txt	第070話（入口の合図）_20260609.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第070話（入口の合図）_20260609.txt
+0235	mirrored_text_body_available	/works/judgement-series/text/0235.txt	第071話（報せの置き方）_20260610.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第071話（報せの置き方）_20260610.txt
+0236	mirrored_text_body_available	/works/judgement-series/text/0236.txt	第072話（湯が先の夜）_20260611.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第072話（湯が先の夜）_20260611.txt
+0237	mirrored_text_body_available	/works/judgement-series/text/0237.txt	第073話（伝えるだけの朝）_20260612.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第073話（伝えるだけの朝）_20260612.txt
+0238	mirrored_text_body_available	/works/judgement-series/text/0238.txt	第074話（届く街）_20260613.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第074話（届く街）_20260613.txt
+0239	mirrored_text_body_available	/works/judgement-series/text/0239.txt	第075話（棚の場所）_20260614.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第075話（棚の場所）_20260614.txt
+0240	mirrored_text_body_available	/works/judgement-series/text/0240.txt	第076話（押し跡のある紙）_20260615.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第076話（押し跡のある紙）_20260615.txt
+0241	mirrored_text_body_available	/works/judgement-series/text/0241.txt	第077話（綴じ位置の擦れ）_20260616.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第077話（綴じ位置の擦れ）_20260616.txt
+0242	mirrored_text_body_available	/works/judgement-series/text/0242.txt	第078話（折り目のサイン）_20260617.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第078話（折り目のサイン）_20260617.txt
+0243	mirrored_text_body_available	/works/judgement-series/text/0243.txt	第079話（触らない決意）_20260618.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第079話（触らない決意）_20260618.txt
+0244	mirrored_text_body_available	/works/judgement-series/text/0244.txt	第080話（置いて整える）_20260619.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第080話（置いて整える）_20260619.txt
+0245	mirrored_text_body_available	/works/judgement-series/text/0245.txt	第081話（見ないで守る）_20260620.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第081話（見ないで守る）_20260620.txt
+0246	mirrored_text_body_available	/works/judgement-series/text/0246.txt	第082話（角の癖、また）_20260621.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第082話（角の癖、また）_20260621.txt
+0247	mirrored_text_body_available	/works/judgement-series/text/0247.txt	第083話（今日は開けない）_20260622.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第083話（今日は開けない）_20260622.txt
+0248	mirrored_text_body_available	/works/judgement-series/text/0248.txt	第084話（痕跡で十分）_20260623.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第084話（痕跡で十分）_20260623.txt
+0249	mirrored_text_body_available	/works/judgement-series/text/0249.txt	第085話（置ける街）_20260624.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第085話（置ける街）_20260624.txt
+0250	mirrored_text_body_available	/works/judgement-series/text/0250.txt	第086話（ほどけかけの朝）_20260625.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第086話（ほどけかけの朝）_20260625.txt
+0251	mirrored_text_body_available	/works/judgement-series/text/0251.txt	第087話（ひと息の手順）_20260626.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第087話（ひと息の手順）_20260626.txt
+0252	mirrored_text_body_available	/works/judgement-series/text/0252.txt	第088話（今日は寄り道）_20260627.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第088話（今日は寄り道）_20260627.txt
+0253	mirrored_text_body_available	/works/judgement-series/text/0253.txt	第089話（相性の良し悪し）_20260628.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第089話（相性の良し悪し）_20260628.txt
+0254	mirrored_text_body_available	/works/judgement-series/text/0254.txt	第090話（止めてから進む）_20260629.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第090話（止めてから進む）_20260629.txt
+0255	mirrored_text_body_available	/works/judgement-series/text/0255.txt	第091話（眠れる確認）_20260630.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第091話（眠れる確認）_20260630.txt
+0256	mirrored_text_body_available	/works/judgement-series/text/0256.txt	第092話（ほころびの直前）_20260701.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第092話（ほころびの直前）_20260701.txt
+0257	mirrored_text_body_available	/works/judgement-series/text/0257.txt	第093話（前夜の湯）_20260702.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第093話（前夜の湯）_20260702.txt
+0258	mirrored_text_body_available	/works/judgement-series/text/0258.txt	第094話（求める（届く））_20260703.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第094話（求める（届く））_20260703.txt
+0259	mirrored_text_body_available	/works/judgement-series/text/0259.txt	第095話（引き渡し）_20260704.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第095話（引き渡し）_20260704.txt
+0260	mirrored_text_body_available	/works/judgement-series/text/0260.txt	第096話（新判断の第一話（成立））_20260705.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第096話（新判断の第一話（成立））_20260705.txt
+0261	mirrored_text_body_available	/works/judgement-series/text/0261.txt	第097話（返事のない席（後日譚））_20260706.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第097話（返事のない席（後日譚））_20260706.txt
+0262	mirrored_text_body_available	/works/judgement-series/text/0262.txt	第098話（明日も湯はある（街の完走））_20260707.txt	/0000_JUDAN_SERIES/0014_m_3_街二版/第098話（明日も湯はある（街の完走））_20260707.txt
+
+[city-v3-in-progress] 街三版 未完結・改稿継続中 (434/434 mirrored)
+0264	mirrored_text_body_available	/works/judgement-series/text/0264.txt	街0001（前編）F0-1「判断の重み」.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0001（前編）F0-1「判断の重み」.txt
+0265	mirrored_text_body_available	/works/judgement-series/text/0265.txt	街0002（前編）F0-2「今は、そこじゃない」.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0002（前編）F0-2「今は、そこじゃない」.txt
+0266	mirrored_text_body_available	/works/judgement-series/text/0266.txt	街0003（前編）F0-3「質問より先に」.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0003（前編）F0-3「質問より先に」.txt
+0267	mirrored_text_body_available	/works/judgement-series/text/0267.txt	街0004（前編）L01-01_香辛料・魚・布、入れ替わる.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0004（前編）L01-01_香辛料・魚・布、入れ替わる.txt
+0268	mirrored_text_body_available	/works/judgement-series/text/0268.txt	街0005（前編）L01-02_誤配荷の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0005（前編）L01-02_誤配荷の芽.txt
+0269	mirrored_text_body_available	/works/judgement-series/text/0269.txt	街0006（前編）L01-03_香辛料と魚と布が入れ替わるが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0006（前編）L01-03_香辛料と魚と布が入れ替わるが見える.txt
+0270	mirrored_text_body_available	/works/judgement-series/text/0270.txt	街0007（前編）L01-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0007（前編）L01-04_「順番。」でほどく.txt
+0271	mirrored_text_body_available	/works/judgement-series/text/0271.txt	街0008（前編）L01-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0008（前編）L01-05_整う、でも残る.txt
+0272	mirrored_text_body_available	/works/judgement-series/text/0272.txt	街0009（前編）L01-06_別角度の同じ誤配荷.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0009（前編）L01-06_別角度の同じ誤配荷.txt
+0273	mirrored_text_body_available	/works/judgement-series/text/0273.txt	街0010（前編）L01-07_小回収：取り違え直し.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0010（前編）L01-07_小回収：取り違え直し.txt
+0274	mirrored_text_body_available	/works/judgement-series/text/0274.txt	街0011（前編）L01-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0011（前編）L01-08_翌日、余波は薄く.txt
+0275	mirrored_text_body_available	/works/judgement-series/text/0275.txt	街0012（前編）L01-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0012（前編）L01-09_次へ繋ぐ一行.txt
+0276	mirrored_text_body_available	/works/judgement-series/text/0276.txt	街0013（前編）L01-10_湯の前に片づく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0013（前編）L01-10_湯の前に片づく.txt
+0277	mirrored_text_body_available	/works/judgement-series/text/0277.txt	街0014（前編）L02-01_入口が詰まる朝.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0014（前編）L02-01_入口が詰まる朝.txt
+0278	mirrored_text_body_available	/works/judgement-series/text/0278.txt	街0015（前編）L02-02_荷の山が偏るの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0015（前編）L02-02_荷の山が偏るの芽.txt
+0279	mirrored_text_body_available	/works/judgement-series/text/0279.txt	街0016（前編）L02-03_入口詰まりが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0016（前編）L02-03_入口詰まりが見える.txt
+0280	mirrored_text_body_available	/works/judgement-series/text/0280.txt	街0017（前編）L02-04_先に通す、後で運ぶ.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0017（前編）L02-04_先に通す、後で運ぶ.txt
+0281	mirrored_text_body_available	/works/judgement-series/text/0281.txt	街0018（前編）L02-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0018（前編）L02-05_整う、でも残る.txt
+0282	mirrored_text_body_available	/works/judgement-series/text/0282.txt	街0019（前編）L02-06_別角度の同じ荷の山が偏る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0019（前編）L02-06_別角度の同じ荷の山が偏る.txt
+0283	mirrored_text_body_available	/works/judgement-series/text/0283.txt	街0020（前編）L02-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0020（前編）L02-07_小回収：手元を整える.txt
+0284	mirrored_text_body_available	/works/judgement-series/text/0284.txt	街0021（前編）L02-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0021（前編）L02-08_翌日、余波は薄く.txt
+0285	mirrored_text_body_available	/works/judgement-series/text/0285.txt	街0022（前編）L02-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0022（前編）L02-09_次へ繋ぐ一行.txt
+0286	mirrored_text_body_available	/works/judgement-series/text/0286.txt	街0023（前編）L02-10_石鳩亭、肩の荷.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0023（前編）L02-10_石鳩亭、肩の荷.txt
+0287	mirrored_text_body_available	/works/judgement-series/text/0287.txt	街0024（前編）L03-01_通行順で軽摩擦、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0024（前編）L03-01_通行順で軽摩擦、面から.txt
+0288	mirrored_text_body_available	/works/judgement-series/text/0288.txt	街0025（前編）L03-02_通行順で軽摩擦の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0025（前編）L03-02_通行順で軽摩擦の芽.txt
+0289	mirrored_text_body_available	/works/judgement-series/text/0289.txt	街0026（前編）L03-03_通行順で軽摩擦が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0026（前編）L03-03_通行順で軽摩擦が見える.txt
+0290	mirrored_text_body_available	/works/judgement-series/text/0290.txt	街0027（前編）L03-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0027（前編）L03-04_「順番。」でほどく.txt
+0291	mirrored_text_body_available	/works/judgement-series/text/0291.txt	街0028（前編）L03-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0028（前編）L03-05_整う、でも残る.txt
+0292	mirrored_text_body_available	/works/judgement-series/text/0292.txt	街0029（前編）L03-06_別角度の同じ通行順で軽摩擦.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0029（前編）L03-06_別角度の同じ通行順で軽摩擦.txt
+0293	mirrored_text_body_available	/works/judgement-series/text/0293.txt	街0030（前編）L03-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0030（前編）L03-07_小回収：手元を整える.txt
+0294	mirrored_text_body_available	/works/judgement-series/text/0294.txt	街0031（前編）L03-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0031（前編）L03-08_翌日、余波は薄く.txt
+0295	mirrored_text_body_available	/works/judgement-series/text/0295.txt	街0032（前編）L03-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0032（前編）L03-09_次へ繋ぐ一行.txt
+0296	mirrored_text_body_available	/works/judgement-series/text/0296.txt	街0033（前編）L03-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0033（前編）L03-10_石鳩亭で締める.txt
+0297	mirrored_text_body_available	/works/judgement-series/text/0297.txt	街0034（前編）L04-01_応急の強さと限界を薄く、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0034（前編）L04-01_応急の強さと限界を薄く、面から.txt
+0298	mirrored_text_body_available	/works/judgement-series/text/0298.txt	街0035（前編）L04-02_軽傷が重なるの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0035（前編）L04-02_軽傷が重なるの芽.txt
+0299	mirrored_text_body_available	/works/judgement-series/text/0299.txt	街0036（前編）L04-03_応急の強さと限界を薄くが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0036（前編）L04-03_応急の強さと限界を薄くが見える.txt
+0300	mirrored_text_body_available	/works/judgement-series/text/0300.txt	街0037（前編）L04-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0037（前編）L04-04_「順番。」でほどく.txt
+0301	mirrored_text_body_available	/works/judgement-series/text/0301.txt	街0038（前編）L04-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0038（前編）L04-05_整う、でも残る.txt
+0302	mirrored_text_body_available	/works/judgement-series/text/0302.txt	街0039（前編）L04-06 別角度の同じ軽傷が重な.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0039（前編）L04-06 別角度の同じ軽傷が重な.txt
+0303	mirrored_text_body_available	/works/judgement-series/text/0303.txt	街0040（前編）L04-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0040（前編）L04-07_小回収：手元を整える.txt
+0304	mirrored_text_body_available	/works/judgement-series/text/0304.txt	街0041（前編）L04-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0041（前編）L04-08_翌日、余波は薄く.txt
+0305	mirrored_text_body_available	/works/judgement-series/text/0305.txt	街0042（前編）L04-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0042（前編）L04-09_次へ繋ぐ一行.txt
+0306	mirrored_text_body_available	/works/judgement-series/text/0306.txt	街0043（前編）L04-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0043（前編）L04-10_石鳩亭で締める.txt
+0307	mirrored_text_body_available	/works/judgement-series/text/0307.txt	街0044（前編）L05-01_伝言が半分抜ける、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0044（前編）L05-01_伝言が半分抜ける、面から.txt
+0308	mirrored_text_body_available	/works/judgement-series/text/0308.txt	街0045（前編）L05-02_伝言が半分抜けるの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0045（前編）L05-02_伝言が半分抜けるの芽.txt
+0309	mirrored_text_body_available	/works/judgement-series/text/0309.txt	街0046（前編）L05-03_伝言が半分抜けるが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0046（前編）L05-03_伝言が半分抜けるが見える.txt
+0310	mirrored_text_body_available	/works/judgement-series/text/0310.txt	街0047（前編）L05-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0047（前編）L05-04_「順番。」でほどく.txt
+0311	mirrored_text_body_available	/works/judgement-series/text/0311.txt	街0048（前編）L05-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0048（前編）L05-05_整う、でも残る.txt
+0312	mirrored_text_body_available	/works/judgement-series/text/0312.txt	街0049（前編）L05-06_別角度の同じ伝言が半分抜ける.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0049（前編）L05-06_別角度の同じ伝言が半分抜ける.txt
+0313	mirrored_text_body_available	/works/judgement-series/text/0313.txt	街0050（前編）L05-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0050（前編）L05-07_小回収：手元を整える.txt
+0314	mirrored_text_body_available	/works/judgement-series/text/0314.txt	街0051（前編）L05-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0051（前編）L05-08_翌日、余波は薄く.txt
+0315	mirrored_text_body_available	/works/judgement-series/text/0315.txt	街0052（前編）L05-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0052（前編）L05-09_次へ繋ぐ一行.txt
+0316	mirrored_text_body_available	/works/judgement-series/text/0316.txt	街0053（前編）L05-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0053（前編）L05-10_石鳩亭で締める.txt
+0317	mirrored_text_body_available	/works/judgement-series/text/0317.txt	街0054（前編）L06-01_子供が物乞いの場所を占領、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0054（前編）L06-01_子供が物乞いの場所を占領、面から.txt
+0318	mirrored_text_body_available	/works/judgement-series/text/0318.txt	街0055（前編）L06-02_子供が物乞いの場所を占領の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0055（前編）L06-02_子供が物乞いの場所を占領の芽.txt
+0319	mirrored_text_body_available	/works/judgement-series/text/0319.txt	街0056（前編）L06-03_子供が物乞いの場所を占領が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0056（前編）L06-03_子供が物乞いの場所を占領が見える.txt
+0320	mirrored_text_body_available	/works/judgement-series/text/0320.txt	街0057（前編）L06-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0057（前編）L06-04_「順番。」でほどく.txt
+0321	mirrored_text_body_available	/works/judgement-series/text/0321.txt	街0058（前編）L06-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0058（前編）L06-05_整う、でも残る.txt
+0322	mirrored_text_body_available	/works/judgement-series/text/0322.txt	街0059（前編）L06-06_別角度の同じ子供が物乞いの場所を占領.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0059（前編）L06-06_別角度の同じ子供が物乞いの場所を占領.txt
+0323	mirrored_text_body_available	/works/judgement-series/text/0323.txt	街0060（前編）L06-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0060（前編）L06-07_小回収：手元を整える.txt
+0324	mirrored_text_body_available	/works/judgement-series/text/0324.txt	街0061（前編）L06-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0061（前編）L06-08_翌日、余波は薄く.txt
+0325	mirrored_text_body_available	/works/judgement-series/text/0325.txt	街0062（前編）L06-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0062（前編）L06-09_次へ繋ぐ一行.txt
+0326	mirrored_text_body_available	/works/judgement-series/text/0326.txt	街0063（前編）L06-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0063（前編）L06-10_石鳩亭で締める.txt
+0327	mirrored_text_body_available	/works/judgement-series/text/0327.txt	街0064（前編）L07-01_水位変化の匂い、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0064（前編）L07-01_水位変化の匂い、面から.txt
+0328	mirrored_text_body_available	/works/judgement-series/text/0328.txt	街0065（前編）L07-02_地図の道が一部違うの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0065（前編）L07-02_地図の道が一部違うの芽.txt
+0329	mirrored_text_body_available	/works/judgement-series/text/0329.txt	街0066（前編）L07-03_水位変化の匂いが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0066（前編）L07-03_水位変化の匂いが見える.txt
+0330	mirrored_text_body_available	/works/judgement-series/text/0330.txt	街0067（前編）L07-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0067（前編）L07-04_「順番。」でほどく.txt
+0331	mirrored_text_body_available	/works/judgement-series/text/0331.txt	街0068（前編）L07-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0068（前編）L07-05_整う、でも残る.txt
+0332	mirrored_text_body_available	/works/judgement-series/text/0332.txt	街0069（前編）L07-06_別角度の同じ地図の道が一部違う.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0069（前編）L07-06_別角度の同じ地図の道が一部違う.txt
+0333	mirrored_text_body_available	/works/judgement-series/text/0333.txt	街0070（前編）L07-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0070（前編）L07-07_小回収：手元を整える.txt
+0334	mirrored_text_body_available	/works/judgement-series/text/0334.txt	街0071（前編）L07-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0071（前編）L07-08_翌日、余波は薄く.txt
+0335	mirrored_text_body_available	/works/judgement-series/text/0335.txt	街0072（前編）L07-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0072（前編）L07-09_次へ繋ぐ一行.txt
+0336	mirrored_text_body_available	/works/judgement-series/text/0336.txt	街0073（前編）L07-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0073（前編）L07-10_石鳩亭で締める.txt
+0337	mirrored_text_body_available	/works/judgement-series/text/0337.txt	街0074（前編）L08-01_休息回収、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0074（前編）L08-01_休息回収、面から.txt
+0338	mirrored_text_body_available	/works/judgement-series/text/0338.txt	街0075（前編）L08-02_湯温トラブルの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0075（前編）L08-02_湯温トラブルの芽.txt
+0339	mirrored_text_body_available	/works/judgement-series/text/0339.txt	街0076（前編）L08-03_休息回収が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0076（前編）L08-03_休息回収が見える.txt
+0340	mirrored_text_body_available	/works/judgement-series/text/0340.txt	街0077（前編）L08-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0077（前編）L08-04_「順番。」でほどく.txt
+0341	mirrored_text_body_available	/works/judgement-series/text/0341.txt	街0078（前編）L08-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0078（前編）L08-05_整う、でも残る.txt
+0342	mirrored_text_body_available	/works/judgement-series/text/0342.txt	街0079（前編）L08-06_別角度の同じ湯温トラブル.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0079（前編）L08-06_別角度の同じ湯温トラブル.txt
+0343	mirrored_text_body_available	/works/judgement-series/text/0343.txt	街0080（前編）L08-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0080（前編）L08-07_小回収：手元を整える.txt
+0344	mirrored_text_body_available	/works/judgement-series/text/0344.txt	街0081（前編）L08-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0081（前編）L08-08_翌日、余波は薄く.txt
+0345	mirrored_text_body_available	/works/judgement-series/text/0345.txt	街0082（前編）L08-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0082（前編）L08-09_次へ繋ぐ一行.txt
+0346	mirrored_text_body_available	/works/judgement-series/text/0346.txt	街0083（前編）L08-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0083（前編）L08-10_石鳩亭で締める.txt
+0347	mirrored_text_body_available	/works/judgement-series/text/0347.txt	街0084（前編）L09-01_荷札不明、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0084（前編）L09-01_荷札不明、面から.txt
+0348	mirrored_text_body_available	/works/judgement-series/text/0348.txt	街0085（前編）L09-02_荷札不明の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0085（前編）L09-02_荷札不明の芽.txt
+0349	mirrored_text_body_available	/works/judgement-series/text/0349.txt	街0086（前編）L09-03_荷札不明が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0086（前編）L09-03_荷札不明が見える.txt
+0350	mirrored_text_body_available	/works/judgement-series/text/0350.txt	街0087（前編）L09-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0087（前編）L09-04_「順番。」でほどく.txt
+0351	mirrored_text_body_available	/works/judgement-series/text/0351.txt	街0088（前編）L09-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0088（前編）L09-05_整う、でも残る.txt
+0352	mirrored_text_body_available	/works/judgement-series/text/0352.txt	街0089（前編）L09-06_別角度の同じ荷札不明.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0089（前編）L09-06_別角度の同じ荷札不明.txt
+0353	mirrored_text_body_available	/works/judgement-series/text/0353.txt	街0090（前編）L09-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0090（前編）L09-07_小回収：手元を整える.txt
+0354	mirrored_text_body_available	/works/judgement-series/text/0354.txt	街0091（前編）L09-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0091（前編）L09-08_翌日、余波は薄く.txt
+0355	mirrored_text_body_available	/works/judgement-series/text/0355.txt	街0092（前編）L09-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0092（前編）L09-09_次へ繋ぐ一行.txt
+0356	mirrored_text_body_available	/works/judgement-series/text/0356.txt	街0093（前編）L09-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0093（前編）L09-10_石鳩亭で締める.txt
+0357	mirrored_text_body_available	/works/judgement-series/text/0357.txt	街0094（前編）L10-01_誤掲示、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0094（前編）L10-01_誤掲示、面から.txt
+0358	mirrored_text_body_available	/works/judgement-series/text/0358.txt	街0095（前編）L10-02_誤掲示の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0095（前編）L10-02_誤掲示の芽.txt
+0359	mirrored_text_body_available	/works/judgement-series/text/0359.txt	街0096（前編）L10-03_誤掲示が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0096（前編）L10-03_誤掲示が見える.txt
+0360	mirrored_text_body_available	/works/judgement-series/text/0360.txt	街0097（前編）L10-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0097（前編）L10-04_「順番。」でほどく.txt
+0361	mirrored_text_body_available	/works/judgement-series/text/0361.txt	街0098（前編）L10-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0098（前編）L10-05_整う、でも残る.txt
+0362	mirrored_text_body_available	/works/judgement-series/text/0362.txt	街0099（前編）L10-06_別角度の同じ誤掲示.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0099（前編）L10-06_別角度の同じ誤掲示.txt
+0363	mirrored_text_body_available	/works/judgement-series/text/0363.txt	街0100（前編）L10-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0100（前編）L10-07_小回収：手元を整える.txt
+0364	mirrored_text_body_available	/works/judgement-series/text/0364.txt	街0101（前編）L10-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0101（前編）L10-08_翌日、余波は薄く.txt
+0365	mirrored_text_body_available	/works/judgement-series/text/0365.txt	街0102（前編）L10-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0102（前編）L10-09_次へ繋ぐ一行.txt
+0366	mirrored_text_body_available	/works/judgement-series/text/0366.txt	街0103（前編）L10-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0103（前編）L10-10_石鳩亭で締める.txt
+0367	mirrored_text_body_available	/works/judgement-series/text/0367.txt	街0104（前編）L11-01_見間違い通報、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0104（前編）L11-01_見間違い通報、面から.txt
+0368	mirrored_text_body_available	/works/judgement-series/text/0368.txt	街0105（前編）L11-02_見間違い通報の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0105（前編）L11-02_見間違い通報の芽.txt
+0369	mirrored_text_body_available	/works/judgement-series/text/0369.txt	街0106（前編）L11-03_見間違い通報が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0106（前編）L11-03_見間違い通報が見える.txt
+0370	mirrored_text_body_available	/works/judgement-series/text/0370.txt	街0107（前編）L11-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0107（前編）L11-04_「順番。」でほどく.txt
+0371	mirrored_text_body_available	/works/judgement-series/text/0371.txt	街0108（前編）L11-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0108（前編）L11-05_整う、でも残る.txt
+0372	mirrored_text_body_available	/works/judgement-series/text/0372.txt	街0109（前編）L11-06_別角度の同じ見間違い通報.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0109（前編）L11-06_別角度の同じ見間違い通報.txt
+0373	mirrored_text_body_available	/works/judgement-series/text/0373.txt	街0110（前編）L11-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0110（前編）L11-07_小回収：手元を整える.txt
+0374	mirrored_text_body_available	/works/judgement-series/text/0374.txt	街0111（前編）L11-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0111（前編）L11-08_翌日、余波は薄く.txt
+0375	mirrored_text_body_available	/works/judgement-series/text/0375.txt	街0112（前編）L11-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0112（前編）L11-09_次へ繋ぐ一行.txt
+0376	mirrored_text_body_available	/works/judgement-series/text/0376.txt	街0113（前編）L11-10_石鳩亭で締める」.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0113（前編）L11-10_石鳩亭で締める」.txt
+0377	mirrored_text_body_available	/works/judgement-series/text/0377.txt	街0114（前編）L12-01_登録順混線、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0114（前編）L12-01_登録順混線、面から.txt
+0378	mirrored_text_body_available	/works/judgement-series/text/0378.txt	街0115（前編）L12-02_登録順混線の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0115（前編）L12-02_登録順混線の芽.txt
+0379	mirrored_text_body_available	/works/judgement-series/text/0379.txt	街0116（前編）L12-03_登録順混線が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0116（前編）L12-03_登録順混線が見える.txt
+0380	mirrored_text_body_available	/works/judgement-series/text/0380.txt	街0117（前編）L12-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0117（前編）L12-04_「順番。」でほどく.txt
+0381	mirrored_text_body_available	/works/judgement-series/text/0381.txt	街0118（前編）L12-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0118（前編）L12-05_整う、でも残る.txt
+0382	mirrored_text_body_available	/works/judgement-series/text/0382.txt	街0119（前編）L12-06_別角度の同じ登録順混線.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0119（前編）L12-06_別角度の同じ登録順混線.txt
+0383	mirrored_text_body_available	/works/judgement-series/text/0383.txt	街0120（前編）L12-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0120（前編）L12-07_小回収：手元を整える.txt
+0384	mirrored_text_body_available	/works/judgement-series/text/0384.txt	街0121（前編）L12-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0121（前編）L12-08_翌日、余波は薄く.txt
+0385	mirrored_text_body_available	/works/judgement-series/text/0385.txt	街0122（前編）L12-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0122（前編）L12-09_次へ繋ぐ一行.txt
+0386	mirrored_text_body_available	/works/judgement-series/text/0386.txt	街0123（前編）L12-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0123（前編）L12-10_石鳩亭で締める.txt
+0387	mirrored_text_body_available	/works/judgement-series/text/0387.txt	街0124（前編）L13-01_料金揉め、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0124（前編）L13-01_料金揉め、面から.txt
+0388	mirrored_text_body_available	/works/judgement-series/text/0388.txt	街0125（前編）L13-02_料金揉めの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0125（前編）L13-02_料金揉めの芽.txt
+0389	mirrored_text_body_available	/works/judgement-series/text/0389.txt	街0126（前編）L13-03_料金揉めが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0126（前編）L13-03_料金揉めが見える.txt
+0390	mirrored_text_body_available	/works/judgement-series/text/0390.txt	街0127（前編）L13-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0127（前編）L13-04_「順番。」でほどく.txt
+0391	mirrored_text_body_available	/works/judgement-series/text/0391.txt	街0128（前編）L13-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0128（前編）L13-05_整う、でも残る.txt
+0392	mirrored_text_body_available	/works/judgement-series/text/0392.txt	街0129（前編）L13-06_別角度の同じ料金揉め.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0129（前編）L13-06_別角度の同じ料金揉め.txt
+0393	mirrored_text_body_available	/works/judgement-series/text/0393.txt	街0130（前編）L13-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0130（前編）L13-07_小回収：手元を整える.txt
+0394	mirrored_text_body_available	/works/judgement-series/text/0394.txt	街0131（前編）L13-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0131（前編）L13-08_翌日、余波は薄く.txt
+0395	mirrored_text_body_available	/works/judgement-series/text/0395.txt	街0132（前編）L13-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0132（前編）L13-09_次へ繋ぐ一行.txt
+0396	mirrored_text_body_available	/works/judgement-series/text/0396.txt	街0133（前編）L13-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0133（前編）L13-10_石鳩亭で締める.txt
+0397	mirrored_text_body_available	/works/judgement-series/text/0397.txt	街0134（前編）L14-01_価格吊り上げ疑惑、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0134（前編）L14-01_価格吊り上げ疑惑、面から.txt
+0398	mirrored_text_body_available	/works/judgement-series/text/0398.txt	街0135（前編）L14-02_価格吊り上げ疑惑の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0135（前編）L14-02_価格吊り上げ疑惑の芽.txt
+0399	mirrored_text_body_available	/works/judgement-series/text/0399.txt	街0136（前編）L14-03_価格吊り上げ疑惑が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0136（前編）L14-03_価格吊り上げ疑惑が見える.txt
+0400	mirrored_text_body_available	/works/judgement-series/text/0400.txt	街0137（前編）L14-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0137（前編）L14-04_「順番。」でほどく.txt
+0401	mirrored_text_body_available	/works/judgement-series/text/0401.txt	街0138（前編）L14-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0138（前編）L14-05_整う、でも残る.txt
+0402	mirrored_text_body_available	/works/judgement-series/text/0402.txt	街0139（前編）L14-06_別角度の同じ価格吊り上げ疑惑.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0139（前編）L14-06_別角度の同じ価格吊り上げ疑惑.txt
+0403	mirrored_text_body_available	/works/judgement-series/text/0403.txt	街0140（前編）L14-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0140（前編）L14-07_小回収：手元を整える.txt
+0404	mirrored_text_body_available	/works/judgement-series/text/0404.txt	街0141（前編）L14-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0141（前編）L14-08_翌日、余波は薄く.txt
+0405	mirrored_text_body_available	/works/judgement-series/text/0405.txt	街0142（前編）L14-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0142（前編）L14-09_次へ繋ぐ一行.txt
+0406	mirrored_text_body_available	/works/judgement-series/text/0406.txt	街0143（前編）L14-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0143（前編）L14-10_石鳩亭で締める.txt
+0407	mirrored_text_body_available	/works/judgement-series/text/0407.txt	街0144（前編）L15-01_偽貨かも、の声.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0144（前編）L15-01_偽貨かも、の声.txt
+0408	mirrored_text_body_available	/works/judgement-series/text/0408.txt	街0145（前編）L15-02_偽貨騒ぎの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0145（前編）L15-02_偽貨騒ぎの芽.txt
+0409	mirrored_text_body_available	/works/judgement-series/text/0409.txt	街0146（前編）L15-03_未確定止まりが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0146（前編）L15-03_未確定止まりが見える.txt
+0410	mirrored_text_body_available	/works/judgement-series/text/0410.txt	街0147（前編）L15-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0147（前編）L15-04_「順番。」でほどく.txt
+0411	mirrored_text_body_available	/works/judgement-series/text/0411.txt	街0148（前編）L15-05_確証はない、空気だけ.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0148（前編）L15-05_確証はない、空気だけ.txt
+0412	mirrored_text_body_available	/works/judgement-series/text/0412.txt	街0149（前編）L15-06_別角度の同じ偽貨騒ぎ.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0149（前編）L15-06_別角度の同じ偽貨騒ぎ.txt
+0413	mirrored_text_body_available	/works/judgement-series/text/0413.txt	街0150（前編）L15-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0150（前編）L15-07_小回収：手元を整える.txt
+0414	mirrored_text_body_available	/works/judgement-series/text/0414.txt	街0151（前編）L15-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0151（前編）L15-08_翌日、余波は薄く.txt
+0415	mirrored_text_body_available	/works/judgement-series/text/0415.txt	街0152（前編）L15-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0152（前編）L15-09_次へ繋ぐ一行.txt
+0416	mirrored_text_body_available	/works/judgement-series/text/0416.txt	街0153（前編）L15-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0153（前編）L15-10_石鳩亭で締める.txt
+0417	mirrored_text_body_available	/works/judgement-series/text/0417.txt	街0154（前編）L16-01_半休息、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0154（前編）L16-01_半休息、面から.txt
+0418	mirrored_text_body_available	/works/judgement-series/text/0418.txt	街0155（前編）L16-02_話が混線の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0155（前編）L16-02_話が混線の芽.txt
+0419	mirrored_text_body_available	/works/judgement-series/text/0419.txt	街0156（前編）L16-03_半休息が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0156（前編）L16-03_半休息が見える.txt
+0420	mirrored_text_body_available	/works/judgement-series/text/0420.txt	街0157（前編）L16-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0157（前編）L16-04_「順番。」でほどく.txt
+0421	mirrored_text_body_available	/works/judgement-series/text/0421.txt	街0158（前編）L16-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0158（前編）L16-05_整う、でも残る.txt
+0422	mirrored_text_body_available	/works/judgement-series/text/0422.txt	街0159（前編）L16-06_別角度の同じ話が混線.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0159（前編）L16-06_別角度の同じ話が混線.txt
+0423	mirrored_text_body_available	/works/judgement-series/text/0423.txt	街0160（前編）L16-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0160（前編）L16-07_小回収：手元を整える.txt
+0424	mirrored_text_body_available	/works/judgement-series/text/0424.txt	街0161（前編）L16-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0161（前編）L16-08_翌日、余波は薄く.txt
+0425	mirrored_text_body_available	/works/judgement-series/text/0425.txt	街0162（前編）L16-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0162（前編）L16-09_次へ繋ぐ一行.txt
+0426	mirrored_text_body_available	/works/judgement-series/text/0426.txt	街0163（前編）L16-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0163（前編）L16-10_石鳩亭で締める.txt
+0427	mirrored_text_body_available	/works/judgement-series/text/0427.txt	街0164（前編）L17-01_軽く、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0164（前編）L17-01_軽く、面から.txt
+0428	mirrored_text_body_available	/works/judgement-series/text/0428.txt	街0165（前編）L17-02_外圧の紙一枚の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0165（前編）L17-02_外圧の紙一枚の芽.txt
+0429	mirrored_text_body_available	/works/judgement-series/text/0429.txt	街0166（前編）L17-03_軽くが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0166（前編）L17-03_軽くが見える.txt
+0430	mirrored_text_body_available	/works/judgement-series/text/0430.txt	街0167（前編）L17-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0167（前編）L17-04_「順番。」でほどく.txt
+0431	mirrored_text_body_available	/works/judgement-series/text/0431.txt	街0168（前編）L17-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0168（前編）L17-05_整う、でも残る.txt
+0432	mirrored_text_body_available	/works/judgement-series/text/0432.txt	街0169（前編）L17-06_別角度の同じ外圧の紙一枚.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0169（前編）L17-06_別角度の同じ外圧の紙一枚.txt
+0433	mirrored_text_body_available	/works/judgement-series/text/0433.txt	街0170（前編）L17-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0170（前編）L17-07_小回収：手元を整える.txt
+0434	mirrored_text_body_available	/works/judgement-series/text/0434.txt	街0171（前編）L17-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0171（前編）L17-08_翌日、余波は薄く.txt
+0435	mirrored_text_body_available	/works/judgement-series/text/0435.txt	街0172（前編）L17-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0172（前編）L17-09_次へ繋ぐ一行.txt
+0436	mirrored_text_body_available	/works/judgement-series/text/0436.txt	街0173（前編）L17-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0173（前編）L17-10_石鳩亭で締める.txt
+0437	mirrored_text_body_available	/works/judgement-series/text/0437.txt	街0174（前編）L18-01_軽く、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0174（前編）L18-01_軽く、面から.txt
+0438	mirrored_text_body_available	/works/judgement-series/text/0438.txt	街0175（前編）L18-02_水位上昇不安の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0175（前編）L18-02_水位上昇不安の芽.txt
+0439	mirrored_text_body_available	/works/judgement-series/text/0439.txt	街0176（前編）L18-03_軽くが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0176（前編）L18-03_軽くが見える.txt
+0440	mirrored_text_body_available	/works/judgement-series/text/0440.txt	街0177（前編）L18-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0177（前編）L18-04_「順番。」でほどく.txt
+0441	mirrored_text_body_available	/works/judgement-series/text/0441.txt	街0178（前編）L18-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0178（前編）L18-05_整う、でも残る.txt
+0442	mirrored_text_body_available	/works/judgement-series/text/0442.txt	街0179（前編）L18-06_別角度の同じ水位上昇不安.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0179（前編）L18-06_別角度の同じ水位上昇不安.txt
+0443	mirrored_text_body_available	/works/judgement-series/text/0443.txt	街0180（前編）L18-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0180（前編）L18-07_小回収：手元を整える.txt
+0444	mirrored_text_body_available	/works/judgement-series/text/0444.txt	街0181（前編）L18-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0181（前編）L18-08_翌日、余波は薄く.txt
+0445	mirrored_text_body_available	/works/judgement-series/text/0445.txt	街0182（前編）L18-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0182（前編）L18-09_次へ繋ぐ一行.txt
+0446	mirrored_text_body_available	/works/judgement-series/text/0446.txt	街0183（前編）L18-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0183（前編）L18-10_石鳩亭で締める.txt
+0447	mirrored_text_body_available	/works/judgement-series/text/0447.txt	街0184（前編）L19-01_道具破損連発、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0184（前編）L19-01_道具破損連発、面から.txt
+0448	mirrored_text_body_available	/works/judgement-series/text/0448.txt	街0185（前編）L19-02_道具破損連発の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0185（前編）L19-02_道具破損連発の芽.txt
+0449	mirrored_text_body_available	/works/judgement-series/text/0449.txt	街0186（前編）L19-03_道具破損連発が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0186（前編）L19-03_道具破損連発が見える.txt
+0450	mirrored_text_body_available	/works/judgement-series/text/0450.txt	街0187（前編）L19-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0187（前編）L19-04_「順番。」でほどく.txt
+0451	mirrored_text_body_available	/works/judgement-series/text/0451.txt	街0188（前編）L19-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0188（前編）L19-05_整う、でも残る.txt
+0452	mirrored_text_body_available	/works/judgement-series/text/0452.txt	街0189（前編）L19-06_別角度の同じ道具破損連発.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0189（前編）L19-06_別角度の同じ道具破損連発.txt
+0453	mirrored_text_body_available	/works/judgement-series/text/0453.txt	街0190（前編）L19-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0190（前編）L19-07_小回収：手元を整える.txt
+0454	mirrored_text_body_available	/works/judgement-series/text/0454.txt	街0191（前編）L19-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0191（前編）L19-08_翌日、余波は薄く.txt
+0455	mirrored_text_body_available	/works/judgement-series/text/0455.txt	街0192（前編）L19-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0192（前編）L19-09_次へ繋ぐ一行.txt
+0456	mirrored_text_body_available	/works/judgement-series/text/0456.txt	街0193（前編）L19-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0193（前編）L19-10_石鳩亭で締める.txt
+0457	mirrored_text_body_available	/works/judgement-series/text/0457.txt	街0194（前編）L20-01_布不足、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0194（前編）L20-01_布不足、面から.txt
+0458	mirrored_text_body_available	/works/judgement-series/text/0458.txt	街0195（前編）L20-02_布不足の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0195（前編）L20-02_布不足の芽.txt
+0459	mirrored_text_body_available	/works/judgement-series/text/0459.txt	街0196（前編）L20-03_布不足が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0196（前編）L20-03_布不足が見える.txt
+0460	mirrored_text_body_available	/works/judgement-series/text/0460.txt	街0197（前編）L20-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0197（前編）L20-04_「順番。」でほどく.txt
+0461	mirrored_text_body_available	/works/judgement-series/text/0461.txt	街0198（前編）L20-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0198（前編）L20-05_整う、でも残る.txt
+0462	mirrored_text_body_available	/works/judgement-series/text/0462.txt	街0199（前編）L20-06_別角度の同じ布不足.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0199（前編）L20-06_別角度の同じ布不足.txt
+0463	mirrored_text_body_available	/works/judgement-series/text/0463.txt	街0200（前編）L20-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0200（前編）L20-07_小回収：手元を整える.txt
+0464	mirrored_text_body_available	/works/judgement-series/text/0464.txt	街0201（前編）L20-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0201（前編）L20-08_翌日、余波は薄く.txt
+0465	mirrored_text_body_available	/works/judgement-series/text/0465.txt	街0202（前編）L20-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0202（前編）L20-09_次へ繋ぐ一行.txt
+0466	mirrored_text_body_available	/works/judgement-series/text/0466.txt	街0203（前編）L20-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0203（前編）L20-10_石鳩亭で締める.txt
+0467	mirrored_text_body_available	/works/judgement-series/text/0467.txt	街0204（前編）L21-01_欠番棚の匂い強め、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0204（前編）L21-01_欠番棚の匂い強め、面から.txt
+0468	mirrored_text_body_available	/works/judgement-series/text/0468.txt	街0205（前編）L21-02_保留増加の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0205（前編）L21-02_保留増加の芽.txt
+0469	mirrored_text_body_available	/works/judgement-series/text/0469.txt	街0206（前編）L21-03_欠番棚の匂い強めが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0206（前編）L21-03_欠番棚の匂い強めが見える.txt
+0470	mirrored_text_body_available	/works/judgement-series/text/0470.txt	街0207（前編）L21-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0207（前編）L21-04_「順番。」でほどく.txt
+0471	mirrored_text_body_available	/works/judgement-series/text/0471.txt	街0208（前編）L21-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0208（前編）L21-05_整う、でも残る.txt
+0472	mirrored_text_body_available	/works/judgement-series/text/0472.txt	街0209（前編）L21-06_別角度の同じ保留増加.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0209（前編）L21-06_別角度の同じ保留増加.txt
+0473	mirrored_text_body_available	/works/judgement-series/text/0473.txt	街0210（前編）L21-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0210（前編）L21-07_小回収：手元を整える.txt
+0474	mirrored_text_body_available	/works/judgement-series/text/0474.txt	街0211（前編）L21-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0211（前編）L21-08_翌日、余波は薄く.txt
+0475	mirrored_text_body_available	/works/judgement-series/text/0475.txt	街0212（前編）L21-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0212（前編）L21-09_次へ繋ぐ一行.txt
+0476	mirrored_text_body_available	/works/judgement-series/text/0476.txt	街0213（前編）L21-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0213（前編）L21-10_石鳩亭で締める.txt
+0477	mirrored_text_body_available	/works/judgement-series/text/0477.txt	街0214（前編）L22-01_時間のズレ、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0214（前編）L22-01_時間のズレ、面から.txt
+0478	mirrored_text_body_available	/works/judgement-series/text/0478.txt	街0215（前編）L22-02_鐘ずれの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0215（前編）L22-02_鐘ずれの芽.txt
+0479	mirrored_text_body_available	/works/judgement-series/text/0479.txt	街0216（前編）L22-03_時間のズレが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0216（前編）L22-03_時間のズレが見える.txt
+0480	mirrored_text_body_available	/works/judgement-series/text/0480.txt	街0217（前編）L22-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0217（前編）L22-04_「順番。」でほどく.txt
+0481	mirrored_text_body_available	/works/judgement-series/text/0481.txt	街0218（前編）L22-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0218（前編）L22-05_整う、でも残る.txt
+0482	mirrored_text_body_available	/works/judgement-series/text/0482.txt	街0219（前編）L22-06_別角度の同じ鐘ずれ.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0219（前編）L22-06_別角度の同じ鐘ずれ.txt
+0483	mirrored_text_body_available	/works/judgement-series/text/0483.txt	街0220（前編）L22-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0220（前編）L22-07_小回収：手元を整える.txt
+0484	mirrored_text_body_available	/works/judgement-series/text/0484.txt	街0221（前編）L22-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0221（前編）L22-08_翌日、余波は薄く.txt
+0485	mirrored_text_body_available	/works/judgement-series/text/0485.txt	街0222（前編）L22-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0222（前編）L22-09_次へ繋ぐ一行.txt
+0486	mirrored_text_body_available	/works/judgement-series/text/0486.txt	街0223（前編）L22-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0223（前編）L22-10_石鳩亭で締める.txt
+0487	mirrored_text_body_available	/works/judgement-series/text/0487.txt	街0224（前編）L23-01_隣町影、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0224（前編）L23-01_隣町影、面から.txt
+0488	mirrored_text_body_available	/works/judgement-series/text/0488.txt	街0225（前編）L23-02_価格差の噂の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0225（前編）L23-02_価格差の噂の芽.txt
+0489	mirrored_text_body_available	/works/judgement-series/text/0489.txt	街0226（前編）L23-03_隣町影が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0226（前編）L23-03_隣町影が見える.txt
+0490	mirrored_text_body_available	/works/judgement-series/text/0490.txt	街0227（前編）L23-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0227（前編）L23-04_「順番。」でほどく.txt
+0491	mirrored_text_body_available	/works/judgement-series/text/0491.txt	街0228（前編）L23-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0228（前編）L23-05_整う、でも残る.txt
+0492	mirrored_text_body_available	/works/judgement-series/text/0492.txt	街0229（前編）L23-06_別角度の同じ価格差の噂.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0229（前編）L23-06_別角度の同じ価格差の噂.txt
+0493	mirrored_text_body_available	/works/judgement-series/text/0493.txt	街0230（前編）L23-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0230（前編）L23-07_小回収：手元を整える.txt
+0494	mirrored_text_body_available	/works/judgement-series/text/0494.txt	街0231（前編）L23-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0231（前編）L23-08_翌日、余波は薄く.txt
+0495	mirrored_text_body_available	/works/judgement-series/text/0495.txt	街0232（前編）L23-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0232（前編）L23-09_次へ繋ぐ一行.txt
+0496	mirrored_text_body_available	/works/judgement-series/text/0496.txt	街0233（前編）L23-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0233（前編）L23-10_石鳩亭で締める.txt
+0497	mirrored_text_body_available	/works/judgement-series/text/0497.txt	街0234（前編）L24-01_炊き出し背景、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0234（前編）L24-01_炊き出し背景、面から.txt
+0498	mirrored_text_body_available	/works/judgement-series/text/0498.txt	街0235（前編）L24-02_列が長いの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0235（前編）L24-02_列が長いの芽.txt
+0499	mirrored_text_body_available	/works/judgement-series/text/0499.txt	街0236（前編）L24-03_炊き出し背景が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0236（前編）L24-03_炊き出し背景が見える.txt
+0500	mirrored_text_body_available	/works/judgement-series/text/0500.txt	街0237（前編）L24-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0237（前編）L24-04_「順番。」でほどく.txt
+0501	mirrored_text_body_available	/works/judgement-series/text/0501.txt	街0238（前編）L24-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0238（前編）L24-05_整う、でも残る.txt
+0502	mirrored_text_body_available	/works/judgement-series/text/0502.txt	街0239（前編）L24-06_別角度の同じ列が長い.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0239（前編）L24-06_別角度の同じ列が長い.txt
+0503	mirrored_text_body_available	/works/judgement-series/text/0503.txt	街0240（前編）L24-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0240（前編）L24-07_小回収：手元を整える.txt
+0504	mirrored_text_body_available	/works/judgement-series/text/0504.txt	街0241（前編）L24-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0241（前編）L24-08_翌日、余波は薄く.txt
+0505	mirrored_text_body_available	/works/judgement-series/text/0505.txt	街0242（前編）L24-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0242（前編）L24-09_次へ繋ぐ一行.txt
+0506	mirrored_text_body_available	/works/judgement-series/text/0506.txt	街0243（前編）L24-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0243（前編）L24-10_石鳩亭で締める.txt
+0507	mirrored_text_body_available	/works/judgement-series/text/0507.txt	街0244（後編）L25-01_相談が溜まる、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0244（後編）L25-01_相談が溜まる、面から.txt
+0508	mirrored_text_body_available	/works/judgement-series/text/0508.txt	街0245（後編）L25-02_保留増幅の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0245（後編）L25-02_保留増幅の芽.txt
+0509	mirrored_text_body_available	/works/judgement-series/text/0509.txt	街0246（後編）L25-03_相談が溜まるが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0246（後編）L25-03_相談が溜まるが見える.txt
+0510	mirrored_text_body_available	/works/judgement-series/text/0510.txt	街0247（後編）L25-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0247（後編）L25-04_「順番。」でほどく.txt
+0511	mirrored_text_body_available	/works/judgement-series/text/0511.txt	街0248（後編）L25-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0248（後編）L25-05_整う、でも残る.txt
+0512	mirrored_text_body_available	/works/judgement-series/text/0512.txt	街0249（後編）L25-06_別角度の同じ保留増幅.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0249（後編）L25-06_別角度の同じ保留増幅.txt
+0513	mirrored_text_body_available	/works/judgement-series/text/0513.txt	街0250（後編）L25-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0250（後編）L25-07_小回収：手元を整える.txt
+0514	mirrored_text_body_available	/works/judgement-series/text/0514.txt	街0251（後編）L25-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0251（後編）L25-08_翌日、余波は薄く.txt
+0515	mirrored_text_body_available	/works/judgement-series/text/0515.txt	街0252（後編）L25-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0252（後編）L25-09_次へ繋ぐ一行.txt
+0516	mirrored_text_body_available	/works/judgement-series/text/0516.txt	街0253（後編）L25-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0253（後編）L25-10_石鳩亭で締める.txt
+0517	mirrored_text_body_available	/works/judgement-series/text/0517.txt	街0254（後編）L26-01_物流再編の難しさ、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0254（後編）L26-01_物流再編の難しさ、面から.txt
+0518	mirrored_text_body_available	/works/judgement-series/text/0518.txt	街0255（後編）L26-02_流れ詰まりの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0255（後編）L26-02_流れ詰まりの芽.txt
+0519	mirrored_text_body_available	/works/judgement-series/text/0519.txt	街0256（後編）L26-03_物流再編の難しさが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0256（後編）L26-03_物流再編の難しさが見える.txt
+0520	mirrored_text_body_available	/works/judgement-series/text/0520.txt	街0257（後編）L26-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0257（後編）L26-04_「順番。」でほどく.txt
+0521	mirrored_text_body_available	/works/judgement-series/text/0521.txt	街0258（後編）L26-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0258（後編）L26-05_整う、でも残る.txt
+0522	mirrored_text_body_available	/works/judgement-series/text/0522.txt	街0259（後編）L26-06_別角度の同じ流れ詰まり.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0259（後編）L26-06_別角度の同じ流れ詰まり.txt
+0523	mirrored_text_body_available	/works/judgement-series/text/0523.txt	街0260（後編）L26-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0260（後編）L26-07_小回収：手元を整える.txt
+0524	mirrored_text_body_available	/works/judgement-series/text/0524.txt	街0261（後編）L26-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0261（後編）L26-08_翌日、余波は薄く.txt
+0525	mirrored_text_body_available	/works/judgement-series/text/0525.txt	街0262（後編）L26-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0262（後編）L26-09_次へ繋ぐ一行.txt
+0526	mirrored_text_body_available	/works/judgement-series/text/0526.txt	街0263（後編）L26-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0263（後編）L26-10_石鳩亭で締める.txt
+0527	mirrored_text_body_available	/works/judgement-series/text/0527.txt	街0264（後編）L27-01_屋台配置問題、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0264（後編）L27-01_屋台配置問題、面から.txt
+0528	mirrored_text_body_available	/works/judgement-series/text/0528.txt	街0265（後編）L27-02_屋台配置問題の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0265（後編）L27-02_屋台配置問題の芽.txt
+0529	mirrored_text_body_available	/works/judgement-series/text/0529.txt	街0266（後編）L27-03_屋台配置問題が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0266（後編）L27-03_屋台配置問題が見える.txt
+0530	mirrored_text_body_available	/works/judgement-series/text/0530.txt	街0267（後編）L27-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0267（後編）L27-04_「順番。」でほどく.txt
+0531	mirrored_text_body_available	/works/judgement-series/text/0531.txt	街0268（後編）L27-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0268（後編）L27-05_整う、でも残る.txt
+0532	mirrored_text_body_available	/works/judgement-series/text/0532.txt	街0269（後編）L27-06_別角度の同じ屋台配置問題.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0269（後編）L27-06_別角度の同じ屋台配置問題.txt
+0533	mirrored_text_body_available	/works/judgement-series/text/0533.txt	街0270（後編）L27-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0270（後編）L27-07_小回収：手元を整える.txt
+0534	mirrored_text_body_available	/works/judgement-series/text/0534.txt	街0271（後編）L27-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0271（後編）L27-08_翌日、余波は薄く.txt
+0535	mirrored_text_body_available	/works/judgement-series/text/0535.txt	街0272（後編）L27-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0272（後編）L27-09_次へ繋ぐ一行.txt
+0536	mirrored_text_body_available	/works/judgement-series/text/0536.txt	街0273（後編）L27-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0273（後編）L27-10_石鳩亭で締める.txt
+0537	mirrored_text_body_available	/works/judgement-series/text/0537.txt	街0274（後編）L28-01_薬箱が軽い気がする.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0274（後編）L28-01_薬箱が軽い気がする.txt
+0538	mirrored_text_body_available	/works/judgement-series/text/0538.txt	街0275（後編）L28-02_兆しは静か.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0275（後編）L28-02_兆しは静か.txt
+0539	mirrored_text_body_available	/works/judgement-series/text/0539.txt	街0276（後編）L28-03_「足りない」が言えない.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0276（後編）L28-03_「足りない」が言えない.txt
+0540	mirrored_text_body_available	/works/judgement-series/text/0540.txt	街0277（後編）L28-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0277（後編）L28-04_「順番。」でほどく.txt
+0541	mirrored_text_body_available	/works/judgement-series/text/0541.txt	街0278（後編）L28-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0278（後編）L28-05_整う、でも残る.txt
+0542	mirrored_text_body_available	/works/judgement-series/text/0542.txt	街0279（後編）L28-06_別角度の同じ薬不足気味.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0279（後編）L28-06_別角度の同じ薬不足気味.txt
+0543	mirrored_text_body_available	/works/judgement-series/text/0543.txt	街0280（後編）L28-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0280（後編）L28-07_小回収：手元を整える.txt
+0544	mirrored_text_body_available	/works/judgement-series/text/0544.txt	街0281（後編）L28-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0281（後編）L28-08_翌日、余波は薄く.txt
+0545	mirrored_text_body_available	/works/judgement-series/text/0545.txt	街0282（後編）L28-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0282（後編）L28-09_次へ繋ぐ一行.txt
+0546	mirrored_text_body_available	/works/judgement-series/text/0546.txt	街0283（後編）L28-10_湯気の横で数える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0283（後編）L28-10_湯気の横で数える.txt
+0547	mirrored_text_body_available	/works/judgement-series/text/0547.txt	街0284（後編）L29-01_外流入増で窓口が硬くなる、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0284（後編）L29-01_外流入増で窓口が硬くなる、面から.txt
+0548	mirrored_text_body_available	/works/judgement-series/text/0548.txt	街0285（後編）L29-02_外流入増で窓口が硬くなるの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0285（後編）L29-02_外流入増で窓口が硬くなるの芽.txt
+0549	mirrored_text_body_available	/works/judgement-series/text/0549.txt	街0286（後編）L29-03_外流入増で窓口が硬くなるが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0286（後編）L29-03_外流入増で窓口が硬くなるが見える.txt
+0550	mirrored_text_body_available	/works/judgement-series/text/0550.txt	街0287（後編）L29-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0287（後編）L29-04_「順番。」でほどく.txt
+0551	mirrored_text_body_available	/works/judgement-series/text/0551.txt	街0288（後編）L29-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0288（後編）L29-05_整う、でも残る.txt
+0552	mirrored_text_body_available	/works/judgement-series/text/0552.txt	街0289（後編）L29-06_別角度の同じ外流入増で窓口が硬くなる.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0289（後編）L29-06_別角度の同じ外流入増で窓口が硬くなる.txt
+0553	mirrored_text_body_available	/works/judgement-series/text/0553.txt	街0290（後編）L29-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0290（後編）L29-07_小回収：手元を整える.txt
+0554	mirrored_text_body_available	/works/judgement-series/text/0554.txt	街0291（後編）L29-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0291（後編）L29-08_翌日、余波は薄く.txt
+0555	mirrored_text_body_available	/works/judgement-series/text/0555.txt	街0292（後編）L29-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0292（後編）L29-09_次へ繋ぐ一行.txt
+0556	mirrored_text_body_available	/works/judgement-series/text/0556.txt	街0293（後編）L29-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0293（後編）L29-10_石鳩亭で締める.txt
+0557	mirrored_text_body_available	/works/judgement-series/text/0557.txt	街0294（後編）L30-01_紙が増幅、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0294（後編）L30-01_紙が増幅、面から.txt
+0558	mirrored_text_body_available	/works/judgement-series/text/0558.txt	街0295（後編）L30-02_噂拡散の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0295（後編）L30-02_噂拡散の芽.txt
+0559	mirrored_text_body_available	/works/judgement-series/text/0559.txt	街0296（後編）L30-03_紙が増幅が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0296（後編）L30-03_紙が増幅が見える.txt
+0560	mirrored_text_body_available	/works/judgement-series/text/0560.txt	街0297（後編）L30-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0297（後編）L30-04_「順番。」でほどく.txt
+0561	mirrored_text_body_available	/works/judgement-series/text/0561.txt	街0298（後編）L30-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0298（後編）L30-05_整う、でも残る.txt
+0562	mirrored_text_body_available	/works/judgement-series/text/0562.txt	街0299（後編）L30-06_別角度の同じ噂拡散.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0299（後編）L30-06_別角度の同じ噂拡散.txt
+0563	mirrored_text_body_available	/works/judgement-series/text/0563.txt	街0300（後編）L30-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0300（後編）L30-07_小回収：手元を整える.txt
+0564	mirrored_text_body_available	/works/judgement-series/text/0564.txt	街0301（後編）L30-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0301（後編）L30-08_翌日、余波は薄く.txt
+0565	mirrored_text_body_available	/works/judgement-series/text/0565.txt	街0302（後編）L30-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0302（後編）L30-09_次へ繋ぐ一行.txt
+0566	mirrored_text_body_available	/works/judgement-series/text/0566.txt	街0303（後編）L30-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0303（後編）L30-10_石鳩亭で締める.txt
+0567	mirrored_text_body_available	/works/judgement-series/text/0567.txt	街0304（後編）L31-01_回復回、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0304（後編）L31-01_回復回、面から.txt
+0568	mirrored_text_body_available	/works/judgement-series/text/0568.txt	街0305（後編）L31-02_混雑事故寸前の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0305（後編）L31-02_混雑事故寸前の芽.txt
+0569	mirrored_text_body_available	/works/judgement-series/text/0569.txt	街0306（後編）L31-03_回復回が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0306（後編）L31-03_回復回が見える.txt
+0570	mirrored_text_body_available	/works/judgement-series/text/0570.txt	街0307（後編）L31-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0307（後編）L31-04_「順番。」でほどく.txt
+0571	mirrored_text_body_available	/works/judgement-series/text/0571.txt	街0308（後編）L31-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0308（後編）L31-05_整う、でも残る.txt
+0572	mirrored_text_body_available	/works/judgement-series/text/0572.txt	街0309（後編）L31-06_別角度の同じ混雑事故寸前.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0309（後編）L31-06_別角度の同じ混雑事故寸前.txt
+0573	mirrored_text_body_available	/works/judgement-series/text/0573.txt	街0310（後編）L31-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0310（後編）L31-07_小回収：手元を整える.txt
+0574	mirrored_text_body_available	/works/judgement-series/text/0574.txt	街0311（後編）L31-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0311（後編）L31-08_翌日、余波は薄く.txt
+0575	mirrored_text_body_available	/works/judgement-series/text/0575.txt	街0312（後編）L31-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0312（後編）L31-09_次へ繋ぐ一行.txt
+0576	mirrored_text_body_available	/works/judgement-series/text/0576.txt	街0313（後編）L31-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0313（後編）L31-10_石鳩亭で締める.txt
+0577	mirrored_text_body_available	/works/judgement-series/text/0577.txt	街0314（後編）L32-01_子供横断、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0314（後編）L32-01_子供横断、面から.txt
+0578	mirrored_text_body_available	/works/judgement-series/text/0578.txt	街0315（後編）L32-02_小さな怪我未満の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0315（後編）L32-02_小さな怪我未満の芽.txt
+0579	mirrored_text_body_available	/works/judgement-series/text/0579.txt	街0316（後編）L32-03_子供横断が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0316（後編）L32-03_子供横断が見える.txt
+0580	mirrored_text_body_available	/works/judgement-series/text/0580.txt	街0317（後編）L32-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0317（後編）L32-04_「順番。」でほどく.txt
+0581	mirrored_text_body_available	/works/judgement-series/text/0581.txt	街0318（後編）L32-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0318（後編）L32-05_整う、でも残る.txt
+0582	mirrored_text_body_available	/works/judgement-series/text/0582.txt	街0319（後編）L32-06_別角度の同じ小さな怪我未満.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0319（後編）L32-06_別角度の同じ小さな怪我未満.txt
+0583	mirrored_text_body_available	/works/judgement-series/text/0583.txt	街0320（後編）L32-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0320（後編）L32-07_小回収：手元を整える.txt
+0584	mirrored_text_body_available	/works/judgement-series/text/0584.txt	街0321（後編）L32-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0321（後編）L32-08_翌日、余波は薄く.txt
+0585	mirrored_text_body_available	/works/judgement-series/text/0585.txt	街0322（後編）L32-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0322（後編）L32-09_次へ繋ぐ一行.txt
+0586	mirrored_text_body_available	/works/judgement-series/text/0586.txt	街0323（後編）L32-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0323（後編）L32-10_石鳩亭で締める.txt
+0587	mirrored_text_body_available	/works/judgement-series/text/0587.txt	街0324（後編）L33-01_祭り準備、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0324（後編）L33-01_祭り準備、面から.txt
+0588	mirrored_text_body_available	/works/judgement-series/text/0588.txt	街0325（後編）L33-02_屋台配置の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0325（後編）L33-02_屋台配置の芽.txt
+0589	mirrored_text_body_available	/works/judgement-series/text/0589.txt	街0326（後編）L33-03_祭り準備が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0326（後編）L33-03_祭り準備が見える.txt
+0590	mirrored_text_body_available	/works/judgement-series/text/0590.txt	街0327（後編）L33-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0327（後編）L33-04_「順番。」でほどく.txt
+0591	mirrored_text_body_available	/works/judgement-series/text/0591.txt	街0328（後編）L33-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0328（後編）L33-05_整う、でも残る.txt
+0592	mirrored_text_body_available	/works/judgement-series/text/0592.txt	街0329（後編）L33-06_別角度の同じ屋台配置.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0329（後編）L33-06_別角度の同じ屋台配置.txt
+0593	mirrored_text_body_available	/works/judgement-series/text/0593.txt	街0330（後編）L33-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0330（後編）L33-07_小回収：手元を整える.txt
+0594	mirrored_text_body_available	/works/judgement-series/text/0594.txt	街0331（後編）L33-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0331（後編）L33-08_翌日、余波は薄く.txt
+0595	mirrored_text_body_available	/works/judgement-series/text/0595.txt	街0332（後編）L33-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0332（後編）L33-09_次へ繋ぐ一行.txt
+0596	mirrored_text_body_available	/works/judgement-series/text/0596.txt	街0333（後編）L33-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0333（後編）L33-10_石鳩亭で締める.txt
+0597	mirrored_text_body_available	/works/judgement-series/text/0597.txt	街0334（後編）L34-01_祭り準備、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0334（後編）L34-01_祭り準備、面から.txt
+0598	mirrored_text_body_available	/works/judgement-series/text/0598.txt	街0335（後編）L34-02_物流集中の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0335（後編）L34-02_物流集中の芽.txt
+0599	mirrored_text_body_available	/works/judgement-series/text/0599.txt	街0336（後編）L34-03_祭り準備が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0336（後編）L34-03_祭り準備が見える.txt
+0600	mirrored_text_body_available	/works/judgement-series/text/0600.txt	街0337（後編）L34-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0337（後編）L34-04_「順番。」でほどく.txt
+0601	mirrored_text_body_available	/works/judgement-series/text/0601.txt	街0338（後編）L34-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0338（後編）L34-05_整う、でも残る.txt
+0602	mirrored_text_body_available	/works/judgement-series/text/0602.txt	街0339（後編）L34-06_別角度の同じ物流集中.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0339（後編）L34-06_別角度の同じ物流集中.txt
+0603	mirrored_text_body_available	/works/judgement-series/text/0603.txt	街0340（後編）L34-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0340（後編）L34-07_小回収：手元を整える.txt
+0604	mirrored_text_body_available	/works/judgement-series/text/0604.txt	街0341（後編）L34-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0341（後編）L34-08_翌日、余波は薄く.txt
+0605	mirrored_text_body_available	/works/judgement-series/text/0605.txt	街0342（後編）L34-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0342（後編）L34-09_次へ繋ぐ一行.txt
+0606	mirrored_text_body_available	/works/judgement-series/text/0606.txt	街0343（後編）L34-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0343（後編）L34-10_石鳩亭で締める.txt
+0607	mirrored_text_body_available	/works/judgement-series/text/0607.txt	街0344（後編）L35-01_祭り準備、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0344（後編）L35-01_祭り準備、面から.txt
+0608	mirrored_text_body_available	/works/judgement-series/text/0608.txt	街0345（後編）L35-02_治安圧上昇の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0345（後編）L35-02_治安圧上昇の芽.txt
+0609	mirrored_text_body_available	/works/judgement-series/text/0609.txt	街0346（後編）L35-03_祭り準備が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0346（後編）L35-03_祭り準備が見える.txt
+0610	mirrored_text_body_available	/works/judgement-series/text/0610.txt	街0347（後編）L35-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0347（後編）L35-04_「順番。」でほどく.txt
+0611	mirrored_text_body_available	/works/judgement-series/text/0611.txt	街0348（後編）L35-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0348（後編）L35-05_整う、でも残る.txt
+0612	mirrored_text_body_available	/works/judgement-series/text/0612.txt	街0349（後編）L35-06_別角度の同じ治安圧上昇.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0349（後編）L35-06_別角度の同じ治安圧上昇.txt
+0613	mirrored_text_body_available	/works/judgement-series/text/0613.txt	街0350（後編）L35-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0350（後編）L35-07_小回収：手元を整える.txt
+0614	mirrored_text_body_available	/works/judgement-series/text/0614.txt	街0351（後編）L35-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0351（後編）L35-08_翌日、余波は薄く.txt
+0615	mirrored_text_body_available	/works/judgement-series/text/0615.txt	街0352（後編）L35-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0352（後編）L35-09_次へ繋ぐ一行.txt
+0616	mirrored_text_body_available	/works/judgement-series/text/0616.txt	街0353（後編）L35-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0353（後編）L35-10_石鳩亭で締める.txt
+0617	mirrored_text_body_available	/works/judgement-series/text/0617.txt	街0354（後編）L36-01_祭り当日、全回転.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0354（後編）L36-01_祭り当日、全回転.txt
+0618	mirrored_text_body_available	/works/judgement-series/text/0618.txt	街0355（後編）L36-02_全機能同時回転の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0355（後編）L36-02_全機能同時回転の芽.txt
+0619	mirrored_text_body_available	/works/judgement-series/text/0619.txt	街0356（後編）L36-03_祭り当日が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0356（後編）L36-03_祭り当日が見える.txt
+0620	mirrored_text_body_available	/works/judgement-series/text/0620.txt	街0357（後編）L36-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0357（後編）L36-04_「順番。」でほどく.txt
+0621	mirrored_text_body_available	/works/judgement-series/text/0621.txt	街0358（後編）L36-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0358（後編）L36-05_整う、でも残る.txt
+0622	mirrored_text_body_available	/works/judgement-series/text/0622.txt	街0359（後編）L36-06_別角度の同じ全機能同時回転.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0359（後編）L36-06_別角度の同じ全機能同時回転.txt
+0623	mirrored_text_body_available	/works/judgement-series/text/0623.txt	街0360（後編）L36-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0360（後編）L36-07_小回収：手元を整える.txt
+0624	mirrored_text_body_available	/works/judgement-series/text/0624.txt	街0361（後編）L36-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0361（後編）L36-08_翌日、余波は薄く.txt
+0625	mirrored_text_body_available	/works/judgement-series/text/0625.txt	街0362（後編）L36-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0362（後編）L36-09_次へ繋ぐ一行.txt
+0626	mirrored_text_body_available	/works/judgement-series/text/0626.txt	街0363（後編）L36-10_湯の向こうの太鼓.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0363（後編）L36-10_湯の向こうの太鼓.txt
+0627	mirrored_text_body_available	/works/judgement-series/text/0627.txt	街0364（後編）L37-01_余波、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0364（後編）L37-01_余波、面から.txt
+0628	mirrored_text_body_available	/works/judgement-series/text/0628.txt	街0365（後編）L37-02_軽事故回収の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0365（後編）L37-02_軽事故回収の芽.txt
+0629	mirrored_text_body_available	/works/judgement-series/text/0629.txt	街0366（後編）L37-03_余波が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0366（後編）L37-03_余波が見える.txt
+0630	mirrored_text_body_available	/works/judgement-series/text/0630.txt	街0367（後編）L37-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0367（後編）L37-04_「順番。」でほどく.txt
+0631	mirrored_text_body_available	/works/judgement-series/text/0631.txt	街0368（後編）L37-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0368（後編）L37-05_整う、でも残る.txt
+0632	mirrored_text_body_available	/works/judgement-series/text/0632.txt	街0369（後編）L37-06_別角度の同じ軽事故回収.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0369（後編）L37-06_別角度の同じ軽事故回収.txt
+0633	mirrored_text_body_available	/works/judgement-series/text/0633.txt	街0370（後編）L37-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0370（後編）L37-07_小回収：手元を整える.txt
+0634	mirrored_text_body_available	/works/judgement-series/text/0634.txt	街0371（後編）L37-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0371（後編）L37-08_翌日、余波は薄く.txt
+0635	mirrored_text_body_available	/works/judgement-series/text/0635.txt	街0372（後編）L37-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0372（後編）L37-09_次へ繋ぐ一行.txt
+0636	mirrored_text_body_available	/works/judgement-series/text/0636.txt	街0373（後編）L37-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0373（後編）L37-10_石鳩亭で締める.txt
+0637	mirrored_text_body_available	/works/judgement-series/text/0637.txt	街0374（後編）L38-01_回復、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0374（後編）L38-01_回復、面から.txt
+0638	mirrored_text_body_available	/works/judgement-series/text/0638.txt	街0375（後編）L38-02_街の疲労の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0375（後編）L38-02_街の疲労の芽.txt
+0639	mirrored_text_body_available	/works/judgement-series/text/0639.txt	街0376（後編）L38-03_回復が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0376（後編）L38-03_回復が見える.txt
+0640	mirrored_text_body_available	/works/judgement-series/text/0640.txt	街0377（後編）L38-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0377（後編）L38-04_「順番。」でほどく.txt
+0641	mirrored_text_body_available	/works/judgement-series/text/0641.txt	街0378（後編）L38-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0378（後編）L38-05_整う、でも残る.txt
+0642	mirrored_text_body_available	/works/judgement-series/text/0642.txt	街0379（後編）L38-06_別角度の同じ街の疲労.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0379（後編）L38-06_別角度の同じ街の疲労.txt
+0643	mirrored_text_body_available	/works/judgement-series/text/0643.txt	街0380（後編）L38-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0380（後編）L38-07_小回収：手元を整える.txt
+0644	mirrored_text_body_available	/works/judgement-series/text/0644.txt	街0381（後編）L38-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0381（後編）L38-08_翌日、余波は薄く.txt
+0645	mirrored_text_body_available	/works/judgement-series/text/0645.txt	街0382（後編）L38-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0382（後編）L38-09_次へ繋ぐ一行.txt
+0646	mirrored_text_body_available	/works/judgement-series/text/0646.txt	街0383（後編）L38-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0383（後編）L38-10_石鳩亭で締める.txt
+0647	mirrored_text_body_available	/works/judgement-series/text/0647.txt	街0384（後編）L39-01_意識付け、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0384（後編）L39-01_意識付け、面から.txt
+0648	mirrored_text_body_available	/works/judgement-series/text/0648.txt	街0385（後編）L39-02_城の鐘の圧の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0385（後編）L39-02_城の鐘の圧の芽.txt
+0649	mirrored_text_body_available	/works/judgement-series/text/0649.txt	街0386（後編）L39-03_意識付けが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0386（後編）L39-03_意識付けが見える.txt
+0650	mirrored_text_body_available	/works/judgement-series/text/0650.txt	街0387（後編）L39-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0387（後編）L39-04_「順番。」でほどく.txt
+0651	mirrored_text_body_available	/works/judgement-series/text/0651.txt	街0388（後編）L39-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0388（後編）L39-05_整う、でも残る.txt
+0652	mirrored_text_body_available	/works/judgement-series/text/0652.txt	街0389（後編）L39-06_別角度の同じ城の鐘の圧.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0389（後編）L39-06_別角度の同じ城の鐘の圧.txt
+0653	mirrored_text_body_available	/works/judgement-series/text/0653.txt	街0390（後編）L39-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0390（後編）L39-07_小回収：手元を整える.txt
+0654	mirrored_text_body_available	/works/judgement-series/text/0654.txt	街0391（後編）L39-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0391（後編）L39-08_翌日、余波は薄く.txt
+0655	mirrored_text_body_available	/works/judgement-series/text/0655.txt	街0392（後編）L39-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0392（後編）L39-09_次へ繋ぐ一行.txt
+0656	mirrored_text_body_available	/works/judgement-series/text/0656.txt	街0393（後編）L39-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0393（後編）L39-10_石鳩亭で締める.txt
+0657	mirrored_text_body_available	/works/judgement-series/text/0657.txt	街0394（後編）L40-01_匂い、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0394（後編）L40-01_匂い、面から.txt
+0658	mirrored_text_body_available	/works/judgement-series/text/0658.txt	街0395（後編）L40-02_帰還者の影の芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0395（後編）L40-02_帰還者の影の芽.txt
+0659	mirrored_text_body_available	/works/judgement-series/text/0659.txt	街0396（後編）L40-03_匂いが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0396（後編）L40-03_匂いが見える.txt
+0660	mirrored_text_body_available	/works/judgement-series/text/0660.txt	街0397（後編）L40-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0397（後編）L40-04_「順番。」でほどく.txt
+0661	mirrored_text_body_available	/works/judgement-series/text/0661.txt	街0398（後編）L40-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0398（後編）L40-05_整う、でも残る.txt
+0662	mirrored_text_body_available	/works/judgement-series/text/0662.txt	街0399（後編）L40-06_別角度の同じ帰還者の影.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0399（後編）L40-06_別角度の同じ帰還者の影.txt
+0663	mirrored_text_body_available	/works/judgement-series/text/0663.txt	街0400（後編）L40-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0400（後編）L40-07_小回収：手元を整える.txt
+0664	mirrored_text_body_available	/works/judgement-series/text/0664.txt	街0401（後編）L40-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0401（後編）L40-08_翌日、余波は薄く.txt
+0665	mirrored_text_body_available	/works/judgement-series/text/0665.txt	街0402（後編）L40-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0402（後編）L40-09_次へ繋ぐ一行.txt
+0666	mirrored_text_body_available	/works/judgement-series/text/0666.txt	街0403（後編）L40-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0403（後編）L40-10_石鳩亭で締める.txt
+0667	mirrored_text_body_available	/works/judgement-series/text/0667.txt	街0404（後編）L41-01_空間だけ、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0404（後編）L41-01_空間だけ、面から.txt
+0668	mirrored_text_body_available	/works/judgement-series/text/0668.txt	街0405（後編）L41-02_祈る人が増えた気がするの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0405（後編）L41-02_祈る人が増えた気がするの芽.txt
+0669	mirrored_text_body_available	/works/judgement-series/text/0669.txt	街0406（後編）L41-03_空間だけが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0406（後編）L41-03_空間だけが見える.txt
+0670	mirrored_text_body_available	/works/judgement-series/text/0670.txt	街0407（後編）L41-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0407（後編）L41-04_「順番。」でほどく.txt
+0671	mirrored_text_body_available	/works/judgement-series/text/0671.txt	街0408（後編）L41-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0408（後編）L41-05_整う、でも残る.txt
+0672	mirrored_text_body_available	/works/judgement-series/text/0672.txt	街0409（後編）L41-06_別角度の同じ祈る人が増えた気がする.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0409（後編）L41-06_別角度の同じ祈る人が増えた気がする.txt
+0673	mirrored_text_body_available	/works/judgement-series/text/0673.txt	街0410（後編）L41-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0410（後編）L41-07_小回収：手元を整える.txt
+0674	mirrored_text_body_available	/works/judgement-series/text/0674.txt	街0411（後編）L41-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0411（後編）L41-08_翌日、余波は薄く.txt
+0675	mirrored_text_body_available	/works/judgement-series/text/0675.txt	街0412（後編）L41-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0412（後編）L41-09_次へ繋ぐ一行.txt
+0676	mirrored_text_body_available	/works/judgement-series/text/0676.txt	街0413（後編）L41-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0413（後編）L41-10_石鳩亭で締める.txt
+0677	mirrored_text_body_available	/works/judgement-series/text/0677.txt	街0414（後編）L42-01_匂い、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0414（後編）L42-01_匂い、面から.txt
+0678	mirrored_text_body_available	/works/judgement-series/text/0678.txt	街0415（後編）L42-02_制度差の噂が具体化し始めるの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0415（後編）L42-02_制度差の噂が具体化し始めるの芽.txt
+0679	mirrored_text_body_available	/works/judgement-series/text/0679.txt	街0416（後編）L42-03_匂いが見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0416（後編）L42-03_匂いが見える.txt
+0680	mirrored_text_body_available	/works/judgement-series/text/0680.txt	街0417（後編）L42-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0417（後編）L42-04_「順番。」でほどく.txt
+0681	mirrored_text_body_available	/works/judgement-series/text/0681.txt	街0418（後編）L42-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0418（後編）L42-05_整う、でも残る.txt
+0682	mirrored_text_body_available	/works/judgement-series/text/0682.txt	街0419（後編）L42-06_別角度の同じ制度差の噂が具体化し始める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0419（後編）L42-06_別角度の同じ制度差の噂が具体化し始める.txt
+0683	mirrored_text_body_available	/works/judgement-series/text/0683.txt	街0420（後編）L42-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0420（後編）L42-07_小回収：手元を整える.txt
+0684	mirrored_text_body_available	/works/judgement-series/text/0684.txt	街0421（後編）L42-08_翌日、余波は薄く.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0421（後編）L42-08_翌日、余波は薄く.txt
+0685	mirrored_text_body_available	/works/judgement-series/text/0685.txt	街0422（後編）L42-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0422（後編）L42-09_次へ繋ぐ一行.txt
+0686	mirrored_text_body_available	/works/judgement-series/text/0686.txt	街0423（後編）L42-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0423（後編）L42-10_石鳩亭で締める.txt
+0687	mirrored_text_body_available	/works/judgement-series/text/0687.txt	街0424（後編）L43-01_門前、面から.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0424（後編）L43-01_門前、面から.txt
+0688	mirrored_text_body_available	/works/judgement-series/text/0688.txt	街0425（後編）L43-02_呼び出し札が増え始めるの芽.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0425（後編）L43-02_呼び出し札が増え始めるの芽.txt
+0689	mirrored_text_body_available	/works/judgement-series/text/0689.txt	街0426（後編）L43-03_空いた席が見える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0426（後編）L43-03_空いた席が見える.txt
+0690	mirrored_text_body_available	/works/judgement-series/text/0690.txt	街0427（後編）L43-04_「順番。」でほどく.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0427（後編）L43-04_「順番。」でほどく.txt
+0691	mirrored_text_body_available	/works/judgement-series/text/0691.txt	街0428（後編）L43-05_整う、でも残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0428（後編）L43-05_整う、でも残る.txt
+0692	mirrored_text_body_available	/works/judgement-series/text/0692.txt	街0429（後編）L43-06_別角度の同じ呼び出し札が増え始める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0429（後編）L43-06_別角度の同じ呼び出し札が増え始める.txt
+0693	mirrored_text_body_available	/works/judgement-series/text/0693.txt	街0430（後編）L43-07_小回収：手元を整える.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0430（後編）L43-07_小回収：手元を整える.txt
+0694	mirrored_text_body_available	/works/judgement-series/text/0694.txt	街0431（後編）L43-08_朝、置き札が残る.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0431（後編）L43-08_朝、置き札が残る.txt
+0695	mirrored_text_body_available	/works/judgement-series/text/0695.txt	街0432（後編）L43-09_次へ繋ぐ一行.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0432（後編）L43-09_次へ繋ぐ一行.txt
+0696	mirrored_text_body_available	/works/judgement-series/text/0696.txt	街0433（後編）L43-10_石鳩亭で締める.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0433（後編）L43-10_石鳩亭で締める.txt
+0697	mirrored_text_body_available	/works/judgement-series/text/0697.txt	街0434（街おまけ）_鍋デカ.txt	/0000_JUDAN_SERIES/0015_m_4_街三版/街0434（街おまけ）_鍋デカ.txt
+
+[canon-marker] CANON (0/1 mirrored)
+0864	indexed_pending_text_body	/works/judgement-series/text/0864.txt	CANON.txt	/0000_JUDAN_SERIES/CANON.txt

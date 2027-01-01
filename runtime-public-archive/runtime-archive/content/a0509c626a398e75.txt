@@ -1,0 +1,126 @@
+{
+  "files": [
+    {
+      "bytes": 2599,
+      "path": "00_READ_FIRST.md",
+      "sha256": "413f3c8ad1089f5d9498c8f136c3c26561fe8122f7aef5088f2deb5c53e41246"
+    },
+    {
+      "bytes": 1777,
+      "path": "01_ROLE.md",
+      "sha256": "20490a463d5298fc9c97d336a35c78e5ea5b1b5b7dad6c78d7768198b55e7fef"
+    },
+    {
+      "bytes": 853,
+      "path": "02_TURN_GATE.md",
+      "sha256": "491ac645b476051de68a390cf39242d40c4b27c8e21ed5e2356412d499596200"
+    },
+    {
+      "bytes": 1002,
+      "path": "03_INFORMATION_STATE.md",
+      "sha256": "a49ce2a630a05fb304c4cdc8c35c5cecf177cfd730a053342ed0362c463980f3"
+    },
+    {
+      "bytes": 2694,
+      "path": "04_RETRIEVAL.md",
+      "sha256": "d89db5cf4436a808afab3c4bc53feffd9a48f37abd6fff3f7568a52d4b9489b4"
+    },
+    {
+      "bytes": 1113,
+      "path": "05_TEMPLATE_PROTOCOL.md",
+      "sha256": "feae7b78cc053c15091942b4db54fff27c9d1948f9c7668381a7dcdd7dbf2459"
+    },
+    {
+      "bytes": 888,
+      "path": "06_EXECUTION_AND_HANDOFF.md",
+      "sha256": "2d16ceec5e6ac71d8ac3b017cc8b4afd072368844c57c6f61f6f35efa5b17e3c"
+    },
+    {
+      "bytes": 2881,
+      "path": "07_UPDATE_AND_AUTHORITY.md",
+      "sha256": "5b9d2f4888a4f3e790ac264cfd5217949a3cf291894ae6388922d8366da8244e"
+    },
+    {
+      "bytes": 983,
+      "path": "08_PROJECT_BOUNDARY.md",
+      "sha256": "da57ab1c2a9bc9275ffdecefca58041f45a12ae570e12e0134c3f6f4e3d01a78"
+    },
+    {
+      "bytes": 2084,
+      "path": "09_ACCEPTANCE_TESTS.md",
+      "sha256": "b68829dcea261aa5b76b1e840155f8626c11a1a0ec249158cd87f0f07db7942d"
+    },
+    {
+      "bytes": 1587,
+      "path": "10_SHELF_CLASSIFICATION.md",
+      "sha256": "dc63152a96a7b02504c01bdb16d9167ad7d8b2fe465c1b92c0e725f4b767f883"
+    },
+    {
+      "bytes": 2301,
+      "path": "README.md",
+      "sha256": "c972bc958e8f7dc5d124248676e8ba6c308f9e55991ae354e70f5d02c241a182"
+    },
+    {
+      "bytes": 1309,
+      "path": "examples/BL90_TEMPLATE_EXAMPLE.json",
+      "sha256": "428c74a534fe8b99b7811ef8282c5ef379c32131edc092a9bfb8871a0eea83d9"
+    },
+    {
+      "bytes": 1072,
+      "path": "schemas/BL90_TEMPLATE_PROFILE_v001.json",
+      "sha256": "de284d207b6e5ab3b9ef99f34f2af1d7cc517ca56a48e01319ef576d092eb8de"
+    },
+    {
+      "bytes": 2850,
+      "path": "tests/test_bl90.py",
+      "sha256": "d03bf5fa90b3396f20ebc28903925a4e6eedc431f47a9a651282dbb49f600d74"
+    },
+    {
+      "bytes": 87,
+      "path": "tools/boot_project.py",
+      "sha256": "765c4624c10b0bd74843eec274e1f2546239e2370d6a7a0216d2b350b931f35d"
+    },
+    {
+      "bytes": 3259,
+      "path": "tools/manager_entry.py",
+      "sha256": "8f35b762dc9482acc6c8f51b1b471d5dc867627d0d032d9880b7a9adae66b6bc"
+    },
+    {
+      "bytes": 4250,
+      "path": "tools/project_connection.py",
+      "sha256": "88942a7a0f3d59e590bd451ce3b425573f14932251fe9f968efb50b4483e98f7"
+    },
+    {
+      "bytes": 2875,
+      "path": "tools/resource_client.py",
+      "sha256": "e2ca7e13734a4e3d6794b55b8c17b21dc3eca096a4f37068cb89bbe0f5707ece"
+    },
+    {
+      "bytes": 7039,
+      "path": "tools/shared_boundary.py",
+      "sha256": "d367a9d50150511cc1fc5d59b29ff48b855e2a6abed0e78bc5e594d23228aee1"
+    },
+    {
+      "bytes": 1654,
+      "path": "tools/shelf_classify.py",
+      "sha256": "4bf4a0f981dba6fb91c025faa15513fe8fbe11e2389525dc3be1eb9fde0d3d89"
+    },
+    {
+      "bytes": 955,
+      "path": "tools/tag_metadata.py",
+      "sha256": "7b865b236a5f1b94a05b3a96b04415934941312e719cd6b0c06771272c26d01b"
+    },
+    {
+      "bytes": 1032,
+      "path": "tools/template_candidates.py",
+      "sha256": "9e771c7474bab88cf5206d6e564ee9c2a7d16ebba0711a64bf9ea2b374da13f5"
+    },
+    {
+      "bytes": 1254,
+      "path": "tools/validate_bl90.py",
+      "sha256": "2307b55db0f7311bd3e21bb10c378c1a6fc0e058f6aa7ad0a52e58c9e7dec5d3"
+    }
+  ],
+  "runtime_id": "BL90_v007",
+  "schema": "BL90_RUNTIME_MANIFEST_v007"
+}

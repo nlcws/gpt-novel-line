@@ -1,0 +1,67 @@
+GPT_NOVEL_LINE_VERIFICATION_MATERIAL
+ID: 0044
+TITLE: 5. 接続カード・テンプレ.txt
+CATEGORY: templates
+CATEGORY_LABEL: テンプレート
+SOURCE_KIND: zip_entry
+SOURCE_CONTAINER: 単話readyカード・空欄テンプレ.zip
+SOURCE_PATH: 単話readyカード・空欄テンプレ/5. 接続カード・テンプレ.txt
+SOURCE_ENCODING: utf-8-sig
+CANON_STATUS: verification_material_not_canonical_body
+POLICY: This is a verification, operation, report, template, or comparison material. Do not treat it as work canon or runtime canon.
+
+--- BODY ---
+
+5. 接続カード・テンプレ
+# 接続カード 第__話 → 第__話
+
+## 1. 前話終了時点
+
+- 人物状態：
+- 関係状態：
+- 場所状態：
+- 物・道具状態：
+- 空気状態：
+- 未処理の残留点：
+
+---
+
+## 2. 次話開始時点で保持するもの
+
+- 
+- 
+- 
+
+---
+
+## 3. 次話で処理してよいもの
+
+- 
+- 
+- 
+
+---
+
+## 4. 次話でまだ処理しないもの
+
+- 
+- 
+- 
+
+---
+
+## 5. 矛盾注意
+
+- 
+- 
+- 
+
+---
+
+## 6. 呼称・位置・所有の継続
+
+- 呼称：
+- 位置：
+- 所有：
+- 使用権：
+- 距離感：

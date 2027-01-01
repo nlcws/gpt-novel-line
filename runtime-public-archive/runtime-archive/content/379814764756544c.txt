@@ -1,0 +1,34 @@
+{
+  "binding_version": "v004",
+  "patch_id": "DS90_PUBLIC_WRITING_PATCH_v004",
+  "patch_key_id": "DS90.PUBLIC_WRITING.CORE",
+  "activation_model": "ATOMIC_SAME_TURN_COLOAD_ONLY",
+  "required_base": {
+    "runtime_family": "DS90",
+    "version_binding": "NONE",
+    "sha256_binding": "NONE",
+    "compatibility_requirements": [
+      "DS90_ROLE_IDENTITY",
+      "TURN_GATE_BOUNDARY",
+      "FICTION_WRITING_TO_PW90",
+      "FICTION_REVISION_TO_TS90"
+    ]
+  },
+  "same_user_turn_required": true,
+  "same_attachment_batch_required": true,
+  "mounted_presence_is_not_activation_evidence": true,
+  "retroactive_activation_forbidden": true,
+  "recovery_after_nonatomic_delivery": "REUPLOAD_RUNTIME_AND_PATCH_TOGETHER_IN_ONE_NEW_TURN",
+  "valid_activation_result": "PATCH_ACTIVE_ATOMIC_COLOAD",
+  "patch_alone": "PATCH_INACTIVE_ATOMIC_PAIR_REQUIRED",
+  "runtime_alone": "PATCH_INACTIVE_ATOMIC_PAIR_REQUIRED",
+  "nonatomic_pair": "PATCH_INACTIVE_NONATOMIC_DELIVERY",
+  "unknown_ingress_evidence": "PATCH_INACTIVE_ATOMIC_EVIDENCE_REQUIRED",
+  "family_mismatch": "STOP_PATCH_BASE_FAMILY_MISMATCH",
+  "compatibility_failure": "STOP_PATCH_BASE_INCOMPATIBLE",
+  "compatibility_unknown": "STOP_PATCH_BASE_UNVERIFIED",
+  "session_latch": "ALLOWED_ONLY_AFTER_VALID_ATOMIC_COLOAD",
+  "runtime_version_changes_activation_identity": false,
+  "runtime_sha_changes_activation_identity": false,
+  "lineage_effect": "NONE"
+}

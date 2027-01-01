@@ -1,0 +1,91 @@
+{
+  "schema": "RUNTIME_FAMILY_CATALOG_v1",
+  "canonical": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.json",
+  "families": [
+    {
+      "id": "novel-production",
+      "title": "GPT小説執筆ライン",
+      "status": "PUBLIC",
+      "embedded_archive": "0000 default / 400 and 300 preserved",
+      "portal": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/"
+    },
+    {
+      "id": "image-production",
+      "title": "絵師さん / IM80",
+      "status": "PUBLIC_SELECTION_20261230",
+      "mode_lifecycle": [
+        "ROUGH",
+        "CANONIZATION",
+        "CANON_ASSET",
+        "ILLUSTRATION"
+      ],
+      "task_pack_policy": "019_* is created only when user supplies event/special/collab source.",
+      "previous_portal_distribution": {
+        "zero_start_set_v001": "https://ai-image-runtime.harmoniets.chatgpt.site/downloads/TMP_IM80_ZERO_START_SET_v001.zip",
+        "IM80_v013_CANDIDATE_v005": "https://ai-image-runtime.harmoniets.chatgpt.site/downloads/TMP_IM80_v013_IMAGE_RUNTIME_CANDIDATE_v005.zip",
+        "000_IC": "https://ai-image-runtime.harmoniets.chatgpt.site/downloads/000_IC.zip",
+        "011_G_v000": "https://ai-image-runtime.harmoniets.chatgpt.site/downloads/011_G_v000.zip",
+        "012_CA_v000": "https://ai-image-runtime.harmoniets.chatgpt.site/downloads/012_CA_v000.zip"
+      },
+      "downloads": {
+        "IM80": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip",
+        "IM80_SETUP": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_ZERO_START_SET_v002.zip",
+        "IM80_CANON": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_CANON_TEMPLATE_STANDARD_v002.zip"
+      }
+    },
+    {
+      "id": "business-operations",
+      "title": "司書さん / BL90",
+      "status": "PUBLIC_SELECTION_20261230",
+      "previous_portal_distribution": {
+        "zero_start_v004": "https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/BL90_ZERO_START_MOUNT_v004_CANDIDATE.zip",
+        "BL90_v004": "https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/BL90_v004_BUSINESS_LIBRARIAN_RUNTIME_CANDIDATE.zip",
+        "000_BC": "https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/000_BC.zip",
+        "MT00_v001": "https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/MT00_v001_BC_TRANSFER_RUNTIME_CANDIDATE.zip",
+        "reference_demo_v002": "https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/BL90_REFERENCE_DEMO_COMPLETE_MOUNT_v002_CANDIDATE.zip"
+      },
+      "downloads": {
+        "BL90": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip",
+        "DS90_BL90_SETUP": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_BL90_ZERO_START_ASSEMBLY_INPUT_v002.zip"
+      }
+    },
+    {
+      "id": "shared-protection",
+      "title": "Vault Runtime / 豆金庫",
+      "status": "PUBLIC_SELECTION_20261230",
+      "standard_installed": false,
+      "boundary": "Do not claim an integrated Vault plus packaging transport flow as implemented or verified.",
+      "previous_portal_distribution": "https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/VAULT_RUNTIME_v002.zip",
+      "downloads": {
+        "VAULT": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_VAULT_RUNTIME_v002_CANDIDATE.zip"
+      }
+    },
+    {
+      "id": "kc90",
+      "title": "保守・支援",
+      "status": "PUBLIC_SELECTION_20261230",
+      "downloads": {
+        "KC90": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_KC90_RUNTIME_v001.zip",
+        "CL10": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CL10_v007_OWNED_LIBRARY_ADAPTER_WRAPPED_v001.zip",
+        "ROBUSTNESS_AUDIT": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_ROBUSTNESS_AUDIT_RUNTIME_v002_MINIMAL.zip",
+        "DS90_PUBLIC_WRITING": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_PUBLIC_WRITING_PATCH_v004.zip",
+        "TALES_IMPORT": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_TALES_IMPORT_RUNTIME_v001.zip"
+      }
+    },
+    {
+      "id": "foundations",
+      "title": "運用教材",
+      "status": "PUBLIC_SELECTION_20261230",
+      "downloads": {
+        "FOUNDATIONS": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_FOUNDATIONS_CHATDROP_v003.zip",
+        "LOOP_DRILL": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_LOOP_DRILL_v001.zip",
+        "FAILURE_LAB": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_FAILURE_LAB_v001.zip"
+      }
+    }
+  ],
+  "control_state_boundary": "000_C, 000_IC, and 000_BC are purpose-specific and are not interchangeable. IM80 additionally separates 011_G as local image gate and 012_CA as accepted reusable visual canon shelf.",
+  "business_nal_status": "NOT_IMPLEMENTED",
+  "stable_release": "2026-12-30",
+  "stable_release_index": "https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json",
+  "scope_note": "17指定ZIPをバイト同一で配布。内部のCANDIDATE・beta・HOLDは変更しない。旧公開層のTS90、MT00、SP00、EA等の単体ZIPは今回の指定棚になく、履歴・既存配布として保持。独立のIM80/BL90ポータルは今回の更新対象外。"
+}

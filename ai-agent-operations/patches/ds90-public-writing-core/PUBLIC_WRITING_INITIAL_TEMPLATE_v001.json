@@ -1,0 +1,22 @@
+{
+  "schema": "PUBLIC_WRITING_INITIAL_TEMPLATE_v001",
+  "template": true,
+  "authority": "RECOMMENDED_INITIAL_VALUES_ONLY",
+  "patch_key_id": "DS90.PUBLIC_WRITING.CORE",
+  "can_activate_patch": false,
+  "overwrite_existing_user_policy": false,
+  "initial_values": {
+    "nonfiction_public_writing_only": true,
+    "technical_explanation": "accuracy_first",
+    "dialogue": "readability_first",
+    "fact_invention": false,
+    "note_one_article_one_magazine": true,
+    "search_terms": "observe_before_fixing",
+    "note_article_output_bundle": [
+      "ARTICLE_BODY",
+      "PRIMARY_MAGAZINE_DESTINATION",
+      "TAG_SUGGESTION"
+    ],
+    "general_article_version_management": false
+  }
+}

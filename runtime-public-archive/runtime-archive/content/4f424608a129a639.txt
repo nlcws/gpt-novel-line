@@ -1,0 +1,11 @@
+{
+  "schema": "KC90_RUNTIME_BUILD_METADATA_V001",
+  "release_id": "KC90_RUNTIME_v001",
+  "source_candidate_sha256": "f117df47ca4ca45f2aba3851641c9a6c3f2b68321ee562d1e8b2329d1756c665",
+  "build_date": "2026-12-07",
+  "project_external_keys_embedded": false,
+  "actual_project_service_locators_embedded": false,
+  "test_fixture_locators": "SYNTHETIC_ONLY",
+  "project_mount_modified": false,
+  "dropbox_upload_performed": false
+}

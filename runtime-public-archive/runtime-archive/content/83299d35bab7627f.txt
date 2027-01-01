@@ -1,0 +1,117 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { execute } from "../src/engine.js";
+import { ALWAYS_READ } from "../src/policy.js";
+
+const readLedger = ALWAYS_READ.map((path) => ({ path, exists: true, read: true }));
+
+const validRequest = () => ({
+  readLedger,
+  targetExplicit: true,
+  outputKind: "zip",
+  inputName: "街サンプル原稿",
+  title: "街サンプル原稿",
+  now: "2026-06-21 18:00:14（+09:00）",
+  files: [
+    {
+      path: "010.txt",
+      content: "第10話　十番目\n\n　十番目です。"
+    },
+    {
+      path: "002.md",
+      content: "---\ntitle: 管理用\nmemo: 消す\n---\n# 第二話\n\n本文二話目です。"
+    },
+    {
+      path: "001.txt",
+      content: "作品名：街サンプル原稿\n投稿：2026/06/21 18:00\n第1話　はじまり\n\n　これは本文です。\n\n会話です。"
+    },
+    { path: "__MACOSX/._001.txt", content: "ignored" },
+    { path: ".DS_Store", content: "ignored" },
+    { path: "cover.png", content: "ignored" }
+  ]
+});
+
+test("valid manuscripts become ZIP_READY with about and contiguous episodes", () => {
+  const result = execute(validRequest());
+  assert.equal(result.decision, "ZIP_READY");
+  assert.deepEqual(result.files.map((file) => file.path), [
+    "about.txt",
+    "episode_0001.txt",
+    "episode_0002.txt",
+    "episode_0003.txt"
+  ]);
+  assert.equal(result.report.episodeCount, 3);
+  assert.deepEqual(result.report.episodeTitles, ["第1話　はじまり", "第二話", "第10話　十番目"]);
+});
+
+test("about toc uses titles and not episode filenames", () => {
+  const about = execute(validRequest()).files.find((file) => file.path === "about.txt").content;
+  assert.match(about, /1\. 第1話　はじまり/);
+  assert.doesNotMatch(about, /episode_0001\.txt/);
+});
+
+test("episode output keeps body whitespace and uses counted body marker", () => {
+  const result = execute(validRequest());
+  const episode = result.files.find((file) => file.path === "episode_0001.txt").content;
+  assert.match(episode, /【本文（3行）】\n　これは本文です。\n\n会話です。/);
+  assert.match(episode, /【文字数】\n13文字/);
+});
+
+test("ignored files are reported but not packaged", () => {
+  const result = execute(validRequest());
+  assert.deepEqual(result.report.ignoredFiles.sort(), [
+    ".DS_Store",
+    "__MACOSX/._001.txt",
+    "cover.png"
+  ].sort());
+  assert.ok(result.files.every((file) => !file.path.includes("cover")));
+});
+
+test("canonical sample zip is reference-only unless explicitly targeted", () => {
+  const request = validRequest();
+  request.inputName = "いろいろオマケセットだぜｗ_20260621.zip";
+  const result = execute(request);
+  assert.equal(result.decision, "STOP");
+  assert.ok(result.issues.some((issue) => issue.code === "CANONICAL_SAMPLE_NOT_TARGET"));
+  request.sampleUse = "target_explicit";
+  assert.equal(execute(request).decision, "ZIP_READY");
+});
+
+test("target must be explicit and output must be zip", () => {
+  const request = validRequest();
+  request.targetExplicit = false;
+  request.outputKind = "folder";
+  const result = execute(request);
+  assert.equal(result.decision, "STOP");
+  assert.ok(result.issues.some((issue) => issue.code === "TARGET_NOT_EXPLICIT"));
+  assert.ok(result.issues.some((issue) => issue.code === "OUTPUT_KIND_MUST_BE_ZIP"));
+});
+
+test("missing always-read source stops", () => {
+  const request = validRequest();
+  request.readLedger = readLedger.slice(1);
+  const result = execute(request);
+  assert.equal(result.decision, "STOP");
+  assert.ok(result.issues.some((issue) => issue.code === "ALWAYS_READ_MISSING"));
+});
+
+test("no txt or md manuscripts stops", () => {
+  const request = validRequest();
+  request.files = [{ path: "cover.png", content: "x" }];
+  const result = execute(request);
+  assert.equal(result.decision, "STOP");
+  assert.ok(result.issues.some((issue) => issue.code === "NO_SOURCE_MANUSCRIPTS"));
+});
+
+test("filename title fallback does not invent fancy titles", () => {
+  const request = validRequest();
+  request.files = [{ path: "003.txt", content: "本文だけです。" }];
+  const result = execute(request);
+  assert.equal(result.decision, "ZIP_READY");
+  assert.deepEqual(result.report.episodeTitles, ["第3話"]);
+});
+
+test("output contains only zip-root files", () => {
+  const result = execute(validRequest());
+  assert.ok(result.files.every((file) => !file.path.includes("/")));
+});

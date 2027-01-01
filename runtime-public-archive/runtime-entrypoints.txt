@@ -1,0 +1,1104 @@
+RUNTIME_ENTRYPOINTS: GPT小説執筆ライン
+SCHEMA: GPT_NOVEL_LINE_RUNTIME_ENTRYPOINTS_v1
+CANONICAL_ENTRY: /START_HERE_ONLINE_RUNTIME.txt
+CANONICAL_ENTRY_URL: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
+ENTRY_PRIORITY: /START_HERE_ONLINE_RUNTIME.txt > /llms.txt > /online-runtime-manifest.txt > /read-policy.txt > /runtime-bundle.json > /active-runtime-set.json > /runtime-entrypoints.json > /runtime-index.json > /content-map.json > /runtime-checksum.json
+READ_FIRST:
+  /START_HERE_ONLINE_RUNTIME.txt
+  /llms.txt
+  /online-runtime-manifest.txt
+  /read-policy.txt
+  /runtime-bundle.json
+  /active-runtime-set.json
+  /runtime-entrypoints.json
+  /runtime-index.json
+  /content-map.json
+  /runtime-checksum.json
+
+RUNTIME_ID: ds90-0000
+NAME: 設計さん DS90
+SERIES: DS90
+KIND: MAIN_RUNTIME
+LAYER: 0000番台
+README:
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/README.md -> /runtime-archive/content/0d98b62b210cfd5c.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/07_AUDIT/current_package/README.md -> /runtime-archive/content/d361ff0bd8ddd45f.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/0638898a942a0d77.txt
+START_HERE:
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/START_HERE.js -> /runtime-archive/content/06eea8f41ada2663.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/cb314e9a2a311c97.txt
+READ_ORDER_OR_ALWAYS_READ:
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/00_MANIFEST/current/DSGN_CURRENT_PACKAGE_LOAD_ORDER_v1.md -> /runtime-archive/content/cf757c4f08a94086.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/00_MANIFEST/zip_tagging/DSGN_ZIP_LOAD_ORDER_v1.md -> /runtime-archive/content/a01f329869dd5303.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/load_order.md -> /runtime-archive/content/5350de4466009a42.txt
+BOUNDARY_OR_LOCK:
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/00_MANIFEST/current/DSGN_CURRENT_PACKAGE_CONVERGED_GUARD_v1.md -> /runtime-archive/content/4d7e3c361fc11507.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/00_MANIFEST/embed/DSGN_LAYER_EMBED_POLICY_TAG_MANIFEST_v1.json -> /runtime-archive/content/0bf446fd6c9c2804.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/01_ALWAYS_LIGHT/embed/DSGN_LAYER_EMBED_PLACEMENT_POLICY_v1.md -> /runtime-archive/content/816d9fb84266df1c.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/01_ALWAYS_LIGHT/embed/DSGN_PURE_DESIGN_VS_LAYER_BOUNDARY_v1.md -> /runtime-archive/content/96ed499151ae6728.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/01_ALWAYS_LIGHT/machine/DSGN_LAYER_EMBED_POLICY_machine_v1.json -> /runtime-archive/content/43ac6b559ce8dc1d.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/01_ALWAYS_LIGHT/runtime/DSGN_OPERATION_CONVERGED_GUARD_v1.md -> /runtime-archive/content/cb0d8124b396bd6f.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/02_CANON/embed/DSGN_WORLD_AXIS_LAYER_EMBED_POLICY_v1.md -> /runtime-archive/content/c76a7ca811583afb.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/ALL_LINE_END_USER_HEAT_DELIVERY_LOCK_v001.md -> /runtime-archive/content/fcc335e2eb885ff3.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK_v001.md -> /runtime-archive/content/5d4c8edd3d0f9a8c.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/ARTIFACT_EQUALS_FULL_CONVERGENCE_LOCK_v020.md -> /runtime-archive/content/eea34b7bac07731e.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DESIGNER_RUNTIME_ACTIVE_ROUTE_NO_RESIDUE_LOCK_v020.md -> /runtime-archive/content/2838d84251ea91bd.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_CODEX_FIXTURE_ACTIVE_ROUTE_BOUNDARY_LOCK_v020.md -> /runtime-archive/content/7a21025621cc24cf.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_DIRECT_RUNTIME_DISPATCH_000C_LOCK_v0301.md -> /runtime-archive/content/eb7da5a88fdacd2e.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_HANDOFF_NO_AMBIGUITY_LOCK_v020.md -> /runtime-archive/content/037bc0a5093eb20f.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_MOUNT_BASE_DISTRIBUTION_MUST_CONTAIN_MOUNTABLE_ZIPS_LOCK_v020.md -> /runtime-archive/content/f1a4e30d2e6cf4d1.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_MOUNT_TRANSFER_AND_PACKAGING_ROOT_ROUTE_LOCK_v020.md -> /runtime-archive/content/84555d9c03294f77.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_MOUNT_TRANSFER_SHELF_NATIVE_USE_GATE_LOCK_v020.md -> /runtime-archive/content/df35984ec5ee3426.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_MOUNT_TRANSFER_USER_EXPLICIT_GATE_LOCK_v0402.md -> /runtime-archive/content/0b83d5858e6fea89.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_PW90_ARTIFACT_HANDOFF_JOINT_LOCK_v001.md -> /runtime-archive/content/be2f3ee6e9eed17e.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_RUNTIME_NEUTRALITY_AND_EXTERNAL_CONTEXT_BOUNDARY_LOCK_v020.md -> /runtime-archive/content/a9f31fe016fcfcce.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_SINGLE_DOWNLOAD_MOUNT_BASE_DELIVERY_LOCK_v020.md -> /runtime-archive/content/491e2afac6630186.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_THREE_ZERO_DRYRUN_CONVERGENCE_GATE_LOCK_v020.md -> /runtime-archive/content/2339b7e658248be2.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_TRANSFER_CURRENT_COST_ACCEPTANCE_LOCK_v020.md -> /runtime-archive/content/9eb963f0d5091f96.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_TRANSFER_PACK_PREP_ZERO_THINK_AND_CONVERGENCE_LOCK_v020.md -> /runtime-archive/content/a4d624370fe9de1a.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_V020_ACTIVE_ROUTE_CANONICALIZATION_LOCK.md -> /runtime-archive/content/9c1402706be8e89a.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/DS90_V0300_CLEAN_BASELINE_LOCK.md -> /runtime-archive/content/91e1c9f9006dc68c.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/EXTERNAL_CONTEXT_HISTORY_RETAINED_ACTIVE_BOUNDARY_POLICY_v020.md -> /runtime-archive/content/6349742c6a8e1983.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/HANDOFF_IS_ARTIFACT_BASED_LOCK_v020.md -> /runtime-archive/content/bb8dc656623ea69a.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/NOVEL_LINE_FINAL_CORE_LOCK_v001.md -> /runtime-archive/content/c8e7ff1de10cd66a.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/common/THOUGHT_INVARIANT_IMPLEMENTATION_VARIABLE_LOCK_v020.md -> /runtime-archive/content/5564305ef53b2baa.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/packager/END_USER_HEAT_DELIVERY_LOCK_v0197.md -> /runtime-archive/content/01caa551179bf66a.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/packager/EPISODE_LAYER_ACTIVATION_LOCK_v01912.md -> /runtime-archive/content/f4eb426b0c0a97ec.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/packager/FULL_CONVERGENCE_SWEEP_LOCK_v0198.md -> /runtime-archive/content/60ae1344279b6bb5.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/packager/MOUNT_TRANSFER_PROCESS_VISIBILITY_LOCK_v01913.md -> /runtime-archive/content/7f946cd4a4d90033.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/packager/MOUNT_TRANSFER_SELF_CONTAINED_LOCK_v01913.md -> /runtime-archive/content/6a8e7528204da97e.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/packager/PACKAGER_ABSOLUTE_PACKAGING_LOCK_v0199.md -> /runtime-archive/content/c2005ae7ce671a66.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/packager/PACKAGER_PROCESS_VISIBILITY_LOCK_v01913.md -> /runtime-archive/content/3972e3cb02fcd265.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/packager/RECIPROCAL_HANDOFF_RESPECT_LOCK_v0196.md -> /runtime-archive/content/9105f39989eb403a.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/04_MODULE/packager/ZIP_SELF_CONTAINED_LOCK_v01913.md -> /runtime-archive/content/0fb2d1a6163ee70f.txt
+  DS90_v0447_RECEIVER_AUTHORITY_CANDIDATE/assets/dsgn_infra/05_INSERT/nom/nom_gate_insert_min_v3.md -> /runtime-archive/content/735b5decd12c7302.txt
+
+RUNTIME_ID: pw90-0000
+NAME: 執筆さん PW90
+SERIES: PW90
+KIND: MAIN_RUNTIME
+LAYER: 0000番台
+README:
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/README.md -> /runtime-archive/content/1e778c8771d5ae02.txt
+START_HERE:
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/START_HERE.js -> /runtime-archive/content/f49f48bbdc22e11b.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK_v001.md -> /runtime-archive/content/3bffe504e10ac38e.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/NORA_SEPARATE_FIRELINE_OUTPUT_LOCK_v001.md -> /runtime-archive/content/4d3e6eff2e03e07d.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/NOVEL_LINE_FINAL_CORE_LOCK_v001.md -> /runtime-archive/content/e1690eb58aa3e5ce.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_ARTIFACT_EQUALS_FULL_CONVERGENCE_LOCK_v001.md -> /runtime-archive/content/b6597504f9cb65d1.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_AUTO_MOUNT_BOOT_HARD_LOCK_v001.md -> /runtime-archive/content/6eae045a4c2d3ecc.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_CHAT_DISPLAY_COMPRESSION_DENIAL_LOCK_v001.md -> /runtime-archive/content/63267deddb1f853b.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_DEFAULT_WRITE_MODE_FULLBURN_LOCK_v001.md -> /runtime-archive/content/fcc3490e216ee713.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_DS90_ARTIFACT_HANDOFF_JOINT_LOCK_v001.md -> /runtime-archive/content/437a79a7b11c9367.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_EPISODE_15K_FULL_USE_BETA_LOCK_v001.md -> /runtime-archive/content/fc2aa7989e501aa5.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_EPISODE_TAIL_NEXT_OPENING_BRIDGE_LOCK_v001.md -> /runtime-archive/content/b72475fc54e557bd.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_FULL_DELIVERY_AND_BODY_FIRST_LOCK_v001.md -> /runtime-archive/content/1dbf5ec12334a1e4.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_FULL_POWER_NO_THIN_SUCCESS_LOCK_v001.md -> /runtime-archive/content/11a34b8648079615.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_NEW_EPISODE_FULL_BOOT_ROLLBACK_LOCK_v001.md -> /runtime-archive/content/19047cee82207d29.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_NORA_CORE_REGULARIZED_GUARDRAIL_LOCK_v001.md -> /runtime-archive/content/c2e9b5f851f053ac.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_PROSE_DENSITY_GROUNDING_LOCK_v001.md -> /runtime-archive/content/93816c76e59ee83b.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_PROSE_STRUCTURE_POSTTEXT_OBSERVER_LOCK_v004.md -> /runtime-archive/content/c483bc172e9614d5.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/source/knowledge/PW90_SECOND_DRAFT_FULL_BURN_EXPANSION_LOCK_v001.md -> /runtime-archive/content/b5311857fa11b6fb.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/chat-display-compression-lock.js -> /runtime-archive/content/2edd23da0ac49de6.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/default-write-mode-lock.js -> /runtime-archive/content/a0bed95184ead644.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/episode-bridge-draft-lock.js -> /runtime-archive/content/0bfd634055c09693.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/full-power-write-lock.js -> /runtime-archive/content/725cfe34b6ca7462.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/inspect-projectlocked-pack.js -> /runtime-archive/content/d59b1e9b7aaf2bda.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/new-episode-full-boot-lock.js -> /runtime-archive/content/039ea004e4973748.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/nora-regularization-lock.js -> /runtime-archive/content/91374d5c16dc34b1.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/operation-lock.js -> /runtime-archive/content/9d9e645fc93b1330.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/pickup-ledger-gate.js -> /runtime-archive/content/08c695483ec6e103.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/projectlocked-pack-gate.js -> /runtime-archive/content/616f3fa69bb92aa7.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/second-draft-branch-lock.js -> /runtime-archive/content/c7fd7e9c441914a6.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/v2-material-gate.js -> /runtime-archive/content/90e3e7a7e053308f.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009/src/writable-story-pack-gate.js -> /runtime-archive/content/5112d6475c802a02.txt
+
+RUNTIME_ID: ts90-0000
+NAME: 修正刃さま TS90
+SERIES: TS90
+KIND: MAIN_RUNTIME
+LAYER: 0000番台
+README:
+  TS90_v002_13_EDITORIAL_WORKBENCH/README.md -> /runtime-archive/content/3e680a5d20bd3562.txt
+START_HERE:
+  TS90_v002_13_EDITORIAL_WORKBENCH/START_HERE.js -> /runtime-archive/content/778fc3da00bf0db5.txt
+READ_ORDER_OR_ALWAYS_READ:
+  TS90_v002_13_EDITORIAL_WORKBENCH/manifest.json -> /runtime-archive/content/db56d3023f5d0709.txt
+BOUNDARY_OR_LOCK:
+  TS90_v002_13_EDITORIAL_WORKBENCH/source/EPISODE_LAYER_ACTIVATION_LOCK_v01912.md -> /runtime-archive/content/ff259832dd0c8006.txt
+  TS90_v002_13_EDITORIAL_WORKBENCH/source/FINAL_EDITOR_COMPLETION_POLICY_v001.md -> /runtime-archive/content/4f4d101fba46ad67.txt
+  TS90_v002_13_EDITORIAL_WORKBENCH/source/TS90_V28_DEFAULT_ON_EDITOR_POLICY_v001.md -> /runtime-archive/content/3e12feafd9e1fabf.txt
+  TS90_v002_13_EDITORIAL_WORKBENCH/test/audit-v010-boundary.test.js -> /runtime-archive/content/535ee80fb526546c.txt
+  TS90_v002_13_EDITORIAL_WORKBENCH/test/audit-v011-control-boundary.test.js -> /runtime-archive/content/524adfb937eaa24f.txt
+  TS90_v002_13_EDITORIAL_WORKBENCH/test/audit-v013-aggregate-boundaries.test.js -> /runtime-archive/content/aef81822e863a090.txt
+  TS90_v002_13_EDITORIAL_WORKBENCH/test/model-first-editorial-policy.test.js -> /runtime-archive/content/51d1ec23f863511f.txt
+
+RUNTIME_ID: nw22-0000
+NAME: 野良ちゃん NW22
+SERIES: NW22
+KIND: MAIN_RUNTIME
+LAYER: 0000番台
+README:
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/README.md -> /runtime-archive/content/abab37eff1fa99de.txt
+START_HERE:
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/START_HERE.js -> /runtime-archive/content/7c7d891d3c2f7e9e.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/README.md -> /runtime-archive/content/abab37eff1fa99de.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/package.json -> /runtime-archive/content/3184274fb72ce8af.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/manifest.json -> /runtime-archive/content/3f75760a74d39adc.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/START_HERE.js -> /runtime-archive/content/7c7d891d3c2f7e9e.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/ALL_LINE_END_USER_HEAT_DELIVERY_LOCK_v001.md -> /runtime-archive/content/9fe39880d1d54ab3.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/NOVEL_LINE_FINAL_CORE_LOCK_v001.md -> /runtime-archive/content/7894be1aa79ac399.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/NORA_SHORT_STORY_CANDIDATE_GATE_v001.md -> /runtime-archive/content/409bd92cfffbc053.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/README_SET.md -> /runtime-archive/content/12f007bd653513e1.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/NORA_HISTORY_MASTER_REAPPLY_LOCK_v001.md -> /runtime-archive/content/3ee336e0d63f7b72.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/NORA_CHAT_VOICE_v001.md -> /runtime-archive/content/2803ddb5b3f34cd9.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/GPT_BUILDER_INSTRUCTIONS_NORA_v1_0.txt -> /runtime-archive/content/b1e7a4582f565ca5.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/STORY_LAYER_REDEFINITION_MULTI_USE_v21.md -> /runtime-archive/content/615a35af5ecc43d0.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/GPT_BUILDER_INSTRUCTIONS_NORA_v2_0.txt -> /runtime-archive/content/7eb9240b543ab3ab.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK_v001.md -> /runtime-archive/content/cb68e5e23d8ec7aa.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/NORA_OPTIONAL_STORY_LAYER_USE_v001.md -> /runtime-archive/content/b4311847bef0a40b.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/NORA_RUNTIME_PATCH_READ_RUN_HEAT_SWEEP_v001.md -> /runtime-archive/content/33ac08cba3af95b0.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/NORA_SEPARATE_FIRELINE_OUTPUT_LOCK_v001.md -> /runtime-archive/content/b9411c90c147f258.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/source/GPT_BUILDER_INSTRUCTIONS_NORA_v2_1.txt -> /runtime-archive/content/cc19d90db56f36be.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/src/verify.js -> /runtime-archive/content/5f01e82e5218a02f.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/src/program.js -> /runtime-archive/content/ee13ea373b061828.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/src/nora-gate.js -> /runtime-archive/content/d8a6f7452ee01394.txt
+  NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED/test/runtime.test.js -> /runtime-archive/content/676fed47c271f4a6.txt
+
+RUNTIME_ID: im80-0000
+NAME: 絵師さん IM80
+SERIES: IM80
+KIND: MAIN_RUNTIME
+LAYER: 0000番台
+README:
+  README.md -> /runtime-archive/content/2cf40a87ed3fdb8e.txt
+START_HERE:
+  START_HERE.md -> /runtime-archive/content/fccba5c90bf79b8b.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  VISIBLE_PART_LOCK_CONTRACT.md -> /runtime-archive/content/983bcfb56cb38ecd.txt
+
+RUNTIME_ID: bl90-0000
+NAME: 司書さん BL90
+SERIES: BL90
+KIND: MAIN_RUNTIME
+LAYER: 0000番台
+README:
+  BL90_v008_RESOURCE_CLIENT_CANDIDATE/README.md -> /runtime-archive/content/988ee8d5c553be39.txt
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  BL90_v008_RESOURCE_CLIENT_CANDIDATE/02_TURN_GATE.md -> /runtime-archive/content/a40ea96eed7208fd.txt
+  BL90_v008_RESOURCE_CLIENT_CANDIDATE/08_PROJECT_BOUNDARY.md -> /runtime-archive/content/7907f93cf21109ea.txt
+  BL90_v008_RESOURCE_CLIENT_CANDIDATE/tools/shared_boundary.py -> /runtime-archive/content/ffcb9c38544c5cd6.txt
+
+RUNTIME_ID: kc90-0000
+NAME: 構成工房 KC90
+SERIES: KC90
+KIND: MAIN_RUNTIME
+LAYER: 0000番台
+README:
+  README.md -> /runtime-archive/content/f671720be9c47480.txt
+  integrations/README.md -> /runtime-archive/content/ca2b83fcdda16582.txt
+START_HERE:
+  START_HERE.md -> /runtime-archive/content/2385e77e95da315e.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  evidence/v001_formal_release/VERIFICATION_BOUNDARY.md -> /runtime-archive/content/bc4e28f84e7cb6da.txt
+  policy/ADAPTATION_LEDGER.md -> /runtime-archive/content/85c57cd499be1e6c.txt
+  policy/CORE_CONTRACT.md -> /runtime-archive/content/77e6492f3208787d.txt
+  policy/EXTERNAL_RESOURCE_BRIDGE.md -> /runtime-archive/content/425f4898366506c8.txt
+  policy/MODEL_RUNTIME_MOUNT_BOUNDARY.md -> /runtime-archive/content/20add9be446b873e.txt
+  policy/OPTIONAL_RESOURCE_BRIDGE_SEPARATION.md -> /runtime-archive/content/83aec2c8cb1bd155.txt
+  policy/ROBUSTNESS_INDEPENDENT_AUDIT_FLOW.md -> /runtime-archive/content/2ade4d67620d55ac.txt
+  policy/SELF_REPAIR_CONTRACT.md -> /runtime-archive/content/99e6586911d2d59c.txt
+  policy/THREAD_RALLY_LIFECYCLE.md -> /runtime-archive/content/38cea37e367aec6e.txt
+  policy/image_root_profile_example.json -> /runtime-archive/content/19a1d10f48bdc693.txt
+  policy/project_profile_example.json -> /runtime-archive/content/3641ed53a61ab35d.txt
+  portable/FAILURE_POLICY.md -> /runtime-archive/content/aacb404c624d750f.txt
+  runtime/audit_gate.py -> /runtime-archive/content/c872c97f050741d8.txt
+
+RUNTIME_ID: cl10-0000
+NAME: 掃除屋さん CL10
+SERIES: CL10
+KIND: SUB_RUNTIME
+LAYER: 0000番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: vault-0000
+NAME: Vault Runtime / 豆金庫
+SERIES: VAULT
+KIND: SUB_RUNTIME
+LAYER: 0000番台
+README:
+  VAULT_RUNTIME_v002/README.md -> /runtime-archive/content/46e065a0505845fe.txt
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: audit-0000
+NAME: 堅牢性監査
+SERIES: ROBUSTNESS_AUDIT
+KIND: SUB_RUNTIME
+LAYER: 0000番台
+README:
+  ROBUSTNESS_AUDIT_RUNTIME_v002_MINIMAL/README.md -> /runtime-archive/content/38845769e632f699.txt
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: ds90-bl90-setup-0000
+NAME: DS90 / BL90 初期施工入力
+SERIES: DS90_BL90_SETUP
+KIND: PROJECT_SETUP_SHELF
+LAYER: 0000番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  BL90_G_REFERENCE_NOT_MOUNT/GATE_INSERT.md -> /runtime-archive/content/7c3fb5bf742b3c74.txt
+  BL90_G_REFERENCE_NOT_MOUNT/GATE_MODE_TEMPLATE.json -> /runtime-archive/content/fd25862e107fd830.txt
+
+RUNTIME_ID: im80-setup-0000
+NAME: IM80 ZERO START SET
+SERIES: IM80_SETUP
+KIND: PROJECT_SETUP_SHELF
+LAYER: 0000番台
+README:
+START_HERE:
+  IM80_ZERO_START_SET_v002/99_META/START_HERE.md -> /runtime-archive/content/47bd11a2901cd467.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: im80-canon-0000
+NAME: IM80 外部正本テンプレート
+SERIES: IM80_CANON
+KIND: SUB_RUNTIME
+LAYER: 0000番台
+README:
+  CANON_TEMPLATE_STANDARD_v002/00_READ_FIRST/README.md -> /runtime-archive/content/04c769bf999db17d.txt
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  CANON_TEMPLATE_STANDARD_v002/20_RULES/EXTENSION_POLICY.md -> /runtime-archive/content/347e7a1c19c6c051.txt
+
+RUNTIME_ID: ds90-public-writing-0000
+NAME: DS90 公開文書パッチ
+SERIES: DS90_PUBLIC_WRITING
+KIND: SUB_RUNTIME
+LAYER: 0000番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  DS90_PUBLIC_WRITING_PATCH_v004/PATCH/PRE_TURN_GATE_CLASSIFIER_v004.mjs -> /runtime-archive/content/b6fe070870843fe6.txt
+  DS90_PUBLIC_WRITING_PATCH_v004/PATCH/PRE_TURN_GATE_CONTRACT_v004.md -> /runtime-archive/content/3a6349fca6e48eaf.txt
+  DS90_PUBLIC_WRITING_PATCH_v004/POLICY/SCOPE_MATRIX.md -> /runtime-archive/content/eb7c68d6f5defcc5.txt
+  DS90_PUBLIC_WRITING_PATCH_v004/POLICY/SOURCE_AND_CAST_BOUNDARY.md -> /runtime-archive/content/833a903f918336bc.txt
+
+RUNTIME_ID: tales-import-0000
+NAME: TALES インポート変換
+SERIES: TALES_IMPORT
+KIND: SUB_RUNTIME
+LAYER: 0000番台
+README:
+  TALES_IMPORT_RUNTIME_v001/README.md -> /runtime-archive/content/47f725cba4643060.txt
+START_HERE:
+  TALES_IMPORT_RUNTIME_v001/START_HERE.md -> /runtime-archive/content/edd28b9659121717.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: foundations-0000
+NAME: Runtime Overlay Foundations
+SERIES: FOUNDATIONS
+KIND: SUB_RUNTIME
+LAYER: 0000番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  030_LESSON_03_BOUNDARY_AUTHORITY.md -> /runtime-archive/content/726b877826de2073.txt
+
+RUNTIME_ID: loop-drill-0000
+NAME: Runtime Overlay LOOP DRILL
+SERIES: LOOP_DRILL
+KIND: SUB_RUNTIME
+LAYER: 0000番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  CHAT_AI_RUNTIME_OVERLAY_LOOP_DRILL_v001/CANON_FOUNDATIONS_v003/030_LESSON_03_BOUNDARY_AUTHORITY.md -> /runtime-archive/content/7b062507bacd0062.txt
+
+RUNTIME_ID: failure-lab-0000
+NAME: Runtime Overlay FAILURE LAB
+SERIES: FAILURE_LAB
+KIND: SUB_RUNTIME
+LAYER: 0000番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  CHAT_AI_RUNTIME_OVERLAY_FAILURE_LAB_v001/CANON_FOUNDATIONS_v003/030_LESSON_03_BOUNDARY_AUTHORITY.md -> /runtime-archive/content/4cd578f74075673a.txt
+
+RUNTIME_ID: ds90
+NAME: 設計さん DS90系
+SERIES: DS90
+KIND: MAIN_RUNTIME
+LAYER: 300番台
+README:
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/README.md -> /runtime-archive/content/a2eacd3284535ed2.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/07_AUDIT/current_package/README.md -> /runtime-archive/content/92c1cc5a2ed96650.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/fbe8a2f66cbbf880.txt
+START_HERE:
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/START_HERE.js -> /runtime-archive/content/5140c0f92fa67a08.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/6d27b2944dc4c95a.txt
+READ_ORDER_OR_ALWAYS_READ:
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/current/DSGN_CURRENT_PACKAGE_LOAD_ORDER_v1.md -> /runtime-archive/content/90055e5bc17fbefd.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/zip_tagging/DSGN_ZIP_LOAD_ORDER_v1.md -> /runtime-archive/content/31d55bedfd0f6078.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/load_order.md -> /runtime-archive/content/0c28ae5f1bed0c86.txt
+BOUNDARY_OR_LOCK:
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/README.md -> /runtime-archive/content/a2eacd3284535ed2.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/START_HERE.js -> /runtime-archive/content/5140c0f92fa67a08.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/# 【話カード v2：走行レーン型】猫１話.txt -> /runtime-archive/content/4ceb0992dbb3e9d8.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/# 【話カード v2：走行レーン型】猫４９話.txt -> /runtime-archive/content/3ea8e801f21ea04d.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/【話カードV2運用方針】.txt -> /runtime-archive/content/249466426c1f6cc2.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/パックNOMフルマウント猫１話V2.txt -> /runtime-archive/content/11024e60c282a148.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/パックNOMフルマウント猫１話現行執筆パック.txt -> /runtime-archive/content/564a19fce23e29b3.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/パックNOMフルマウント猫４９話V2.txt -> /runtime-archive/content/50d4039f72302cbc.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/パックNOMフルマウント猫４９話現行執筆パック.txt -> /runtime-archive/content/5be8b6fc2daf4fbf.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/パック猫１話V2.txt -> /runtime-archive/content/055dcd49adf61bab.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/パック猫１話現行執筆パック.txt -> /runtime-archive/content/2daf138ae4cf99b9.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/パック猫４９話V2.txt -> /runtime-archive/content/0f6d4cb7edd0f776.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/パック猫４９話現行執筆パック.txt -> /runtime-archive/content/0b905376eab7acc8.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/マルチNOM猫１話V2.txt -> /runtime-archive/content/98af57a563ed3485.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/マルチNOM猫４９話V2.txt -> /runtime-archive/content/f7076c0933829b1a.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/マルチ猫１話V2.txt -> /runtime-archive/content/d270cdea2a40eaef.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/マルチ猫４９話V2.txt -> /runtime-archive/content/df09ce30caab1009.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/現行執筆パック話カード猫１話.md -> /runtime-archive/content/48480b338d3265f4.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/現行執筆パック話カード猫４９話.md -> /runtime-archive/content/8531630d1b80b646.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/話カード v2：走行レーン型 サンプル.txt -> /runtime-archive/content/60513a5173ffaace.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/話カード v2：走行レーン型.txt -> /runtime-archive/content/41a2adb79b4b5928.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/野良ちゃん猫１話V2.txt -> /runtime-archive/content/46cdcc603e3216e6.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/野良ちゃん猫１話現行執筆パック.txt -> /runtime-archive/content/5523d85f78ce7f9b.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/野良ちゃん猫４９話V2.txt -> /runtime-archive/content/27c0b74501a0e5be.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/comparison/野良ちゃん猫４９話現行執筆パック.txt -> /runtime-archive/content/3f8a2b75029f1f12.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/current/DSGN_CURRENT_PACKAGE_CONVERGED_GUARD_v1.md -> /runtime-archive/content/df33c94d840fa9d6.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/current/DSGN_CURRENT_PACKAGE_LOAD_ORDER_v1.md -> /runtime-archive/content/90055e5bc17fbefd.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/current/DSGN_CURRENT_PACKAGE_MANIFEST_v1.json -> /runtime-archive/content/e6e50efc53bf3c2d.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/current/DSGN_CURRENT_PACKAGE_MANIFEST_v1.md -> /runtime-archive/content/a9b5f96a326722ba.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/current/DSGN_CURRENT_PACKAGE_TAG_MAP_v1.json -> /runtime-archive/content/eb7079aa8580ba6c.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/embed/DSGN_LAYER_EMBED_PLACEMENT_TAG_MANIFEST_v1.json -> /runtime-archive/content/8cbd31e03321e94b.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/embed/DSGN_LAYER_EMBED_POLICY_TAG_MANIFEST_v1.json -> /runtime-archive/content/8fc073cc4ec5d785.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/legacy/runtime_overlay_manifest_v015.md -> /runtime-archive/content/bd4111d223e3684f.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/zip_tagging/DSGN_ZIP_LOAD_ORDER_v1.md -> /runtime-archive/content/31d55bedfd0f6078.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/zip_tagging/DSGN_ZIP_REVERSE_TAG_INDEX_v1.md -> /runtime-archive/content/fe270bb4d1940205.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/zip_tagging/DSGN_ZIP_TAG_MANIFEST_v1.md -> /runtime-archive/content/5a6d66ac3fa05072.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/00_MANIFEST/zip_tagging/DSGN_ZIP_TAG_MAP_v1.json -> /runtime-archive/content/fdcf740b7e933970.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/01_ALWAYS_LIGHT/embed/DSGN_DESIGN_LAYER_ANCHOR_SCHEMA_v1.md -> /runtime-archive/content/68ac6eba0ff7da7b.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/01_ALWAYS_LIGHT/embed/DSGN_LAYER_EMBED_BACKLOG_FLOW_v1.md -> /runtime-archive/content/f8a5fc5033069e7f.txt
+  DS90_v0300_NLCORE_CLEAN_BASELINE_SPECIALIST_PORTAL_LOCKED/assets/dsgn_infra/01_ALWAYS_LIGHT/embed/DSGN_LAYER_EMBED_FIXATION_MATRIX_v1.md -> /runtime-archive/content/f09d577ec4062dd6.txt
+
+RUNTIME_ID: pw90
+NAME: 執筆さん PW90系
+SERIES: PW90
+KIND: MAIN_RUNTIME
+LAYER: 300番台
+README:
+  PW90_21c_2DRAFT15K_FINAL/README.md -> /runtime-archive/content/a316e6019d43dca9.txt
+START_HERE:
+  PW90_21c_2DRAFT15K_FINAL/START_HERE.js -> /runtime-archive/content/1597f7df515a9557.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK_v001.md -> /runtime-archive/content/47bd0c8c0f79a27a.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/NORA_SEPARATE_FIRELINE_OUTPUT_LOCK_v001.md -> /runtime-archive/content/8049d186742121e6.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/NOVEL_LINE_FINAL_CORE_LOCK_v001.md -> /runtime-archive/content/7d96bbf7b2a4bc38.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_ARTIFACT_EQUALS_FULL_CONVERGENCE_LOCK_v001.md -> /runtime-archive/content/35403352e1c572a2.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_AUTO_MOUNT_BOOT_HARD_LOCK_v001.md -> /runtime-archive/content/2cfc936518368bb3.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_DS90_ARTIFACT_HANDOFF_JOINT_LOCK_v001.md -> /runtime-archive/content/267a37c35a08bebd.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_EPISODE_15K_FULL_USE_BETA_LOCK_v001.md -> /runtime-archive/content/057bba706a2472c4.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_FULL_DELIVERY_AND_BODY_FIRST_LOCK_v001.md -> /runtime-archive/content/8f8c460f5a0f442d.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_FULL_POWER_NO_THIN_SUCCESS_LOCK_v001.md -> /runtime-archive/content/23d4a33f4799bdd1.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_NORA_CORE_REGULARIZED_GUARDRAIL_LOCK_v001.md -> /runtime-archive/content/080321a42a6af039.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_DEFAULT_WRITE_MODE_FULLBURN_LOCK_v001.md -> /runtime-archive/content/6ff45f3bbb67b550.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_NEW_EPISODE_FULL_BOOT_ROLLBACK_LOCK_v001.md -> /runtime-archive/content/b61b8e8643064247.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_EPISODE_TAIL_NEXT_OPENING_BRIDGE_LOCK_v001.md -> /runtime-archive/content/431764eae5ef1542.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_CHAT_DISPLAY_COMPRESSION_DENIAL_LOCK_v001.md -> /runtime-archive/content/5ef5dd16bfca37c1.txt
+  PW90_21c_2DRAFT15K_FINAL/source/knowledge/PW90_SECOND_DRAFT_BRANCH_15K_EXPANSION_LOCK_v001.md -> /runtime-archive/content/7b6e8583377de53a.txt
+  PW90_21c_2DRAFT15K_FINAL/src/full-power-write-lock.js -> /runtime-archive/content/70bcd39a11a0a304.txt
+  PW90_21c_2DRAFT15K_FINAL/src/inspect-projectlocked-pack.js -> /runtime-archive/content/d24b7f6444e64c66.txt
+  PW90_21c_2DRAFT15K_FINAL/src/nora-regularization-lock.js -> /runtime-archive/content/c0a468ec8f95cf5a.txt
+  PW90_21c_2DRAFT15K_FINAL/src/operation-lock.js -> /runtime-archive/content/bba0fc6e7cafba3f.txt
+  PW90_21c_2DRAFT15K_FINAL/src/pickup-ledger-gate.js -> /runtime-archive/content/aac62bc820436d09.txt
+  PW90_21c_2DRAFT15K_FINAL/src/projectlocked-pack-gate.js -> /runtime-archive/content/b3f16030cbb6b80f.txt
+  PW90_21c_2DRAFT15K_FINAL/src/v2-material-gate.js -> /runtime-archive/content/61d7496781b7f3a7.txt
+  PW90_21c_2DRAFT15K_FINAL/src/writable-story-pack-gate.js -> /runtime-archive/content/6736ce4692119af0.txt
+  PW90_21c_2DRAFT15K_FINAL/src/default-write-mode-lock.js -> /runtime-archive/content/f41a8f123715ceca.txt
+  PW90_21c_2DRAFT15K_FINAL/src/new-episode-full-boot-lock.js -> /runtime-archive/content/aa1912cbb9032286.txt
+  PW90_21c_2DRAFT15K_FINAL/src/episode-bridge-draft-lock.js -> /runtime-archive/content/1e6ec06e3d126963.txt
+  PW90_21c_2DRAFT15K_FINAL/src/chat-display-compression-lock.js -> /runtime-archive/content/4401b718e36f234f.txt
+  PW90_21c_2DRAFT15K_FINAL/src/second-draft-branch-lock.js -> /runtime-archive/content/177d048b781bec8f.txt
+
+RUNTIME_ID: ts90
+NAME: 修正刃さま TS90系
+SERIES: TS90
+KIND: MAIN_RUNTIME
+LAYER: 300番台
+README:
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/README.md -> /runtime-archive/content/3a845ba0ead67ac4.txt
+START_HERE:
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/START_HERE.js -> /runtime-archive/content/b99fb43d788b2e19.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/README.md -> /runtime-archive/content/3a845ba0ead67ac4.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/START_HERE.js -> /runtime-archive/content/b99fb43d788b2e19.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/manifest.json -> /runtime-archive/content/43a3d034bac05551.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/package.json -> /runtime-archive/content/30bcfb10a7510499.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/source/ALL_LINE_END_USER_HEAT_DELIVERY_LOCK_v001.md -> /runtime-archive/content/edc3faf00133112a.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/source/ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK_v001.md -> /runtime-archive/content/8b306ed3ee166b29.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/source/GPT_BUILDER_INSTRUCTIONS_TOSHI_SHUSEI_v1_0.txt -> /runtime-archive/content/e33ef27965081ff7.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/source/NOVEL_LINE_FINAL_CORE_LOCK_v001.md -> /runtime-archive/content/ecb6b1e2d49f43e8.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/source/README_SET.md -> /runtime-archive/content/3ff329126315af86.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/source/TS90_HISTORY_MASTER_REAPPLY_LOCK_v001.md -> /runtime-archive/content/d829da7579c04d0c.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/source/TS90_PHASE_A_TO_B_SELF_DIRECTED_LOCK_v001.md -> /runtime-archive/content/6f7bd061b593cbcb.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/source/TS90_TEXT_RECEIVE_LIGHTWEIGHT_LOCK_v001.md -> /runtime-archive/content/a6c942e15a188bd6.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/source/TS90_FULL_REVISION_READY_LOCK_v001.md -> /runtime-archive/content/c09fec9a6fd7e523.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/source/TS90_ADAPTIVE_EDITOR_DIRECTOR_LOCK_v001.md -> /runtime-archive/content/b7c0980f58444101.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/src/program.js -> /runtime-archive/content/b5950f08329bbcf3.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/src/receive-gate.js -> /runtime-archive/content/0be9b116c98bb9f6.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/src/verify-package.js -> /runtime-archive/content/0815b27473367f62.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/src/verify.js -> /runtime-archive/content/e3c983077b2f8353.txt
+  TS90_v001_15_NLCORE_ADAPTIVE_EDITOR_CONTENT_EVIDENCE_LOCKED/test/runtime.test.js -> /runtime-archive/content/a4929ebc279f0a22.txt
+
+RUNTIME_ID: nw22
+NAME: 野良ちゃん NW22系
+SERIES: NW22
+KIND: MAIN_RUNTIME
+LAYER: 300番台
+README:
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/README.md -> /runtime-archive/content/94e80b7396fc03ce.txt
+START_HERE:
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/START_HERE.js -> /runtime-archive/content/7575a8a9330ab50c.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/README.md -> /runtime-archive/content/94e80b7396fc03ce.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/START_HERE.js -> /runtime-archive/content/7575a8a9330ab50c.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/manifest.json -> /runtime-archive/content/3ef229a150d82b2b.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/package.json -> /runtime-archive/content/b009195543ff502d.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/ALL_LINE_END_USER_HEAT_DELIVERY_LOCK_v001.md -> /runtime-archive/content/7158c24f6d1e8558.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK_v001.md -> /runtime-archive/content/732833390e05957a.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/GPT_BUILDER_INSTRUCTIONS_NORA_v1_0.txt -> /runtime-archive/content/093ae80415774b33.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/GPT_BUILDER_INSTRUCTIONS_NORA_v2_0.txt -> /runtime-archive/content/57c53174f04d0483.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/GPT_BUILDER_INSTRUCTIONS_NORA_v2_1.txt -> /runtime-archive/content/0ae9c9b1cf05020f.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NORA_CHAT_VOICE_v001.md -> /runtime-archive/content/9c2e893bb4b59dc7.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NORA_HISTORY_MASTER_REAPPLY_LOCK_v001.md -> /runtime-archive/content/ea10ecdfc1f2162c.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NORA_OPTIONAL_STORY_LAYER_USE_v001.md -> /runtime-archive/content/623b4b27bbadf01e.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NORA_RUNTIME_PATCH_READ_RUN_HEAT_SWEEP_v001.md -> /runtime-archive/content/6c55bbd96ae61cff.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NORA_SEPARATE_FIRELINE_OUTPUT_LOCK_v001.md -> /runtime-archive/content/dee9c67301565b15.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NOVEL_LINE_FINAL_CORE_LOCK_v001.md -> /runtime-archive/content/69ab8eb499b88ede.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/README_SET.md -> /runtime-archive/content/9ff49d1c02f8fce8.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/STORY_LAYER_REDEFINITION_MULTI_USE_v21.md -> /runtime-archive/content/0121e2266fbf6319.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/src/nora-gate.js -> /runtime-archive/content/b39db5a35e6dcfa1.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/src/program.js -> /runtime-archive/content/c5de04b278162f05.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/src/verify.js -> /runtime-archive/content/e8970ce239b7909a.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/test/runtime.test.js -> /runtime-archive/content/94bbd2716be5058e.txt
+
+RUNTIME_ID: aipen
+NAME: AIPEN_DELIVERY_PACKAGER_RUNTIME_v001_20260621190852
+SERIES: AIPEN
+KIND: SUB_RUNTIME
+LAYER: 300番台
+README:
+  README.md -> /runtime-archive/content/1572b5427616c885.txt
+START_HERE:
+  START_HERE.js -> /runtime-archive/content/92803f370f5ffcd9.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  src/policy.js -> /runtime-archive/content/153988204d7ec0c3.txt
+
+RUNTIME_ID: nora-design
+NAME: nora_design_line_required_set_v1_5
+SERIES: NORA-DESIGN
+KIND: SUB_RUNTIME
+LAYER: 300番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: mt00
+NAME: 梱包さん MT00 / Nul / ヌル / マウント移管
+SERIES: MT00
+KIND: CUTOUT_INFRA
+LAYER: 300番台
+README:
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/README.md -> /runtime-archive/content/427fa20f7e476749.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/f5b16e7efbb01618.txt
+START_HERE:
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/START_HERE.js -> /runtime-archive/content/26cf9736af9da343.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/71f4ed4b3b9b117f.txt
+READ_ORDER_OR_ALWAYS_READ:
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/load_order.md -> /runtime-archive/content/9fd8761867570c22.txt
+BOUNDARY_OR_LOCK:
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/README.md -> /runtime-archive/content/427fa20f7e476749.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/START_HERE.js -> /runtime-archive/content/26cf9736af9da343.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/operation_mount/10_CANON/130_TRANSFER_AGENT_ROLES.md -> /runtime-archive/content/5badffa846c48d88.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/operation_mount/10_CANON/140_MOUNT_REQUIREMENTS.md -> /runtime-archive/content/961dfe65e626826a.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/operation_mount/COMMON_TRANSFER_TEMPLATE_V1.md -> /runtime-archive/content/2bad55a5ae076734.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/specs/089_TAG_SEARCH.md -> /runtime-archive/content/ae8b1fa5735db723.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/specs/091_TRANSFER_CHECK.md -> /runtime-archive/content/d824e3d328204952.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/specs/095_MOUNT_TRANSFER.md -> /runtime-archive/content/3221dc394cc7bdb4.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/specs/098_TRANSFER_INDEX.md -> /runtime-archive/content/8f952f15af8239d5.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/templates/RESTART_MEMO_TEMPLATE.txt -> /runtime-archive/content/f7e1ecba519a536a.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/templates/SHELF_GUIDE_TEMPLATE.md -> /runtime-archive/content/7084c8f3780caf3b.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/f5b16e7efbb01618.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/71f4ed4b3b9b117f.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/assets/LIBRARIAN_TRANSFER_CONTRACT.md -> /runtime-archive/content/9c776a48d93ab982.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/manifest.json -> /runtime-archive/content/394a51b2452fc28d.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/package.json -> /runtime-archive/content/3fa60ea3099e5558.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/10_CANON/130_TRANSFER_AGENT_ROLES.md -> /runtime-archive/content/d8fd01a02fb91e10.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/10_CANON/140_MOUNT_REQUIREMENTS.md -> /runtime-archive/content/bb45acaccc04cf4f.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/COMMON_TRANSFER_TEMPLATE_V1.md -> /runtime-archive/content/44f14fe99dfea867.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/089_TAG_SEARCH.md -> /runtime-archive/content/574090e028d20e8d.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/091_TRANSFER_CHECK.md -> /runtime-archive/content/f2bea9bb7c96e929.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/095_MOUNT_TRANSFER.md -> /runtime-archive/content/41da6bf6d0edc149.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/098_TRANSFER_INDEX.md -> /runtime-archive/content/e38779a91462c309.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/templates/RESTART_MEMO_TEMPLATE.txt -> /runtime-archive/content/8d966687a3a97d27.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/templates/SHELF_GUIDE_TEMPLATE.md -> /runtime-archive/content/585d081b092a0584.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/contract/transfer_container_contract.json -> /runtime-archive/content/1f67986be0a1d71b.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/indexing/validator.js -> /runtime-archive/content/0046c34276afab47.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/modules/transfer.js -> /runtime-archive/content/01c951be27b83e3c.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/runtime/rule.js -> /runtime-archive/content/bc24487f1c0cd835.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/runtime/types.js -> /runtime-archive/content/a145f8b0cf86d3f8.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/convergence.js -> /runtime-archive/content/67d7689ade709d0c.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/deterministic.js -> /runtime-archive/content/119fcdcb9203bd09.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/shelf_packaging.js -> /runtime-archive/content/c8aaf9951ea7ebbd.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/zip_evidence.js -> /runtime-archive/content/4fa63cb6574cf379.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/invocation.js -> /runtime-archive/content/75928901f673e463.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/librarian-gate.js -> /runtime-archive/content/df071c6d6fac9461.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/program.js -> /runtime-archive/content/149f6c9a15a83acf.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/container_contract.test.js -> /runtime-archive/content/b17b282f372538c5.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/librarian.test.js -> /runtime-archive/content/bca908cef8fd6cb9.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/literal.test.js -> /runtime-archive/content/9ed0150c077112b1.txt
+
+RUNTIME_ID: sp00
+NAME: 話パックさん SP00 / Nal / ナル / 話パック切り出し
+SERIES: SP00
+KIND: CUTOUT_INFRA
+LAYER: 300番台
+README:
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/README.md -> /runtime-archive/content/c7bea6149dec6985.txt
+START_HERE:
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/START_HERE.js -> /runtime-archive/content/f48d114713cb00dc.txt
+READ_ORDER_OR_ALWAYS_READ:
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/load_order.md -> /runtime-archive/content/a2a136c235be06f5.txt
+BOUNDARY_OR_LOCK:
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/README.md -> /runtime-archive/content/c7bea6149dec6985.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/START_HERE.js -> /runtime-archive/content/f48d114713cb00dc.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/contracts/STOP_AND_PASS_CRITERIA.md -> /runtime-archive/content/cb9a13b267c84bc0.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/contracts/STORY_PACK_CUTOUT_PROTOCOL.md -> /runtime-archive/content/4b9e28e08c15baec.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/contracts/STORY_PACK_OUTPUT_CONTRACT.md -> /runtime-archive/content/0c5c58b750238adb.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/contracts/WRITER_HANDOFF_CONTRACT.json -> /runtime-archive/content/ad7f555764830aee.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/templates/EPISODE_FOLDER_SHAPE.md -> /runtime-archive/content/ffff525f5fcb0150.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/templates/STORY_PACK_ROOT_SHAPE.md -> /runtime-archive/content/15334726b08ad79b.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/contract/sp00_check_report_contract.json -> /runtime-archive/content/421b33ea8318a05f.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/contract/sp00_v002_clean_baseline_machine.json -> /runtime-archive/content/92721aa271682e61.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_CHECK_REPORT_FORMAT_LOCK.md -> /runtime-archive/content/37fd6f640e7ed22a.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_DS90_V0300_COMPATIBILITY_LOCK.md -> /runtime-archive/content/0f0292ed214690dd.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_GPT_PROJECT_INVOCATION_FLOW.md -> /runtime-archive/content/2ba11f6af5846da5.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_ROLE_BOUNDARY_LOCK.md -> /runtime-archive/content/c6816f6f5992a4c0.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_SHARED_TOOLING_BOUNDARY_LOCK.md -> /runtime-archive/content/f11cffb11f0822be.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_V002_CLEAN_BASELINE_LOCK.md -> /runtime-archive/content/e53fb5da5013c399.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/examples/invocation_template.json -> /runtime-archive/content/0822ee7549cbdfb6.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/load_order.md -> /runtime-archive/content/a2a136c235be06f5.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/package.json -> /runtime-archive/content/b74031940d33fea2.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/cli.js -> /runtime-archive/content/d43641fcf11d3f46.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/dsgn/invocation.js -> /runtime-archive/content/aef7d139c9bd2af3.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/dsgn/lookup.js -> /runtime-archive/content/04ae15b6e041c62e.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/dsgn/namespace.js -> /runtime-archive/content/070b3aa5c9dd7af4.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/engine.js -> /runtime-archive/content/3c6c62af572d4c35.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/loading/manifest.js -> /runtime-archive/content/cf8f481ff7fcf3a9.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/modules/packCutout.js -> /runtime-archive/content/152d51bbbd77b175.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/router.js -> /runtime-archive/content/c7f78c42f0a01ffe.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/runtime/rule.js -> /runtime-archive/content/997420ebd097e2c7.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/runtime/types.js -> /runtime-archive/content/4b52fa73c95f5020.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/v2/activation.js -> /runtime-archive/content/343e1c243211cdcc.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/v2/material-map.js -> /runtime-archive/content/6d18fb1ad4eda246.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/validation/convergence.js -> /runtime-archive/content/2fcf9bc837592ff4.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/test/pack-cutout.test.js -> /runtime-archive/content/8aad0c9ab1aca36f.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/tools/sp00_build_zip.py -> /runtime-archive/content/c9511f753b71fbbc.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/tools/sp00_check_runtime.py -> /runtime-archive/content/f12d49853e86a940.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/tools/sp00_make_manifest.py -> /runtime-archive/content/cb893282e19d6648.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/tools/verify_manifest.js -> /runtime-archive/content/e4cfa653f8770f33.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/tools/verify_package.js -> /runtime-archive/content/69955ffc8144f343.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/updated_manifest.json -> /runtime-archive/content/16a48c7cf8e8230b.txt
+
+RUNTIME_ID: mt00-bootstrap-ea
+NAME: 初回専用 MT00_BOOTSTRAP_EA / エーア / GPT Project初回移管
+SERIES: MT00_BOOTSTRAP_EA
+KIND: CUTOUT_INFRA
+LAYER: 300番台
+README:
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/README.md -> /runtime-archive/content/a0388fb4641037e2.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/b76384a1456e9bc9.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/resources/README.md -> /runtime-archive/content/a0d0d76c346c0c87.txt
+START_HERE:
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/START_HERE.js -> /runtime-archive/content/c58cfefec3daf48a.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/99a1a3b5f46b024e.txt
+READ_ORDER_OR_ALWAYS_READ:
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/load_order.md -> /runtime-archive/content/1bc92fb80d2f80d5.txt
+BOUNDARY_OR_LOCK:
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/README.md -> /runtime-archive/content/a0388fb4641037e2.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/START_HERE.js -> /runtime-archive/content/c58cfefec3daf48a.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/operation_mount/10_CANON/130_TRANSFER_AGENT_ROLES.md -> /runtime-archive/content/ee8a48c94be2604b.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/operation_mount/10_CANON/140_MOUNT_REQUIREMENTS.md -> /runtime-archive/content/265028ebfb6df807.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/operation_mount/COMMON_TRANSFER_TEMPLATE_V1.md -> /runtime-archive/content/65861789b6a77d4b.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/specs/089_TAG_SEARCH.md -> /runtime-archive/content/8c4231205eb66f4e.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/specs/091_TRANSFER_CHECK.md -> /runtime-archive/content/7b7cd455592795c4.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/specs/095_MOUNT_TRANSFER.md -> /runtime-archive/content/d8f3837d12a18fa3.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/specs/098_TRANSFER_INDEX.md -> /runtime-archive/content/ba4b104da2b944f7.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/templates/RESTART_MEMO_TEMPLATE.txt -> /runtime-archive/content/13cd0ba33f750cde.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/templates/SHELF_GUIDE_TEMPLATE.md -> /runtime-archive/content/063b519eea3aa7e6.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/b76384a1456e9bc9.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/99a1a3b5f46b024e.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/assets/LIBRARIAN_TRANSFER_CONTRACT.md -> /runtime-archive/content/6caf05204dd769f5.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/manifest.json -> /runtime-archive/content/83d30a8b5232c176.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/package.json -> /runtime-archive/content/ea186d3851b4d1c7.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/10_CANON/130_TRANSFER_AGENT_ROLES.md -> /runtime-archive/content/9fa9c82c8cc1f2b0.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/10_CANON/140_MOUNT_REQUIREMENTS.md -> /runtime-archive/content/df016914aea70181.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/COMMON_TRANSFER_TEMPLATE_V1.md -> /runtime-archive/content/f97c4bae31b302be.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/089_TAG_SEARCH.md -> /runtime-archive/content/da76e2d1cddc0030.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/091_TRANSFER_CHECK.md -> /runtime-archive/content/d9144eff61359ec6.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/095_MOUNT_TRANSFER.md -> /runtime-archive/content/bf67b75cf30f2e63.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/098_TRANSFER_INDEX.md -> /runtime-archive/content/25514dfa9d1617ac.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/templates/RESTART_MEMO_TEMPLATE.txt -> /runtime-archive/content/dca22ed17984a124.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/templates/SHELF_GUIDE_TEMPLATE.md -> /runtime-archive/content/bfddf84835377c71.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/contract/transfer_container_contract.json -> /runtime-archive/content/ba1c3943bf417e8c.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/indexing/validator.js -> /runtime-archive/content/f1051bf8ea181786.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/modules/transfer.js -> /runtime-archive/content/71376e05ab00efa1.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/runtime/rule.js -> /runtime-archive/content/76486c0a29f9db29.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/runtime/types.js -> /runtime-archive/content/7afc70d4732938dc.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/convergence.js -> /runtime-archive/content/024421ac2f8b636e.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/deterministic.js -> /runtime-archive/content/cba4b6be00065b38.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/shelf_packaging.js -> /runtime-archive/content/85f542cadff06a8f.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/zip_evidence.js -> /runtime-archive/content/346895e934db8279.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/invocation.js -> /runtime-archive/content/7c238b4d9059e80a.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/librarian-gate.js -> /runtime-archive/content/0f5bb2cd17fe4101.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/program.js -> /runtime-archive/content/658661132573564e.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/container_contract.test.js -> /runtime-archive/content/3de4a7f9dec4bd8b.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/librarian.test.js -> /runtime-archive/content/e4480bf541f3b619.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/literal.test.js -> /runtime-archive/content/e1131c146aed70cc.txt
+
+RUNTIME_ID: gpt-project-021-g-v000
+NAME: GPTプロジェクト初期配置 021_G_v000 / 初回整備ゲート
+SERIES: 021_G
+KIND: PROJECT_SETUP_SHELF
+LAYER: 300番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: gpt-project-022-b-v000
+NAME: GPTプロジェクト初期配置 022_B_v000 / 固定骨空棚
+SERIES: 022_B
+KIND: PROJECT_SETUP_SHELF
+LAYER: 300番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: gpt-project-024-v-v000
+NAME: GPTプロジェクト初期配置 024_V_v000 / 可変運用空棚
+SERIES: 024_V
+KIND: PROJECT_SETUP_SHELF
+LAYER: 300番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: gpt-project-028-h-v000
+NAME: GPTプロジェクト初期配置 028_H_v000 / 保留未確定空棚
+SERIES: 028_H
+KIND: PROJECT_SETUP_SHELF
+LAYER: 300番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: ds90-400
+NAME: 設計さん DS90系
+SERIES: DS90
+KIND: MAIN_RUNTIME
+LAYER: 400番台
+README:
+  DS90_v0405_RUNTIME_FINALIZED_v001/README.md -> /runtime-archive/content/4fc788f85d329324.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/07_AUDIT/current_package/README.md -> /runtime-archive/content/5dbbb34b920aae2d.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/41b925cdb3148223.txt
+START_HERE:
+  DS90_v0405_RUNTIME_FINALIZED_v001/START_HERE.js -> /runtime-archive/content/5d55561e601fcbd2.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/ea202413fb7a2670.txt
+READ_ORDER_OR_ALWAYS_READ:
+  DS90_v0405_RUNTIME_FINALIZED_v001/load_order.md -> /runtime-archive/content/08a462925d20b348.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/00_MANIFEST/current/DSGN_CURRENT_PACKAGE_LOAD_ORDER_v1.md -> /runtime-archive/content/5bd465cd5675c094.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/00_MANIFEST/zip_tagging/DSGN_ZIP_LOAD_ORDER_v1.md -> /runtime-archive/content/fefdc4db63c2cdda.txt
+BOUNDARY_OR_LOCK:
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/00_MANIFEST/current/DSGN_CURRENT_PACKAGE_CONVERGED_GUARD_v1.md -> /runtime-archive/content/8e87752397809988.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/00_MANIFEST/embed/DSGN_LAYER_EMBED_POLICY_TAG_MANIFEST_v1.json -> /runtime-archive/content/5a5bf31818d17076.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/01_ALWAYS_LIGHT/embed/DSGN_LAYER_EMBED_PLACEMENT_POLICY_v1.md -> /runtime-archive/content/f398a91800f94fc8.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/01_ALWAYS_LIGHT/embed/DSGN_PURE_DESIGN_VS_LAYER_BOUNDARY_v1.md -> /runtime-archive/content/1c67038f569a7100.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/01_ALWAYS_LIGHT/machine/DSGN_LAYER_EMBED_POLICY_machine_v1.json -> /runtime-archive/content/b781f58f2245c0e3.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/01_ALWAYS_LIGHT/runtime/DSGN_OPERATION_CONVERGED_GUARD_v1.md -> /runtime-archive/content/112f364390c942c3.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/02_CANON/embed/DSGN_WORLD_AXIS_LAYER_EMBED_POLICY_v1.md -> /runtime-archive/content/36a6ee72a9777ad5.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/ALL_LINE_END_USER_HEAT_DELIVERY_LOCK_v001.md -> /runtime-archive/content/5386e22a9f24a924.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK_v001.md -> /runtime-archive/content/72805778888091c9.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/ARTIFACT_EQUALS_FULL_CONVERGENCE_LOCK_v020.md -> /runtime-archive/content/7f4defb5e6170c37.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DESIGNER_RUNTIME_ACTIVE_ROUTE_NO_RESIDUE_LOCK_v020.md -> /runtime-archive/content/a18898843222c918.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_CODEX_FIXTURE_ACTIVE_ROUTE_BOUNDARY_LOCK_v020.md -> /runtime-archive/content/0750dbbc469d24e1.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_DIRECT_RUNTIME_DISPATCH_000C_LOCK_v0301.md -> /runtime-archive/content/0e3dc18fe6c15197.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_HANDOFF_NO_AMBIGUITY_LOCK_v020.md -> /runtime-archive/content/1da7df1763768280.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_MOUNT_BASE_DISTRIBUTION_MUST_CONTAIN_MOUNTABLE_ZIPS_LOCK_v020.md -> /runtime-archive/content/b4065cf2a8a84cc4.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_MOUNT_TRANSFER_AND_PACKAGING_ROOT_ROUTE_LOCK_v020.md -> /runtime-archive/content/b1c3db40203e0574.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_MOUNT_TRANSFER_SHELF_NATIVE_USE_GATE_LOCK_v020.md -> /runtime-archive/content/419273074ac5d4e5.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_MOUNT_TRANSFER_USER_EXPLICIT_GATE_LOCK_v0402.md -> /runtime-archive/content/7973e58070363b58.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_PW90_ARTIFACT_HANDOFF_JOINT_LOCK_v001.md -> /runtime-archive/content/0fe8eeed5d9e2c95.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_RUNTIME_NEUTRALITY_AND_EXTERNAL_CONTEXT_BOUNDARY_LOCK_v020.md -> /runtime-archive/content/14e38867cb5c1a44.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_SINGLE_DOWNLOAD_MOUNT_BASE_DELIVERY_LOCK_v020.md -> /runtime-archive/content/7d498edc55fee2ef.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_THREE_ZERO_DRYRUN_CONVERGENCE_GATE_LOCK_v020.md -> /runtime-archive/content/1bc06608e5d86c16.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_TRANSFER_CURRENT_COST_ACCEPTANCE_LOCK_v020.md -> /runtime-archive/content/9771ff0876674dc5.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_TRANSFER_PACK_PREP_ZERO_THINK_AND_CONVERGENCE_LOCK_v020.md -> /runtime-archive/content/a579e9129d7911f2.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_V020_ACTIVE_ROUTE_CANONICALIZATION_LOCK.md -> /runtime-archive/content/c7659e9826e606e2.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/DS90_V0300_CLEAN_BASELINE_LOCK.md -> /runtime-archive/content/51c85dc7b198a97c.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/EXTERNAL_CONTEXT_HISTORY_RETAINED_ACTIVE_BOUNDARY_POLICY_v020.md -> /runtime-archive/content/0c41c00f4abdc582.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/HANDOFF_IS_ARTIFACT_BASED_LOCK_v020.md -> /runtime-archive/content/239b99f5d525f92b.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/NOVEL_LINE_FINAL_CORE_LOCK_v001.md -> /runtime-archive/content/8945ede8d3e18618.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/common/THOUGHT_INVARIANT_IMPLEMENTATION_VARIABLE_LOCK_v020.md -> /runtime-archive/content/a59bb00a20de0144.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/packager/END_USER_HEAT_DELIVERY_LOCK_v0197.md -> /runtime-archive/content/6560d1ea922c2e05.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/packager/EPISODE_LAYER_ACTIVATION_LOCK_v01912.md -> /runtime-archive/content/7012643caaf983c5.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/packager/FULL_CONVERGENCE_SWEEP_LOCK_v0198.md -> /runtime-archive/content/020aee53d60a95f9.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/packager/MOUNT_TRANSFER_PROCESS_VISIBILITY_LOCK_v01913.md -> /runtime-archive/content/5681f0c4b2128066.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/packager/MOUNT_TRANSFER_SELF_CONTAINED_LOCK_v01913.md -> /runtime-archive/content/2cb5bb23ae88bf90.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/packager/PACKAGER_ABSOLUTE_PACKAGING_LOCK_v0199.md -> /runtime-archive/content/e6f3009ba39782c2.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/packager/PACKAGER_PROCESS_VISIBILITY_LOCK_v01913.md -> /runtime-archive/content/431f3d5c79718170.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/packager/RECIPROCAL_HANDOFF_RESPECT_LOCK_v0196.md -> /runtime-archive/content/b1df927520d0d40c.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/04_MODULE/packager/ZIP_SELF_CONTAINED_LOCK_v01913.md -> /runtime-archive/content/bf23ee595f112cd7.txt
+  DS90_v0405_RUNTIME_FINALIZED_v001/assets/dsgn_infra/05_INSERT/nom/nom_gate_insert_min_v3.md -> /runtime-archive/content/89414a3990138a77.txt
+
+RUNTIME_ID: pw90-400
+NAME: 執筆さん PW90系
+SERIES: PW90
+KIND: MAIN_RUNTIME
+LAYER: 400番台
+README:
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/README.md -> /runtime-archive/content/8e94183f92f68f80.txt
+START_HERE:
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/START_HERE.js -> /runtime-archive/content/ace87dbf00d1f6df.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK_v001.md -> /runtime-archive/content/9323ba23fd6ee408.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/NORA_SEPARATE_FIRELINE_OUTPUT_LOCK_v001.md -> /runtime-archive/content/c39dcf4933e8043e.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/NOVEL_LINE_FINAL_CORE_LOCK_v001.md -> /runtime-archive/content/4468f82dc0ef4cfd.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_ARTIFACT_EQUALS_FULL_CONVERGENCE_LOCK_v001.md -> /runtime-archive/content/86077731cf19d0d8.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_AUTO_MOUNT_BOOT_HARD_LOCK_v001.md -> /runtime-archive/content/a81c5a64c218bd23.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_CHAT_DISPLAY_COMPRESSION_DENIAL_LOCK_v001.md -> /runtime-archive/content/f1298691bf89dc21.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_DEFAULT_WRITE_MODE_FULLBURN_LOCK_v001.md -> /runtime-archive/content/f1efee0d0dac229b.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_DS90_ARTIFACT_HANDOFF_JOINT_LOCK_v001.md -> /runtime-archive/content/a91482aa1aaaa7ff.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_EPISODE_15K_FULL_USE_BETA_LOCK_v001.md -> /runtime-archive/content/fb3a1898a986a314.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_EPISODE_TAIL_NEXT_OPENING_BRIDGE_LOCK_v001.md -> /runtime-archive/content/00d3b1e159f4ff71.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_FULL_DELIVERY_AND_BODY_FIRST_LOCK_v001.md -> /runtime-archive/content/9dbc7111b517dea0.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_FULL_POWER_NO_THIN_SUCCESS_LOCK_v001.md -> /runtime-archive/content/034857b5eadf4871.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_NEW_EPISODE_FULL_BOOT_ROLLBACK_LOCK_v001.md -> /runtime-archive/content/6b9483ed10349155.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_NORA_CORE_REGULARIZED_GUARDRAIL_LOCK_v001.md -> /runtime-archive/content/8ab1d0251e144da1.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_PROSE_DENSITY_GROUNDING_LOCK_v001.md -> /runtime-archive/content/a072a1eee505f819.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/source/knowledge/PW90_SECOND_DRAFT_FULL_BURN_EXPANSION_LOCK_v001.md -> /runtime-archive/content/351e4de5d37e56e6.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/chat-display-compression-lock.js -> /runtime-archive/content/a3f5b8f704f7a4bd.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/default-write-mode-lock.js -> /runtime-archive/content/72428b053bcd77ae.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/episode-bridge-draft-lock.js -> /runtime-archive/content/ac16565281c89ada.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/full-power-write-lock.js -> /runtime-archive/content/710ffd0fb736369d.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/inspect-projectlocked-pack.js -> /runtime-archive/content/028ab967167696e5.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/new-episode-full-boot-lock.js -> /runtime-archive/content/c0b4f376e7fef3dd.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/nora-regularization-lock.js -> /runtime-archive/content/042a6a091131de1c.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/operation-lock.js -> /runtime-archive/content/f69f77f9bbb2e55a.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/pickup-ledger-gate.js -> /runtime-archive/content/d15a7b49c6f49abe.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/projectlocked-pack-gate.js -> /runtime-archive/content/2b793839d3dc0581.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/second-draft-branch-lock.js -> /runtime-archive/content/0a3dbf8f28c5f330.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/v2-material-gate.js -> /runtime-archive/content/dd7876a36af70fcc.txt
+  PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004/src/writable-story-pack-gate.js -> /runtime-archive/content/0636c1a6f9479c0d.txt
+
+RUNTIME_ID: ts90-400
+NAME: 修正刃さま TS90系
+SERIES: TS90
+KIND: MAIN_RUNTIME
+LAYER: 400番台
+README:
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/README.md -> /runtime-archive/content/3fc39db9f45e8f62.txt
+START_HERE:
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/START_HERE.js -> /runtime-archive/content/7879155c26f1212c.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/manifest.json -> /runtime-archive/content/222847f7f396fadf.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/TS90_ADAPTIVE_EDITOR_DIRECTOR_LOCK_v001.md -> /runtime-archive/content/1c3fcf86b12c04c0.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/TS90_FULL_REVISION_READY_LOCK_v001.md -> /runtime-archive/content/9338cd6a35ca32db.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/GPT_BUILDER_INSTRUCTIONS_TOSHI_SHUSEI_v1_0.txt -> /runtime-archive/content/54b450a3fab9c6b9.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/TS90_TEXT_RECEIVE_LIGHTWEIGHT_LOCK_v001.md -> /runtime-archive/content/b18a79e18e8f2b2a.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/TS90_SKILL_RUNTIME_EVIDENCE_BINDING_LOCK_v005.md -> /runtime-archive/content/e5f97ec82f4cb8cb.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/NOVEL_LINE_FINAL_CORE_LOCK_v001.md -> /runtime-archive/content/34d9aed06bbad83c.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/TS90_PHASE_A_TO_B_SELF_DIRECTED_LOCK_v001.md -> /runtime-archive/content/7d80b124723b97ed.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/TS90_A_TO_C_TXTDL_OUTPUT_LOCK_v002.md -> /runtime-archive/content/da28f94eff4be1d5.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/ALL_LINE_END_USER_HEAT_DELIVERY_LOCK_v001.md -> /runtime-archive/content/c82efc41aa440fcd.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/README_SET.md -> /runtime-archive/content/e3ab2e9f277f4210.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/TS90_HISTORY_MASTER_REAPPLY_LOCK_v001.md -> /runtime-archive/content/e1d2f5c879637f94.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/TS90_PHASE_C_TITLE_DECISION_LOCK_v001.md -> /runtime-archive/content/4e4f34a74308ce69.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/source/ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK_v001.md -> /runtime-archive/content/b3ef3359370c187e.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/RUNTIME_FILE_MANIFEST.json -> /runtime-archive/content/870fb5c896c507b7.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/START_HERE.js -> /runtime-archive/content/7879155c26f1212c.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/README.md -> /runtime-archive/content/3fc39db9f45e8f62.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/test/runtime-engine.test.js -> /runtime-archive/content/3a0c86f288e38958.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/test/runtime.test.js -> /runtime-archive/content/e40cf443942a976a.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/src/verify-package.js -> /runtime-archive/content/30bb1578986ddec5.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/src/json-data.js -> /runtime-archive/content/6dc0cc7e5cc1907a.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/src/program.js -> /runtime-archive/content/9bea36bd6381386d.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/src/verify.js -> /runtime-archive/content/476a05e98eaf347b.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/src/receive-gate.js -> /runtime-archive/content/be44abbb819b41ac.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/src/runtime-engine.js -> /runtime-archive/content/19e952f81aecd112.txt
+  TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED/package.json -> /runtime-archive/content/5ecd68ae2ad3881c.txt
+
+RUNTIME_ID: nw22-400
+NAME: 野良ちゃん NW22系
+SERIES: NW22
+KIND: MAIN_RUNTIME
+LAYER: 400番台
+README:
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/README.md -> /runtime-archive/content/602abb86333e9e1a.txt
+START_HERE:
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/START_HERE.js -> /runtime-archive/content/53fd9fdc082586bd.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/README.md -> /runtime-archive/content/602abb86333e9e1a.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/START_HERE.js -> /runtime-archive/content/53fd9fdc082586bd.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/manifest.json -> /runtime-archive/content/7b88137ca19b292c.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/package.json -> /runtime-archive/content/4a49ff4942ca79de.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/ALL_LINE_END_USER_HEAT_DELIVERY_LOCK_v001.md -> /runtime-archive/content/72ecf1706155b1ec.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK_v001.md -> /runtime-archive/content/6d6cd37c84291b9e.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/GPT_BUILDER_INSTRUCTIONS_NORA_v1_0.txt -> /runtime-archive/content/0b3c15567b9e8e52.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/GPT_BUILDER_INSTRUCTIONS_NORA_v2_0.txt -> /runtime-archive/content/a6b1835e95b8f067.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/GPT_BUILDER_INSTRUCTIONS_NORA_v2_1.txt -> /runtime-archive/content/e21961ed4c0be8fe.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NORA_CHAT_VOICE_v001.md -> /runtime-archive/content/24ca6a46f01f0428.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NORA_HISTORY_MASTER_REAPPLY_LOCK_v001.md -> /runtime-archive/content/b7680426892d9328.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NORA_OPTIONAL_STORY_LAYER_USE_v001.md -> /runtime-archive/content/5ffae20382e31ae0.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NORA_RUNTIME_PATCH_READ_RUN_HEAT_SWEEP_v001.md -> /runtime-archive/content/0afc3b201f143f13.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NORA_SEPARATE_FIRELINE_OUTPUT_LOCK_v001.md -> /runtime-archive/content/4b690ef5b6ac021c.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/NOVEL_LINE_FINAL_CORE_LOCK_v001.md -> /runtime-archive/content/713382f3ae398c5d.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/README_SET.md -> /runtime-archive/content/24f21b362c1aa2ce.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/source/STORY_LAYER_REDEFINITION_MULTI_USE_v21.md -> /runtime-archive/content/2a4ed3ca369e7a72.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/src/nora-gate.js -> /runtime-archive/content/0fc574557f352b6a.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/src/program.js -> /runtime-archive/content/a1a76a9f7db4995e.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/src/verify.js -> /runtime-archive/content/6ac3a9469bf94b1c.txt
+  NW22_v002_5_NLCORE_HISTORY_MASTER_REAPPLY_LOCKED/test/runtime.test.js -> /runtime-archive/content/2cedae64b795a0f1.txt
+
+RUNTIME_ID: aipen-400
+NAME: AIPEN_DELIVERY_PACKAGER_RUNTIME_v001_20260621190852
+SERIES: AIPEN
+KIND: SUB_RUNTIME
+LAYER: 400番台
+README:
+  README.md -> /runtime-archive/content/a1426c223860b3d5.txt
+START_HERE:
+  START_HERE.js -> /runtime-archive/content/8de2bb8e7e721597.txt
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+  src/policy.js -> /runtime-archive/content/a0df4406df20d011.txt
+
+RUNTIME_ID: nora-design-400
+NAME: nora_design_line_required_set_v1_5
+SERIES: NORA-DESIGN
+KIND: SUB_RUNTIME
+LAYER: 400番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
+RUNTIME_ID: mt00-400
+NAME: 梱包さん MT00 / Nul / ヌル / マウント移管
+SERIES: MT00
+KIND: CUTOUT_INFRA
+LAYER: 400番台
+README:
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/README.md -> /runtime-archive/content/74122da41714a04b.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/1d6115ee4ba81d51.txt
+START_HERE:
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/START_HERE.js -> /runtime-archive/content/f33ff1cf896c0a02.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/a5c94f39761ad86f.txt
+READ_ORDER_OR_ALWAYS_READ:
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/load_order.md -> /runtime-archive/content/66681fed9d48bd9c.txt
+BOUNDARY_OR_LOCK:
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/README.md -> /runtime-archive/content/74122da41714a04b.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/START_HERE.js -> /runtime-archive/content/f33ff1cf896c0a02.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/operation_mount/10_CANON/130_TRANSFER_AGENT_ROLES.md -> /runtime-archive/content/eab61539c9fd4357.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/operation_mount/10_CANON/140_MOUNT_REQUIREMENTS.md -> /runtime-archive/content/58d20d067960f558.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/operation_mount/COMMON_TRANSFER_TEMPLATE_V1.md -> /runtime-archive/content/20509c5dbe01092e.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/specs/089_TAG_SEARCH.md -> /runtime-archive/content/81497b457d06fa1e.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/specs/091_TRANSFER_CHECK.md -> /runtime-archive/content/1774e88bcda0ee36.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/specs/095_MOUNT_TRANSFER.md -> /runtime-archive/content/0c5e660e01fc8958.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/specs/098_TRANSFER_INDEX.md -> /runtime-archive/content/28bc8aa45d71bd44.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/templates/RESTART_MEMO_TEMPLATE.txt -> /runtime-archive/content/ad4b04bd7ba5093e.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/assets/templates/SHELF_GUIDE_TEMPLATE.md -> /runtime-archive/content/acc0474f7506f651.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/1d6115ee4ba81d51.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/a5c94f39761ad86f.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/assets/LIBRARIAN_TRANSFER_CONTRACT.md -> /runtime-archive/content/dd83cbcc2b5676ef.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/manifest.json -> /runtime-archive/content/872237451c8e6d5a.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/package.json -> /runtime-archive/content/f3616700cc7faded.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/10_CANON/130_TRANSFER_AGENT_ROLES.md -> /runtime-archive/content/085d01ef601a82aa.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/10_CANON/140_MOUNT_REQUIREMENTS.md -> /runtime-archive/content/fc3270cd09a85a2a.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/COMMON_TRANSFER_TEMPLATE_V1.md -> /runtime-archive/content/c573b0cdedc58d4b.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/089_TAG_SEARCH.md -> /runtime-archive/content/9f2ce991743b579b.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/091_TRANSFER_CHECK.md -> /runtime-archive/content/44634f83048a5741.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/095_MOUNT_TRANSFER.md -> /runtime-archive/content/f4d8ebe66c361cee.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/098_TRANSFER_INDEX.md -> /runtime-archive/content/5f1af7094ec10c39.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/templates/RESTART_MEMO_TEMPLATE.txt -> /runtime-archive/content/6e078f6934b05c01.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/templates/SHELF_GUIDE_TEMPLATE.md -> /runtime-archive/content/05410df8cc10857e.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/contract/transfer_container_contract.json -> /runtime-archive/content/004600b8c3edf2fa.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/indexing/validator.js -> /runtime-archive/content/cc15309fe1aed67a.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/modules/transfer.js -> /runtime-archive/content/99113e793c5cfb51.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/runtime/rule.js -> /runtime-archive/content/59995d83673a2f7a.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/runtime/types.js -> /runtime-archive/content/d850f65ef99cf5c3.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/convergence.js -> /runtime-archive/content/3b99fc015abd415f.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/deterministic.js -> /runtime-archive/content/647673fa8cace30c.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/shelf_packaging.js -> /runtime-archive/content/a688107fbf345501.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/zip_evidence.js -> /runtime-archive/content/43cba55e80d44641.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/invocation.js -> /runtime-archive/content/82c3a8836caa7c01.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/librarian-gate.js -> /runtime-archive/content/32ac4dcc238494b9.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/program.js -> /runtime-archive/content/a4ac8a8f683f5bb4.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/container_contract.test.js -> /runtime-archive/content/cfd4f21885829180.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/librarian.test.js -> /runtime-archive/content/1509758a96ce4e78.txt
+  MT00_v002_NLCORE_CLEAN_BASELINE_TRANSFER_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/literal.test.js -> /runtime-archive/content/be8d71bdc4cc2814.txt
+
+RUNTIME_ID: sp00-400
+NAME: 話パックさん SP00 / Nal / ナル / 話パック切り出し
+SERIES: SP00
+KIND: CUTOUT_INFRA
+LAYER: 400番台
+README:
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/README.md -> /runtime-archive/content/72052bac2abb4af8.txt
+START_HERE:
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/START_HERE.js -> /runtime-archive/content/767c70ee428e3bae.txt
+READ_ORDER_OR_ALWAYS_READ:
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/load_order.md -> /runtime-archive/content/c250e9529a8a82db.txt
+BOUNDARY_OR_LOCK:
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/README.md -> /runtime-archive/content/72052bac2abb4af8.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/START_HERE.js -> /runtime-archive/content/767c70ee428e3bae.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/contracts/STOP_AND_PASS_CRITERIA.md -> /runtime-archive/content/5a833b411c82224f.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/contracts/STORY_PACK_CUTOUT_PROTOCOL.md -> /runtime-archive/content/189c1d237a8ce402.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/contracts/STORY_PACK_OUTPUT_CONTRACT.md -> /runtime-archive/content/151532e361fc682b.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/contracts/WRITER_HANDOFF_CONTRACT.json -> /runtime-archive/content/8b2845195afb506f.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/templates/EPISODE_FOLDER_SHAPE.md -> /runtime-archive/content/96111c919e662504.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/assets/templates/STORY_PACK_ROOT_SHAPE.md -> /runtime-archive/content/68358849fc57917c.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/contract/sp00_check_report_contract.json -> /runtime-archive/content/87cdc9873190068c.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/contract/sp00_v002_clean_baseline_machine.json -> /runtime-archive/content/2f5c40604984cbba.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_CHECK_REPORT_FORMAT_LOCK.md -> /runtime-archive/content/7de7897090d26ca0.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_DS90_V0300_COMPATIBILITY_LOCK.md -> /runtime-archive/content/a6178f67377f4329.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_GPT_PROJECT_INVOCATION_FLOW.md -> /runtime-archive/content/850ca17faaae1e79.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_ROLE_BOUNDARY_LOCK.md -> /runtime-archive/content/373adc4e86ea3872.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_SHARED_TOOLING_BOUNDARY_LOCK.md -> /runtime-archive/content/fe3d82f746619876.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/docs/SP00_V002_CLEAN_BASELINE_LOCK.md -> /runtime-archive/content/87eb8c444cf6cfbf.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/examples/invocation_template.json -> /runtime-archive/content/5f539803b4f0a989.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/load_order.md -> /runtime-archive/content/c250e9529a8a82db.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/package.json -> /runtime-archive/content/0f14d99ffc19b0aa.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/cli.js -> /runtime-archive/content/e5dd26cb05e3837a.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/dsgn/invocation.js -> /runtime-archive/content/17744f4f7b0d997f.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/dsgn/lookup.js -> /runtime-archive/content/70dfed9e1d674b84.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/dsgn/namespace.js -> /runtime-archive/content/3c19dcdbe9a415c5.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/engine.js -> /runtime-archive/content/6ce0c024507b3321.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/loading/manifest.js -> /runtime-archive/content/48f1754b998ef0d5.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/modules/packCutout.js -> /runtime-archive/content/f2052f96968a2fa0.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/router.js -> /runtime-archive/content/06984ed8086ed381.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/runtime/rule.js -> /runtime-archive/content/17848b0c918f911a.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/runtime/types.js -> /runtime-archive/content/c3f9b4a67207dc53.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/v2/activation.js -> /runtime-archive/content/3379443a669af9d0.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/v2/material-map.js -> /runtime-archive/content/788093d7fb8dfe10.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/src/validation/convergence.js -> /runtime-archive/content/f797601798caacf9.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/test/pack-cutout.test.js -> /runtime-archive/content/8aa675b28c695563.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/tools/sp00_build_zip.py -> /runtime-archive/content/d1298c4d36748d3a.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/tools/sp00_check_runtime.py -> /runtime-archive/content/ae97854b06ef0e90.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/tools/sp00_make_manifest.py -> /runtime-archive/content/2d982bb393107be1.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/tools/verify_manifest.js -> /runtime-archive/content/a7d3896bcaf53eb2.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/tools/verify_package.js -> /runtime-archive/content/2db3b705639d770e.txt
+  SP00_v002_NLCORE_CLEAN_BASELINE_STORY_PACK_LOCKED/updated_manifest.json -> /runtime-archive/content/e47ef1246aaf0932.txt
+
+RUNTIME_ID: mt00-bootstrap-ea-400
+NAME: 初回専用 MT00_BOOTSTRAP_EA / エーア / GPT Project初回移管
+SERIES: MT00_BOOTSTRAP_EA
+KIND: CUTOUT_INFRA
+LAYER: 400番台
+README:
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/README.md -> /runtime-archive/content/936af752ba1c6283.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/1a88676ab4100ee1.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/resources/README.md -> /runtime-archive/content/3d52e4377fcbb8cc.txt
+START_HERE:
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/START_HERE.js -> /runtime-archive/content/ac8917034207ac4e.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/c5cdc730041d7f4b.txt
+READ_ORDER_OR_ALWAYS_READ:
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/load_order.md -> /runtime-archive/content/54a5159315469506.txt
+BOUNDARY_OR_LOCK:
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/README.md -> /runtime-archive/content/936af752ba1c6283.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/START_HERE.js -> /runtime-archive/content/ac8917034207ac4e.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/operation_mount/10_CANON/130_TRANSFER_AGENT_ROLES.md -> /runtime-archive/content/b989174a31419807.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/operation_mount/10_CANON/140_MOUNT_REQUIREMENTS.md -> /runtime-archive/content/84aba95da10e5f42.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/operation_mount/COMMON_TRANSFER_TEMPLATE_V1.md -> /runtime-archive/content/39d57e66300a36ff.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/specs/089_TAG_SEARCH.md -> /runtime-archive/content/681a3dcce8fd4050.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/specs/091_TRANSFER_CHECK.md -> /runtime-archive/content/daf854e7fca8dc55.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/specs/095_MOUNT_TRANSFER.md -> /runtime-archive/content/6ea14a33fca01114.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/specs/098_TRANSFER_INDEX.md -> /runtime-archive/content/7fea5e03bee35b5a.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/templates/RESTART_MEMO_TEMPLATE.txt -> /runtime-archive/content/99ecf117190a35d5.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/assets/templates/SHELF_GUIDE_TEMPLATE.md -> /runtime-archive/content/c1e6416dccab8e70.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/README.md -> /runtime-archive/content/1a88676ab4100ee1.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/START_HERE.js -> /runtime-archive/content/c5cdc730041d7f4b.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/assets/LIBRARIAN_TRANSFER_CONTRACT.md -> /runtime-archive/content/42d6fa3015601f88.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/manifest.json -> /runtime-archive/content/05607a45b471348c.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/package.json -> /runtime-archive/content/0ff39845b3184dc8.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/10_CANON/130_TRANSFER_AGENT_ROLES.md -> /runtime-archive/content/af45b985d71474c9.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/10_CANON/140_MOUNT_REQUIREMENTS.md -> /runtime-archive/content/75d0e735bb815d1d.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/operation_mount/COMMON_TRANSFER_TEMPLATE_V1.md -> /runtime-archive/content/be7749c8f54ef3e4.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/089_TAG_SEARCH.md -> /runtime-archive/content/8f10d15ac18671cc.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/091_TRANSFER_CHECK.md -> /runtime-archive/content/8934d491e86756b2.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/095_MOUNT_TRANSFER.md -> /runtime-archive/content/6ada7003edaa4034.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/specs/098_TRANSFER_INDEX.md -> /runtime-archive/content/88e5bb898038f754.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/templates/RESTART_MEMO_TEMPLATE.txt -> /runtime-archive/content/c7e970c0b37e7569.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/assets/templates/SHELF_GUIDE_TEMPLATE.md -> /runtime-archive/content/7e94af64a39b4235.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/contract/transfer_container_contract.json -> /runtime-archive/content/380e04e2a0a8b336.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/indexing/validator.js -> /runtime-archive/content/8865f879e1bb3182.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/modules/transfer.js -> /runtime-archive/content/1bb89eba4cca498c.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/runtime/rule.js -> /runtime-archive/content/b18470e906cadd45.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/runtime/types.js -> /runtime-archive/content/64d6f53c69733945.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/convergence.js -> /runtime-archive/content/85ca6d64c7db3dc6.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/deterministic.js -> /runtime-archive/content/bdd54de4f0ec7623.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/shelf_packaging.js -> /runtime-archive/content/e4bdc7ad636723ca.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/source/src/validation/zip_evidence.js -> /runtime-archive/content/8ca5f937eedec55c.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/invocation.js -> /runtime-archive/content/0b4593f6318ce8c8.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/librarian-gate.js -> /runtime-archive/content/318327092fc9389f.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/src/program.js -> /runtime-archive/content/eb689d3b5c8b5d15.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/container_contract.test.js -> /runtime-archive/content/4533790b05409fdf.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/librarian.test.js -> /runtime-archive/content/75ff653023624d94.txt
+  MT00_BOOTSTRAP_EA_v001_NLCORE_GPT_PROJECT_FIRST_TRANSFER_BASELINE_LOCKED/backpacks/MOUNT_TRANSFER_BACKPACK/test/literal.test.js -> /runtime-archive/content/69fb9d781cb57421.txt
+
+RUNTIME_ID: db-project-zero-start-mount-400
+NAME: GPT Project zero start mount / 初回起動マウント
+SERIES: DB_PROJECT_ZERO_START_MOUNT
+KIND: PROJECT_SETUP_SHELF
+LAYER: 400番台
+README:
+START_HERE:
+READ_ORDER_OR_ALWAYS_READ:
+BOUNDARY_OR_LOCK:
+
