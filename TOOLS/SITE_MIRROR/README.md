@@ -27,3 +27,7 @@ Manual build (from repository root):
 python -m pip install lxml==6.1.1
 python TOOLS/SITE_MIRROR/sync.py --repo . --out /tmp/gpt-novel-line-mirror
 ```
+
+Static navigation is rewritten once during export. Portable React islands only
+resolve paths within their own mounted roots; the explicitly labeled original
+site link remains an external canonical destination.

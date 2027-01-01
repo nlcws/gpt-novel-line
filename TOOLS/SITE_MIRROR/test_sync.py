@@ -35,6 +35,7 @@ class TestMirror(unittest.TestCase):
             self.assertEqual(config['roots']['ops'],'/gpt-novel-line/ai-agent-operations')
             self.assertEqual(result.xpath('//script[@src]/@src'),['/gpt-novel-line/ai-agent-operations/portable-ui.js','/gpt-novel-line/runtime-public-archive/portable-archive.js'])
             self.assertNotIn('mirror.js',' '.join(result.xpath('//script[@src]/@src')))
+            self.assertEqual(result.xpath('//a[@data-portable-original]/@href'),[url])
     def test_write_bytes(self):
         url='https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/a.txt'
         with tempfile.TemporaryDirectory() as d:

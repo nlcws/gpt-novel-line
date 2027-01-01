@@ -128,7 +128,7 @@ def make_html(doc,url,out,known):
     box.text='予備公開ミラー（原サイトの公開内容を静的化）。'
     for label,href in [('ミラー総合入口',ROOT),('公開資料・本文索引',ROOT+'mirror-index.html')]:
         a=etree.SubElement(box,'a',href=href);a.text=label;a.tail='　'
-    orig=etree.SubElement(box,'a',href=url);orig.text='原サイト'
+    orig=etree.SubElement(box,'a',href=url,**{'data-portable-original':'true'});orig.text='原サイト'
     body.insert(0,box)
     for e in doc.xpath('//button'):
         t=''.join(e.itertext()).strip()
