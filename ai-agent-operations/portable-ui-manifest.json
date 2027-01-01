@@ -1,8 +1,8 @@
 {
   "schema": "GPT_NL_PORTABLE_UI_V1",
   "asset": "/portable-ui.js",
-  "sha256": "081bf36180638432900f6941b8b7b83e196449b29e482dc6348ef82585ab9461",
-  "bytes": 280060,
+  "sha256": "d24434bbe6f497a25a2a4cd5de83419a06a3f2ca8232a5b74a2a1d31070f0299",
+  "bytes": 280048,
   "source": [
     "shared-page-share.tsx",
     "shared-share-data.ts",
