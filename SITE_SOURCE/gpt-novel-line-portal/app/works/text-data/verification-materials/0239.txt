@@ -1,0 +1,43 @@
+TITLE: MOUNT_TRANSFER_COMPLETION_REPORT.md
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 05-024_V_v002-3-.zip
+SOURCE_PATH: 024_V_v002/20_TRANSFER_REPORT/MOUNT_TRANSFER_COMPLETION_REPORT.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# MOUNT_TRANSFER_COMPLETION_REPORT
+
+タグ棚: 移管完了 / 検査報告
+検索タグ: #DS:マウント移管 #SHELF:024 #STATE:移管済み #PROJECT:GPT小説執筆ライン
+
+## 結論
+
+v001で作業待ちとして外へ逃がしていた対象を、v002では移管棚へ実体配置して解消した。
+
+## v002で入れたもの
+
+- 既存4棚を v002 化。
+- サイトソース v032 を 024 へ同梱。
+- サイト本文TXT 1417件のUTF-8確認と索引化。
+- 本文投入済み作品の正式名称、件数、pending件数を一覧化。
+- ユーザー投入済みの本文ZIPを 024 へ同梱。
+- 検証/運用/話レイヤー素材を 024 へ同梱し、PENDING_DECISION として分類入口を作成。
+- 旧却下物は 028 へ保持し、現行移管物とは分離。
+- DS90 runtime ZIPは作品棚へ混ぜず、実行根拠としてのみ021で参照。
+
+## 移管完了条件
+
+- 次個体は 021 から開始できる。
+- 022 で固定骨を読める。
+- 024 でサイトソース、本文索引、検証素材、LINK監査を読める。
+- 028 で却下済みと判定待ちを確認できる。
+- ベース配布ZIPのルート直下は棚ZIPのみ。
+
+## 残作業の扱い
+
+検証素材の意味判定、GPT再判定、Codex視点コメント追加は、移管失敗ではなく次工程の作業として 024 に置いた。
+判定が済むまで 022 へ正本化しない。
+
+生成日: 2026-07-19

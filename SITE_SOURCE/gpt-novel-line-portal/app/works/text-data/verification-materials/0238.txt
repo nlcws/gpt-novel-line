@@ -1,0 +1,46 @@
+TITLE: CURRENT_OPERATION.md
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 05-024_V_v002-3-.zip
+SOURCE_PATH: 024_V_v002/10_VARIABLE/CURRENT_OPERATION.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# CURRENT_OPERATION
+
+タグ棚: 作業LOG / 可変運用 / サイト導線
+関連タグ棚: 021 / 022 / 028
+検索タグ: #DS:可変運用 #SHELF:024 #STATE:移管済み #PROJECT:GPT小説執筆ライン #SOURCE:USER_CHAT
+検索索引: 021_G_v002/TAG_INDEX.txt / VAR-002
+
+## 現在地
+
+GPT小説執筆ラインの公開サイト/公開棚は、オンラインランタイム本体とは別の「人間側・知識側・作品側ポータル」として扱う。
+ランタイム本体は既存オンラインランタイム棚を優先し、このサイト側は作品本文、知識、概念、検証、外部導線を受ける。
+
+## v002で移管済みの実体
+
+- 最新サイトソーススナップショット: `024_V_v002/30_SITE_SOURCE/GPT_NOVEL_LINE_PORTAL_SITE_SOURCE_v032_20260719.zip`
+- 作品本文ミラー索引: `024_V_v002/31_WORK_TEXTS/WORK_TEXTS_INVENTORY.tsv`
+- 作品正式名称・投入状態: `024_V_v002/31_WORK_TEXTS/WORKS_STATUS_INDEX.md`
+- 元アップロード本文ZIP: `024_V_v002/31_WORK_TEXTS/ORIGINAL_BODY_UPLOADS/`
+- 検証素材: `024_V_v002/32_VERIFICATION_MATERIALS/RAW_AND_INDEXED/`
+- 検証素材一覧: `024_V_v002/32_VERIFICATION_MATERIALS/VERIFICATION_MATERIALS_INVENTORY.tsv`
+- LINK設置確認: `024_V_v002/33_LINK_AUDIT/LINK_PLACEMENT_AUDIT.md`
+- UTF-8確認: `024_V_v002/34_ENCODING_AUDIT/UTF8_TEXT_AUDIT.md`
+
+## 判定待ちとして残す作業
+
+これは移管停止ではない。次工程で扱う通常作業。
+
+1. 検証素材を SOURCE_BODY / GPT_COMMENT / GPT_INSTRUCTION / CODEX_COMMENT / ACTION に分解する。
+2. 分解後、GPTに再判定させる。
+3. その結果へ Codex 視点で、構造、再現性、リンク、分類、実装上の意見を追加する。
+4. 作品ごとの正式名称、通称、シリーズ内訳をサイト本文へさらに寄せる。
+5. 風待町シリーズの寺 / 猫 / 雪の粒度を整理する。
+
+## 次個体の開始作業
+
+021を読んだあと、この024を開き、`32_VERIFICATION_MATERIALS/VERIFICATION_MATERIALS_INVENTORY.tsv` から検証素材を順に分解する。
+作品本文の正本確認は `31_WORK_TEXTS/WORKS_STATUS_INDEX.md` とサイトソース内 `app/site-data/works-index.json` を照合する。

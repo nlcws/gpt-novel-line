@@ -1,0 +1,11 @@
+import {build} from 'esbuild';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import {readFileSync,writeFileSync} from 'node:fs';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const output=resolve(root,'public/portable-archive.js');
+await build({absWorkingDir:root,entryPoints:['portable/entry.tsx'],outfile:output,bundle:true,minify:true,platform:'browser',format:'iife',jsx:'automatic',define:{'process.env.NODE_ENV':'"production"'},legalComments:'inline'});
+const bytes=readFileSync(output);const sha256=createHash('sha256').update(bytes).digest('hex');
+writeFileSync(resolve(root,'public/portable-archive-manifest.json'),JSON.stringify({schema:'GPT_NL_PORTABLE_UI_V1',asset:'/portable-archive.js',sha256,bytes:bytes.length,source:['app/page.tsx','app/runtime-data.json'],configuration:'GPT_NL_MIRROR_CONFIG_V1'},null,2)+'\n');
+console.log('Portable archive UI: '+bytes.length+' bytes '+sha256);

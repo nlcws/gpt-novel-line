@@ -1,0 +1,11 @@
+import {build} from 'esbuild';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import {readFileSync,writeFileSync} from 'node:fs';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const output=resolve(root,'public/portable-ui.js');
+await build({absWorkingDir:root,entryPoints:['portable/entry.tsx'],outfile:output,bundle:true,minify:true,platform:'browser',format:'iife',jsx:'automatic',define:{'process.env.NODE_ENV':'"production"'},legalComments:'inline',plugins:[{name:'portable-config-adapters',setup(b){b.onResolve({filter:/^next\/navigation$/},()=>({path:resolve(root,'portable/next-navigation.ts')}));b.onResolve({filter:/^\.\/shared-share-data$/},args=>args.importer.endsWith('/shared-page-share.tsx')?{path:resolve(root,'portable/shared-share-data.ts')}:null)}}]});
+const bytes=readFileSync(output);const sha256=createHash('sha256').update(bytes).digest('hex');
+writeFileSync(resolve(root,'public/portable-ui-manifest.json'),JSON.stringify({schema:'GPT_NL_PORTABLE_UI_V1',asset:'/portable-ui.js',sha256,bytes:bytes.length,source:['shared-page-share.tsx','shared-share-data.ts','education/copy-prompt.tsx','education/library/search.tsx','share-panel.tsx'],configuration:'GPT_NL_MIRROR_CONFIG_V1'},null,2)+'\n');
+console.log('Portable common UI: '+bytes.length+' bytes '+sha256);

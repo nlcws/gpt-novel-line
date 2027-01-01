@@ -1,0 +1,15 @@
+TEXT_BODY_INDEX	明日は、まだここにある
+SOURCE_ZIP	003_明日は、まだここにある.zip
+TOTAL	10
+EXCLUDED	3
+ID	CATEGORY	TITLE	RAW_PATH	SOURCE_ZIP_PATH
+0001	f0-body	F0_20260126_01.txt	/works/still-here-tomorrow/text/0001.txt	/003_明日は、まだここにある/F0_20260126_01.txt
+0002	f0-body	F0_20260126_02.txt	/works/still-here-tomorrow/text/0002.txt	/003_明日は、まだここにある/F0_20260126_02.txt
+0003	f0-body	F0_20260126_03.txt	/works/still-here-tomorrow/text/0003.txt	/003_明日は、まだここにある/F0_20260126_03.txt
+0004	f0-body	F0_20260126_04.txt	/works/still-here-tomorrow/text/0004.txt	/003_明日は、まだここにある/F0_20260126_04.txt
+0005	f0-body	F0_20260126_05.txt	/works/still-here-tomorrow/text/0005.txt	/003_明日は、まだここにある/F0_20260126_05.txt
+0006	f0-body	F0_20260126_06.txt	/works/still-here-tomorrow/text/0006.txt	/003_明日は、まだここにある/F0_20260126_06.txt
+0007	f0-body	F0_20260126_07.txt	/works/still-here-tomorrow/text/0007.txt	/003_明日は、まだここにある/F0_20260126_07.txt
+0008	f0-body	F0_20260126_08.txt	/works/still-here-tomorrow/text/0008.txt	/003_明日は、まだここにある/F0_20260126_08.txt
+0009	f0-body	F0_20260126_09.txt	/works/still-here-tomorrow/text/0009.txt	/003_明日は、まだここにある/F0_20260126_09.txt
+0010	f0-body	F0_20260126_10.txt	/works/still-here-tomorrow/text/0010.txt	/003_明日は、まだここにある/F0_20260126_10.txt

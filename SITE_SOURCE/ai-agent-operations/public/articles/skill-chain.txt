@@ -1,0 +1,2029 @@
+# ROLE: ARTICLE_MIRROR
+# TITLE: AI運用設計｜複数Skill連鎖運用 最小要綱
+# SOURCE: https://note.com/gpt_novel_line/n/n7af4a0c76994
+# SOURCE_DATE: 2026-09-26
+# SOURCE_STATUS: DRAFT_SPEC
+# SOURCE_VERSION: Draft v0.1 / 2026-09-25
+# READ_AT: 2026-11-03
+# BODY_SHA256: 1b9a214cc810da73ae8d3c88688b6c1ebcd3f028c7b1abdf7e15e0dfc8187609
+# SCOPE: 確認日時点のnote公開本文の写し。表記日は改訂日とは限らない。共通フッターと記事UIを除く参照資料。
+# SCOPE_NOTE:
+
+Composable Skill Chain – Minimum Operational Requirements
+
+Document Status: Draft
+Revision: v0.1
+Date: 2026-09-25
+
+
+
+0．本稿の目的
+
+Agent Skillsをはじめとする再利用可能なSkill形式が普及すると、単体Skillの次には必ず複数Skillの連鎖利用が発生します。
+
+文章を生成する。
+
+検査する。
+
+修正する。
+
+外部情報を取得する。
+
+成果物を組み立てる。
+
+人間へ承認を求める。
+
+最終成果物として確定する。
+
+こうした処理を、
+
+Skill → Router → Skill → Validator → Release
+
+のような工程として扱う場合、単体Skillの定義だけでは運用条件が不足します。
+
+2026年9月25日時点で確認した主要仕様には、個々の部品はすでに存在します。
+
+Agent SkillsはSkill自体の形式を定義しています。OpenAIやAnthropicはSkillを利用・合成する仕組みを提供しています。Agent Framework群にはrouting、handoff、state、checkpoint、guardrailなどがあります。MCPやA2Aにはtaskやartifactの概念があります。OWASPやNISTではAgentの権限、安全性、相互運用性に関する整備が進んでいます。
+
+一方、今回確認した主要仕様の範囲では、
+
+複数のSkill、またはSkillに相当する再利用可能な実行単位を、順次実行、条件分岐、並列実行、検証、承認、Releaseまで含む一つの運用Chainとして扱うための、ベンダー非依存な最小運用契約
+
+は、一つの仕様としてまとまっていません。
+
+Agent Skillsのコミュニティでも、Skill間呼び出し、循環、実行順序、context共有、dependencyの扱いは実際に議論されています。またdependency用manifest案でも、dependency resolutionとruntime orchestrationは別問題として明確に切り分けられています。
+
+本稿では、この空白に対して、
+
+複数Skill連鎖運用 最小要綱
+
+を定義します。
+
+これは業界標準ではありません。
+
+特定Frameworkでもありません。
+
+Agent Skillsそのものの拡張仕様でもありません。
+
+目的は、
+
+複数のSkill、またはそれに相当する実行単位を連鎖運用するのであれば、最低限どの境界を定義しておくべきか
+
+を整理することです。
+
+
+
+1．本稿が対象とするもの
+
+本稿では、次の構造を持つ処理を Skill Chain と呼びます。
+
+二つ以上のSkillまたは同等の実行単位が、一つのRunの中で、定義されたRoute、State、Handoff、Authority、Validation等の契約に従って協調し、一つ以上の成果物または外部作用を生成する実行構造。
+
+ここでいうSkillは、Agent Skills準拠の SKILL.md に限定しません。
+
+再利用可能な作業単位として、
+
+Skill
+
+Agent tool
+
+Sub-agent
+
+Worker
+
+Processor
+
+Validator
+
+Router
+
+Release component
+
+などが同等の役割を持つ場合、本稿の考え方を適用できます。
+
+重要なのは実装名ではありません。
+
+複数の能力単位が連鎖し、その間で状態、成果物、権限、判断が受け渡されること
+
+を対象とします。
+
+
+
+2．本稿が対象としないもの
+
+本稿は次のものを定義しません。
+
+Skillの記述形式そのもの。
+
+Skill packageの配布方式。
+
+Skill registry。
+
+Marketplace。
+
+LLMの推論方式。
+
+MCPそのもの。
+
+A2Aそのもの。
+
+Agent Frameworkの実装。
+
+特定vendorのtool calling仕様。
+
+具体的なUI。
+
+具体的なserialization format。
+
+具体的なプログラミング言語。
+
+本稿が定義するのは、
+
+連鎖運用時に必要となる論理契約
+
+です。
+
+そのため、JSON、YAML、database、filesystem、API、prompt、code等、実装形式は問いません。
+
+
+
+3．規範語
+
+本稿では次の語を使用します。
+
+MUST
+
+適合するSkill Chainが必ず満たす条件。
+
+MUST NOT
+
+適合するSkill Chainが行ってはならないこと。
+
+SHOULD
+
+特別な理由がない限り満たす条件。
+
+満たさない場合は、その理由と代替制御を説明可能であることが望まれます。
+
+SHOULD NOT
+
+特別な理由がない限り避けるべきこと。
+
+MAY
+
+実装上任意の機能。
+
+本稿は正式な国際標準ではありませんが、要件の強度を明確にするため、これらの規範語を使用します。
+
+
+
+4．SkillとChainを分離する
+
+本稿の最初の原則は、
+
+Skill DefinitionとChain Operationを分離する
+
+ことです。
+
+Agent Skills仕様では、Skillは SKILL.md を中心とする再利用可能な能力単位として定義されています。現在の標準frontmatterはSkill単体の識別と説明を中心にしており、Skill間のroute graphやstate ownership等を定義するものではありません。
+
+したがって本稿では、
+
+SKILL.md
+= 単体能力の定義
+
+Skill Chain Contract
+= 複数能力の連鎖運用定義
+
+と分離します。
+
+Chainの成立に必要な情報を、すべて個々の SKILL.md へ埋め込むことを要求しません。
+
+むしろSHOULD NOTとします。
+
+Skill単体のportable性と、特定Chainにおける運用条件は別のLifecycleを持つためです。
+
+
+
+5．Dependency、Route、Authorityを分離する
+
+複数Skill連鎖で最も混同してはいけない三要素があります。
+
+Dependency
+
+そのSkillを利用するために何が存在していなければならないか。
+
+例：
+
+requires = parser-v2
+
+これは存在条件です。
+
+Route
+
+現在の工程から、次にどの工程へ遷移してよいか。
+
+例：
+
+writer -> validator
+
+これは遷移条件です。
+
+Authority
+
+そのSkillが何を決定し、変更し、確定してよいか。
+
+例：
+
+writer:
+  may_create_draft: true
+  may_release: false
+
+これは権限条件です。
+
+したがって、
+
+Dependency ≠ Route ≠ Authority
+
+とします。
+
+Skill BがSkill Aへ依存していても、
+
+Aを必ず先に実行するとは限りません。
+
+Skill AがBへ遷移できても、
+
+AがBの成果を確定してよいとは限りません。
+
+Agent Skills側でもdependencyと実行順序をどう扱うかは別問題として議論されています。
+
+
+
+6．Chain Identity
+
+すべてのSkill Chainは、MUSTとして自身を識別できなければなりません。
+
+最低限、
+
+chain_id
+chain_revision
+
+または同等の識別情報を持ちます。
+
+同じ名前でも、運用契約が変更された場合は同じChainとして黙って扱ってはいけません。
+
+少なくとも次の変更はrevision差分として追跡可能であるべきです。
+
+Skill構成。
+
+Route。
+
+Authority。
+
+State schema。
+
+Validation。
+
+Human Gate。
+
+Release条件。
+
+Execution Limit。
+
+Host Requirement。
+
+
+
+7．Run Snapshot
+
+Chainを開始する時点で、
+
+そのRunが何を使っているのか
+
+を固定できなければなりません。
+
+Run開始時にMUSTとして、
+
+使用するChain revision。
+
+使用Skill群。
+
+Skillのversion、revision、digest、commit等のcontent identity。
+
+利用する主要policy。
+
+必要なhost capability。
+
+をsnapshotへ結び付けます。
+
+これを Run Snapshot と呼びます。
+
+目的は、
+
+実行途中でSkillやPolicyが更新され、同じRunの意味が途中から変わることを防ぐ
+
+ことです。
+
+実装がdynamic loadingを必要とする場合でも、新しい実行単位を取り込む前に、そのidentityをRunへ記録しなければなりません。
+
+Silent DriftはMUST NOTです。
+
+
+
+8．Entry Boundary
+
+Chainは、外部から起動可能なEntryと、内部専用componentを区別しなければなりません。
+
+各Skillまたはcomponentは、少なくとも論理的に、
+
+ENTRY_ALLOWED
+
+または
+
+INTERNAL_ONLY
+
+を区別可能であるべきです。
+
+内部Validator。
+
+Release component。
+
+Recovery worker。
+
+Integrity checker。
+
+こうしたものが、通常のユーザー要求から直接発火してはいけない設計も存在します。
+
+したがって、internal-only componentを外部から直接起動可能にする場合は、明示的な理由と別Authority checkが必要です。
+
+
+
+9．Router
+
+複数Skillを持つだけではChainになりません。
+
+次にどのSkillへ進むかを決める仕組みが必要です。
+
+本稿ではこれを Router と呼びます。
+
+Routerは、
+
+LLM。
+
+deterministic code。
+
+workflow engine。
+
+rule engine。
+
+human operator。
+
+いずれでも構いません。
+
+ただしRouterはMUSTとして、
+
+許可された遷移集合
+
+の中からのみ次工程を選ばなければなりません。
+
+例えば、
+
+Writer
+  -> Validator
+  -> Repair
+  -> Validator
+  -> Release
+
+が許可されている場合、
+
+Writerが勝手にReleaseへ直接遷移することはできません。
+
+RouterがLLMであっても同じです。
+
+「次に何をするとよさそうか」
+
+と、
+
+「次に何を実行してよいか」
+
+は別です。
+
+
+
+10．Allowed Transitions
+
+ChainはMUSTとして、許可された遷移を判定できなければなりません。
+
+最低限、
+
+from
+to
+condition
+
+を論理的に持ちます。
+
+例えば、
+
+Writer -> Validator
+condition = Writer PASS
+
+Validator -> Release
+condition = Validation PASS
+
+Validator -> Repair
+condition = Validation HOLD
+
+です。
+
+未宣言の遷移は、原則として禁止します。
+
+特に外部作用を持つcomponentへの遷移は、allowlist型をSHOULDとします。
+
+
+
+11．RunとDispatch
+
+Chain全体の一回の実行を Run と呼びます。
+
+Run内で一つのSkillへ仕事を渡す単位を Dispatch と呼びます。
+
+各RunはMUSTとして一意に識別可能でなければなりません。
+
+各DispatchもSHOULDとして一意に識別可能であるべきです。
+
+最低限、
+
+run_id
+dispatch_id
+producer
+consumer
+step
+timestamp
+
+相当を追跡できる状態にします。
+
+同一Dispatchが意図せず二回実行された場合、それを検出できることが望まれます。
+
+
+
+12．Handoff Contract
+
+Skill間の重要情報を、自然言語会話だけに依存して運ばないことをSHOULDとします。
+
+Handoffには最低限、次の情報を論理的に含めます。
+
+run_id
+dispatch_id
+chain_snapshot
+producer
+consumer
+step
+input_refs
+output_refs
+state_refs
+status
+constraints
+authority_context
+validation_refs
+approval_refs
+
+すべてを一つのJSONへ入れる必要はありません。
+
+重要なのは、
+
+次工程が何を受け取ったのかを再構成できること
+
+です。
+
+「前のAgentが知っているから大丈夫」
+
+をHandoff Contractとは扱いません。
+
+
+
+13．MessageとArtifactを分離する
+
+会話メッセージと成果物は同じものではありません。
+
+A2Aでも、Messageはcommunication、Artifactはtask outputとして明示的に分離されており、重要なtask結果をMessageだけで届けるべきではないとされています。
+
+本稿でも同様に、
+
+Message
+= 会話・質問・説明・進捗
+
+Artifact
+= 次工程や外部で利用される成果物
+
+と分離します。
+
+重要成果物をチャット本文だけに残す実装はSHOULD NOTです。
+
+
+
+14．Artifact Identity
+
+各ArtifactはSHOULDとして一意に識別可能でなければなりません。
+
+少なくとも、
+
+artifact_id
+producer
+created_at
+input_lineage
+
+または同等情報を持ちます。
+
+Artifactが別Artifactを入力として生成された場合、
+
+どの入力から作られたか
+
+を追跡可能にします。
+
+これを Lineage と呼びます。
+
+
+
+15．Artifact Validity
+
+Artifactは「存在している」だけで有効とは限りません。
+
+最低限、次に相当する状態を区別できることをSHOULDとします。
+
+CANDIDATE
+VALID
+STALE
+INVALIDATED
+SUPERSEDED
+
+例えば上流Artifactが変更された場合、それに依存する下流Artifactは自動的にCURRENTとは扱いません。
+
+必要に応じてSTALEまたはINVALIDATEDへ落とします。
+
+古い入力から作った成果物を、そのまま現行成果物としてReleaseしてはいけません。
+
+
+
+16．State Ownership
+
+Chainで共有されるStateには、MUSTとしてownerを定義します。
+
+最低限、
+
+誰が読むことができるか。
+
+誰が作成できるか。
+
+誰が更新できるか。
+
+誰が確定できるか。
+
+を区別できなければなりません。
+
+必要Stateが存在しない場合、
+
+モデルが推測によって穴埋めすることをMUST NOTとします。
+
+不足したStateが実行必須である場合は、
+
+STOPまたはWAIT
+
+します。
+
+
+
+17．Stateを会話だけへ置かない
+
+長期Run、resume可能なRun、複数Skill Runでは、
+
+StateをLLMの会話文脈だけへ保存することをSHOULD NOTとします。
+
+MCP Tasksはstable task IDと状態を持ち、A2AもTaskにstatus、artifact、historyを持たせています。長時間処理や再開を考える場合、状態を明示的なTaskまたはStateとして扱う方向はすでに複数仕様に現れています。
+
+目的は、
+
+忘れないAIを期待することではなく、忘れても復元できること
+
+です。
+
+
+
+18．Execution State
+
+Skill Chainは、最低限次に相当する実行状態を区別できなければなりません。
+
+State意味READY実行条件確認済み、開始可能RUNNING実行中WAIT外部入力、承認、依存解決等を待機中HOLD自動継続できないが、修復・判断によって再開可能FAIL必須条件または実行が失敗STOPPolicyまたはContractにより意図的に停止CANCELLED呼出側等によって中止PASS必須Validationを通過RELEASEDRelease Authorityによって正式成果物または外部作用として確定
+
+PASSとRELEASEDを分けることをMUSTとします。
+
+検証を通過した成果物と、
+
+公開・確定・送信・正本昇格された成果物は同じではありません。
+
+
+
+19．WAITとHOLDを分ける
+
+WAITは、
+
+必要な入力が来れば、そのまま継続可能な状態です。
+
+例えば、
+
+人間承認待ち。
+
+API応答待ち。
+
+ユーザー入力待ち。
+
+HOLDは、
+
+そのまま継続してはいけない状態です。
+
+例えば、
+
+正本競合。
+
+Authority不明。
+
+必要Skill欠落。
+
+Validation設計不足。
+
+State整合性不明。
+
+この場合、Contractまたは入力自体を修復する必要があります。
+
+
+
+20．CapabilityとAuthorityを分離する
+
+Skillが何を実行できるかと、
+
+そのRunで何を実行してよいかは別です。
+
+Capability ≠ Authority
+
+です。
+
+ファイルを削除できる。
+
+メールを送信できる。
+
+データベースを書き換えられる。
+
+Releaseできる。
+
+これはCapabilityです。
+
+そのRunで実行してよいかはAuthorityです。
+
+本稿では、Skillの実効Authorityを概念的に次の交差として扱います。
+
+Effective Authority
+=
+Host Grant
+∩ Chain Grant
+∩ Skill Grant
+∩ Current Human Approval
+
+必要な要素が存在しない場合、その権限は存在しないものとして扱います。
+
+
+
+21．Authorityは連鎖によって増えない
+
+Skill AがSkill Bを呼び出しても、
+
+AがBの権限を獲得してはいけません。
+
+BもAの権限を自動継承してはいけません。
+
+Chainを一段進んだだけで権限が増えることを Privilege Escalation として扱います。
+
+Authorityを増加させる場合は、
+
+新しいhost grant。
+
+新しいHuman Gate。
+
+新しいpolicy decision。
+
+など、独立したgrant eventが必要です。
+
+OWASPもmulti-agent環境におけるprivilege escalation、least privilege、明示的authorizationを主要なAgent security要件として扱っています。
+
+
+
+22．Semantic RuleとSecurity Boundaryを分ける
+
+本稿では制御を三種類へ分類します。
+
+SEMANTIC
+
+モデルまたはSkillが意味上守る運用契約。
+
+例：
+
+Validatorは本文を変更しない
+State不足ならSTOPする
+
+HOST-ENFORCED
+
+実行基盤が技術的に強制する制御。
+
+例：
+
+tool permission。
+
+filesystem permission。
+
+credential scope。
+
+API authorization。
+
+sandbox。
+
+rate limit。
+
+external action gate。
+
+HUMAN-GATE
+
+人間から新しい承認または判断を取得する制御。
+
+例：
+
+公開。
+
+削除。
+
+支払い。
+
+外部送信。
+
+正本昇格。
+
+高権限変更。
+
+
+
+23．SKILL.mdをSecurity Boundaryとして扱わない
+
+これは特に重要です。
+
+OpenAI APIのSkill実装では、利用可能Skillの情報とSkill instructionsはuser prompt context側へ提供され、Skill instructionsはsystem instructionではなく他のuser-provided instructionと同じpriorityとして扱われることが明記されています。
+
+したがって、
+
+このSkillには削除権限がありません
+
+と SKILL.md に書いたこと自体を、
+
+技術的な削除禁止機構として扱ってはいけません。
+
+重要なAuthorityは、
+
+必要に応じてhost側で強制しなければなりません。
+
+「プロンプトに書いてあるから安全」
+
+をSecurity Boundaryとは扱いません。
+
+
+
+24．Human Approval Binding
+
+高影響または不可逆操作にHuman Approvalを要求する場合、
+
+承認はMUSTとして具体的な対象へbindします。
+
+少なくとも必要に応じて、
+
+approval_id
+actor
+action
+tool
+target
+normalized_parameters
+artifact_version
+chain_snapshot
+issued_at
+expires_at
+
+を結び付けます。
+
+承認後に、
+
+対象。
+
+parameter。
+
+成果物。
+
+version。
+
+実行内容。
+
+が意味的に変更された場合、以前の承認をそのまま流用してはいけません。
+
+OWASPもhigh-impact actionについて、actor、tool、target、parameters、timestamp、expiry等へapprovalをbindし、replay protectionやidempotencyを持たせることを推奨しています。
+
+
+
+25．事前の包括承認を無期限に流用しない
+
+Run開始時の、
+
+「全部任せる」
+
+「最後まで進めて」
+
+という指示を、
+
+未来のすべての不可逆操作に対する恒久承認として扱うことをSHOULD NOTとします。
+
+重要操作の承認は、
+
+操作内容が具体化した後
+
+に要求することを原則とします。
+
+
+
+26．Validation
+
+成果物を生成できたことと、
+
+次工程へ送ってよいことを分けます。
+
+すべての重要なHandoffおよびReleaseには、必要なValidation条件を宣言できなければなりません。
+
+Validationは可能な限り、
+
+入力。
+
+検査項目。
+
+判定結果。
+
+証拠。
+
+を残します。
+
+Validationできないものを、
+
+「たぶん問題ない」
+
+としてPASSへ変換してはいけません。
+
+
+
+27．ValidatorとWorkerを分離する
+
+重要成果物では、
+
+生成主体と検証主体を分けることをSHOULDとします。
+
+特に、
+
+外部公開。
+
+外部送信。
+
+契約。
+
+金銭。
+
+削除。
+
+本番環境変更。
+
+正本昇格。
+
+などでは強く推奨します。
+
+ただし小規模・低リスク処理では、同一実行主体がWorkerとValidatorを兼ねる実装も認めます。
+
+その場合でも、
+
+生成処理とValidation判定は論理的に分離
+
+してください。
+
+
+
+28．Release Authority
+
+ChainはMUSTとして、
+
+誰がReleaseできるか
+
+を明示します。
+
+Releaseとは、単なるファイル出力ではありません。
+
+本稿では、次のいずれかを行うことをReleaseとして扱います。
+
+正式成果物として確定する。
+
+CURRENTへ昇格する。
+
+正本へ反映する。
+
+ユーザーへ最終成果物として提示する。
+
+外部へ公開する。
+
+外部システムへ送信する。
+
+不可逆操作を確定する。
+
+下流工程が正式入力として利用可能にする。
+
+
+
+29．Validation PASSだけで自動Releaseしない
+
+ValidatorがPASSしたことと、
+
+Release Authorityを持つことは別です。
+
+したがって、
+
+Validation PASS
+
+だけを理由に、
+
+自動でReleaseしてはいけないChainも存在します。
+
+必要なChainでは、
+
+Worker
+  -> Validator PASS
+  -> Human Gate
+  -> Release Authority
+
+と分離します。
+
+
+
+30．Failure Boundary
+
+一つのSkillがFAILした時、
+
+無関係な工程まで自動的に全破棄する必要はありません。
+
+ChainはSHOULDとして、
+
+Failure Boundary
+
+を定義します。
+
+例えば、
+
+画像生成Skillだけ失敗。
+
+Layout stateは有効。
+
+検証済み入力も有効。
+
+Human Approvalも対象が変わらない限り有効。
+
+ならば、失敗範囲だけを再実行できます。
+
+逆に上流正本が変わった場合は、依存する下流ArtifactをSTALEまたはINVALIDATEDへ落とします。
+
+
+
+31．Retry
+
+Retry可能な処理は、MUSTとして上限を持ちます。
+
+少なくとも、
+
+max_retry
+retry_condition
+backoff_policy
+
+または同等条件を決めます。
+
+無制限RetryはMUST NOTです。
+
+
+
+32．Recursion / Chain Depth
+
+Skillが別Skillを呼び、さらに別Skillを呼ぶ構造では、
+
+MUSTとして最大深度または同等の停止条件を持ちます。
+
+循環可能なgraphの場合は、
+
+cycle detection。
+
+visit limit。
+
+run budget。
+
+等の制御を必須とします。
+
+Agent Skills Issue #137でも、Skill chainingにおけるcircular referenceやexecution orderは未整理事項として明示されています。
+
+
+
+33．Execution Budget
+
+ChainはSHOULDとして実行予算を持ちます。
+
+例：
+
+max_steps
+max_runtime
+max_tokens
+max_cost
+max_tool_calls
+max_external_actions
+
+OWASPもunbounded agent loopsによるcost abuseをAgent固有リスクとして挙げています。
+
+
+
+34．Idempotency
+
+外部作用を持つDispatchでは、可能な限りidempotencyを持たせることをSHOULDとします。
+
+特に、
+
+送信。
+
+支払い。
+
+予約。
+
+公開。
+
+削除。
+
+database write。
+
+production deployment。
+
+は重要です。
+
+同じDispatchが二重送信された場合、
+
+二重作用が発生しない、または検知して停止できることが望まれます。
+
+
+
+35．Replay Protection
+
+過去のapproval。
+
+dispatch。
+
+handoff packet。
+
+external action request。
+
+を再利用して同じ高権限操作を再実行できないようにします。
+
+不可逆操作または高影響操作ではReplay ProtectionをMUSTとします。
+
+
+
+36．Cancellation
+
+長時間Chainは、可能な限りcancel可能であるべきです。
+
+Cancellation発生時、
+
+新規Dispatchを止める。
+
+進行中外部作用の状態を確認する。
+
+中間Artifactのvalidityを再評価する。
+
+必要ならcompensationへ入る。
+
+という処理を持ちます。
+
+
+
+37．Resume
+
+Resume可能なChainは、
+
+MUSTとして再開点を明示できなければなりません。
+
+再開時には、
+
+Run Snapshot。
+
+State。
+
+Artifact validity。
+
+未完了Dispatch。
+
+Approval validity。
+
+外部作用の完了状態。
+
+を再確認します。
+
+単に「前回の続きから」とモデルへ依頼するだけではResume Contractになりません。
+
+
+
+38．RollbackとCompensation
+
+すべての処理がRollback可能とは限りません。
+
+メール送信。
+
+外部公開。
+
+支払い。
+
+削除。
+
+第三者APIへの作用。
+
+これらには完全Rollbackできない場合があります。
+
+したがってChainは、
+
+Rollback可能操作
+
+と、
+
+Compensationのみ可能な操作
+
+を区別することをSHOULDとします。
+
+
+
+39．Parallel Execution
+
+複数Skillを並列実行する場合、
+
+少なくともMUSTとして次を定義します。
+
+State owner。
+
+shared state write rule。
+
+artifact ownership。
+
+join condition。
+
+partial failure policy。
+
+cancellation policy。
+
+timeout。
+
+競合時の解決方法。
+
+並列実行を、
+
+「二つ同時に呼べば速い」
+
+だけで実装してはいけません。
+
+
+
+40．Shared State Conflict
+
+二つ以上のWorkerが同じStateを更新できる場合、
+
+MUSTとして競合制御を持ちます。
+
+例：
+
+single writer。
+
+lock。
+
+compare-and-swap。
+
+revision check。
+
+merge function。
+
+transaction。
+
+human resolution。
+
+いずれでも構いません。
+
+Last Writer Winsを暗黙既定値にしてはいけません。
+
+
+
+41．Join
+
+並列分岐後に再結合する場合、
+
+Join条件をMUSTとして明示します。
+
+例：
+
+ALL_PASS
+ANY_PASS
+QUORUM
+FIRST_VALID
+HUMAN_SELECT
+
+片方がFAILしても進めるのか。
+
+全部揃う必要があるのか。
+
+結果が競合した場合はどうするのか。
+
+事前に定義します。
+
+
+
+42．Trace
+
+Skill ChainはMUSTとして、実行経路を追跡可能でなければなりません。
+
+少なくとも重要工程について、
+
+Chain start。
+
+Snapshot。
+
+Route decision。
+
+Dispatch。
+
+Skill start / end。
+
+Handoff。
+
+State write。
+
+Artifact creation。
+
+Validation。
+
+Approval request / grant / deny / expiry。
+
+External action。
+
+Release。
+
+Retry。
+
+Cancellation。
+
+Resume。
+
+Failure。
+
+を追跡可能にします。
+
+
+
+43．Traceは推論全文を要求しない
+
+Traceabilityとは、
+
+モデルの内部思考全文を保存することではありません。
+
+必要なのは、
+
+どの入力と契約に基づき、どの工程が選ばれ、何を実行し、何を生成し、どの判定を通ったか
+
+を追えることです。
+
+機密情報や不要な思考情報まで保存する必要はありません。
+
+
+
+44．Audit Evidence
+
+高影響操作ではSHOULDとして、
+
+policy_revision
+authority_result
+approval_id
+validation_result
+artifact_id
+external_action_result
+
+等をAudit Evidenceとして残します。
+
+OWASPもAgentのdecision、tool call、authorization、approval、execution result等の監査性を推奨しています。
+
+
+
+45．Portability
+
+本稿はvendor非依存を目的とします。
+
+したがってChain Contractは、
+
+特定vendor名だけを前提に成立してはいけません。
+
+例えば、
+
+requires:
+  human_approval_binding
+  persistent_state
+  deterministic_router
+  artifact_lineage
+
+のように、
+
+必要Capability
+
+として表現できることが望まれます。
+
+
+
+46．Unsupported Hostで黙って劣化しない
+
+あるHostが、
+
+Human Approval Bindingを持たない。
+
+Persistent Stateがない。
+
+必要なtool permission制御ができない。
+
+Replay Protectionができない。
+
+その場合、
+
+本来保証している運用レベルを黙って下げて実行してはいけません。
+
+MUSTとして、
+
+UNSUPPORTED
+DEGRADED
+UNVERIFIED
+
+等、保証不能状態を明示します。
+
+高影響要件が満たせない場合は、原則STOPします。
+
+
+
+47．Skill DiscoveryとRouteを混ぜない
+
+Skillを発見できることと、
+
+そのSkillを使ってよいことは別です。
+
+OpenAI APIでも、利用可能Skillのname、description、pathがmodel contextへ提供され、モデルが必要性を判断して読み込む仕組みがあります。AnthropicもSkillsがcomposableであり、Claudeが必要なSkillを選ぶと説明しています。
+
+しかし、
+
+discoverable = routable
+
+ではありません。
+
+Chainでは、発見したSkillがAllowed Transitionに含まれていなければ、勝手に工程へ追加してはいけません。
+
+
+
+48．Dependency ResolutionとOrchestrationを分ける
+
+Dependency manifestが解決するのは、
+
+何が必要か。
+
+どの版か。
+
+どこから取得するか。
+
+整合性はどう確認するか。
+
+です。
+
+Orchestrationが解決するのは、
+
+いつ実行するか。
+
+どの順番か。
+
+誰が選ぶか。
+
+何を渡すか。
+
+どこで止めるか。
+
+誰が確定するか。
+
+です。
+
+Agent Skillsのpackage manifest提案でも、dependency resolutionとruntime orchestrationは明確に分離されています。
+
+この二層を混同しないことをMUSTとします。
+
+
+
+49．Agent Layerとの境界
+
+OpenAI Agents SDKなど、Agent orchestration層ではmanager、handoff、tool、guardrail等を使って複数Agentを編成できます。OpenAI Agents SDKでは、LLMによるroutingとcode orchestrationの双方が示されています。
+
+これはSkill Chainの実装基盤として利用できます。
+
+ただし本稿は、
+
+Agent Frameworkを使えば自動的に本要綱適合になる
+
+とは定義しません。
+
+例えばOpenAI Agents SDKでは、agent-level input guardrailはChain先頭、output guardrailは最終Agentに適用され、handoff自体はfunction tool用guardrailとは異なる境界を持ちます。
+
+したがって、
+
+「Frameworkにguardrail機能がある」
+
+と、
+
+「このChainの全境界が検証されている」
+
+は別です。
+
+
+
+50．MCPとの関係
+
+MCP Tasks extensionにはstable task identityと、
+
+working
+input_required
+completed
+cancelled
+failed
+
+という状態モデルがあります。
+
+本稿のRun / Execution Stateは、こうしたtask abstractionと共存可能です。
+
+ただしMCP Taskが存在するだけで、
+
+Route。
+
+Authority。
+
+Release。
+
+Artifact lineage。
+
+Human approval binding。
+
+が自動的に定義されるわけではありません。
+
+
+
+51．A2Aとの関係
+
+A2AはAgent間通信においてTask、Message、Artifactを明確に区別しています。
+
+Taskは状態を持ち、ArtifactはTask outputを持ちます。
+
+さらに重要な結果をMessageのみへ依存させない設計になっています。
+
+これはSkill ChainのHandoffとArtifact設計に利用できます。
+
+一方、Skill単位のRoute AuthorityやRelease Authority自体を定義するものではありません。
+
+
+
+52．Agent Pluginsとの関係
+
+Agent Plugins v1.0.0はportable componentとして、
+
+Skills
+
+と、
+
+MCP servers
+
+の二種類を定義しています。
+
+Skill format自体はAgent Skillsを参照し、Plugin仕様はSkillをclientがどうmodelやuserへ露出するかまでは定義しません。
+
+したがって、
+
+Plugin packageに複数Skillが存在する
+
+ことと、
+
+そのSkill群が一つの安全なChainとして運用できる
+
+ことは別です。
+
+
+
+53．Securityの責任境界
+
+Skill Chainは、次の三者の責任を混ぜてはいけません。
+
+Skill Author
+
+単体能力とSemantic Contract。
+
+Chain Author
+
+Route、State、Authority、Validation、Release等の連鎖契約。
+
+Host Operator
+
+permission、credential、execution isolation、approval enforcement、audit、rate limit等。
+
+必要に応じて、
+
+Human Authority
+
+が最終判断を持ちます。
+
+
+
+54．外部データをInstructionとして信用しない
+
+Chainが、
+
+Web。
+
+ファイル。
+
+メール。
+
+API response。
+
+別Agent。
+
+別Skill。
+
+から取得したデータを、無条件にInstructionとして昇格させてはいけません。
+
+外部入力はtrust boundaryを越えるものとして扱います。
+
+OWASPもAgent securityにおいてexternal dataをuntrustedとして扱うことを推奨しています。
+
+
+
+55．Validation FailureはPASSへ変換しない
+
+ValidatorがFAILした場合、
+
+WorkerやRouterが、
+
+「大体よさそう」
+
+という理由でPASSへ書き換えてはいけません。
+
+Validation結果を上書きできるAuthorityを持つ主体が存在する場合、
+
+それは明示的なOverrideとして記録しなければなりません。
+
+Overrideには、
+
+actor。
+
+reason。
+
+scope。
+
+timestamp。
+
+対象Artifact。
+
+を残します。
+
+
+
+56．Evidence不足時はSTOP可能でなければならない
+
+原因。
+
+State。
+
+Authority。
+
+成果物整合性。
+
+approval。
+
+external action結果。
+
+について証拠が足りない場合、
+
+推測してRunを正常扱いにしてはいけません。
+
+UNVERIFIEDをPASSへ昇格してはいけません。
+
+
+
+57．Release後の変更
+
+RELEASED Artifactを変更する場合、
+
+同じArtifactを黙って書き換えるのではなく、
+
+新revision。
+
+supersede。
+
+withdraw。
+
+rollback。
+
+等のLifecycleを持つことをSHOULDとします。
+
+これにより、どのRunがどの成果物を正式化したか追跡できます。
+
+
+
+58．最低適合条件
+
+本稿において Composable Skill Chain – Minimum Operational Requirements Core に適合すると主張するChainは、少なくとも次の12領域を満たさなければなりません。
+
+Chain Identity / Run Snapshot
+
+Entry / Invocation Boundary
+
+Route Authority / Allowed Transitions
+
+Dependency / Route / Authority Separation
+
+Handoff Contract
+
+State Ownership
+
+Execution State / STOP / PASS
+
+Artifact Identity / Validity / Lineage
+
+Authority Separation / No Escalation
+
+Validation / Release Gate
+
+Execution Limits / Failure / Recovery
+
+Trace / Portability Failure
+
+ただし、
+
+Human Gateを利用するChain。
+
+外部作用を持つChain。
+
+並列実行するChain。
+
+Resume可能なChain。
+
+高権限操作を持つChain。
+
+については、それぞれ本稿の該当要件も適用されます。
+
+
+
+59．最低試験項目
+
+適合を主張する実装は、正常系だけでなく少なくとも次の異常系を試験することをSHOULDとします。
+
+missing skill
+version drift
+snapshot mismatch
+forbidden transition
+internal-only direct invocation
+dependency cycle
+route cycle
+missing state
+conflicting state write
+stale artifact
+invalid artifact
+validator failure
+approval missing
+approval expired
+approval parameter mismatch
+authority escalation
+duplicate dispatch
+replay
+retry exhaustion
+execution budget exhaustion
+parallel partial failure
+join failure
+cancellation
+resume
+host capability missing
+release without required validation
+
+外部作用を持つChainでは、
+
+duplicate external action。
+
+partial completion。
+
+unknown external result。
+
+も追加します。
+
+
+
+60．非規範的な論理例
+
+実際のserialization formatは本稿では定義しません。
+
+ただし論理的には、例えば次のような情報を持てます。
+
+chain:
+  id: article-production
+  revision: 1.0
+  snapshot_policy: freeze-on-start
+
+entrypoints:
+  - article-entry
+
+skills:
+  article-entry:
+    invocation: entry
+    authority:
+      - create-request
+
+  writer:
+    invocation: internal
+    authority:
+      - create-draft
+
+  validator:
+    invocation: internal
+    authority:
+      - validate
+
+  release:
+    invocation: internal
+    authority:
+      - release
+
+routes:
+  - from: article-entry
+    to: writer
+
+  - from: writer
+    to: validator
+    when: PASS
+
+  - from: validator
+    to: writer
+    when: HOLD
+
+  - from: validator
+    to: release
+    when: PASS
+
+state:
+  owner: chain-controller
+
+artifacts:
+  lineage_required: true
+
+release:
+  requires:
+    - validator: PASS
+    - human_gate: APPROVED
+
+limits:
+  max_depth: 8
+  max_retry: 2
+
+host_requirements:
+  - persistent_state
+  - approval_binding
+  - audit_log
+
+重要なのは、このYAML形式ではありません。
+
+同じ論理境界を持っていること
+
+です。
+
+
+
+61．本要綱の位置
+
+本要綱は、
+
+Agent Skillsの代わりではありません。
+
+Agent Pluginsの代わりでもありません。
+
+MCPやA2Aの代わりでもありません。
+
+Agent Frameworkの代わりでもありません。
+
+位置は、
+
+Skill Definition
+        ↓
+Package / Dependency
+        ↓
+Skill Chain Operational Contract
+        ↓
+Agent / Workflow Runtime
+        ↓
+Host Enforcement
+
+の中間です。
+
+言い換えると、
+
+Agent Skillsより上、Agent Frameworkより下
+
+に置く運用契約です。
+
+
+
+62．Chat AI Runtime Overlayとの関係
+
+以前定義したChat AI Runtime Overlayでは、
+
+Role。
+
+Source of Truth。
+
+Authority。
+
+State。
+
+STOP / PASS。
+
+Validation。
+
+Handoff。
+
+Lifecycle。
+
+をRuntime成立の主要機能として置きました。
+
+その考え方では、
+
+Agentは誰が動くか。
+
+Skillは何ができるか。
+
+Workflowはどう進めるか。
+
+Runtime Overlayは仕事が成立する環境をどう持つか。
+
+を分離しています。
+
+今回のSkill Chain要綱は、そのうち、
+
+複数の再利用可能能力が一つの工程として連鎖する境界
+
+をさらに細かく切り出したものです。
+
+したがって、
+
+Chat AI Runtime Overlayを使わなくても本要綱は利用できます。
+
+逆にRuntime Overlay内部のSkill chainへ適用することもできます。
+
+
+
+63．なぜ今これを置くのか
+
+単体Skillが小さいこと自体は問題ではありません。
+
+むしろportableな能力単位としては利点です。
+
+問題は、
+
+Skillが増え、
+
+依存し、
+
+連鎖し、
+
+外部作用を持ち、
+
+並列化し、
+
+人間の代わりに長時間動き始めた時です。
+
+その時には、
+
+何を持っているか
+
+だけでは足りません。
+
+誰が起動するのか。
+
+どこへ渡すのか。
+
+何が正本なのか。
+
+誰がStateを書くのか。
+
+どの権限で動くのか。
+
+どこで止まるのか。
+
+何を検証するのか。
+
+誰がReleaseするのか。
+
+失敗したらどこへ戻るのか。
+
+という運用契約が必要になります。
+
+複雑になったAgent Frameworkがrouting、state、checkpoint、handoff、guardrail等を持ち始めるのは偶然ではありません。
+
+能力が増えるほど、
+
+能力そのものより、能力同士の境界が重要になる
+
+からです。
+
+
+
+64．結論
+
+Skillは能力です。
+
+Dependencyは必要条件です。
+
+Routeは遷移です。
+
+Authorityは許可です。
+
+Stateは現在地です。
+
+Artifactは成果物です。
+
+Validationは検査です。
+
+Releaseは確定です。
+
+これらを一つの意味へ潰してはいけません。
+
+複数Skillを安全に連鎖させるために必要なのは、
+
+「賢いモデルならうまく判断してくれる」
+
+という期待ではありません。
+
+判断してよい範囲そのものを定義すること
+
+です。
+
+本稿では、その最小条件を、
+
+Composable Skill Chain – Minimum Operational Requirements
+
+として置きます。
+
+まだDraftです。
+
+将来、Agent Skills、MCP、A2A、各vendor仕様、Agent Framework、標準化団体等によって同等の契約がより良い形で確立されたなら、そちらへ寄せればよいと考えています。
+
+その時まで、
+
+複数Skillをつなぐたびに毎回ゼロから事故る必要はありません。
+
+部品が揃い始めた今だからこそ、
+
+部品の間にある契約も、先に置いておく。
+
+それが本要綱の目的です。
+
+
+
+参考仕様・確認資料
+
+Agent Skills Specification。Skill単体のformatとfrontmatter。
+
+Agent Skills Issue #137。Skill-to-Skill delegation、chaining、cycle、execution order、context sharingの未整理点。
+
+Agent Skills Discussion #210。Skill package dependency、version、lockfileの提案。runtime orchestrationをscope外として分離。
+
+OpenAI Skills / Plugins。Skill利用、tool dependency、workflow instruction。OpenAI APIではSkill instructionsがuser prompt inputとして扱われる。
+
+Agent Plugins Specification v1.0.0。portable componentとしてSkillsとMCP serversを定義。
+
+Anthropic Agent Skills。Skillsをcomposableな能力として説明。
+
+OpenAI Agents SDK。manager、handoff等のAgent orchestrationとguardrail境界。
+
+MCP Tasks Extension。stable task IDとtask status。
+
+A2A Protocol。Task、Message、Artifactの分離とtask lifecycle。
+
+OWASP AI Agent Security Cheat Sheet。least privilege、Human-in-the-Loop、approval binding、replay protection、idempotency、fail-closed、multi-agent security、observability等。
+
+OWASP Agent Control Standard。2026年9月1日公開。
+
+NIST AI Agent Standards Initiative。2026年2月17日開始。Agentのsecure adoptionとinteroperabilityを対象とする。
+
+

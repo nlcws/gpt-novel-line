@@ -1,0 +1,664 @@
+{
+  "role": "EXPLANATORY_CASE_STUDY",
+  "source": "TMP_PW90_SKILL_SHELF_v001.zip",
+  "sourceSha256": "9663c513a9289e132516518f4a61e59b1a860c4a6d63ccdf40017b610bf5f0e5",
+  "readAt": "2026-11-03",
+  "verificationScope": {
+    "outerZipCrc": "PASS",
+    "innerZipCrcPassed": 13,
+    "innerZipSha256Matched": 13,
+    "manifestMembersSizeAndSha256Matched": 78,
+    "boundCoreIncluded": false,
+    "runtimeExecuted": false,
+    "s06": "BLOCKED_UNRESOLVED",
+    "fullSkillChainSpecConformance": "NOT_VERIFIED"
+  },
+  "spec": {
+    "behavior_change": false,
+    "canonical_chains": {
+      "EXPLICIT_LIGHTWEIGHT_EXISTING_ROUTE": [
+        "S01_NEW_EPISODE_FULL_BOOT",
+        "S02_STORY_PACK_ACCEPT",
+        "S06_LIGHTWEIGHT_WRITE"
+      ],
+      "MAINTENANCE_NO_BODY": [
+        "S00_MOUNT_BOOT"
+      ],
+      "PACK_ONLY_FULLBURN_21C_BASELINE": [
+        "S01_NEW_EPISODE_FULL_BOOT",
+        "S02_STORY_PACK_ACCEPT",
+        "S03_PREWRITE_CONDITION_BUILD",
+        "S04_FULLBURN_BODY_WRITE_21C",
+        "S07_POSTTEXT_AUDIT",
+        "S08_FULL_CONVERGENCE_SWEEP",
+        "S09_ARTIFACT_BUILD",
+        "S10_NEXT_EPISODE_BRIDGE",
+        "S11_USER_DELIVERY_EXISTING_CONTRACT"
+      ],
+      "PACK_PLUS_BODY_TEXT_SECOND_DRAFT": [
+        "S01_NEW_EPISODE_FULL_BOOT",
+        "S02_STORY_PACK_ACCEPT",
+        "S03_PREWRITE_CONDITION_BUILD",
+        "S05_EXTERNAL_SECOND_DRAFT",
+        "S07_POSTTEXT_AUDIT",
+        "S08_FULL_CONVERGENCE_SWEEP",
+        "S09_ARTIFACT_BUILD",
+        "S10_NEXT_EPISODE_BRIDGE",
+        "S11_USER_DELIVERY_EXISTING_CONTRACT"
+      ]
+    },
+    "logical_skill_ids": [
+      "S00_MOUNT_BOOT",
+      "S01_NEW_EPISODE_FULL_BOOT",
+      "S02_STORY_PACK_ACCEPT",
+      "S03_PREWRITE_CONDITION_BUILD",
+      "S04_FULLBURN_BODY_WRITE_21C",
+      "S05_EXTERNAL_SECOND_DRAFT",
+      "S06_LIGHTWEIGHT_WRITE",
+      "S07_POSTTEXT_AUDIT",
+      "S08_FULL_CONVERGENCE_SWEEP",
+      "S09_ARTIFACT_BUILD",
+      "S10_NEXT_EPISODE_BRIDGE",
+      "S11_USER_DELIVERY_EXISTING_CONTRACT"
+    ],
+    "router_skill": "PW90_RUNTIME_ROUTER_SKILL_v001",
+    "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+    "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+    "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+    "runtime_version_bump_required": false,
+    "shelf_id": "PW90_SKILL_SHELF_v001",
+    "sole_success_authority": "S08_FULL_CONVERGENCE_SWEEP",
+    "unresolved_skill": "S06_LIGHTWEIGHT_WRITE"
+  },
+  "skills": [
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/canonical-runtime-route.js#resolveCanonicalRuntimeRoute",
+          "src/canonical-runtime-route.js#resolveCanonicalBodyRoute",
+          "src/runtime-execution-plan.js#buildRuntimeExecutionPlan",
+          "src/runtime-skill-chain.js#skillChainForBodyRoute"
+        ],
+        "depends_on": [],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G01_OPERATION_LOCK",
+          "G11_LAYER_DEFAULT_ON_EXPLICIT_OFF_ONLY"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "ROUTER",
+        "role": "UPPER_ROUTER_AND_ROUTE_SELECTION",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_RUNTIME_ROUTER_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": false,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": true,
+        "logical_skill_id": "ROUTER",
+        "runtime_bindings": [
+          "src/canonical-runtime-route.js#resolveCanonicalRuntimeRoute",
+          "src/canonical-runtime-route.js#resolveCanonicalBodyRoute",
+          "src/runtime-execution-plan.js#buildRuntimeExecutionPlan",
+          "src/runtime-skill-chain.js#skillChainForBodyRoute"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/auto-mount-boot.js#evaluateInitialMountBoot",
+          "src/hard-binding-adapter.js#evaluateInitialMountBinding",
+          "src/hard-binding-adapter.js#evaluateHardBinding"
+        ],
+        "depends_on": [],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G00_SOURCE_INTEGRITY",
+          "G01_OPERATION_LOCK",
+          "G02_AUTO_MOUNT_BOOT_HARD_LOCK"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "S00_MOUNT_BOOT",
+        "role": "MAINTENANCE_BOOT",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S00_MOUNT_BOOT_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": false,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S00_MOUNT_BOOT",
+        "runtime_bindings": [
+          "src/auto-mount-boot.js#evaluateInitialMountBoot",
+          "src/hard-binding-adapter.js#evaluateInitialMountBinding",
+          "src/hard-binding-adapter.js#evaluateHardBinding"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/new-episode-full-boot-lock.js#resolveNewEpisodeBootMode",
+          "src/new-episode-full-boot-lock.js#validateNewEpisodeFullBootGate"
+        ],
+        "depends_on": [
+          "S00_MOUNT_BOOT"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G02_AUTO_MOUNT_BOOT_HARD_LOCK",
+          "G03_DEFAULT_FULLBURN"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "S01_NEW_EPISODE_FULL_BOOT",
+        "role": "EPISODE_RESET_AND_READ_FUEL",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S01_NEW_EPISODE_FULL_BOOT_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": false,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S01_NEW_EPISODE_FULL_BOOT",
+        "runtime_bindings": [
+          "src/new-episode-full-boot-lock.js#resolveNewEpisodeBootMode",
+          "src/new-episode-full-boot-lock.js#validateNewEpisodeFullBootGate"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/writable-story-pack-gate.js#inspectWritableStoryPackDirectory",
+          "src/writable-story-pack-gate.js#evaluateWritableStoryPackPreWrite",
+          "src/projectlocked-pack-gate.js#inspectProjectLockedPackDirectory",
+          "src/projectlocked-pack-gate.js#projectLockedShelvesForEpisode",
+          "src/inspect-projectlocked-pack.js"
+        ],
+        "depends_on": [
+          "S01_NEW_EPISODE_FULL_BOOT"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G00_SOURCE_INTEGRITY",
+          "G11_LAYER_DEFAULT_ON_EXPLICIT_OFF_ONLY"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "S02_STORY_PACK_ACCEPT",
+        "role": "STORY_PACK_RECEIVER",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S02_STORY_PACK_ACCEPT_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": false,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S02_STORY_PACK_ACCEPT",
+        "runtime_bindings": [
+          "src/writable-story-pack-gate.js#inspectWritableStoryPackDirectory",
+          "src/writable-story-pack-gate.js#evaluateWritableStoryPackPreWrite",
+          "src/projectlocked-pack-gate.js#inspectProjectLockedPackDirectory",
+          "src/projectlocked-pack-gate.js#projectLockedShelvesForEpisode",
+          "src/inspect-projectlocked-pack.js"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/v2-folder-restore-contract.js#evaluateV2PreWrite",
+          "src/v2-folder-restore-contract.js#evaluateProjectLockedPreWrite",
+          "src/pickup-ledger-gate.js#validatePreTextPickupLedger",
+          "src/full-power-write-lock.js#validateFullPowerPreWriteGate",
+          "src/nora-regularization-lock.js#validateNoraCorePreWriteGate"
+        ],
+        "depends_on": [
+          "S02_STORY_PACK_ACCEPT"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G04_NO_THIN_SUCCESS",
+          "G05_15K_FULL_USE",
+          "G07_BODY_LOCAL_BOUNDARY",
+          "G11_LAYER_DEFAULT_ON_EXPLICIT_OFF_ONLY"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "S03_PREWRITE_CONDITION_BUILD",
+        "role": "PREWRITE_LEDGER_AND_SCENE_PLAN",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S03_PREWRITE_CONDITION_BUILD_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": false,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S03_PREWRITE_CONDITION_BUILD",
+        "runtime_bindings": [
+          "src/v2-folder-restore-contract.js#evaluateV2PreWrite",
+          "src/v2-folder-restore-contract.js#evaluateProjectLockedPreWrite",
+          "src/pickup-ledger-gate.js#validatePreTextPickupLedger",
+          "src/full-power-write-lock.js#validateFullPowerPreWriteGate",
+          "src/nora-regularization-lock.js#validateNoraCorePreWriteGate"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/full-power-write-lock.js",
+          "src/nora-regularization-lock.js",
+          "src/default-write-mode-lock.js"
+        ],
+        "depends_on": [
+          "S03_PREWRITE_CONDITION_BUILD"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G03_DEFAULT_FULLBURN",
+          "G04_NO_THIN_SUCCESS",
+          "G05_15K_FULL_USE",
+          "G06_CHAT_DISPLAY_COMPRESSION_DENIAL",
+          "G07_BODY_LOCAL_BOUNDARY"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": true,
+        "db_mutation": false,
+        "logical_skill_id": "S04_FULLBURN_BODY_WRITE_21C",
+        "role": "PRIMARY_BODY_ENGINE_HOST_EXECUTION",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S04_FULLBURN_BODY_WRITE_21C_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": true,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S04_FULLBURN_BODY_WRITE_21C",
+        "runtime_bindings": [
+          "src/full-power-write-lock.js",
+          "src/nora-regularization-lock.js",
+          "src/default-write-mode-lock.js"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/second-draft-branch-lock.js#resolveSecondDraftBranch",
+          "src/second-draft-branch-lock.js#validateSecondDraftBranch",
+          "src/second-draft-branch-lock.js#validateSecondDraftTextHead",
+          "src/second-draft-branch-lock.js#validateSecondDraftPostText"
+        ],
+        "depends_on": [
+          "S03_PREWRITE_CONDITION_BUILD"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G08_SECOND_DRAFT_BOUNDARY",
+          "G04_NO_THIN_SUCCESS",
+          "G05_15K_FULL_USE"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": true,
+        "db_mutation": false,
+        "logical_skill_id": "S05_EXTERNAL_SECOND_DRAFT",
+        "role": "SECOND_DRAFT_EXPANSION_HOST_EXECUTION",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S05_EXTERNAL_SECOND_DRAFT_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": true,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S05_EXTERNAL_SECOND_DRAFT",
+        "runtime_bindings": [
+          "src/second-draft-branch-lock.js#resolveSecondDraftBranch",
+          "src/second-draft-branch-lock.js#validateSecondDraftBranch",
+          "src/second-draft-branch-lock.js#validateSecondDraftTextHead",
+          "src/second-draft-branch-lock.js#validateSecondDraftPostText"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [],
+        "depends_on": [
+          "S02_STORY_PACK_ACCEPT"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G01_OPERATION_LOCK",
+          "G03_DEFAULT_FULLBURN"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "S06_LIGHTWEIGHT_WRITE",
+        "role": "UNRESOLVED_LEGACY_COMPATIBILITY",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S06_LIGHTWEIGHT_WRITE_SKILL_v001",
+        "status": "BLOCKED_UNRESOLVED",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": false,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S06_LIGHTWEIGHT_WRITE",
+        "runtime_bindings": [],
+        "status": "BLOCKED_UNRESOLVED"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/pickup-ledger-gate.js#validatePostTextPickupLedger",
+          "src/full-power-write-lock.js#validateFullPowerPostTextGate",
+          "src/nora-regularization-lock.js#validateNoraCorePostTextGate",
+          "src/chat-display-compression-lock.js#validateNoChatDisplayCompressionGate"
+        ],
+        "depends_on": [
+          "S04_FULLBURN_BODY_WRITE_21C|S05_EXTERNAL_SECOND_DRAFT"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G04_NO_THIN_SUCCESS",
+          "G05_15K_FULL_USE",
+          "G06_CHAT_DISPLAY_COMPRESSION_DENIAL",
+          "G07_BODY_LOCAL_BOUNDARY"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "S07_POSTTEXT_AUDIT",
+        "role": "POSTTEXT_COVERAGE_AND_THINNESS_AUDIT",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S07_POSTTEXT_AUDIT_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": false,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S07_POSTTEXT_AUDIT",
+        "runtime_bindings": [
+          "src/pickup-ledger-gate.js#validatePostTextPickupLedger",
+          "src/full-power-write-lock.js#validateFullPowerPostTextGate",
+          "src/nora-regularization-lock.js#validateNoraCorePostTextGate",
+          "src/chat-display-compression-lock.js#validateNoChatDisplayCompressionGate"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/v2-folder-restore-contract.js#evaluateOutputGate"
+        ],
+        "depends_on": [
+          "S07_POSTTEXT_AUDIT"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G09_OUTPUT_CONTRACT",
+          "G10_FULL_CONVERGENCE",
+          "G04_NO_THIN_SUCCESS",
+          "G05_15K_FULL_USE"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "S08_FULL_CONVERGENCE_SWEEP",
+        "role": "SOLE_SUCCESS_AUTHORITY",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S08_FULL_CONVERGENCE_SWEEP_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": true
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": true,
+        "can_generate_body": false,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S08_FULL_CONVERGENCE_SWEEP",
+        "runtime_bindings": [
+          "src/v2-folder-restore-contract.js#evaluateOutputGate"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/v2-folder-restore-contract.js#BASE_REQUIRED_OUTPUT"
+        ],
+        "depends_on": [
+          "S08_FULL_CONVERGENCE_SWEEP"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [
+          "G09_OUTPUT_CONTRACT"
+        ],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "S09_ARTIFACT_BUILD",
+        "role": "POST_SUCCESS_ARTIFACT_PACKAGING",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S09_ARTIFACT_BUILD_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": false,
+        "can_mutate_artifact": true,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S09_ARTIFACT_BUILD",
+        "runtime_bindings": [
+          "src/v2-folder-restore-contract.js#BASE_REQUIRED_OUTPUT"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/episode-bridge-draft-lock.js#resolveEpisodeBridgeWriteUnit",
+          "src/episode-bridge-draft-lock.js#validateEpisodeBridgeGate"
+        ],
+        "depends_on": [
+          "S09_ARTIFACT_BUILD"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "S10_NEXT_EPISODE_BRIDGE",
+        "role": "HANDOFF_ONLY_NEXT_OPENING",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S10_NEXT_EPISODE_BRIDGE_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": false,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S10_NEXT_EPISODE_BRIDGE",
+        "runtime_bindings": [
+          "src/episode-bridge-draft-lock.js#resolveEpisodeBridgeWriteUnit",
+          "src/episode-bridge-draft-lock.js#validateEpisodeBridgeGate"
+        ],
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "RUNTIME_BINDING": {
+        "behavior_authority": "BOUND_RUNTIME_ONLY",
+        "bindings": [
+          "src/runtime-vocabulary.js#REPORT_POLICY"
+        ],
+        "depends_on": [
+          "S09_ARTIFACT_BUILD",
+          "S10_NEXT_EPISODE_BRIDGE"
+        ],
+        "fallback_runtime_allowed": false,
+        "required_guards": [],
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd"
+      },
+      "SKILL_ID": {
+        "body_authority": false,
+        "db_mutation": false,
+        "logical_skill_id": "S11_USER_DELIVERY_EXISTING_CONTRACT",
+        "role": "DELIVERY_ONLY",
+        "runtime_artifact": "PW90_v004_23_NLCORE_21C_BEHAVIOR_ARCHITECTURE_CLEAN_FINALIZED_v001.zip",
+        "runtime_id": "PW90_v004.23_21C_BEHAVIOR_ARCHITECTURE_CLEAN",
+        "runtime_sha256": "bbc386d232e8289c26117dc9fd093b51945aaf74fcd5806936c6e5a4e54208fd",
+        "skill_id": "PW90_S11_USER_DELIVERY_SKILL_v001",
+        "status": "ACTIVE",
+        "success_authority": false
+      },
+      "AUTHORITY_MAP": {
+        "can_declare_success": false,
+        "can_generate_body": false,
+        "can_mutate_artifact": false,
+        "can_mutate_pkdb": false,
+        "can_rewrite_route": false,
+        "logical_skill_id": "S11_USER_DELIVERY_EXISTING_CONTRACT",
+        "runtime_bindings": [
+          "src/runtime-vocabulary.js#REPORT_POLICY"
+        ],
+        "status": "ACTIVE"
+      }
+    }
+  ]
+}

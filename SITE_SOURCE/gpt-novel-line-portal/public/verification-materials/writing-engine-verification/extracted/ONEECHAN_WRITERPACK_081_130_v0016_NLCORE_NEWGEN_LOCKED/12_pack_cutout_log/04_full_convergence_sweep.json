@@ -1,0 +1,35 @@
+{
+  "item_id": "ONEE-081130-v0016-FULL-CONVERGENCE-SWEEP",
+  "decision": "PASS",
+  "oldInternalAddressRemaining": 0,
+  "manifestMissing": 0,
+  "manifestExtra": 0,
+  "jsonParseFailures": 0,
+  "sourceFileCurrentBroken": 0,
+  "sourceLinesCurrentOutOfRange": 0,
+  "compoundSourceFileCurrentInMetadata": 0,
+  "autoInsertTrue": 0,
+  "dynamicOverlayTrue": 0,
+  "profileActivatesTrue": 0,
+  "materialMapRequired": false,
+  "externalO8Required": false,
+  "preclearedStopHackUsed": false,
+  "writerComfortResidue": 0,
+  "heatDeliveryResidue": 0,
+  "packagerHandoffResidue": 0,
+  "residueItems": [],
+  "oldPackNameMentions": {
+    "v0014": 0,
+    "v0014a": 0,
+    "v0014b": 0,
+    "v0015": 0,
+    "WRITE_GATE_PRECLEARED": 0
+  },
+  "obsoleteRuntimeMentions": {
+    "v019_12a": 0,
+    "DS90_SOURCE_RUNTIME_v019_12a": 0
+  },
+  "stopIfMissingTokenCount": 0,
+  "stopIfMissingBeforeWriteTokenCount": 0,
+  "externalReloadTextCount": 0
+}

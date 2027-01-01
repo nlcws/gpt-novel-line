@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+Sitemap: https://ai-agent-operations.harmoniets.chatgpt.site/sitemap.xml
+
+AI-Entry: https://ai-agent-operations.harmoniets.chatgpt.site/llms.txt

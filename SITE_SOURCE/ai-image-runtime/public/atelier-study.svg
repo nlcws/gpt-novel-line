@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="520" viewBox="0 0 660 520" fill="none">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#b99579" stroke-opacity=".16" stroke-width=".7"/></pattern>
+    <clipPath id="scene"><rect x="310" y="80" width="286" height="334" rx="1"/></clipPath>
+    <filter id="shadow"><feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#4b2f29" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="660" height="520" rx="20" fill="#f3dfcf"/>
+  <rect width="660" height="520" rx="20" fill="url(#grid)"/>
+  <circle cx="568" cy="74" r="42" fill="#ffd49a" opacity=".76"/>
+  <g transform="rotate(-7 182 238)" filter="url(#shadow)">
+    <rect x="42" y="52" width="252" height="365" fill="#fffcf5"/>
+    <path d="M62 91H274M62 376H274" stroke="#b7a496"/>
+    <text x="62" y="81" font-size="11" font-family="monospace" letter-spacing="2" fill="#8f4c3a">REFERENCE SHEET</text>
+    <path d="M80 210H254M80 330H254M168 108V366" stroke="#beaea0" stroke-dasharray="5 5" stroke-width=".8"/>
+    <g stroke="#815d4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M167 125C134 125 117 153 121 174L124 211C127 226 147 243 165 243C184 243 204 224 207 210L210 173C214 149 194 124 167 125Z" fill="#f1dfd0"/>
+      <path d="M121 183C108 175 112 157 115 146C124 120 146 109 168 111C192 110 211 127 216 146C220 159 213 177 208 184L205 159C184 159 168 144 159 135C149 151 137 160 124 163Z" fill="#9b5a45"/>
+      <path d="M121 183L113 214 127 237M209 182l9 31-14 24"/>
+      <path d="M142 181q8-5 15 0M180 181q8-5 15 0M168 188l-3 12h4M158 217q10 5 20 0"/>
+      <path d="M155 242v18L135 270 106 291l-18 64M181 242v18l18 10 29 21 18 64" />
+      <path d="M155 260l13 19 13-19M135 270l15 83M199 270l-15 83M106 291l16 22-12 42M228 291l-16 22 12 42M150 353h34" />
+    </g>
+    <path d="M63 389h42m-42 8h26m30-8h22m-22 8h35" stroke="#b7a496" stroke-width="1.5"/>
+    <circle cx="231" cy="393" r="8" fill="#a8503a"/><circle cx="250" cy="393" r="8" fill="#edbc94"/><circle cx="269" cy="393" r="8" fill="#546f67"/>
+  </g>
+  <g filter="url(#shadow)" transform="rotate(5 452 262)">
+    <rect x="294" y="62" width="318" height="380" rx="2" fill="#fffaf3"/>
+    <g clip-path="url(#scene)">
+      <rect x="310" y="80" width="286" height="334" fill="#c96b55"/>
+      <circle cx="488" cy="174" r="77" fill="#f4ba80"/>
+      <path d="M310 257L378 201l54 49 52-34 112 64v134H310Z" fill="#a34c3c"/>
+      <path d="M310 303l80-29 46 29 66-39 94 37v113H310Z" fill="#65786b"/>
+      <path d="M310 376c82-62 165-44 286-11v49H310Z" fill="#3d5a50"/>
+      <path d="M347 363q4-53 19-72M347 341q-18-22-22-36m26 13q17-15 19-31M570 371q-3-34-18-66m10 23q15-11 23-30" stroke="#e7c7a1" stroke-linecap="round" stroke-width="2"/>
+      <path d="M399 319c9-65 15-79 37-96l37 5 31 47 15 87-115 25Z" fill="#f1d2b2"/>
+      <path d="M416 209c-4-32 10-54 35-56 25-1 44 16 47 42l-3 59-18 16h-51l-18-17Z" fill="#713b31"/>
+      <path d="M424 205c0-27 13-43 29-43 18 0 31 16 31 43l-7 19c-7 12-17 18-25 18-9 0-19-7-25-19Z" fill="#edb98e"/>
+      <path d="M455 159c-12 29-30 34-37 36 0-32 15-47 38-47 24 0 40 18 40 45-16-5-28-14-41-34Z" fill="#713b31"/>
+      <path d="M426 211c-7 14-17 19-4 44M485 204c8 20 18 34 12 49" stroke="#713b31" stroke-width="7" stroke-linecap="round"/>
+      <path d="M436 207l9-2m18 0 8 1m-18 9-1 7m-7 7q7 3 13 0" stroke="#713b31" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M441 239v17l-16 11 25 25 29-27-15-9v-20" fill="#edb98e"/>
+      <path d="M426 267l24 25 28-27 23 8 15 104-117 8 4-83Z" fill="#f5d8b5"/>
+      <path d="M411 302l18 80m63-89-14 84M450 292l12 89" stroke="#b27955" stroke-width="2" stroke-linecap="round"/>
+      <path d="M405 361q16-24 41-20l45 12 9 27-59 8Z" fill="#c37359"/>
+      <path d="M427 352l61-15 13 25-55 25Z" fill="#fbecce"/>
+      <path d="M438 354l44-12m-40 19 45-11m-42 18 45-11" stroke="#d1ac80" stroke-width="1.4"/>
+      <path d="M314 86h278v324H314Z" stroke="#f5d6ac" stroke-width="1" stroke-opacity=".5"/>
+    </g>
+    <text x="310" y="430" font-size="11" font-family="monospace" letter-spacing="2" fill="#8f4c3a">SCENE COMPOSITION</text>
+  </g>
+  <g transform="rotate(-4 244 443)" filter="url(#shadow)"><rect x="133" y="427" width="222" height="47" rx="3" fill="#fffaf3"/><rect x="143" y="437" width="36" height="27" rx="2" fill="#a94e36"/><rect x="184" y="437" width="36" height="27" rx="2" fill="#dd8a6e"/><rect x="225" y="437" width="36" height="27" rx="2" fill="#e9b284"/><rect x="266" y="437" width="36" height="27" rx="2" fill="#637b6d"/><rect x="307" y="437" width="36" height="27" rx="2" fill="#4d3c34"/></g>
+  <path d="M31 30h23m-23 0v23m598 438h-23m23 0v-23" stroke="#a46a50" stroke-width="2" stroke-linecap="round"/>
+</svg>

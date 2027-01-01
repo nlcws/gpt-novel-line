@@ -1,0 +1,52 @@
+{
+  "schema": "GPT_NL_GIT_FIRST_PUBLISHED_STATE_V1",
+  "primary_host": "GPT Sites",
+  "mirror_host": "GitHub Pages",
+  "sites": [
+    {
+      "slug": "business-librarian-runtime",
+      "url": "https://business-librarian-runtime.harmoniets.chatgpt.site",
+      "site_version": 22,
+      "native_commit": "10964c1c83976035356730cb8f10d456d8fd2f32",
+      "git_tree": "e0183832dffd7e8cd1b35d6db9cd567fddcf737a",
+      "shared_digest": "b657ea99fadd60d9dafd1ffb1c016cde520094b067704bec3b5d95b3bed4f437",
+      "status": "live_verified"
+    },
+    {
+      "slug": "ai-image-runtime",
+      "url": "https://ai-image-runtime.harmoniets.chatgpt.site",
+      "site_version": 21,
+      "native_commit": "bcbe9c3a54b5eb65b683625fb221e5541e61df2c",
+      "git_tree": "af6e0fb00cb0fa755eb6e05d95d4b464dfacd687",
+      "shared_digest": "b657ea99fadd60d9dafd1ffb1c016cde520094b067704bec3b5d95b3bed4f437",
+      "status": "live_verified"
+    },
+    {
+      "slug": "ai-agent-operations",
+      "url": "https://ai-agent-operations.harmoniets.chatgpt.site",
+      "site_version": 51,
+      "native_commit": "c9f9a444b2f242e994c37deee5da3a708fcdb874",
+      "git_tree": "18ddd7e97d926aad0e6ac8cfa5111b7d32020bfd",
+      "shared_digest": "b657ea99fadd60d9dafd1ffb1c016cde520094b067704bec3b5d95b3bed4f437",
+      "status": "live_verified"
+    },
+    {
+      "slug": "gpt-novel-line-portal",
+      "url": "https://gpt-novel-line-portal.harmoniets.chatgpt.site",
+      "site_version": 90,
+      "native_commit": "b0000a1c3cda9513e29ec40b77fa94ae96a0accc",
+      "git_tree": "261febb39ad35b0b9b6c699309768b1ce728f6ce",
+      "shared_digest": "b657ea99fadd60d9dafd1ffb1c016cde520094b067704bec3b5d95b3bed4f437",
+      "status": "live_verified"
+    },
+    {
+      "slug": "runtime-public-archive",
+      "url": "https://runtime-public-archive.harmoniets.chatgpt.site",
+      "site_version": 51,
+      "native_commit": "ab5f00ab312a46ba188e0a37fdf5d3f222cd9336",
+      "git_tree": "ee1d7ea1b6bc9978ed083bef56cc5ce72b0adf5b",
+      "shared_digest": "b657ea99fadd60d9dafd1ffb1c016cde520094b067704bec3b5d95b3bed4f437",
+      "status": "live_verified"
+    }
+  ]
+}

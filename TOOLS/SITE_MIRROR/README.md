@@ -1,36 +1,38 @@
-# Public-site standby mirror
+# Git-first public Sites
 
-The five current owner-public ChatGPT Sites are the source for page text and
-site-only public files. The existing GitHub main repository is the source for
-already published exact-byte Runtime files: the script copies by SHA-256
-against the public archive index, rather than regenerating an archive.
+**Editing source: SITE_SOURCE in main.** GPT Sites are the public main entrance
+until the owner changes policy. GitHub Pages is the independent standby
+publication. Both use the same React/TypeScript, page content, public files,
+and UI components, with destination URLs in portable-hosts.json. Seven common shell files have a single canonical copy in SITE_SOURCE/ai-agent-operations; build and stage copy these into the other four projects.
+Never import live GPT Sites back into Git as an automatic update.
 
-The output is a static-hosted, read-only standby copy. HTML and CSS are copied from the primary Sites with route substitutions; the two portable UI bundles are built from the **same original Site component sources** as the primary, verified by SHA-256, and copied unchanged. The mirror does not own a second implementation. The deployment addresses are defined once in portable-hosts.json; a per-page JSON configuration selects the hosting origins and base paths. Archive filters, reader, education search and clipboard/share functions use the portable components. Native browser/clipboard capabilities can still depend on the device. Server-side actions do not transfer.
-All original public TXT, JSON, ZIP and other data are copied unchanged. The
-separate mirror manifest maps source URLs to local paths; the HTML preserves
-canonical origins and sets noindex. The separate mirror index is a simple local file search, not an AI service. It does not collect visitor data.
+- `SITE_SOURCE/<site-slug>/`: canonical editable source. Native provider project
+  identity, private migration notes and credentials are excluded.
+- `SITE_SOURCE/published-state.json`: last confirmed GPT Sites source version and
+  matching Git tree per site plus shared-file digest. A changed source tree is pending until the native
+  publish succeeds; do not label it live early.
+- `build_from_git.py`: independently rebuilds all five native apps from the
+  committed source with local Workers, then renders and verifies the Pages
+  publication; no request to the GPT Sites production origins. The mirror
+  retains their canonical URLs and noindex while the owner keeps them primary.
+- `stage_site_source.py`: stages the exact Git tree into a separately opened
+  native Sites checkout after checking its expected HEAD and clean status.
+  The authorized Dot/native Sites workflow builds, packages, saves, deploys
+  and verifies the resulting version. There is no persistent Sites credential
+  in GitHub Actions; a Git push alone is not a native Sites deployment.
+- `pages-standby`: last verified generated Pages release, not an editing source.
+  Failed builds do not overwrite it. Runtime archive bytes are checked against
+  the published SHA-256 list. No writes to visitor DBs or AI inference routes.
 
-The workflow runs on relevant main changes, weekly, and manually. It builds and
-validates in a fresh directory, publishes only after required source URL and
-archive SHA checks succeed, and retains the last good snapshot in the
-pages-standby branch if the origins are unavailable or the build fails.
-The workflow must use GitHub Pages **GitHub Actions** publishing source
-once the first snapshot has passed. Branch publishing only is insufficient
-for commits made with the GitHub Actions token.
+GitHub Actions runs after relevant main changes, weekly, and manually. To
+publish native GPT Sites, first ensure the current project/edition/audience
+matches the last published state, stage changed site(s) from the same Git
+commit, run the native tests/build, push through Sites' authorized source
+workflow and deploy. Verify successful deployment and update published-state
+with the Git tree and native live version. A change made directly on the native
+site is drift: stop rather than silently importing or overwriting it.
 
-Any optional linked external website is outside the mirror. Raw machine
-readable sources can retain their original (canonical) URLs, use
-mirror-manifest.json to find the equivalent local file. No primary site is modified.
-
-Manual build (from repository root):
-```sh
-python -m pip install lxml==6.1.1
-python TOOLS/SITE_MIRROR/sync.py --repo . --out /tmp/gpt-novel-line-mirror
-```
-
-Static navigation is rewritten once during export. Portable React islands only
-resolve paths within their own mounted roots; the explicitly labeled original
-site link remains an external canonical destination.
-
-Portable asset references include the verified source SHA-256 as a version query,
-so a browser cache cannot mix a new mirror page with an earlier UI bundle.
+If GPT Sites becomes unavailable, Git updates and Pages publishing continue;
+only the native deployment gate remains pending. Do not unpublish, redirect,
+or change the canonical primary host unless the owner authorizes withdrawal.
+Do not copy private provider metadata into public Git.

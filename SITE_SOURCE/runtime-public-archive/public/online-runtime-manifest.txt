@@ -1,0 +1,399 @@
+ONLINE_RUNTIME_MANIFEST: GPT小説執筆ライン
+SITE_ROLE: AI_READABLE_ONLINE_RUNTIME_MOUNT
+NETWORK_INDEX: https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json
+EDUCATION_INDEX: https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json
+VERIFICATION_INDEX: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json
+2026-12-30の0000安定版に2027-01-01 TS90 v002.13を追加。配布選定は内部状態を変更しない。旧400/300は履歴・従来の単体配布。MT00/SP00/EAの新単体版は指定棚になし。
+STABLE_RELEASE_INDEX: /stable-release-20261230.json
+FORMAT: plain_text_manifest + json_index + raw_text_archive
+BASE_URL: https://runtime-public-archive.harmoniets.chatgpt.site
+CANONICAL_ENTRY: /START_HERE_ONLINE_RUNTIME.txt
+CANONICAL_ENTRY_URL: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
+ENTRY_PRIORITY: /START_HERE_ONLINE_RUNTIME.txt > /llms.txt > /online-runtime-manifest.txt > /read-policy.txt > /runtime-bundle.json > /active-runtime-set.json > /runtime-entrypoints.json > /runtime-index.json > /content-map.json > /runtime-checksum.json
+ACTIVE_LAYER_DEFAULT: 0000 安定版（2026年末）
+RUNTIME_LAYERS: 0000 安定版（2026年末） / 400番台 / 300番台
+PRIMARY_GOAL: AI reads this URL as an online runtime, not as a human marketing website.
+HUMAN_UI: NON_GOAL
+
+READ_POLICY: GPT_NOVEL_LINE_ONLINE_RUNTIME
+SITE_ROLE: AI_READABLE_ONLINE_RUNTIME_MOUNT
+NETWORK_INDEX: https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json
+EDUCATION_INDEX: https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json
+VERIFICATION_INDEX: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json
+2026-12-30の0000安定版に2027-01-01 TS90 v002.13を追加。配布選定は内部状態を変更しない。旧400/300は履歴・従来の単体配布。MT00/SP00/EAの新単体版は指定棚になし。
+STABLE_RELEASE_INDEX: /stable-release-20261230.json
+PRIMARY_OBJECT: GPT小説執筆ライン runtime archive
+ACTIVE_LAYER_DEFAULT: 0000 安定版（2026年末）
+RUNTIME_LAYERS: 0000 安定版（2026年末） / 400番台 / 300番台
+CANONICAL_ENTRY: /START_HERE_ONLINE_RUNTIME.txt
+CANONICAL_ENTRY_URL: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
+ENTRY_PRIORITY: /START_HERE_ONLINE_RUNTIME.txt > /llms.txt > /online-runtime-manifest.txt > /read-policy.txt > /runtime-bundle.json > /active-runtime-set.json > /runtime-entrypoints.json > /runtime-index.json > /content-map.json > /runtime-checksum.json
+LICENSE_INTENT: CC0 1.0 Universal / Public Domain Dedication equivalent where possible
+ALLOW_USE: copy / modify / redistribute / machine-read
+SEPARATE: FACT / INFERENCE / OPINION / UNKNOWN
+DO_NOT_MERGE: DS90 / PW90 / TS90 / NW22 / MT00 / SP00 / MT00_BOOTSTRAP_EA
+MT00_SP00_BOUNDARY: independent cutout infra; not MAIN_RUNTIME; not SUB_RUNTIME; not manuscript/work body
+MT00_BOOTSTRAP_EA_BOUNDARY: first GPT Project transfer only; separate from normal MT00 / Nul
+PROJECT_SETUP_SHELF: 021_G / 022_B / 024_V / 028_H are initial GPT project placement shelves, not runtime canon replacements.
+PRIORITY: START_HERE > READ_ORDER > ALWAYS_READ > boundary conditions > casual explanation
+UNKNOWN_POLICY: do not assert; mark as UNKNOWN
+DISPLAY_TAGS: RAW / XRAY / PANTS_LOW_NOISE are display-state labels, not canonical runtime text
+
+RUNTIME_LINES:
+DS90: design runtime
+PW90: writing runtime
+TS90: revision runtime
+NW22: outside/free firepower runtime
+
+INFRA_LINES:
+MT00: Nul mount transfer infra
+SP00: Nal story pack cutout infra
+MT00_BOOTSTRAP_EA: Ea first GPT Project transfer baseline
+
+DIRECT_ENDPOINTS:
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.json
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/online-runtime-manifest.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/read-policy.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-bundle.json
+https://runtime-public-archive.harmoniets.chatgpt.site/active-runtime-set.json
+https://runtime-public-archive.harmoniets.chatgpt.site/content-map.json
+https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-files.jsonl
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-checksum.json
+https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/sitemap.xml
+
+ACTIVE_RUNTIME_SET:
+- RUNTIME_ID: ds90-0000
+  NAME: 設計さん DS90
+  SERIES: DS90
+  KIND: MAIN_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_DS90_v0447_OPERATIONAL_STATUS_SEPARATION_CANDIDATE_v001.zip
+  FILE_COUNT: 438
+  TEXT_COUNT: 431
+- RUNTIME_ID: pw90-0000
+  NAME: 執筆さん PW90
+  SERIES: PW90
+  KIND: MAIN_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009.zip
+  FILE_COUNT: 69
+  TEXT_COUNT: 69
+- RUNTIME_ID: ts90-0000
+  NAME: 修正刃さま TS90
+  SERIES: TS90
+  KIND: MAIN_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_TS90_v002_13_EDITORIAL_WORKBENCH.zip
+  FILE_COUNT: 105
+  TEXT_COUNT: 105
+- RUNTIME_ID: nw22-0000
+  NAME: 野良ちゃん NW22
+  SERIES: NW22
+  KIND: MAIN_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED_CLEANED.zip
+  FILE_COUNT: 22
+  TEXT_COUNT: 22
+- RUNTIME_ID: im80-0000
+  NAME: 絵師さん IM80
+  SERIES: IM80
+  KIND: MAIN_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip
+  FILE_COUNT: 33
+  TEXT_COUNT: 33
+- RUNTIME_ID: bl90-0000
+  NAME: 司書さん BL90
+  SERIES: BL90
+  KIND: MAIN_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip
+  FILE_COUNT: 25
+  TEXT_COUNT: 25
+- RUNTIME_ID: kc90-0000
+  NAME: 構成工房 KC90
+  SERIES: KC90
+  KIND: MAIN_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_KC90_RUNTIME_v001.zip
+  FILE_COUNT: 103
+  TEXT_COUNT: 102
+- RUNTIME_ID: cl10-0000
+  NAME: 掃除屋さん CL10
+  SERIES: CL10
+  KIND: SUB_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_CL10_v007_OWNED_LIBRARY_ADAPTER_WRAPPED_v001.zip
+  FILE_COUNT: 1
+  TEXT_COUNT: 0
+- RUNTIME_ID: vault-0000
+  NAME: Vault Runtime / 豆金庫
+  SERIES: VAULT
+  KIND: SUB_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_VAULT_RUNTIME_v002_CANDIDATE.zip
+  FILE_COUNT: 20
+  TEXT_COUNT: 19
+- RUNTIME_ID: audit-0000
+  NAME: 堅牢性監査
+  SERIES: ROBUSTNESS_AUDIT
+  KIND: SUB_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_ROBUSTNESS_AUDIT_RUNTIME_v002_MINIMAL.zip
+  FILE_COUNT: 4
+  TEXT_COUNT: 4
+- RUNTIME_ID: ds90-bl90-setup-0000
+  NAME: DS90 / BL90 初期施工入力
+  SERIES: DS90_BL90_SETUP
+  KIND: PROJECT_SETUP_SHELF
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_DS90_BL90_ZERO_START_ASSEMBLY_INPUT_v002.zip
+  FILE_COUNT: 13
+  TEXT_COUNT: 5
+- RUNTIME_ID: im80-setup-0000
+  NAME: IM80 ZERO START SET
+  SERIES: IM80_SETUP
+  KIND: PROJECT_SETUP_SHELF
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_IM80_ZERO_START_SET_v002.zip
+  FILE_COUNT: 6
+  TEXT_COUNT: 3
+- RUNTIME_ID: im80-canon-0000
+  NAME: IM80 外部正本テンプレート
+  SERIES: IM80_CANON
+  KIND: SUB_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_IM80_CANON_TEMPLATE_STANDARD_v002.zip
+  FILE_COUNT: 19
+  TEXT_COUNT: 16
+- RUNTIME_ID: ds90-public-writing-0000
+  NAME: DS90 公開文書パッチ
+  SERIES: DS90_PUBLIC_WRITING
+  KIND: SUB_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_DS90_PUBLIC_WRITING_PATCH_v004.zip
+  FILE_COUNT: 16
+  TEXT_COUNT: 16
+- RUNTIME_ID: tales-import-0000
+  NAME: TALES インポート変換
+  SERIES: TALES_IMPORT
+  KIND: SUB_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_TALES_IMPORT_RUNTIME_v001.zip
+  FILE_COUNT: 8
+  TEXT_COUNT: 8
+- RUNTIME_ID: foundations-0000
+  NAME: Runtime Overlay Foundations
+  SERIES: FOUNDATIONS
+  KIND: SUB_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_FOUNDATIONS_CHATDROP_v003.zip
+  FILE_COUNT: 39
+  TEXT_COUNT: 39
+- RUNTIME_ID: loop-drill-0000
+  NAME: Runtime Overlay LOOP DRILL
+  SERIES: LOOP_DRILL
+  KIND: SUB_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_LOOP_DRILL_v001.zip
+  FILE_COUNT: 39
+  TEXT_COUNT: 39
+- RUNTIME_ID: failure-lab-0000
+  NAME: Runtime Overlay FAILURE LAB
+  SERIES: FAILURE_LAB
+  KIND: SUB_RUNTIME
+  LAYER: 0000番台
+  DOWNLOAD: /runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_FAILURE_LAB_v001.zip
+  FILE_COUNT: 38
+  TEXT_COUNT: 38
+- RUNTIME_ID: ds90
+  NAME: 設計さん DS90系
+  SERIES: DS90
+  KIND: MAIN_RUNTIME
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/DS90_v0300_CLEAN_BASELINE_FINALIZED_v002.zip
+  FILE_COUNT: 339
+  TEXT_COUNT: 335
+- RUNTIME_ID: pw90
+  NAME: 執筆さん PW90系
+  SERIES: PW90
+  KIND: MAIN_RUNTIME
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/PW90_v004_21c_NLCORE_STABLE_LOCKED.zip
+  FILE_COUNT: 43
+  TEXT_COUNT: 43
+- RUNTIME_ID: ts90
+  NAME: 修正刃さま TS90系
+  SERIES: TS90
+  KIND: MAIN_RUNTIME
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/TS90_v001_15_NLCORE_STABLE_LOCKED.zip
+  FILE_COUNT: 19
+  TEXT_COUNT: 19
+- RUNTIME_ID: nw22
+  NAME: 野良ちゃん NW22系
+  SERIES: NW22
+  KIND: MAIN_RUNTIME
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/NW22_v002_5_NLCORE_STABLE_LOCKED.zip
+  FILE_COUNT: 21
+  TEXT_COUNT: 21
+- RUNTIME_ID: aipen
+  NAME: AIPEN_DELIVERY_PACKAGER_RUNTIME_v001_20260621190852
+  SERIES: AIPEN
+  KIND: SUB_RUNTIME
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/AIPEN_DELIVERY_PACKAGER_RUNTIME_v001_20260621190852.zip
+  FILE_COUNT: 11
+  TEXT_COUNT: 11
+- RUNTIME_ID: nora-design
+  NAME: nora_design_line_required_set_v1_5
+  SERIES: NORA-DESIGN
+  KIND: SUB_RUNTIME
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/nora_design_line_required_set_v1_5.zip
+  FILE_COUNT: 10
+  TEXT_COUNT: 10
+- RUNTIME_ID: mt00
+  NAME: 梱包さん MT00 / Nul / ヌル / マウント移管
+  SERIES: MT00
+  KIND: CUTOUT_INFRA
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/MT00_v002_CLEAN_BASELINE_TRANSFER_FINALIZED_v002.zip
+  FILE_COUNT: 72
+  TEXT_COUNT: 72
+- RUNTIME_ID: sp00
+  NAME: 話パックさん SP00 / Nal / ナル / 話パック切り出し
+  SERIES: SP00
+  KIND: CUTOUT_INFRA
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/SP00_v002_CLEAN_BASELINE_STORY_PACK_FINALIZED_v001.zip
+  FILE_COUNT: 39
+  TEXT_COUNT: 39
+- RUNTIME_ID: mt00-bootstrap-ea
+  NAME: 初回専用 MT00_BOOTSTRAP_EA / エーア / GPT Project初回移管
+  SERIES: MT00_BOOTSTRAP_EA
+  KIND: CUTOUT_INFRA
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/MT00_BOOTSTRAP_EA_v001_GPT_PROJECT_FIRST_TRANSFER_BASELINE_FINALIZED_v001.zip
+  FILE_COUNT: 85
+  TEXT_COUNT: 81
+- RUNTIME_ID: gpt-project-021-g-v000
+  NAME: GPTプロジェクト初期配置 021_G_v000 / 初回整備ゲート
+  SERIES: 021_G
+  KIND: PROJECT_SETUP_SHELF
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/021_G_v000.zip
+  FILE_COUNT: 18
+  TEXT_COUNT: 13
+- RUNTIME_ID: gpt-project-022-b-v000
+  NAME: GPTプロジェクト初期配置 022_B_v000 / 固定骨空棚
+  SERIES: 022_B
+  KIND: PROJECT_SETUP_SHELF
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/022_B_v000.zip
+  FILE_COUNT: 1
+  TEXT_COUNT: 1
+- RUNTIME_ID: gpt-project-024-v-v000
+  NAME: GPTプロジェクト初期配置 024_V_v000 / 可変運用空棚
+  SERIES: 024_V
+  KIND: PROJECT_SETUP_SHELF
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/024_V_v000.zip
+  FILE_COUNT: 1
+  TEXT_COUNT: 1
+- RUNTIME_ID: gpt-project-028-h-v000
+  NAME: GPTプロジェクト初期配置 028_H_v000 / 保留未確定空棚
+  SERIES: 028_H
+  KIND: PROJECT_SETUP_SHELF
+  LAYER: 300番台
+  DOWNLOAD: /runtime-archive/downloads/028_H_v000.zip
+  FILE_COUNT: 1
+  TEXT_COUNT: 1
+- RUNTIME_ID: ds90-400
+  NAME: 設計さん DS90系
+  SERIES: DS90
+  KIND: MAIN_RUNTIME
+  LAYER: 400番台
+  DOWNLOAD: /runtime-archive/downloads/400/DS90_v0405_RUNTIME_FINALIZED_v001.zip
+  FILE_COUNT: 384
+  TEXT_COUNT: 377
+- RUNTIME_ID: pw90-400
+  NAME: 執筆さん PW90系
+  SERIES: PW90
+  KIND: MAIN_RUNTIME
+  LAYER: 400番台
+  DOWNLOAD: /runtime-archive/downloads/400/PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v004.zip
+  FILE_COUNT: 67
+  TEXT_COUNT: 67
+- RUNTIME_ID: ts90-400
+  NAME: 修正刃さま TS90系
+  SERIES: TS90
+  KIND: MAIN_RUNTIME
+  LAYER: 400番台
+  DOWNLOAD: /runtime-archive/downloads/400/TS90_v001_25_NLCORE_JSON_ROUNDTRIP_BOUNDARY_FINALIZED_v001.zip
+  FILE_COUNT: 26
+  TEXT_COUNT: 26
+- RUNTIME_ID: nw22-400
+  NAME: 野良ちゃん NW22系
+  SERIES: NW22
+  KIND: MAIN_RUNTIME
+  LAYER: 400番台
+  DOWNLOAD: /runtime-archive/downloads/400/NW22_v002_5_NLCORE_STABLE_LOCKED.zip
+  FILE_COUNT: 21
+  TEXT_COUNT: 21
+- RUNTIME_ID: aipen-400
+  NAME: AIPEN_DELIVERY_PACKAGER_RUNTIME_v001_20260621190852
+  SERIES: AIPEN
+  KIND: SUB_RUNTIME
+  LAYER: 400番台
+  DOWNLOAD: /runtime-archive/downloads/400/AIPEN_DELIVERY_PACKAGER_RUNTIME_v001_20260621190852.zip
+  FILE_COUNT: 11
+  TEXT_COUNT: 11
+- RUNTIME_ID: nora-design-400
+  NAME: nora_design_line_required_set_v1_5
+  SERIES: NORA-DESIGN
+  KIND: SUB_RUNTIME
+  LAYER: 400番台
+  DOWNLOAD: /runtime-archive/downloads/400/nora_design_line_required_set_v1_5.zip
+  FILE_COUNT: 10
+  TEXT_COUNT: 10
+- RUNTIME_ID: mt00-400
+  NAME: 梱包さん MT00 / Nul / ヌル / マウント移管
+  SERIES: MT00
+  KIND: CUTOUT_INFRA
+  LAYER: 400番台
+  DOWNLOAD: /runtime-archive/downloads/400/MT00_v002_CLEAN_BASELINE_TRANSFER_FINALIZED_v002.zip
+  FILE_COUNT: 72
+  TEXT_COUNT: 72
+- RUNTIME_ID: sp00-400
+  NAME: 話パックさん SP00 / Nal / ナル / 話パック切り出し
+  SERIES: SP00
+  KIND: CUTOUT_INFRA
+  LAYER: 400番台
+  DOWNLOAD: /runtime-archive/downloads/400/SP00_v002_CLEAN_BASELINE_STORY_PACK_FINALIZED_v001.zip
+  FILE_COUNT: 39
+  TEXT_COUNT: 39
+- RUNTIME_ID: mt00-bootstrap-ea-400
+  NAME: 初回専用 MT00_BOOTSTRAP_EA / エーア / GPT Project初回移管
+  SERIES: MT00_BOOTSTRAP_EA
+  KIND: CUTOUT_INFRA
+  LAYER: 400番台
+  DOWNLOAD: /runtime-archive/downloads/400/MT00_BOOTSTRAP_EA_v001_GPT_PROJECT_FIRST_TRANSFER_BASELINE_FINALIZED_v001.zip
+  FILE_COUNT: 85
+  TEXT_COUNT: 81
+- RUNTIME_ID: db-project-zero-start-mount-400
+  NAME: GPT Project zero start mount / 初回起動マウント
+  SERIES: DB_PROJECT_ZERO_START_MOUNT
+  KIND: PROJECT_SETUP_SHELF
+  LAYER: 400番台
+  DOWNLOAD: /runtime-archive/downloads/400/DB_PROJECT_ZERO_START_MOUNT_v001.zip
+  FILE_COUNT: 6
+  TEXT_COUNT: 0

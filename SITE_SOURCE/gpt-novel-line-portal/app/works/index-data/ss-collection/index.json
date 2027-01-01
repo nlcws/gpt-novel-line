@@ -1,0 +1,1194 @@
+{
+  "siteTitle": "GPT小説執筆ライン ポータル",
+  "work": {
+    "slug": "ss-collection",
+    "title": "SS短編集",
+    "label": "SS_CANON",
+    "sourceZip": "002_SS_短編集.zip"
+  },
+  "sourceIndex": null,
+  "totals": {
+    "zipTxtEntries": 167,
+    "includedTxt": 167,
+    "excludedTxt": 0,
+    "mirroredTextBodies": 167,
+    "pendingTextBodies": 0
+  },
+  "included": [
+    {
+      "id": "0001",
+      "title": "0001_『二つめの選択肢』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0001.txt",
+      "sourceZipPath": "/002_SS_短編集/0001_『二つめの選択肢』.txt"
+    },
+    {
+      "id": "0002",
+      "title": "00022_『剥がれないシールに、風を入れる』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0002.txt",
+      "sourceZipPath": "/002_SS_短編集/00022_『剥がれないシールに、風を入れる』.txt"
+    },
+    {
+      "id": "0003",
+      "title": "0002_『ヒビの向こう側』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0003.txt",
+      "sourceZipPath": "/002_SS_短編集/0002_『ヒビの向こう側』.txt"
+    },
+    {
+      "id": "0004",
+      "title": "0003_『息継ぎの約束』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0004.txt",
+      "sourceZipPath": "/002_SS_短編集/0003_『息継ぎの約束』.txt"
+    },
+    {
+      "id": "0005",
+      "title": "0004_『ネクタイの火種』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0005.txt",
+      "sourceZipPath": "/002_SS_短編集/0004_『ネクタイの火種』.txt"
+    },
+    {
+      "id": "0006",
+      "title": "0005_『硝子越しの素顔』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0006.txt",
+      "sourceZipPath": "/002_SS_短編集/0005_『硝子越しの素顔』.txt"
+    },
+    {
+      "id": "0007",
+      "title": "0006_『嘘にならない朝』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0007.txt",
+      "sourceZipPath": "/002_SS_短編集/0006_『嘘にならない朝』.txt"
+    },
+    {
+      "id": "0008",
+      "title": "0007_『ほどけない結び目』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0008.txt",
+      "sourceZipPath": "/002_SS_短編集/0007_『ほどけない結び目』.txt"
+    },
+    {
+      "id": "0009",
+      "title": "0008_『ジャンプの証明写真』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0009.txt",
+      "sourceZipPath": "/002_SS_短編集/0008_『ジャンプの証明写真』.txt"
+    },
+    {
+      "id": "0010",
+      "title": "0009_『余白に落ちる言葉』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0010.txt",
+      "sourceZipPath": "/002_SS_短編集/0009_『余白に落ちる言葉』.txt"
+    },
+    {
+      "id": "0011",
+      "title": "0010_『襟元を正す合図』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0011.txt",
+      "sourceZipPath": "/002_SS_短編集/0010_『襟元を正す合図』.txt"
+    },
+    {
+      "id": "0012",
+      "title": "0011_『湯気の停戦』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0012.txt",
+      "sourceZipPath": "/002_SS_短編集/0011_『湯気の停戦』.txt"
+    },
+    {
+      "id": "0013",
+      "title": "0012_『襲ってくる改札』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0013.txt",
+      "sourceZipPath": "/002_SS_短編集/0012_『襲ってくる改札』.txt"
+    },
+    {
+      "id": "0014",
+      "title": "0013_『星図の取扱説明書』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0014.txt",
+      "sourceZipPath": "/002_SS_短編集/0013_『星図の取扱説明書』.txt"
+    },
+    {
+      "id": "0015",
+      "title": "0014_『磨きすぎのグラス』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0015.txt",
+      "sourceZipPath": "/002_SS_短編集/0014_『磨きすぎのグラス』.txt"
+    },
+    {
+      "id": "0016",
+      "title": "0015_『街角の装備屋』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0016.txt",
+      "sourceZipPath": "/002_SS_短編集/0015_『街角の装備屋』.txt"
+    },
+    {
+      "id": "0017",
+      "title": "0016_『止まっていた時計に手を伸ばす』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0017.txt",
+      "sourceZipPath": "/002_SS_短編集/0016_『止まっていた時計に手を伸ばす』.txt"
+    },
+    {
+      "id": "0018",
+      "title": "0017_『ランドリーの心臓』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0018.txt",
+      "sourceZipPath": "/002_SS_短編集/0017_『ランドリーの心臓』.txt"
+    },
+    {
+      "id": "0019",
+      "title": "0018_『冷蔵庫の中の合図』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0019.txt",
+      "sourceZipPath": "/002_SS_短編集/0018_『冷蔵庫の中の合図』.txt"
+    },
+    {
+      "id": "0020",
+      "title": "0019_『風下の花壇』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0020.txt",
+      "sourceZipPath": "/002_SS_短編集/0019_『風下の花壇』.txt"
+    },
+    {
+      "id": "0021",
+      "title": "0020_『ささくれの取扱い』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0021.txt",
+      "sourceZipPath": "/002_SS_短編集/0020_『ささくれの取扱い』.txt"
+    },
+    {
+      "id": "0022",
+      "title": "0021_『りんごの音で、呼吸する』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0022.txt",
+      "sourceZipPath": "/002_SS_短編集/0021_『りんごの音で、呼吸する』.txt"
+    },
+    {
+      "id": "0023",
+      "title": "0023_『終点までの、ひと呼吸』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0023.txt",
+      "sourceZipPath": "/002_SS_短編集/0023_『終点までの、ひと呼吸』.txt"
+    },
+    {
+      "id": "0024",
+      "title": "0024_『螺旋の真ん中は、まだ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0024.txt",
+      "sourceZipPath": "/002_SS_短編集/0024_『螺旋の真ん中は、まだ』.txt"
+    },
+    {
+      "id": "0025",
+      "title": "0025_『相談窓口は、閉店しました』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0025.txt",
+      "sourceZipPath": "/002_SS_短編集/0025_『相談窓口は、閉店しました』.txt"
+    },
+    {
+      "id": "0026",
+      "title": "0026_『辛口粉末、使用上の注意』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0026.txt",
+      "sourceZipPath": "/002_SS_短編集/0026_『辛口粉末、使用上の注意』.txt"
+    },
+    {
+      "id": "0027",
+      "title": "0027_『郵便口の向こう側』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0027.txt",
+      "sourceZipPath": "/002_SS_短編集/0027_『郵便口の向こう側』.txt"
+    },
+    {
+      "id": "0028",
+      "title": "0028_『指先の境界』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0028.txt",
+      "sourceZipPath": "/002_SS_短編集/0028_『指先の境界』.txt"
+    },
+    {
+      "id": "0029",
+      "title": "0029_『ふたり用の議事録』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0029.txt",
+      "sourceZipPath": "/002_SS_短編集/0029_『ふたり用の議事録』.txt"
+    },
+    {
+      "id": "0030",
+      "title": "0030_『軽口の練習』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0030.txt",
+      "sourceZipPath": "/002_SS_短編集/0030_『軽口の練習』.txt"
+    },
+    {
+      "id": "0031",
+      "title": "0031_『合言葉は、冷蔵庫の前で』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0031.txt",
+      "sourceZipPath": "/002_SS_短編集/0031_『合言葉は、冷蔵庫の前で』.txt"
+    },
+    {
+      "id": "0032",
+      "title": "0032_『告白ボタンは未実装』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0032.txt",
+      "sourceZipPath": "/002_SS_短編集/0032_『告白ボタンは未実装』.txt"
+    },
+    {
+      "id": "0033",
+      "title": "0033_『一語だけ残して』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0033.txt",
+      "sourceZipPath": "/002_SS_短編集/0033_『一語だけ残して』.txt"
+    },
+    {
+      "id": "0034",
+      "title": "0034_『疑いのスイッチは壁に貼らない』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0034.txt",
+      "sourceZipPath": "/002_SS_短編集/0034_『疑いのスイッチは壁に貼らない』.txt"
+    },
+    {
+      "id": "0035",
+      "title": "0035_『半音の舌打ち』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0035.txt",
+      "sourceZipPath": "/002_SS_短編集/0035_『半音の舌打ち』.txt"
+    },
+    {
+      "id": "0036",
+      "title": "0036_『次のページに居るひと』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0036.txt",
+      "sourceZipPath": "/002_SS_短編集/0036_『次のページに居るひと』.txt"
+    },
+    {
+      "id": "0037",
+      "title": "0037_『小さなUターンの地図』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0037.txt",
+      "sourceZipPath": "/002_SS_短編集/0037_『小さなUターンの地図』.txt"
+    },
+    {
+      "id": "0038",
+      "title": "0038_『自白はレシートの裏で』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0038.txt",
+      "sourceZipPath": "/002_SS_短編集/0038_『自白はレシートの裏で』.txt"
+    },
+    {
+      "id": "0039",
+      "title": "0039_『偶然の脚本家』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0039.txt",
+      "sourceZipPath": "/002_SS_短編集/0039_『偶然の脚本家』.txt"
+    },
+    {
+      "id": "0040",
+      "title": "0040_『準備の山を崩す日』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0040.txt",
+      "sourceZipPath": "/002_SS_短編集/0040_『準備の山を崩す日』.txt"
+    },
+    {
+      "id": "0041",
+      "title": "0041_『角のあるふたり』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0041.txt",
+      "sourceZipPath": "/002_SS_短編集/0041_『角のあるふたり』.txt"
+    },
+    {
+      "id": "0042",
+      "title": "0042_『叫びの受け取り窓口』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0042.txt",
+      "sourceZipPath": "/002_SS_短編集/0042_『叫びの受け取り窓口』.txt"
+    },
+    {
+      "id": "0043",
+      "title": "0043_『空のきげん、私のきげん』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0043.txt",
+      "sourceZipPath": "/002_SS_短編集/0043_『空のきげん、私のきげん』.txt"
+    },
+    {
+      "id": "0044",
+      "title": "0044_『空振りのバス停』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0044.txt",
+      "sourceZipPath": "/002_SS_短編集/0044_『空振りのバス停』.txt"
+    },
+    {
+      "id": "0045",
+      "title": "0045_『四つのシールと白い仮面』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0045.txt",
+      "sourceZipPath": "/002_SS_短編集/0045_『四つのシールと白い仮面』.txt"
+    },
+    {
+      "id": "0046",
+      "title": "0046_『手のひらサイズのマント』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0046.txt",
+      "sourceZipPath": "/002_SS_短編集/0046_『手のひらサイズのマント』.txt"
+    },
+    {
+      "id": "0047",
+      "title": "0047_『声のガードレール』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0047.txt",
+      "sourceZipPath": "/002_SS_短編集/0047_『声のガードレール』.txt"
+    },
+    {
+      "id": "0048",
+      "title": "0048_『二人三脚の取り調べ室』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0048.txt",
+      "sourceZipPath": "/002_SS_短編集/0048_『二人三脚の取り調べ室』.txt"
+    },
+    {
+      "id": "0049",
+      "title": "0049_『箱の底のあたたかさ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0049.txt",
+      "sourceZipPath": "/002_SS_短編集/0049_『箱の底のあたたかさ』.txt"
+    },
+    {
+      "id": "0050",
+      "title": "0050_『夜景の手癖』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0050.txt",
+      "sourceZipPath": "/002_SS_短編集/0050_『夜景の手癖』.txt"
+    },
+    {
+      "id": "0051",
+      "title": "0051_『境目のない夜に、息を鳴らす』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0051.txt",
+      "sourceZipPath": "/002_SS_短編集/0051_『境目のない夜に、息を鳴らす』.txt"
+    },
+    {
+      "id": "0052",
+      "title": "0052_『空中の一センチ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0052.txt",
+      "sourceZipPath": "/002_SS_短編集/0052_『空中の一センチ』.txt"
+    },
+    {
+      "id": "0053",
+      "title": "0053_『欲しいのは、順番じゃない』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0053.txt",
+      "sourceZipPath": "/002_SS_短編集/0053_『欲しいのは、順番じゃない』.txt"
+    },
+    {
+      "id": "0054",
+      "title": "0054_『ひと噛み分のオフライン』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0054.txt",
+      "sourceZipPath": "/002_SS_短編集/0054_『ひと噛み分のオフライン』.txt"
+    },
+    {
+      "id": "0055",
+      "title": "0055_『透明な嘘の測り方』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0055.txt",
+      "sourceZipPath": "/002_SS_短編集/0055_『透明な嘘の測り方』.txt"
+    },
+    {
+      "id": "0056",
+      "title": "0056_『今夜だけ、同じチーム』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0056.txt",
+      "sourceZipPath": "/002_SS_短編集/0056_『今夜だけ、同じチーム』.txt"
+    },
+    {
+      "id": "0057",
+      "title": "0057_『道徳ハンマー貸出中』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0057.txt",
+      "sourceZipPath": "/002_SS_短編集/0057_『道徳ハンマー貸出中』.txt"
+    },
+    {
+      "id": "0058",
+      "title": "0058_『こつんこつんで戻る』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0058.txt",
+      "sourceZipPath": "/002_SS_短編集/0058_『こつんこつんで戻る』.txt"
+    },
+    {
+      "id": "0059",
+      "title": "0059_『まだ冷たい指先で、熱いものを渡す』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0059.txt",
+      "sourceZipPath": "/002_SS_短編集/0059_『まだ冷たい指先で、熱いものを渡す』.txt"
+    },
+    {
+      "id": "0060",
+      "title": "0060_『五つ目のスイッチは、壊さないためにある』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0060.txt",
+      "sourceZipPath": "/002_SS_短編集/0060_『五つ目のスイッチは、壊さないためにある』.txt"
+    },
+    {
+      "id": "0061",
+      "title": "0061_『熱い紅茶で、口を開く』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0061.txt",
+      "sourceZipPath": "/002_SS_短編集/0061_『熱い紅茶で、口を開く』.txt"
+    },
+    {
+      "id": "0062",
+      "title": "0062_『室内遊園地は閉園しない』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0062.txt",
+      "sourceZipPath": "/002_SS_短編集/0062_『室内遊園地は閉園しない』.txt"
+    },
+    {
+      "id": "0063",
+      "title": "0063_『線を引く夜は、まだ終わらない』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0063.txt",
+      "sourceZipPath": "/002_SS_短編集/0063_『線を引く夜は、まだ終わらない』.txt"
+    },
+    {
+      "id": "0064",
+      "title": "0064_『手の届く範囲の革命』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0064.txt",
+      "sourceZipPath": "/002_SS_短編集/0064_『手の届く範囲の革命』.txt"
+    },
+    {
+      "id": "0065",
+      "title": "0065_『後ろ髪の係員』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0065.txt",
+      "sourceZipPath": "/002_SS_短編集/0065_『後ろ髪の係員』.txt"
+    },
+    {
+      "id": "0066",
+      "title": "0066_『封を切る前の甘さ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0066.txt",
+      "sourceZipPath": "/002_SS_短編集/0066_『封を切る前の甘さ』.txt"
+    },
+    {
+      "id": "0067",
+      "title": "0067_『平気を置いていく練習』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0067.txt",
+      "sourceZipPath": "/002_SS_短編集/0067_『平気を置いていく練習』.txt"
+    },
+    {
+      "id": "0068",
+      "title": "0068_『チェーンのたるみは、心の音』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0068.txt",
+      "sourceZipPath": "/002_SS_短編集/0068_『チェーンのたるみは、心の音』.txt"
+    },
+    {
+      "id": "0069",
+      "title": "0069_『スタートの音は、笑って鳴らす』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0069.txt",
+      "sourceZipPath": "/002_SS_短編集/0069_『スタートの音は、笑って鳴らす』.txt"
+    },
+    {
+      "id": "0070",
+      "title": "0070_『跳ねる係、貸し出し中』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0070.txt",
+      "sourceZipPath": "/002_SS_短編集/0070_『跳ねる係、貸し出し中』.txt"
+    },
+    {
+      "id": "0071",
+      "title": "0071_『紙袋のヒーローは、まだ途中』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0071.txt",
+      "sourceZipPath": "/002_SS_短編集/0071_『紙袋のヒーローは、まだ途中』.txt"
+    },
+    {
+      "id": "0072",
+      "title": "0072_『空を見上げるための休暇』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0072.txt",
+      "sourceZipPath": "/002_SS_短編集/0072_『空を見上げるための休暇』.txt"
+    },
+    {
+      "id": "0073",
+      "title": "0073_『余白に足跡を打つ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0073.txt",
+      "sourceZipPath": "/002_SS_短編集/0073_『余白に足跡を打つ』.txt"
+    },
+    {
+      "id": "0074",
+      "title": "0074_『当たり判定は自分で作る』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0074.txt",
+      "sourceZipPath": "/002_SS_短編集/0074_『当たり判定は自分で作る』.txt"
+    },
+    {
+      "id": "0075",
+      "title": "0075_『回転木馬の非常口』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0075.txt",
+      "sourceZipPath": "/002_SS_短編集/0075_『回転木馬の非常口』.txt"
+    },
+    {
+      "id": "0076",
+      "title": "0076_『風の置き場』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0076.txt",
+      "sourceZipPath": "/002_SS_短編集/0076_『風の置き場』.txt"
+    },
+    {
+      "id": "0077",
+      "title": "0077_『いつもどおりを守る練習』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0077.txt",
+      "sourceZipPath": "/002_SS_短編集/0077_『いつもどおりを守る練習』.txt"
+    },
+    {
+      "id": "0078",
+      "title": "0078_『二択の外に置いた鍵』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0078.txt",
+      "sourceZipPath": "/002_SS_短編集/0078_『二択の外に置いた鍵』.txt"
+    },
+    {
+      "id": "0079",
+      "title": "0079_『雨粒の名札』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0079.txt",
+      "sourceZipPath": "/002_SS_短編集/0079_『雨粒の名札』.txt"
+    },
+    {
+      "id": "0080",
+      "title": "0080_『ガイドブックにない近道』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0080.txt",
+      "sourceZipPath": "/002_SS_短編集/0080_『ガイドブックにない近道』.txt"
+    },
+    {
+      "id": "0081",
+      "title": "0081_『余白に色を置く』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0081.txt",
+      "sourceZipPath": "/002_SS_短編集/0081_『余白に色を置く』.txt"
+    },
+    {
+      "id": "0082",
+      "title": "0082_『許可証の穴あけパンチ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0082.txt",
+      "sourceZipPath": "/002_SS_短編集/0082_『許可証の穴あけパンチ』.txt"
+    },
+    {
+      "id": "0083",
+      "title": "0083_『迷子札は、胸の内側に貼る』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0083.txt",
+      "sourceZipPath": "/002_SS_短編集/0083_『迷子札は、胸の内側に貼る』.txt"
+    },
+    {
+      "id": "0084",
+      "title": "0084_『返却期限の外側』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0084.txt",
+      "sourceZipPath": "/002_SS_短編集/0084_『返却期限の外側』.txt"
+    },
+    {
+      "id": "0085",
+      "title": "0085_『未送信のまま、息をほどく』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0085.txt",
+      "sourceZipPath": "/002_SS_短編集/0085_『未送信のまま、息をほどく』.txt"
+    },
+    {
+      "id": "0086",
+      "title": "0086_『胸を叩くリズム』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0086.txt",
+      "sourceZipPath": "/002_SS_短編集/0086_『胸を叩くリズム』.txt"
+    },
+    {
+      "id": "0087",
+      "title": "0087_『担当は、ひと口ずつ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0087.txt",
+      "sourceZipPath": "/002_SS_短編集/0087_『担当は、ひと口ずつ』.txt"
+    },
+    {
+      "id": "0088",
+      "title": "0088_『窓辺の風鈴レター』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0088.txt",
+      "sourceZipPath": "/002_SS_短編集/0088_『窓辺の風鈴レター』.txt"
+    },
+    {
+      "id": "0089",
+      "title": "0089_『回収日の空白』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0089.txt",
+      "sourceZipPath": "/002_SS_短編集/0089_『回収日の空白』.txt"
+    },
+    {
+      "id": "0090",
+      "title": "0090_『白線の残り方』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0090.txt",
+      "sourceZipPath": "/002_SS_短編集/0090_『白線の残り方』.txt"
+    },
+    {
+      "id": "0091",
+      "title": "0091_『蛍光灯の下で跳ぶ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0091.txt",
+      "sourceZipPath": "/002_SS_短編集/0091_『蛍光灯の下で跳ぶ』.txt"
+    },
+    {
+      "id": "0092",
+      "title": "0092_『湯気の向こうの輪郭』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0092.txt",
+      "sourceZipPath": "/002_SS_短編集/0092_『湯気の向こうの輪郭』.txt"
+    },
+    {
+      "id": "0093",
+      "title": "0093_『終電のひとつ手前』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0093.txt",
+      "sourceZipPath": "/002_SS_短編集/0093_『終電のひとつ手前』.txt"
+    },
+    {
+      "id": "0094",
+      "title": "0094_『風上の踏み方』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0094.txt",
+      "sourceZipPath": "/002_SS_短編集/0094_『風上の踏み方』.txt"
+    },
+    {
+      "id": "0095",
+      "title": "0095_『日曜の角打ち前』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0095.txt",
+      "sourceZipPath": "/002_SS_短編集/0095_『日曜の角打ち前』.txt"
+    },
+    {
+      "id": "0096",
+      "title": "0096_『灯りの踏み順』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0096.txt",
+      "sourceZipPath": "/002_SS_短編集/0096_『灯りの踏み順』.txt"
+    },
+    {
+      "id": "0097",
+      "title": "0097_『ガラスの空の見分け方』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0097.txt",
+      "sourceZipPath": "/002_SS_短編集/0097_『ガラスの空の見分け方』.txt"
+    },
+    {
+      "id": "0098",
+      "title": "0098_『息継ぎの下手な進み方』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0098.txt",
+      "sourceZipPath": "/002_SS_短編集/0098_『息継ぎの下手な進み方』.txt"
+    },
+    {
+      "id": "0099",
+      "title": "0099_『待ち合わせにしなかった再会』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0099.txt",
+      "sourceZipPath": "/002_SS_短編集/0099_『待ち合わせにしなかった再会』.txt"
+    },
+    {
+      "id": "0100",
+      "title": "0100_『曲がり道の窓』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0100.txt",
+      "sourceZipPath": "/002_SS_短編集/0100_『曲がり道の窓』.txt"
+    },
+    {
+      "id": "0101",
+      "title": "0101_『九回裏まで待てない』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0101.txt",
+      "sourceZipPath": "/002_SS_短編集/0101_『九回裏まで待てない』.txt"
+    },
+    {
+      "id": "0102",
+      "title": "0102_『帰り道の灯りだけ甘い』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0102.txt",
+      "sourceZipPath": "/002_SS_短編集/0102_『帰り道の灯りだけ甘い』.txt"
+    },
+    {
+      "id": "0103",
+      "title": "0103_『階段を一段ずつ派手に上がる』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0103.txt",
+      "sourceZipPath": "/002_SS_短編集/0103_『階段を一段ずつ派手に上がる』.txt"
+    },
+    {
+      "id": "0104",
+      "title": "0104_『改札前で生活が戻る』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0104.txt",
+      "sourceZipPath": "/002_SS_短編集/0104_『改札前で生活が戻る』.txt"
+    },
+    {
+      "id": "0105",
+      "title": "0105_『湯のみの置き場を覚えている』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0105.txt",
+      "sourceZipPath": "/002_SS_短編集/0105_『湯のみの置き場を覚えている』.txt"
+    },
+    {
+      "id": "0106",
+      "title": "0106_『矢印が指すほう』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0106.txt",
+      "sourceZipPath": "/002_SS_短編集/0106_『矢印が指すほう』.txt"
+    },
+    {
+      "id": "0107",
+      "title": "0107_『十年目の白線』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0107.txt",
+      "sourceZipPath": "/002_SS_短編集/0107_『十年目の白線』.txt"
+    },
+    {
+      "id": "0108",
+      "title": "0108_『名前のつく仕事』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0108.txt",
+      "sourceZipPath": "/002_SS_短編集/0108_『名前のつく仕事』.txt"
+    },
+    {
+      "id": "0109",
+      "title": "0109_『消灯後の火種』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0109.txt",
+      "sourceZipPath": "/002_SS_短編集/0109_『消灯後の火種』.txt"
+    },
+    {
+      "id": "0110",
+      "title": "0110_『赤いランプの消えたあと』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0110.txt",
+      "sourceZipPath": "/002_SS_短編集/0110_『赤いランプの消えたあと』.txt"
+    },
+    {
+      "id": "0111",
+      "title": "0111_『切り替え室の窓』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0111.txt",
+      "sourceZipPath": "/002_SS_短編集/0111_『切り替え室の窓』.txt"
+    },
+    {
+      "id": "0112",
+      "title": "0112_『朝の紙コップ一杯ぶん』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0112.txt",
+      "sourceZipPath": "/002_SS_短編集/0112_『朝の紙コップ一杯ぶん』.txt"
+    },
+    {
+      "id": "0113",
+      "title": "0113_『洗い上がりの窓』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0113.txt",
+      "sourceZipPath": "/002_SS_短編集/0113_『洗い上がりの窓』.txt"
+    },
+    {
+      "id": "0114",
+      "title": "0114_『こぼれた分だけ残る匂い』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0114.txt",
+      "sourceZipPath": "/002_SS_短編集/0114_『こぼれた分だけ残る匂い』.txt"
+    },
+    {
+      "id": "0115",
+      "title": "0115_『立入禁止の手前』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0115.txt",
+      "sourceZipPath": "/002_SS_短編集/0115_『立入禁止の手前』.txt"
+    },
+    {
+      "id": "0116",
+      "title": "0116_『虹の出る前の手すり』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0116.txt",
+      "sourceZipPath": "/002_SS_短編集/0116_『虹の出る前の手すり』.txt"
+    },
+    {
+      "id": "0117",
+      "title": "0117_『夕立のあとでほどける』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0117.txt",
+      "sourceZipPath": "/002_SS_短編集/0117_『夕立のあとでほどける』.txt"
+    },
+    {
+      "id": "0118",
+      "title": "0118_『光の遅さを知る夜』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0118.txt",
+      "sourceZipPath": "/002_SS_短編集/0118_『光の遅さを知る夜』.txt"
+    },
+    {
+      "id": "0119",
+      "title": "0119_『乾ききらない靴のままで』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0119.txt",
+      "sourceZipPath": "/002_SS_短編集/0119_『乾ききらない靴のままで』.txt"
+    },
+    {
+      "id": "0120",
+      "title": "0120_『工具箱のふたを閉める』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0120.txt",
+      "sourceZipPath": "/002_SS_短編集/0120_『工具箱のふたを閉める』.txt"
+    },
+    {
+      "id": "0121",
+      "title": "0121_『干潮のラウンジ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0121.txt",
+      "sourceZipPath": "/002_SS_短編集/0121_『干潮のラウンジ』.txt"
+    },
+    {
+      "id": "0122",
+      "title": "0122_『修了証の角』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0122.txt",
+      "sourceZipPath": "/002_SS_短編集/0122_『修了証の角』.txt"
+    },
+    {
+      "id": "0123",
+      "title": "0123_『映写室の最後の熱』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0123.txt",
+      "sourceZipPath": "/002_SS_短編集/0123_『映写室の最後の熱』.txt"
+    },
+    {
+      "id": "0124",
+      "title": "0124_『拍手の前に息を吸う』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0124.txt",
+      "sourceZipPath": "/002_SS_短編集/0124_『拍手の前に息を吸う』.txt"
+    },
+    {
+      "id": "0125",
+      "title": "0125_『朝焼け前の切替室』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0125.txt",
+      "sourceZipPath": "/002_SS_短編集/0125_『朝焼け前の切替室』.txt"
+    },
+    {
+      "id": "0126",
+      "title": "0126_『脚立を支える手』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0126.txt",
+      "sourceZipPath": "/002_SS_短編集/0126_『脚立を支える手』.txt"
+    },
+    {
+      "id": "0127",
+      "title": "0127_『湯気の向こうで聞こえたこと』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0127.txt",
+      "sourceZipPath": "/002_SS_短編集/0127_『湯気の向こうで聞こえたこと』.txt"
+    },
+    {
+      "id": "0128",
+      "title": "0128_『喉まで来た言葉』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0128.txt",
+      "sourceZipPath": "/002_SS_短編集/0128_『喉まで来た言葉』.txt"
+    },
+    {
+      "id": "0129",
+      "title": "0129_『付箋だらけの机』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0129.txt",
+      "sourceZipPath": "/002_SS_短編集/0129_『付箋だらけの机』.txt"
+    },
+    {
+      "id": "0130",
+      "title": "0130_『閉店後の湯気で話す』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0130.txt",
+      "sourceZipPath": "/002_SS_短編集/0130_『閉店後の湯気で話す』.txt"
+    },
+    {
+      "id": "0131",
+      "title": "0131_『返してなかった音』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0131.txt",
+      "sourceZipPath": "/002_SS_短編集/0131_『返してなかった音』.txt"
+    },
+    {
+      "id": "0132",
+      "title": "0132_『改札を抜けたら拍子が変わる』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0132.txt",
+      "sourceZipPath": "/002_SS_短編集/0132_『改札を抜けたら拍子が変わる』.txt"
+    },
+    {
+      "id": "0133",
+      "title": "0133_『在庫表の空欄』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0133.txt",
+      "sourceZipPath": "/002_SS_短編集/0133_『在庫表の空欄』.txt"
+    },
+    {
+      "id": "0134",
+      "title": "0134_『ニュースの外で息をする』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0134.txt",
+      "sourceZipPath": "/002_SS_短編集/0134_『ニュースの外で息をする』.txt"
+    },
+    {
+      "id": "0135",
+      "title": "0135_『レジ裏の三分休憩』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0135.txt",
+      "sourceZipPath": "/002_SS_短編集/0135_『レジ裏の三分休憩』.txt"
+    },
+    {
+      "id": "0136",
+      "title": "0136_『仮眠室の毛布は薄い』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0136.txt",
+      "sourceZipPath": "/002_SS_短編集/0136_『仮眠室の毛布は薄い』.txt"
+    },
+    {
+      "id": "0137",
+      "title": "0137_『夜更けの非常階段』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0137.txt",
+      "sourceZipPath": "/002_SS_短編集/0137_『夜更けの非常階段』.txt"
+    },
+    {
+      "id": "0138",
+      "title": "0138_『角砂糖は二個まで』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0138.txt",
+      "sourceZipPath": "/002_SS_短編集/0138_『角砂糖は二個まで』.txt"
+    },
+    {
+      "id": "0139",
+      "title": "0139_『半歩ぶんの予約』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0139.txt",
+      "sourceZipPath": "/002_SS_短編集/0139_『半歩ぶんの予約』.txt"
+    },
+    {
+      "id": "0140",
+      "title": "0140_『拍のあいだで近づく』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0140.txt",
+      "sourceZipPath": "/002_SS_短編集/0140_『拍のあいだで近づく』.txt"
+    },
+    {
+      "id": "0141",
+      "title": "0141_『展示場の白い食卓』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0141.txt",
+      "sourceZipPath": "/002_SS_短編集/0141_『展示場の白い食卓』.txt"
+    },
+    {
+      "id": "0142",
+      "title": "0142_『朝のカウンターで言う』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0142.txt",
+      "sourceZipPath": "/002_SS_短編集/0142_『朝のカウンターで言う』.txt"
+    },
+    {
+      "id": "0143",
+      "title": "0143_『坂道の先の白い息』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0143.txt",
+      "sourceZipPath": "/002_SS_短編集/0143_『坂道の先の白い息』.txt"
+    },
+    {
+      "id": "0144",
+      "title": "0144_『管制塔の下で風を見る』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0144.txt",
+      "sourceZipPath": "/002_SS_短編集/0144_『管制塔の下で風を見る』.txt"
+    },
+    {
+      "id": "0145",
+      "title": "0145_『始発の出ない停留所』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0145.txt",
+      "sourceZipPath": "/002_SS_短編集/0145_『始発の出ない停留所』.txt"
+    },
+    {
+      "id": "0146",
+      "title": "0146_『鍵を返す前の十分』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0146.txt",
+      "sourceZipPath": "/002_SS_短編集/0146_『鍵を返す前の十分』.txt"
+    },
+    {
+      "id": "0147",
+      "title": "0147_『文句の言いどころがある日』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0147.txt",
+      "sourceZipPath": "/002_SS_短編集/0147_『文句の言いどころがある日』.txt"
+    },
+    {
+      "id": "0148",
+      "title": "0148_『ガラスのジョッキに残る泡』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0148.txt",
+      "sourceZipPath": "/002_SS_短編集/0148_『ガラスのジョッキに残る泡』.txt"
+    },
+    {
+      "id": "0149",
+      "title": "0149_『火床の前で息を決める』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0149.txt",
+      "sourceZipPath": "/002_SS_短編集/0149_『火床の前で息を決める』.txt"
+    },
+    {
+      "id": "0150",
+      "title": "0150_『防音室の外まで届くように』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0150.txt",
+      "sourceZipPath": "/002_SS_短編集/0150_『防音室の外まで届くように』.txt"
+    },
+    {
+      "id": "0151",
+      "title": "0151_『ほどけた結び目の置き場所』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0151.txt",
+      "sourceZipPath": "/002_SS_短編集/0151_『ほどけた結び目の置き場所』.txt"
+    },
+    {
+      "id": "0152",
+      "title": "0152_『自分の名前で予約する』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0152.txt",
+      "sourceZipPath": "/002_SS_短編集/0152_『自分の名前で予約する』.txt"
+    },
+    {
+      "id": "0153",
+      "title": "0153_『傘の端から始まる』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0153.txt",
+      "sourceZipPath": "/002_SS_短編集/0153_『傘の端から始まる』.txt"
+    },
+    {
+      "id": "0154",
+      "title": "0154_『一曲ぶんだけ近い』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0154.txt",
+      "sourceZipPath": "/002_SS_短編集/0154_『一曲ぶんだけ近い』.txt"
+    },
+    {
+      "id": "0155",
+      "title": "0155_『赤いランプが点く前に』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0155.txt",
+      "sourceZipPath": "/002_SS_短編集/0155_『赤いランプが点く前に』.txt"
+    },
+    {
+      "id": "0156",
+      "title": "0156_『消灯後の甘い匂い』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0156.txt",
+      "sourceZipPath": "/002_SS_短編集/0156_『消灯後の甘い匂い』.txt"
+    },
+    {
+      "id": "0157",
+      "title": "0157_『赤い灯の下で待つ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0157.txt",
+      "sourceZipPath": "/002_SS_短編集/0157_『赤い灯の下で待つ』.txt"
+    },
+    {
+      "id": "0158",
+      "title": "0158_『十冊だけ持っていく』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0158.txt",
+      "sourceZipPath": "/002_SS_短編集/0158_『十冊だけ持っていく』.txt"
+    },
+    {
+      "id": "0159",
+      "title": "0159_『椅子ひとつぶんの店』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0159.txt",
+      "sourceZipPath": "/002_SS_短編集/0159_『椅子ひとつぶんの店』.txt"
+    },
+    {
+      "id": "0160",
+      "title": "0160_『河川敷へ戻る靴音』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0160.txt",
+      "sourceZipPath": "/002_SS_短編集/0160_『河川敷へ戻る靴音』.txt"
+    },
+    {
+      "id": "0161",
+      "title": "0161_『乾く前の約束』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0161.txt",
+      "sourceZipPath": "/002_SS_短編集/0161_『乾く前の約束』.txt"
+    },
+    {
+      "id": "0162",
+      "title": "0162_『白い掲示板の端から』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0162.txt",
+      "sourceZipPath": "/002_SS_短編集/0162_『白い掲示板の端から』.txt"
+    },
+    {
+      "id": "0163",
+      "title": "0163_『冷蔵ケースのいちばん上』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0163.txt",
+      "sourceZipPath": "/002_SS_短編集/0163_『冷蔵ケースのいちばん上』.txt"
+    },
+    {
+      "id": "0164",
+      "title": "0164_『白線の外で待つ』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0164.txt",
+      "sourceZipPath": "/002_SS_短編集/0164_『白線の外で待つ』.txt"
+    },
+    {
+      "id": "0165",
+      "title": "0165_『三番目の線を引く』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0165.txt",
+      "sourceZipPath": "/002_SS_短編集/0165_『三番目の線を引く』.txt"
+    },
+    {
+      "id": "0166",
+      "title": "0166_『冷蔵庫の音が止むまで』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0166.txt",
+      "sourceZipPath": "/002_SS_短編集/0166_『冷蔵庫の音が止むまで』.txt"
+    },
+    {
+      "id": "0167",
+      "title": "0167_『予防線のあとの指先』.txt",
+      "category": "ss-body",
+      "rawPath": "/works/ss-collection/text/0167.txt",
+      "sourceZipPath": "/002_SS_短編集/0167_『予防線のあとの指先』.txt"
+    }
+  ],
+  "excluded": [],
+  "policy": [
+    "TXT本文本体だけを作品棚へミラーする。",
+    "README、制作ログ、サマリ、レポート、MD、内包ZIPは今回の本文投入から除外する。",
+    "一覧・分類だけで本文内容を推測しない。リンク先TXT本体を正として読む。"
+  ]
+}

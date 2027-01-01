@@ -1,0 +1,31 @@
+{
+  "schema": "IM80_ZERO_START_SET_MANIFEST_v002",
+  "status": "LOCAL_PASS_NOT_ADOPTED",
+  "files": [
+    {
+      "path": "20_MOUNT/000_IC.zip",
+      "bytes": 97643,
+      "sha256": "2035939c54fa8b97c2e0ebe23cc734f574cd6be9f7e8d5fc6de7660c18a59360"
+    },
+    {
+      "path": "20_MOUNT/011_G_v000.zip",
+      "bytes": 3735,
+      "sha256": "b2ebe63869adfd4e00ffaadc4e123f0d06229fc56be6eca6f81f6ed18fd4ad6a"
+    },
+    {
+      "path": "20_MOUNT/012_CA_v000.zip",
+      "bytes": 3083,
+      "sha256": "38453f057246f299a5aa23b24fa90d0d9ae532bea4d03175b36e0b6ed907ca43"
+    },
+    {
+      "path": "99_META/START_HERE.md",
+      "bytes": 1026,
+      "sha256": "1080d001daa3f9365293914fdcbfeb781d4213657d79b23fcb0cd87dd4b39a62"
+    },
+    {
+      "path": "99_META/VALIDATION_REPORT.json",
+      "bytes": 2888,
+      "sha256": "6bec9a482161522d027180a55a934d3d7a1dca0dcea5cba4f64d0752f6c1e7f2"
+    }
+  ]
+}

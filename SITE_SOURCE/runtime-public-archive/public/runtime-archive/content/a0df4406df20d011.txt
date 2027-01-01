@@ -1,0 +1,48 @@
+export const VERSION = "aipen-delivery-packager-runtime-v001";
+
+export const ALWAYS_READ = Object.freeze([
+  "START_HERE.js",
+  "src/policy.js",
+  "src/engine.js",
+  "assets/AIPEN_DELIVERY_PACKAGER_ORIGINAL.txt"
+]);
+
+export const CANONICAL_SAMPLE_ZIPS = Object.freeze([
+  "いろいろオマケセットだぜｗ_20260621.zip",
+  "kakuyomu_backup_like_0019_test.zip"
+]);
+
+export const IGNORE_PATTERNS = Object.freeze([
+  "__MACOSX/",
+  ".DS_Store",
+  "Thumbs.db",
+  "desktop.ini"
+]);
+
+export const IGNORED_EXTENSIONS = Object.freeze([
+  ".tmp", ".bak", ".swp", ".png", ".jpg", ".jpeg", ".gif", ".webp",
+  ".pdf", ".docx", ".xlsx", ".pptx", ".html", ".css", ".js"
+]);
+
+export const SOURCE_EXTENSIONS = Object.freeze([".txt", ".md"]);
+
+export const ABOUT_SECTIONS = Object.freeze([
+  "【タイトル】",
+  "【作者名】",
+  "【連載状態】",
+  "【ジャンル】",
+  "【イメージカラー】",
+  "【作成日時】",
+  "【更新日時】",
+  "【文字数】",
+  "【目次】"
+]);
+
+export const EPISODE_SECTIONS = Object.freeze([
+  "【タイトル】",
+  "【公開状態】",
+  "【作成日時】",
+  "【更新日時】",
+  "【文字数】",
+  "【本文（"
+]);

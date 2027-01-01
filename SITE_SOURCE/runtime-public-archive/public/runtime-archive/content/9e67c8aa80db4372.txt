@@ -1,0 +1,172 @@
+{
+  "schema": "IM80_REMOUNT_FILE_MANIFEST_v001",
+  "package": "IM80_v013_IMAGE_RUNTIME",
+  "runtime_id": "IM80",
+  "version": "v013",
+  "release_revision": "r001",
+  "distribution_status": "RELEASE",
+  "created": "2026-12-19",
+  "file_count": 32,
+  "files": [
+    {
+      "path": "99_META/RELEASE_VALIDATION.md",
+      "bytes": 3038,
+      "sha256": "0b663aa2c03d56614bac4a7ec1d2d87aaa00879285cd5c0efdf85ca22a150637"
+    },
+    {
+      "path": "BODY_CANON_STANDARDIZATION_CONTRACT.md",
+      "bytes": 5375,
+      "sha256": "171b2a20bd548229e82c48296cfdd07350c5bb5716889734050dee667fedc0be"
+    },
+    {
+      "path": "CANONIZATION_MODE_CONTRACT.md",
+      "bytes": 1909,
+      "sha256": "9dc810831dea69300563540d8edf9617e6517b53ebd60dc4bc97f87b0da9f823"
+    },
+    {
+      "path": "CANON_ASSET_MODE_CONTRACT.md",
+      "bytes": 4480,
+      "sha256": "2ed8f8c041025ee7db98aa522c3087cf99d663ff63e242dbc9365e78f2136378"
+    },
+    {
+      "path": "CANON_TEMPLATE_INTERFACE.md",
+      "bytes": 5484,
+      "sha256": "3c376151c8d11e2413db9179a4963feb7f15423d29daaab7d2fcd4b8856f071c"
+    },
+    {
+      "path": "CHANGELOG_v013.md",
+      "bytes": 7669,
+      "sha256": "9805941370d9fa0041bb27f4d03ce277ca2dcbfc49f2810e45508cccc734b556"
+    },
+    {
+      "path": "CHAT_IMAGE_ITERATION_CONTRACT.md",
+      "bytes": 6449,
+      "sha256": "c9730773d4a1b4ef58ad665750f6236ddf259138c1f26894264ade977e4c5432"
+    },
+    {
+      "path": "CLEAN_RESET_MOUNT_BINDING.md",
+      "bytes": 1655,
+      "sha256": "c192ebbdc0da44e413d6665f013810dccfd907080964a99e2447dece389e9fdf"
+    },
+    {
+      "path": "COMPOSITION_MODEL.md",
+      "bytes": 9100,
+      "sha256": "19371faa7d19f2c2d3968f27b1bee6e9b03f2c6444d365b3af3ebf8cd1fa5c1f"
+    },
+    {
+      "path": "HARD_CONSTRAINT_CONTRACT.md",
+      "bytes": 1870,
+      "sha256": "9ea35bb36c3ec7adf25988a96fbac7a7145c58234516a1b1efc51be5bd69db50"
+    },
+    {
+      "path": "ILLUSTRATION_MODE_CONTRACT.md",
+      "bytes": 1483,
+      "sha256": "a1db066a98d51c254365d1083cf7261db0b44747c74d833b6be7535677190017"
+    },
+    {
+      "path": "IMAGE_CHARACTER_DETAIL_CANON_SPEC.md",
+      "bytes": 8418,
+      "sha256": "2ef84b22490de42e5ce263f653659e7b234a0f840b402aca5eccde612a398c71"
+    },
+    {
+      "path": "MODE_ROUTER.md",
+      "bytes": 2638,
+      "sha256": "cf8f2fad230afdc6bbfc79b4e618d4fe292ac6863f6c164869e6aa28f82f6445"
+    },
+    {
+      "path": "MOUNT_INTERFACE.md",
+      "bytes": 1831,
+      "sha256": "b9b413461e8070989b554f090c765f9b68104930d9dc96f60d3b16f2388a5f40"
+    },
+    {
+      "path": "PARTIAL_LKG_CONTRACT.md",
+      "bytes": 870,
+      "sha256": "0f8fd14bdccd1b134ec127c280560d6294da8aaffef812d35c660ede68a4bc30"
+    },
+    {
+      "path": "POST_GENERATION_FAILURE_CONTRACT.md",
+      "bytes": 4427,
+      "sha256": "e0461a68c047666e5b2fde08aeaba45ae7ed1bea4523e0eaa658b79a897417a4"
+    },
+    {
+      "path": "PRE_GENERATION_REVIEW_SPEC.md",
+      "bytes": 6815,
+      "sha256": "38a6c64d13ba4258a23900c2cbe882305736d4c74e0045b358b93671b0f3b17f"
+    },
+    {
+      "path": "PROMPT_COMPILER_CONTRACT.md",
+      "bytes": 2312,
+      "sha256": "2c54f7f6bb8d4338e8196d831a44faa2660b2449b6bf17d5af3f52a1f68b285e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4825,
+      "sha256": "3b1095c65d5a6b4febcf82dd265cb7b1fe62d36f7cab457e681df72b4f0d6b67"
+    },
+    {
+      "path": "REFERENCE_BINDING_CONTRACT.md",
+      "bytes": 8112,
+      "sha256": "773dd112984833b333e7b152e25998a1033b66a7460bdb8403ded0395e4e03c6"
+    },
+    {
+      "path": "RESIDENT_ASSET_CONTRACT.md",
+      "bytes": 993,
+      "sha256": "a29dded28c66c864daa387a43718137c1895aedc4dc57be1b8ec871e009bf777"
+    },
+    {
+      "path": "ROUGH_MODE_CONTRACT.md",
+      "bytes": 1050,
+      "sha256": "02829469779fe2b60d59f27891a4847a82e671b1c3da6a65905212df01ca38ad"
+    },
+    {
+      "path": "RUNTIME_CONTRACT.md",
+      "bytes": 3811,
+      "sha256": "6bc9ef44c97564b44ecd9f6b89d6f2bdbc952b1e79b15022855fd99b2185db05"
+    },
+    {
+      "path": "SOURCE_TO_IMAGE_CONDITIONS.md",
+      "bytes": 4880,
+      "sha256": "f2d194841f549fbbfa14818b6c3427ed7ba6cb68b652d506d38f21d0ed7311e9"
+    },
+    {
+      "path": "START_HERE.md",
+      "bytes": 1488,
+      "sha256": "9b77048664e0e4db14e6296d3c76033072e831909ea4392313fbd198a81df4c9"
+    },
+    {
+      "path": "TOOL_CALL_PREFLIGHT_CONTRACT.md",
+      "bytes": 8980,
+      "sha256": "5678d8fd61e6cac12edd842714cba55a58fa06b8faaa7e87cce1bcd0db62c10a"
+    },
+    {
+      "path": "TOOL_INPUT_PLAN_CONTRACT.md",
+      "bytes": 5136,
+      "sha256": "70d24f072f32683424e9e886385303361bbdf92eb9281fa3ccfee5cfbda5dbe2"
+    },
+    {
+      "path": "VALIDATION_CHECKLIST.md",
+      "bytes": 10584,
+      "sha256": "f0482771b177468e96918a28b7e60d990acfa3160fca192857c0f6cdd46d8c5b"
+    },
+    {
+      "path": "VISIBLE_PART_LOCK_CONTRACT.md",
+      "bytes": 3903,
+      "sha256": "de24f2afa1514b1774c66629ea157a71429dc3b77d3f3ab4aba31d4c8187cd85"
+    },
+    {
+      "path": "ZERO_START_CONTRACT.md",
+      "bytes": 1267,
+      "sha256": "157dfaf80846a99c08890627f938f52d2ec45e71180c352edf15eff322b9ec8b"
+    },
+    {
+      "path": "tests/test_tool_input_plan.py",
+      "bytes": 4701,
+      "sha256": "59d9e0b02e89b5ebb951bb457d6ca37aa96f20c36758d9fe6fe4b33aea3d95ff"
+    },
+    {
+      "path": "tools/validate_tool_input_plan.py",
+      "bytes": 5918,
+      "sha256": "d8f2f12f5f1de6a7f4cb603cc63fd9a027c9ca0bf70aeea3b20cdd8267c09ca5"
+    }
+  ]
+}

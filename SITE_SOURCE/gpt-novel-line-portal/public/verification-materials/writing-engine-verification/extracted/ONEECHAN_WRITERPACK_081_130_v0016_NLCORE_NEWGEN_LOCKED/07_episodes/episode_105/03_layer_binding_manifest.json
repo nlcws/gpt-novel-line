@@ -1,0 +1,780 @@
+{
+  "item_id": "ONEE-081130-105-LAYER-BINDING-MANIFEST",
+  "episode_id": "episode_105",
+  "usedAsReadSubstitute": false,
+  "usedAsStorySource": false,
+  "dynamicOverlay": false,
+  "autoInsert": false,
+  "profileActivates": false,
+  "project_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+  "bindings": [
+    {
+      "key": "surfaceAxis",
+      "selected_value": "第105話の表軸はreadyの前景・入口・初動担当に従う。前に出す人: - 結び家側の受け手\n- 織帳院の順番を見る人",
+      "condition_id": "ONEE-081130-105-LAYER",
+      "source_role": "story_condition",
+      "source_file_current": "07_episodes/episode_105/01_ready.md",
+      "source_lines_current": "L385-L388",
+      "source_file_origin": "o8/30_WRITER/READY_CARDS/105_writer_ready.md",
+      "source_lines_origin": "L430-L430",
+      "project_source_refs": [
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "10_CANON/PROJECT_INSTRUCTIONS_COPY_v0007.md",
+          "source_lines": "L368-L392",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "layer_common_instruction",
+          "item_id": "ONEE-PROJECT-INSTRUCTIONS-LAYER"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/061_FILTER_PRESETS_AND_CAPTURE_RULES.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_capture",
+          "item_id": "ONEE-DESIGN-FILTER-CAPTURE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/151_FILTER_PRESET_MATRIX_BY_ROLE.txt",
+          "source_lines": "L1-L84",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_role_matrix",
+          "item_id": "ONEE-DESIGN-FILTER-ROLE-MATRIX"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/162_FILTER_CAPTURE_DISTANCE_RULES.txt",
+          "source_lines": "L1-L25",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "capture_distance",
+          "item_id": "ONEE-DESIGN-CAPTURE-DISTANCE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/159_PACKET_TO_BAND_EXTRACTION_TEMPLATE.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "v2_handoff_template",
+          "item_id": "ONEE-DESIGN-PACKET-TO-BAND-EXTRACTION"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/160_PREWRITE_CHECKLIST_BY_BAND.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_band",
+          "item_id": "ONEE-DESIGN-PREWRITE-BAND"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/161_PREWRITE_CHECKLIST_BY_EP.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_ep",
+          "item_id": "ONEE-DESIGN-PREWRITE-EP"
+        }
+      ],
+      "reason": "現話readyの前に出す人・入口を表軸として選択。",
+      "allowed_use": "現話の観測表軸としてのみ使用。人物設定の追加には使わない。",
+      "forbidden_expansion": [
+        "新イベント追加",
+        "人物設定追加",
+        "帯固定化"
+      ],
+      "target_file": "07_episodes/episode_105/03_layer.md",
+      "target_key": "surfaceAxis",
+      "activation_route": "CARD_SOURCE_TO_LAYER_ACTIVATION_v0012",
+      "packager_handoff": "08_packager_handoff_gate.md"
+    },
+    {
+      "key": "pressureAxis",
+      "selected_value": "副軸は各場面の受け手・線引き手・反応差から選ぶ。帯固定しない。",
+      "condition_id": "ONEE-081130-105-SCENE",
+      "source_role": "story_condition",
+      "source_file_current": "07_episodes/episode_105/01_ready.md",
+      "source_lines_current": "L82-L85",
+      "source_file_origin": "o8/30_WRITER/READY_CARDS/105_writer_ready.md",
+      "source_lines_origin": "L430-L430",
+      "project_source_refs": [
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "10_CANON/PROJECT_INSTRUCTIONS_COPY_v0007.md",
+          "source_lines": "L368-L392",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "layer_common_instruction",
+          "item_id": "ONEE-PROJECT-INSTRUCTIONS-LAYER"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/061_FILTER_PRESETS_AND_CAPTURE_RULES.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_capture",
+          "item_id": "ONEE-DESIGN-FILTER-CAPTURE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/151_FILTER_PRESET_MATRIX_BY_ROLE.txt",
+          "source_lines": "L1-L84",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_role_matrix",
+          "item_id": "ONEE-DESIGN-FILTER-ROLE-MATRIX"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/162_FILTER_CAPTURE_DISTANCE_RULES.txt",
+          "source_lines": "L1-L25",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "capture_distance",
+          "item_id": "ONEE-DESIGN-CAPTURE-DISTANCE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/159_PACKET_TO_BAND_EXTRACTION_TEMPLATE.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "v2_handoff_template",
+          "item_id": "ONEE-DESIGN-PACKET-TO-BAND-EXTRACTION"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/160_PREWRITE_CHECKLIST_BY_BAND.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_band",
+          "item_id": "ONEE-DESIGN-PREWRITE-BAND"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/161_PREWRITE_CHECKLIST_BY_EP.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_ep",
+          "item_id": "ONEE-DESIGN-PREWRITE-EP"
+        }
+      ],
+      "reason": "場面構成に反応差・線引きが明示されるため。",
+      "allowed_use": "場面ごとの圧と反応差を読むために使用。",
+      "forbidden_expansion": [
+        "副軸の自動固定",
+        "便利整理役化"
+      ],
+      "target_file": "07_episodes/episode_105/03_layer.md",
+      "target_key": "pressureAxis",
+      "activation_route": "CARD_SOURCE_TO_LAYER_ACTIVATION_v0012",
+      "packager_handoff": "08_packager_handoff_gate.md"
+    },
+    {
+      "key": "narrationDestination",
+      "selected_value": "生活 → 混線 → 順番 → 生活着地。近景の物と位置から観測する。",
+      "condition_id": "ONEE-081130-105-WORLD-AXIS",
+      "source_role": "story_condition",
+      "source_file_current": "02_world_axis_used.md",
+      "source_lines_current": "L1-L42",
+      "source_file_origin": "o8/30_WRITER/READY_CARDS/105_writer_ready.md",
+      "source_lines_origin": "L430-L430",
+      "project_source_refs": [
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "10_CANON/PROJECT_INSTRUCTIONS_COPY_v0007.md",
+          "source_lines": "L368-L392",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "layer_common_instruction",
+          "item_id": "ONEE-PROJECT-INSTRUCTIONS-LAYER"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/061_FILTER_PRESETS_AND_CAPTURE_RULES.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_capture",
+          "item_id": "ONEE-DESIGN-FILTER-CAPTURE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/151_FILTER_PRESET_MATRIX_BY_ROLE.txt",
+          "source_lines": "L1-L84",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_role_matrix",
+          "item_id": "ONEE-DESIGN-FILTER-ROLE-MATRIX"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/162_FILTER_CAPTURE_DISTANCE_RULES.txt",
+          "source_lines": "L1-L25",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "capture_distance",
+          "item_id": "ONEE-DESIGN-CAPTURE-DISTANCE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/159_PACKET_TO_BAND_EXTRACTION_TEMPLATE.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "v2_handoff_template",
+          "item_id": "ONEE-DESIGN-PACKET-TO-BAND-EXTRACTION"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/160_PREWRITE_CHECKLIST_BY_BAND.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_band",
+          "item_id": "ONEE-DESIGN-PREWRITE-BAND"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/161_PREWRITE_CHECKLIST_BY_EP.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_ep",
+          "item_id": "ONEE-DESIGN-PREWRITE-EP"
+        }
+      ],
+      "reason": "プロジェクト側世界軸とready地の文レイヤーの合成ではなく、現行作品核の固定値。",
+      "allowed_use": "地の文の向かう先として使用。",
+      "forbidden_expansion": [
+        "原因説明主役化",
+        "制度説明主役化"
+      ],
+      "target_file": "07_episodes/episode_105/03_layer.md",
+      "target_key": "narrationDestination",
+      "activation_route": "CARD_SOURCE_TO_LAYER_ACTIVATION_v0012",
+      "packager_handoff": "08_packager_handoff_gate.md"
+    },
+    {
+      "key": "leakAxis",
+      "selected_value": "内面は必要最小限。反応差、手元、位置、温度、置き直しの一拍で漏らす。",
+      "condition_id": "ONEE-081130-105-LAYER",
+      "source_role": "story_condition",
+      "source_file_current": "07_episodes/episode_105/01_ready.md",
+      "source_lines_current": "L449-L449",
+      "source_file_origin": "o8/30_WRITER/READY_CARDS/105_writer_ready.md",
+      "source_lines_origin": "L430-L430",
+      "project_source_refs": [
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "10_CANON/PROJECT_INSTRUCTIONS_COPY_v0007.md",
+          "source_lines": "L368-L392",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "layer_common_instruction",
+          "item_id": "ONEE-PROJECT-INSTRUCTIONS-LAYER"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/061_FILTER_PRESETS_AND_CAPTURE_RULES.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_capture",
+          "item_id": "ONEE-DESIGN-FILTER-CAPTURE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/151_FILTER_PRESET_MATRIX_BY_ROLE.txt",
+          "source_lines": "L1-L84",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_role_matrix",
+          "item_id": "ONEE-DESIGN-FILTER-ROLE-MATRIX"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/162_FILTER_CAPTURE_DISTANCE_RULES.txt",
+          "source_lines": "L1-L25",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "capture_distance",
+          "item_id": "ONEE-DESIGN-CAPTURE-DISTANCE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/159_PACKET_TO_BAND_EXTRACTION_TEMPLATE.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "v2_handoff_template",
+          "item_id": "ONEE-DESIGN-PACKET-TO-BAND-EXTRACTION"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/160_PREWRITE_CHECKLIST_BY_BAND.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_band",
+          "item_id": "ONEE-DESIGN-PREWRITE-BAND"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/161_PREWRITE_CHECKLIST_BY_EP.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_ep",
+          "item_id": "ONEE-DESIGN-PREWRITE-EP"
+        }
+      ],
+      "reason": "readyの地の文レイヤーとprojectレイヤー方針に一致。",
+      "allowed_use": "心理説明を増やさず反応差で見せる。",
+      "forbidden_expansion": [
+        "長い内面説明",
+        "神断定"
+      ],
+      "target_file": "07_episodes/episode_105/03_layer.md",
+      "target_key": "leakAxis",
+      "activation_route": "CARD_SOURCE_TO_LAYER_ACTIVATION_v0012",
+      "packager_handoff": "08_packager_handoff_gate.md"
+    },
+    {
+      "key": "irregularFrame",
+      "selected_value": "[]",
+      "condition_id": "ONEE-081130-105-LAYER",
+      "source_role": "story_condition",
+      "source_file_current": "07_episodes/episode_105/01_ready.md",
+      "source_lines_current": "L449-L449",
+      "source_file_origin": "o8/30_WRITER/READY_CARDS/105_writer_ready.md",
+      "source_lines_origin": "L430-L430",
+      "project_source_refs": [
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "10_CANON/PROJECT_INSTRUCTIONS_COPY_v0007.md",
+          "source_lines": "L368-L392",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "layer_common_instruction",
+          "item_id": "ONEE-PROJECT-INSTRUCTIONS-LAYER"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/061_FILTER_PRESETS_AND_CAPTURE_RULES.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_capture",
+          "item_id": "ONEE-DESIGN-FILTER-CAPTURE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/151_FILTER_PRESET_MATRIX_BY_ROLE.txt",
+          "source_lines": "L1-L84",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_role_matrix",
+          "item_id": "ONEE-DESIGN-FILTER-ROLE-MATRIX"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/162_FILTER_CAPTURE_DISTANCE_RULES.txt",
+          "source_lines": "L1-L25",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "capture_distance",
+          "item_id": "ONEE-DESIGN-CAPTURE-DISTANCE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/159_PACKET_TO_BAND_EXTRACTION_TEMPLATE.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "v2_handoff_template",
+          "item_id": "ONEE-DESIGN-PACKET-TO-BAND-EXTRACTION"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/160_PREWRITE_CHECKLIST_BY_BAND.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_band",
+          "item_id": "ONEE-DESIGN-PREWRITE-BAND"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/161_PREWRITE_CHECKLIST_BY_EP.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_ep",
+          "item_id": "ONEE-DESIGN-PREWRITE-EP"
+        }
+      ],
+      "reason": "readyに個別逸脱が明示されない場合は空。",
+      "allowed_use": "今回だけの逸脱がreadyに明示されない場合は空。",
+      "forbidden_expansion": [
+        "推測で逸脱追加"
+      ],
+      "target_file": "07_episodes/episode_105/03_layer.md",
+      "target_key": "irregularFrame",
+      "activation_route": "CARD_SOURCE_TO_LAYER_ACTIVATION_v0012",
+      "packager_handoff": "08_packager_handoff_gate.md"
+    },
+    {
+      "key": "episodeSupplement",
+      "selected_value": "薄くなる場合は具体物・手元・位置・通れる幅・受け手の一拍で補強する。",
+      "condition_id": "ONEE-081130-105-HEAT",
+      "source_role": "story_condition",
+      "source_file_current": "07_episodes/episode_105/01_ready.md",
+      "source_lines_current": "L511-L519",
+      "source_file_origin": "o8/30_WRITER/READY_CARDS/105_writer_ready.md",
+      "source_lines_origin": "L430-L430",
+      "project_source_refs": [
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "10_CANON/PROJECT_INSTRUCTIONS_COPY_v0007.md",
+          "source_lines": "L368-L392",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "layer_common_instruction",
+          "item_id": "ONEE-PROJECT-INSTRUCTIONS-LAYER"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/061_FILTER_PRESETS_AND_CAPTURE_RULES.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_capture",
+          "item_id": "ONEE-DESIGN-FILTER-CAPTURE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/151_FILTER_PRESET_MATRIX_BY_ROLE.txt",
+          "source_lines": "L1-L84",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_role_matrix",
+          "item_id": "ONEE-DESIGN-FILTER-ROLE-MATRIX"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/162_FILTER_CAPTURE_DISTANCE_RULES.txt",
+          "source_lines": "L1-L25",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "capture_distance",
+          "item_id": "ONEE-DESIGN-CAPTURE-DISTANCE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/159_PACKET_TO_BAND_EXTRACTION_TEMPLATE.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "v2_handoff_template",
+          "item_id": "ONEE-DESIGN-PACKET-TO-BAND-EXTRACTION"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/160_PREWRITE_CHECKLIST_BY_BAND.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_band",
+          "item_id": "ONEE-DESIGN-PREWRITE-BAND"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/161_PREWRITE_CHECKLIST_BY_EP.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_ep",
+          "item_id": "ONEE-DESIGN-PREWRITE-EP"
+        }
+      ],
+      "reason": "熱量層の本文量を押し上げる熱源から選択。",
+      "allowed_use": "本文量を説明ではなく生活具体で押す。",
+      "forbidden_expansion": [
+        "設定説明で水増し",
+        "本文上限化"
+      ],
+      "target_file": "07_episodes/episode_105/03_layer.md",
+      "target_key": "episodeSupplement",
+      "activation_route": "CARD_SOURCE_TO_LAYER_ACTIVATION_v0012",
+      "packager_handoff": "08_packager_handoff_gate.md"
+    },
+    {
+      "key": "backlogRouting",
+      "selected_value": "readyにない人物設定・制度説明・神側断定・次帯設定は後送し本文条件へ入れない。",
+      "condition_id": "ONEE-081130-105-FORBID",
+      "source_role": "story_condition",
+      "source_file_current": "07_episodes/episode_105/01_ready.md",
+      "source_lines_current": "L489-L499",
+      "source_file_origin": "o8/30_WRITER/READY_CARDS/105_writer_ready.md",
+      "source_lines_origin": "L430-L430",
+      "project_source_refs": [
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "10_CANON/PROJECT_INSTRUCTIONS_COPY_v0007.md",
+          "source_lines": "L368-L392",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "layer_common_instruction",
+          "item_id": "ONEE-PROJECT-INSTRUCTIONS-LAYER"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/061_FILTER_PRESETS_AND_CAPTURE_RULES.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_capture",
+          "item_id": "ONEE-DESIGN-FILTER-CAPTURE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/151_FILTER_PRESET_MATRIX_BY_ROLE.txt",
+          "source_lines": "L1-L84",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_role_matrix",
+          "item_id": "ONEE-DESIGN-FILTER-ROLE-MATRIX"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/162_FILTER_CAPTURE_DISTANCE_RULES.txt",
+          "source_lines": "L1-L25",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "capture_distance",
+          "item_id": "ONEE-DESIGN-CAPTURE-DISTANCE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/159_PACKET_TO_BAND_EXTRACTION_TEMPLATE.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "v2_handoff_template",
+          "item_id": "ONEE-DESIGN-PACKET-TO-BAND-EXTRACTION"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/160_PREWRITE_CHECKLIST_BY_BAND.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_band",
+          "item_id": "ONEE-DESIGN-PREWRITE-BAND"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/161_PREWRITE_CHECKLIST_BY_EP.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_ep",
+          "item_id": "ONEE-DESIGN-PREWRITE-EP"
+        }
+      ],
+      "reason": "禁止線とproject STOP線から選択。",
+      "allowed_use": "未確認情報の退避先。",
+      "forbidden_expansion": [
+        "本文条件化",
+        "正本昇格"
+      ],
+      "target_file": "07_episodes/episode_105/03_layer.md",
+      "target_key": "backlogRouting",
+      "activation_route": "CARD_SOURCE_TO_LAYER_ACTIVATION_v0012",
+      "packager_handoff": "08_packager_handoff_gate.md"
+    },
+    {
+      "key": "closingVector",
+      "selected_value": "- 雨の当たらぬ所へ寄せる\n- 消し切らない。\n- 暗転させない。\n- 生活へ戻る絵で閉じる。\n- 残す物がある場合は、それが邪魔ではなく生活に馴染む位置へ置かれていること。",
+      "condition_id": "ONEE-081130-105-CLOSING",
+      "source_role": "story_condition",
+      "source_file_current": "07_episodes/episode_105/01_ready.md",
+      "source_lines_current": "L399-L405",
+      "source_file_origin": "o8/30_WRITER/READY_CARDS/105_writer_ready.md",
+      "source_lines_origin": "L430-L430",
+      "project_source_refs": [
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "10_CANON/PROJECT_INSTRUCTIONS_COPY_v0007.md",
+          "source_lines": "L368-L392",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "layer_common_instruction",
+          "item_id": "ONEE-PROJECT-INSTRUCTIONS-LAYER"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/061_FILTER_PRESETS_AND_CAPTURE_RULES.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_capture",
+          "item_id": "ONEE-DESIGN-FILTER-CAPTURE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/151_FILTER_PRESET_MATRIX_BY_ROLE.txt",
+          "source_lines": "L1-L84",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_role_matrix",
+          "item_id": "ONEE-DESIGN-FILTER-ROLE-MATRIX"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/162_FILTER_CAPTURE_DISTANCE_RULES.txt",
+          "source_lines": "L1-L25",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "capture_distance",
+          "item_id": "ONEE-DESIGN-CAPTURE-DISTANCE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/159_PACKET_TO_BAND_EXTRACTION_TEMPLATE.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "v2_handoff_template",
+          "item_id": "ONEE-DESIGN-PACKET-TO-BAND-EXTRACTION"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/160_PREWRITE_CHECKLIST_BY_BAND.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_band",
+          "item_id": "ONEE-DESIGN-PREWRITE-BAND"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/161_PREWRITE_CHECKLIST_BY_EP.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_ep",
+          "item_id": "ONEE-DESIGN-PREWRITE-EP"
+        }
+      ],
+      "reason": "readyの収まり・残す灯りから選択。",
+      "allowed_use": "閉じの戻し方向としてのみ使用。",
+      "forbidden_expansion": [
+        "暗転",
+        "破滅締め",
+        "感想締め"
+      ],
+      "target_file": "07_episodes/episode_105/03_layer.md",
+      "target_key": "closingVector",
+      "activation_route": "CARD_SOURCE_TO_LAYER_ACTIVATION_v0012",
+      "packager_handoff": "08_packager_handoff_gate.md"
+    },
+    {
+      "key": "expectedTextEffect",
+      "selected_value": "明るめ。物・位置・順番・小物意味変化・中盤の段化・生活着地を残す。",
+      "condition_id": "ONEE-081130-105-HEAT",
+      "source_role": "story_condition",
+      "source_file_current": "07_episodes/episode_105/01_ready.md",
+      "source_lines_current": "L511-L519",
+      "source_file_origin": "o8/30_WRITER/READY_CARDS/105_writer_ready.md",
+      "source_lines_origin": "L430-L430",
+      "project_source_refs": [
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "10_CANON/PROJECT_INSTRUCTIONS_COPY_v0007.md",
+          "source_lines": "L368-L392",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "layer_common_instruction",
+          "item_id": "ONEE-PROJECT-INSTRUCTIONS-LAYER"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/061_FILTER_PRESETS_AND_CAPTURE_RULES.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_capture",
+          "item_id": "ONEE-DESIGN-FILTER-CAPTURE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/151_FILTER_PRESET_MATRIX_BY_ROLE.txt",
+          "source_lines": "L1-L84",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "filter_role_matrix",
+          "item_id": "ONEE-DESIGN-FILTER-ROLE-MATRIX"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/162_FILTER_CAPTURE_DISTANCE_RULES.txt",
+          "source_lines": "L1-L25",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "capture_distance",
+          "item_id": "ONEE-DESIGN-CAPTURE-DISTANCE"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/159_PACKET_TO_BAND_EXTRACTION_TEMPLATE.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "v2_handoff_template",
+          "item_id": "ONEE-DESIGN-PACKET-TO-BAND-EXTRACTION"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/160_PREWRITE_CHECKLIST_BY_BAND.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_band",
+          "item_id": "ONEE-DESIGN-PREWRITE-BAND"
+        },
+        {
+          "source_mount": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+          "source_file": "20_DESIGN/161_PREWRITE_CHECKLIST_BY_EP.txt",
+          "source_lines": "L1-L80",
+          "source_type": "project_mount",
+          "canon_status": "project_side_full_convergence_locked",
+          "condition_type": "prewrite_by_ep",
+          "item_id": "ONEE-DESIGN-PREWRITE-EP"
+        }
+      ],
+      "reason": "熱量層とproject世界軸から選択。",
+      "allowed_use": "本文で期待する空気変化。",
+      "forbidden_expansion": [
+        "重さの笑い消し",
+        "善意嘲笑"
+      ],
+      "target_file": "07_episodes/episode_105/03_layer.md",
+      "target_key": "expectedTextEffect",
+      "activation_route": "CARD_SOURCE_TO_LAYER_ACTIVATION_v0012",
+      "packager_handoff": "08_packager_handoff_gate.md"
+    }
+  ],
+  "prematerial_bundle": "ONEECHAN-081-130-v0012-V2-PREMATERIAL-CARD-LAYER-FROZEN",
+  "packager_generation_required_for_writerpack": true
+}

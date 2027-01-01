@@ -1,0 +1,1935 @@
+{
+  "schema": "AI_EDU_ADVANCED_INDEX_v001",
+  "source": "note export 2026-12-20 22:12 JST",
+  "modules": [
+    {
+      "id": "03A",
+      "title": "継続運用",
+      "level": "統治の入口",
+      "keywords": "状態 引継ぎ 正本 変更 再開 継続 複数担当",
+      "path": "MODULES/03A_EXPLAIN_v001.txt",
+      "source_ids": [
+        "03-01",
+        "03-08",
+        "03-10",
+        "03-11",
+        "03-14",
+        "04-04",
+        "15-09",
+        "15-10",
+        "15-11",
+        "15-12",
+        "15-13",
+        "15-14",
+        "15-15",
+        "15-29"
+      ],
+      "chars": 2920,
+      "sha256": "d45d43c2541c71fa5937f2c1a0d0f659665d07f26c5dd53241d75c8c612a66e3",
+      "href": "/education/materials/MODULES/03A_EXPLAIN_v001.txt",
+      "filename": "03A_EXPLAIN_v001.txt",
+      "bytes": 6916
+    },
+    {
+      "id": "03B",
+      "title": "権限と統治・自律稼働",
+      "level": "親方への理解",
+      "keywords": "権限 採用 承認 COMMIT 統治 委任 自律 停止 監視 予算",
+      "path": "MODULES/03B_EXPLAIN_v001.txt",
+      "source_ids": [
+        "03-09",
+        "03-15",
+        "15-16",
+        "15-17",
+        "15-18",
+        "15-19",
+        "15-20",
+        "15-30",
+        "15-31",
+        "15-32"
+      ],
+      "chars": 2688,
+      "sha256": "239e51330367d999e167f18c370b9db07f7f007eeda9eb59e74d8946ef83226d",
+      "href": "/education/materials/MODULES/03B_EXPLAIN_v001.txt",
+      "filename": "03B_EXPLAIN_v001.txt",
+      "bytes": 6696
+    },
+    {
+      "id": "04A",
+      "title": "構築・実装階層",
+      "level": "親方への理解",
+      "keywords": "実装階層 コード API Agent 構築 外部サービス Runtime Project Skill",
+      "path": "MODULES/04A_EXPLAIN_v001.txt",
+      "source_ids": [
+        "03-16",
+        "04-02",
+        "04-03",
+        "04-05",
+        "13-01",
+        "13-02",
+        "13-03",
+        "13-04",
+        "13-05",
+        "13-06",
+        "13-07",
+        "13-08",
+        "13-09",
+        "15-21",
+        "15-22",
+        "15-24",
+        "15-25",
+        "15-26",
+        "15-27"
+      ],
+      "chars": 3415,
+      "sha256": "242e881ab75f403f372cffd79a1f7b92961d16e7c633a8346dcf3433c3fe2038",
+      "href": "/education/materials/MODULES/04A_EXPLAIN_v001.txt",
+      "filename": "04A_EXPLAIN_v001.txt",
+      "bytes": 7679
+    },
+    {
+      "id": "04B",
+      "title": "構築・検証・維持",
+      "level": "親方への理解",
+      "keywords": "検査 単体 統合 実地 証拠 PASS 検収 回帰 ロールバック 監査",
+      "path": "MODULES/04B_EXPLAIN_v001.txt",
+      "source_ids": [
+        "04-02",
+        "05-09",
+        "05-10",
+        "05-11",
+        "05-13",
+        "05-20",
+        "15-23",
+        "15-28",
+        "05-14",
+        "05-15",
+        "05-16",
+        "05-17",
+        "05-18",
+        "05-19",
+        "05-21"
+      ],
+      "chars": 2997,
+      "sha256": "758572d512712608f2d7f1f955bf014aec1340d24cebd50792ded2a5f62ea466",
+      "href": "/education/materials/MODULES/04B_EXPLAIN_v001.txt",
+      "filename": "04B_EXPLAIN_v001.txt",
+      "bytes": 6763
+    },
+    {
+      "id": "05A",
+      "title": "事例・小説制作",
+      "level": "用途別",
+      "keywords": "小説 連載 設計 執筆 修正 話パック 移管 正史",
+      "path": "MODULES/05A_EXPLAIN_v001.txt",
+      "source_ids": [
+        "02-02",
+        "02-03",
+        "02-04",
+        "02-05",
+        "02-06",
+        "03-12",
+        "05-02",
+        "05-03",
+        "05-05",
+        "05-06",
+        "05-08",
+        "06-11",
+        "16-08"
+      ],
+      "chars": 2584,
+      "sha256": "aa1a47621267317f6ea1a68c4609297584c8cc96857594ab20dc95c598d91964",
+      "href": "/education/materials/MODULES/05A_EXPLAIN_v001.txt",
+      "filename": "05A_EXPLAIN_v001.txt",
+      "bytes": 5902
+    },
+    {
+      "id": "05B",
+      "title": "事例・記事制作と短編工房",
+      "level": "用途別",
+      "keywords": "記事 note 公開 ファクトチェック 短編 Skill 工房 タグ 扉絵",
+      "path": "MODULES/05B_EXPLAIN_v001.txt",
+      "source_ids": [
+        "07-01",
+        "07-02",
+        "08-01",
+        "08-02",
+        "08-03",
+        "10-01"
+      ],
+      "chars": 1960,
+      "sha256": "c68fcf045f128f43334270fe0a61ed2814e34b4b23fb2fb87f1f68f2373f6cbb",
+      "href": "/education/materials/MODULES/05B_EXPLAIN_v001.txt",
+      "filename": "05B_EXPLAIN_v001.txt",
+      "bytes": 4922
+    },
+    {
+      "id": "05C",
+      "title": "事例・業務情報整理",
+      "level": "用途別",
+      "keywords": "業務 情報整理 司書 BL90 VAULT 保留 確度 状態",
+      "path": "MODULES/05C_EXPLAIN_v001.txt",
+      "source_ids": [
+        "11-01",
+        "11-02",
+        "11-03"
+      ],
+      "chars": 1736,
+      "sha256": "404a87f489415ac396322a8f29790ceb3acddaead4d7d7820b10b889fc2eb6b1",
+      "href": "/education/materials/MODULES/05C_EXPLAIN_v001.txt",
+      "filename": "05C_EXPLAIN_v001.txt",
+      "bytes": 4628
+    },
+    {
+      "id": "05D",
+      "title": "事例・画像生成と編集",
+      "level": "用途別",
+      "keywords": "画像 生成 編集 IM80 絵師 正本 参照画像 検品 部分修正",
+      "path": "MODULES/05D_EXPLAIN_v001.txt",
+      "source_ids": [
+        "12-01",
+        "12-02",
+        "16-06",
+        "16-12"
+      ],
+      "chars": 1871,
+      "sha256": "3dc14e48070596623b26d22f61c28da3c7c7c3a6d63f1859cdfd67c909412b8e",
+      "href": "/education/materials/MODULES/05D_EXPLAIN_v001.txt",
+      "filename": "05D_EXPLAIN_v001.txt",
+      "bytes": 4947
+    },
+    {
+      "id": "06",
+      "title": "Bottom-up Runtime構築原則",
+      "level": "運用管理設計",
+      "keywords": "Bottom-up SKILL CHAIN ROUTER GUARD RUNNER TERMINAL 台帳 dual plane persona",
+      "path": "MODULES/06_EXPLAIN_v001.txt",
+      "source_ids": [
+        "14-01",
+        "14-02",
+        "14-03",
+        "14-04",
+        "14-05",
+        "14-06",
+        "14-07",
+        "14-08",
+        "14-09",
+        "14-10",
+        "14-11",
+        "05-12"
+      ],
+      "chars": 3061,
+      "sha256": "e1ba5b4fc077e3543e35cc10f6a2a7ef3273db67d21857c21ddc3ca91d488107",
+      "href": "/education/materials/MODULES/06_EXPLAIN_v001.txt",
+      "filename": "06_EXPLAIN_v001.txt",
+      "bytes": 7055
+    },
+    {
+      "id": "07",
+      "title": "要綱・RuntimeとSkill連鎖",
+      "level": "運用管理設計",
+      "keywords": "要綱 Overlay Runtime Skill 連鎖 Capability Authority Handoff Contract",
+      "path": "MODULES/07_EXPLAIN_v001.txt",
+      "source_ids": [
+        "03-02",
+        "03-07"
+      ],
+      "chars": 1819,
+      "sha256": "efb23e7f66e8d36be138d990d41982201802cb4807b69629f84b5f22e55a8047",
+      "href": "/education/materials/MODULES/07_EXPLAIN_v001.txt",
+      "filename": "07_EXPLAIN_v001.txt",
+      "bytes": 4775
+    },
+    {
+      "id": "08",
+      "title": "AIの歴史と運用の視点",
+      "level": "運用管理設計・背景",
+      "keywords": "歴史 ELIZA PARRY XCON 人工無脳 第五世代 Deep Blue ChatGPT Transformer",
+      "path": "MODULES/08_EXPLAIN_v001.txt",
+      "source_ids": [
+        "16-04"
+      ],
+      "chars": 4073,
+      "sha256": "389aedb9a61a2855893d22fbc7d567a92fcdbc645c000b14bc9d2bee9e538ccf",
+      "href": "/education/materials/MODULES/08_EXPLAIN_v001.txt",
+      "filename": "08_EXPLAIN_v001.txt",
+      "bytes": 8427
+    }
+  ],
+  "articles": [
+    {
+      "id": "02-02",
+      "title": "GPT小説執筆ライン｜GPT小説執筆ラインとは",
+      "url": "https://note.com/gpt_novel_line/n/n4e0556dc1aa7",
+      "published_jst": "2026-08-09 16:06:27",
+      "path": "ARTICLES/02-02_n4e0556dc1aa7.txt",
+      "body_chars": 9504,
+      "body_sha256": "25d93495b9113cb478d0e3251489d8258491c16dc5f5a35fd4db9f9f85e2f0b4",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/02-02_n4e0556dc1aa7.txt",
+      "filename": "02-02_n4e0556dc1aa7.txt",
+      "bytes": 26217,
+      "sha256": "20a2006846337c8a415ed8ff467b8becb1850052692fc68707f3248cf37ffb07"
+    },
+    {
+      "id": "02-03",
+      "title": "GPT小説執筆ライン｜長期運用基盤を再構築した記録",
+      "url": "https://note.com/gpt_novel_line/n/n9344962c5f03",
+      "published_jst": "2026-08-18 23:28:01",
+      "path": "ARTICLES/02-03_n9344962c5f03.txt",
+      "body_chars": 8679,
+      "body_sha256": "d31541c71d99f0a462c59f14f7ff045481903ec1475d11094ef2ea869d3710f3",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/02-03_n9344962c5f03.txt",
+      "filename": "02-03_n9344962c5f03.txt",
+      "bytes": 26504,
+      "sha256": "7a930fb8dc3f87c201c2f0490256ddb11f3169e34c0a9bc45b6462d25fb8c823"
+    },
+    {
+      "id": "02-04",
+      "title": "GPT小説執筆ライン｜制作原則｜意味だけでは足りない",
+      "url": "https://note.com/gpt_novel_line/n/n65657360130d",
+      "published_jst": "2026-08-19 20:48:26",
+      "path": "ARTICLES/02-04_n65657360130d.txt",
+      "body_chars": 6427,
+      "body_sha256": "49fa8958117e6ca978b709e43f616449ad78148dd2f026ab9429b13a73ec2e4e",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/02-04_n65657360130d.txt",
+      "filename": "02-04_n65657360130d.txt",
+      "bytes": 21110,
+      "sha256": "e878927203f3c01742c30233856e192cb4128cc6884f2f2694c8118b4be1d240"
+    },
+    {
+      "id": "02-05",
+      "title": "GPT小説執筆ライン｜Project雛型｜AI小説制作の初期構成",
+      "url": "https://note.com/gpt_novel_line/n/nb0851e230782",
+      "published_jst": "2026-08-19 20:49:59",
+      "path": "ARTICLES/02-05_nb0851e230782.txt",
+      "body_chars": 6647,
+      "body_sha256": "cfff7769ef1ea18cc7664afd77a754b0b3d2fc8dee6afb6d144518c96f7ee896",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/02-05_nb0851e230782.txt",
+      "filename": "02-05_nb0851e230782.txt",
+      "bytes": 20938,
+      "sha256": "1ff724055478ea232d909aa59df68744bf9c16cfddff4897467ec6e994971abd"
+    },
+    {
+      "id": "02-06",
+      "title": "GPT小説執筆ライン｜初めて使う人へ。全部読まなくていい、まず一話書く",
+      "url": "https://note.com/gpt_novel_line/n/n492c865a02d6",
+      "published_jst": "2026-10-02 20:49:36",
+      "path": "ARTICLES/02-06_n492c865a02d6.txt",
+      "body_chars": 9177,
+      "body_sha256": "60bbf2fd127eff0510df89d4083b980091a2de6b786320ad2157a9b2d114617c",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/02-06_n492c865a02d6.txt",
+      "filename": "02-06_n492c865a02d6.txt",
+      "bytes": 23654,
+      "sha256": "87a712b8c10a6b7f069d145d8832a6420861dc1676d1fca04442b1e47e55bb87"
+    },
+    {
+      "id": "03-01",
+      "title": "AI運用設計｜複数AIを長期運用するための、役割・権限・正本・引き継ぎ・検査",
+      "url": "https://note.com/gpt_novel_line/n/n75a7ad18c2f9",
+      "published_jst": "2026-08-09 08:51:02",
+      "path": "ARTICLES/03-01_n75a7ad18c2f9.txt",
+      "body_chars": 6520,
+      "body_sha256": "d3186522bc69d0ae867fd91affb12a56dff54dd10b78e8323d8a66bdb3c5599e",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/03-01_n75a7ad18c2f9.txt",
+      "filename": "03-01_n75a7ad18c2f9.txt",
+      "bytes": 17167,
+      "sha256": "3d75888bd30e1704305866d4d3dfc97f3fdf246fffb3a7e66649d50b2b7eab0d"
+    },
+    {
+      "id": "03-02",
+      "title": "AI運用設計｜Chat AI Runtime Overlay 要綱",
+      "url": "https://note.com/gpt_novel_line/n/n6fe99d66270b",
+      "published_jst": "2026-08-09 13:05:21",
+      "path": "ARTICLES/03-02_n6fe99d66270b.txt",
+      "body_chars": 9079,
+      "body_sha256": "170f3f2ae5648512a0fff3cafa1ddedddcdef74f04f06ca07ff8b79120a46e1b",
+      "modules": [
+        "07"
+      ],
+      "href": "/education/materials/ARTICLES/03-02_n6fe99d66270b.txt",
+      "filename": "03-02_n6fe99d66270b.txt",
+      "bytes": 23627,
+      "sha256": "e36ae005d60732a377615db04e9d95ff722bf21d3515c4b690c3833297d3da10"
+    },
+    {
+      "id": "03-07",
+      "title": "AI運用設計｜複数Skill連鎖運用 最小要綱",
+      "url": "https://note.com/gpt_novel_line/n/n7af4a0c76994",
+      "published_jst": "2026-09-26 00:00:06",
+      "path": "ARTICLES/03-07_n7af4a0c76994.txt",
+      "body_chars": 26224,
+      "body_sha256": "8b10dae02ab2af037d271448773d0c88b9ba82881df9eb77c79391e103a40482",
+      "modules": [
+        "07"
+      ],
+      "href": "/education/materials/ARTICLES/03-07_n7af4a0c76994.txt",
+      "filename": "03-07_n7af4a0c76994.txt",
+      "bytes": 51710,
+      "sha256": "c052f858d9c57b53e60e3d1f380a17795bf4c674aafa2a817e42deced3df436b"
+    },
+    {
+      "id": "03-08",
+      "title": "AI運用設計｜個人開発は制作主体で考える。運用は成果構造で考える",
+      "url": "https://note.com/gpt_novel_line/n/ne73e279b2b99",
+      "published_jst": "2026-09-29 10:51:06",
+      "path": "ARTICLES/03-08_ne73e279b2b99.txt",
+      "body_chars": 8338,
+      "body_sha256": "f5a64a6b0cceb1c1f6d69625d9d22cba1022e15a275b3505d9f4d9fb715a7d77",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/03-08_ne73e279b2b99.txt",
+      "filename": "03-08_ne73e279b2b99.txt",
+      "bytes": 22251,
+      "sha256": "86f1a1d9d473633abdc973f66ac6ec2eb66197cabeffca4c4f1ea407cf682590"
+    },
+    {
+      "id": "03-09",
+      "title": "AI運用設計｜枷を外すことを自由と呼ぶな。AIの「自由」と自律を運用から考える",
+      "url": "https://note.com/gpt_novel_line/n/n5e72d423a4c1",
+      "published_jst": "2026-10-01 22:36:13",
+      "path": "ARTICLES/03-09_n5e72d423a4c1.txt",
+      "body_chars": 9253,
+      "body_sha256": "48f25fe0eba319e628b99019990f0fd59eac889667dcf6fa02ca6a0ea81ec6bc",
+      "modules": [
+        "03B"
+      ],
+      "href": "/education/materials/ARTICLES/03-09_n5e72d423a4c1.txt",
+      "filename": "03-09_n5e72d423a4c1.txt",
+      "bytes": 23228,
+      "sha256": "c810ee7caf8ad8009d17f5fefa1e9e20c2177ea05faf41c85bae6157ad2b1912"
+    },
+    {
+      "id": "03-10",
+      "title": "AI運用設計｜チャット型AIに必要なのは、完全自動化ではなく運用基盤である",
+      "url": "https://note.com/gpt_novel_line/n/nd130c6f4d163",
+      "published_jst": "2026-10-13 08:47:07",
+      "path": "ARTICLES/03-10_nd130c6f4d163.txt",
+      "body_chars": 9126,
+      "body_sha256": "3d6f0fa2446527153596d0feefc62cfbb027533f0ad0159c32d2b8f4bbf7204b",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/03-10_nd130c6f4d163.txt",
+      "filename": "03-10_nd130c6f4d163.txt",
+      "bytes": 25855,
+      "sha256": "ec79a31d9b43b0a5e1d3daec8ae02889d9ec41db597d48357e4a0e2172cce304"
+    },
+    {
+      "id": "03-11",
+      "title": "AI運用設計｜「続きが分かる」と「続きができる」は違う。Runtimeを実際に動かすということ",
+      "url": "https://note.com/gpt_novel_line/n/n816b1ef16db3",
+      "published_jst": "2026-10-22 13:11:00",
+      "path": "ARTICLES/03-11_n816b1ef16db3.txt",
+      "body_chars": 3665,
+      "body_sha256": "01d23b188d0fa4e86c261bffa369e9a3b8688f0ce9ad4cca77fd9f39cab98f86",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/03-11_n816b1ef16db3.txt",
+      "filename": "03-11_n816b1ef16db3.txt",
+      "bytes": 12034,
+      "sha256": "4c3f8083f998948e8c11fd27b296a09a141b2308830b57045c431497185c8d43"
+    },
+    {
+      "id": "03-12",
+      "title": "AI運用設計｜修正刃さま、TS90 v002へ。小説の「直した」と「確かめた」を分けるRuntime",
+      "url": "https://note.com/gpt_novel_line/n/nd51fcb185227",
+      "published_jst": "2026-10-22 13:14:59",
+      "path": "ARTICLES/03-12_nd51fcb185227.txt",
+      "body_chars": 3837,
+      "body_sha256": "d5bb07ec68c676278c47c17eb091b11e9ecd4ef8935bdfd657cfe2f5d702a2ed",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/03-12_nd51fcb185227.txt",
+      "filename": "03-12_nd51fcb185227.txt",
+      "bytes": 11808,
+      "sha256": "fdcc851c2cef2a8b77571def25e69277b6272776a8ea0d26fd660cad6d61cf13"
+    },
+    {
+      "id": "03-14",
+      "title": "AI運用設計｜道具を買っても、仕事は続かない",
+      "url": "https://note.com/gpt_novel_line/n/n8cd2e3899377",
+      "published_jst": "2026-11-09 19:35:54",
+      "path": "ARTICLES/03-14_n8cd2e3899377.txt",
+      "body_chars": 7300,
+      "body_sha256": "1d7c17a93592b422f7fce5b6879fcec44c517595b84f034543aa7150d5858284",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/03-14_n8cd2e3899377.txt",
+      "filename": "03-14_n8cd2e3899377.txt",
+      "bytes": 22145,
+      "sha256": "49b48fed83b9493ffff43f69076c724190761240bf52287e3b2cd3b3a1ec706d"
+    },
+    {
+      "id": "03-15",
+      "title": "AI運用設計｜AIを何体つないでも、それだけでは仕事にならない",
+      "url": "https://note.com/gpt_novel_line/n/n83f3599f3716",
+      "published_jst": "2026-11-09 19:37:21",
+      "path": "ARTICLES/03-15_n83f3599f3716.txt",
+      "body_chars": 10983,
+      "body_sha256": "2616c64686a258bd0f27580208d0f0400c072291c1ee1d9e8098bbdb5e2b2fdc",
+      "modules": [
+        "03B"
+      ],
+      "href": "/education/materials/ARTICLES/03-15_n83f3599f3716.txt",
+      "filename": "03-15_n83f3599f3716.txt",
+      "bytes": 32506,
+      "sha256": "58f75c43236dcd184e47f923d5e6d8b651319d8eb0d240956047034402fc0a3b"
+    },
+    {
+      "id": "03-16",
+      "title": "AI運用設計｜Runtimeを作るRuntime。構成工房が再び必要になった理由",
+      "url": "https://note.com/gpt_novel_line/n/nb7dd75d48538",
+      "published_jst": "2026-11-25 22:16:35",
+      "path": "ARTICLES/03-16_nb7dd75d48538.txt",
+      "body_chars": 11238,
+      "body_sha256": "15896a878469b952600bd6de6155a3b7cc9aa9b82e6d0bb0e45a699914732b63",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/03-16_nb7dd75d48538.txt",
+      "filename": "03-16_nb7dd75d48538.txt",
+      "bytes": 32629,
+      "sha256": "1aefd0818c20aaa1024d7c1a1581c82f62581996cbfa57a6fc527c9cb5ebe732"
+    },
+    {
+      "id": "04-02",
+      "title": "AIランタイム｜SkillとRuntimeの境界",
+      "url": "https://note.com/gpt_novel_line/n/nd18bb6f2663b",
+      "published_jst": "2026-08-21 14:09:27",
+      "path": "ARTICLES/04-02_nd18bb6f2663b.txt",
+      "body_chars": 13024,
+      "body_sha256": "05e619098a4e2686664bf86673fb0e0840b8d2d77a6df01398c1ae075a36fa22",
+      "modules": [
+        "04A",
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/04-02_nd18bb6f2663b.txt",
+      "filename": "04-02_nd18bb6f2663b.txt",
+      "bytes": 35692,
+      "sha256": "de0a082a7d5d7f444e30eeb42063db37c96c40ea05ab8f5d025107768590544b"
+    },
+    {
+      "id": "04-03",
+      "title": "AIランタイム｜Project常駐型とZIP起動型の運用",
+      "url": "https://note.com/gpt_novel_line/n/n623eddb53b3c",
+      "published_jst": "2026-08-23 09:50:52",
+      "path": "ARTICLES/04-03_n623eddb53b3c.txt",
+      "body_chars": 14994,
+      "body_sha256": "076d20d7906fcda7afb9d1d586ca57ec3d72bb72dc55dd3530584506ffe0b057",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/04-03_n623eddb53b3c.txt",
+      "filename": "04-03_n623eddb53b3c.txt",
+      "bytes": 33919,
+      "sha256": "daf3298f43c2af60a0a0f8751cdbf34a7cb57d4ee8688864d9e8da87c7970e2e"
+    },
+    {
+      "id": "04-04",
+      "title": "AI長期運用｜長いコンテキストと継続状態の違い",
+      "url": "https://note.com/gpt_novel_line/n/n4d057df016a9",
+      "published_jst": "2026-09-06 14:52:47",
+      "path": "ARTICLES/04-04_n4d057df016a9.txt",
+      "body_chars": 7104,
+      "body_sha256": "9cda929b7f3168f09ef779483a709ac0f221fe77d23fb394b18bb77ae729706e",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/04-04_n4d057df016a9.txt",
+      "filename": "04-04_n4d057df016a9.txt",
+      "bytes": 21367,
+      "sha256": "747484f4746041f488118faf23bca952c77f48df2d3487df25f6f5bb53614abf"
+    },
+    {
+      "id": "04-05",
+      "title": "AIランタイム｜本体を変えずに機能を追加するPatch設計",
+      "url": "https://note.com/gpt_novel_line/n/n1889ae9ae878",
+      "published_jst": "2026-09-10 21:16:18",
+      "path": "ARTICLES/04-05_n1889ae9ae878.txt",
+      "body_chars": 5467,
+      "body_sha256": "8ac8bd0d88ec7e3f6b7b7653a294903f1af03e228210c937620c74469b3f676d",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/04-05_n1889ae9ae878.txt",
+      "filename": "04-05_n1889ae9ae878.txt",
+      "bytes": 15898,
+      "sha256": "f65d3ceb10a328bc64fdba08f2a3316c2c4f1688431d636e9b6e953e3593f9d8"
+    },
+    {
+      "id": "05-02",
+      "title": "AIランタイム解体新書｜02｜PW90 執筆さんのPRE・POST構造",
+      "url": "https://note.com/gpt_novel_line/n/nec091f1819c0",
+      "published_jst": "2026-08-14 19:19:46",
+      "path": "ARTICLES/05-02_nec091f1819c0.txt",
+      "body_chars": 16544,
+      "body_sha256": "3461ff13ba4fc0476a4cd50e322058c6f76aeebd978010da8d430aea8e6269ad",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/05-02_nec091f1819c0.txt",
+      "filename": "05-02_nec091f1819c0.txt",
+      "bytes": 37445,
+      "sha256": "97c0033b943a15fec7111577e5e0e561db42429a635d51b8f805de512a516d47"
+    },
+    {
+      "id": "05-03",
+      "title": "AIランタイム解体新書｜03｜TS90 修正刃さまの内部構造",
+      "url": "https://note.com/gpt_novel_line/n/na91e4625b341",
+      "published_jst": "2026-08-14 19:21:50",
+      "path": "ARTICLES/05-03_na91e4625b341.txt",
+      "body_chars": 13337,
+      "body_sha256": "aa81e708bef785d018f4e899e8ed8367fe2cb564f6d15bdfe5e95df9f1c883b7",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/05-03_na91e4625b341.txt",
+      "filename": "05-03_na91e4625b341.txt",
+      "bytes": 34080,
+      "sha256": "dc5fc094c6f04737a44683b3b6a9b7fc0a310cbcd3ea55500e5db77fab965b61"
+    },
+    {
+      "id": "05-05",
+      "title": "AIランタイム解体新書｜05｜MT00 ヌルの移管Runtime",
+      "url": "https://note.com/gpt_novel_line/n/n5c2464a3426b",
+      "published_jst": "2026-08-14 19:30:18",
+      "path": "ARTICLES/05-05_n5c2464a3426b.txt",
+      "body_chars": 15760,
+      "body_sha256": "6befe7fce3d87611d851ce1aea093ae14d255a77fd6a12482985147f5c1cf6ab",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/05-05_n5c2464a3426b.txt",
+      "filename": "05-05_n5c2464a3426b.txt",
+      "bytes": 37157,
+      "sha256": "f3775730db39b80fe43680ae31e1b2b5fa7c9011f12abaeeef88c50b10d9f4cd"
+    },
+    {
+      "id": "05-06",
+      "title": "AIランタイム解体新書｜06｜SP00 ナルの話パック切出Runtime",
+      "url": "https://note.com/gpt_novel_line/n/n506c6a36fc50",
+      "published_jst": "2026-08-14 19:36:33",
+      "path": "ARTICLES/05-06_n506c6a36fc50.txt",
+      "body_chars": 15336,
+      "body_sha256": "a3a0e9e1de9c62c9d1488c83f96acfc6305ff8ffd45d41697a0e04f786d501e1",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/05-06_n506c6a36fc50.txt",
+      "filename": "05-06_n506c6a36fc50.txt",
+      "bytes": 37113,
+      "sha256": "ae143001602197dba68195bbc85b53f8f5880a9230e78142a6374f7f7d06a54c"
+    },
+    {
+      "id": "05-08",
+      "title": "AIランタイム解体新書｜08｜PW90受領CHECKERの構造",
+      "url": "https://note.com/gpt_novel_line/n/nb659849d4571",
+      "published_jst": "2026-08-14 19:46:27",
+      "path": "ARTICLES/05-08_nb659849d4571.txt",
+      "body_chars": 10585,
+      "body_sha256": "0d5fd12c026c1bc14b8efbcfa39917e6586cc26dd8a946e1d47720fddee62f69",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/05-08_nb659849d4571.txt",
+      "filename": "05-08_nb659849d4571.txt",
+      "bytes": 25494,
+      "sha256": "c56b1b9250f93474ab4a184fbb085d453a561e5e7f0f2706fc739e57bb1ce9d1"
+    },
+    {
+      "id": "05-09",
+      "title": "AIランタイム解体新書｜09｜8 Runtimeの責任境界比較",
+      "url": "https://note.com/gpt_novel_line/n/n2a3069b58fb3",
+      "published_jst": "2026-08-14 19:50:53",
+      "path": "ARTICLES/05-09_n2a3069b58fb3.txt",
+      "body_chars": 8116,
+      "body_sha256": "1e622cb76c53bfddf21cf684400f52b13fad8ae18c412d0a5c5cb9b6f39afce7",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-09_n2a3069b58fb3.txt",
+      "filename": "05-09_n2a3069b58fb3.txt",
+      "bytes": 20605,
+      "sha256": "3289b1fa430071d984917eda8cef9ed3713331baca326f3147ee980c2e53adb5"
+    },
+    {
+      "id": "05-10",
+      "title": "AIランタイム解体新書｜10｜Runtimeが肥大化した履歴",
+      "url": "https://note.com/gpt_novel_line/n/n13016da91390",
+      "published_jst": "2026-08-14 19:54:25",
+      "path": "ARTICLES/05-10_n13016da91390.txt",
+      "body_chars": 8235,
+      "body_sha256": "3c094f1873388f2cb66b03b90d6da1b9d60486506d509578394259aaf3341937",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-10_n13016da91390.txt",
+      "filename": "05-10_n13016da91390.txt",
+      "bytes": 25024,
+      "sha256": "1e82b69496e52723af5acd4bf3d4ddb164c37a48378a93044f4bc28555e4fc31"
+    },
+    {
+      "id": "05-11",
+      "title": "AIランタイム解体新書｜11｜Runtime再構築と検証",
+      "url": "https://note.com/gpt_novel_line/n/n5407ff68c2c4",
+      "published_jst": "2026-08-14 19:57:36",
+      "path": "ARTICLES/05-11_n5407ff68c2c4.txt",
+      "body_chars": 12681,
+      "body_sha256": "0b6f519059f35dabd638700b282a63c8d2fea9a8051b5224c71fb769b0ad84b0",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-11_n5407ff68c2c4.txt",
+      "filename": "05-11_n5407ff68c2c4.txt",
+      "bytes": 32100,
+      "sha256": "38f8fc3ac9d650c82f8a175bb922a681c7cfcc4fb9c25ffd67d519488a581e1a"
+    },
+    {
+      "id": "05-12",
+      "title": "AIランタイム解体新書｜12｜Bottom-up Runtime構築原則",
+      "url": "https://note.com/gpt_novel_line/n/nbb8b6cc6bacd",
+      "published_jst": "2026-08-14 20:01:37",
+      "path": "ARTICLES/05-12_nbb8b6cc6bacd.txt",
+      "body_chars": 18884,
+      "body_sha256": "71ea36ff8984f647e7052b3d1594652a9c8717a8775ace4550301068d059de3d",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/05-12_nbb8b6cc6bacd.txt",
+      "filename": "05-12_nbb8b6cc6bacd.txt",
+      "bytes": 46870,
+      "sha256": "e73d49db1d3b0279c31baaf1a96b3fa8d446750b8de13067188e72f8445d5c4e"
+    },
+    {
+      "id": "05-13",
+      "title": "AIランタイム解体新書｜13｜8 Runtime解剖の総括",
+      "url": "https://note.com/gpt_novel_line/n/n8265964d389d",
+      "published_jst": "2026-08-14 20:03:34",
+      "path": "ARTICLES/05-13_n8265964d389d.txt",
+      "body_chars": 8156,
+      "body_sha256": "e59a2090d36999dcd0c72ead6f2a02bee8e2619e127b6b4a678b2b08c3d70235",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-13_n8265964d389d.txt",
+      "filename": "05-13_n8265964d389d.txt",
+      "bytes": 22885,
+      "sha256": "7a65f43ec03b77c6ebf40b07a0a47d940c76ef045839662574ae70490fe05c54"
+    },
+    {
+      "id": "05-14",
+      "title": "AIランタイム解体新書｜14｜付録A｜全標本監査台帳",
+      "url": "https://note.com/gpt_novel_line/n/ndbe582b39fe6",
+      "published_jst": "2026-08-14 20:06:38",
+      "path": "ARTICLES/05-14_ndbe582b39fe6.txt",
+      "body_chars": 4208,
+      "body_sha256": "f899e531484939de9e50a7ec3e8cdc5ff9bd0129694be67622da686de8d4786e",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-14_ndbe582b39fe6.txt",
+      "filename": "05-14_ndbe582b39fe6.txt",
+      "bytes": 10459,
+      "sha256": "ccaf883db0b893779e4ef87e8e363658635e263180f68b6b882999750aa1e47a"
+    },
+    {
+      "id": "05-15",
+      "title": "AIランタイム解体新書｜15｜付録B｜DS90 13 operation完全表",
+      "url": "https://note.com/gpt_novel_line/n/nbd4bfec408fa",
+      "published_jst": "2026-08-14 20:08:38",
+      "path": "ARTICLES/05-15_nbd4bfec408fa.txt",
+      "body_chars": 7505,
+      "body_sha256": "4e0076553cb12835ae25ba785316c5ba643a2a72328b9fe8c88c006c6947305c",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-15_nbd4bfec408fa.txt",
+      "filename": "05-15_nbd4bfec408fa.txt",
+      "bytes": 15458,
+      "sha256": "dd80d6dee28cfe4802e4f6ebce59074b438001f7ac16393f0367a160590ca194"
+    },
+    {
+      "id": "05-16",
+      "title": "AIランタイム解体新書｜16｜付録C｜DS90 34 components完全表",
+      "url": "https://note.com/gpt_novel_line/n/n7f84d6490287",
+      "published_jst": "2026-08-14 20:11:21",
+      "path": "ARTICLES/05-16_n7f84d6490287.txt",
+      "body_chars": 8923,
+      "body_sha256": "5f6690714797de924788fd6ab17c5066eacaaac2102c8b74b3a92e38943fa5be",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-16_n7f84d6490287.txt",
+      "filename": "05-16_n7f84d6490287.txt",
+      "bytes": 16440,
+      "sha256": "778dbc86d776afe55004851173db8f382b7bd1248f467ade142e526232f329d4"
+    },
+    {
+      "id": "05-17",
+      "title": "AIランタイム解体新書｜17｜付録D｜DS90 7構造ミスマッチ完全表",
+      "url": "https://note.com/gpt_novel_line/n/n31156b0341f7",
+      "published_jst": "2026-08-14 20:13:31",
+      "path": "ARTICLES/05-17_n31156b0341f7.txt",
+      "body_chars": 6752,
+      "body_sha256": "cc39b019198470d9d48e17cd5280c841f67a50a6f85610545e3f9cde822ff6f3",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-17_n31156b0341f7.txt",
+      "filename": "05-17_n31156b0341f7.txt",
+      "bytes": 15991,
+      "sha256": "d23b98aa475d81505da747a3eb409e16e6c22dc7f85ea448f0f048e7b5bb79f7"
+    },
+    {
+      "id": "05-18",
+      "title": "AIランタイム解体新書｜18｜付録E｜PW90 PRE・POST物理差分",
+      "url": "https://note.com/gpt_novel_line/n/nb72dbdb08168",
+      "published_jst": "2026-08-14 20:15:33",
+      "path": "ARTICLES/05-18_nb72dbdb08168.txt",
+      "body_chars": 8927,
+      "body_sha256": "b6cbf8721d573e1c78e1b4381088fd2cca2d6178cf64fa4e562038bf46d9016b",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-18_nb72dbdb08168.txt",
+      "filename": "05-18_nb72dbdb08168.txt",
+      "bytes": 19614,
+      "sha256": "a0b1b7c9b16cec7f77ec07296e63dbcdc33d3a1880641fea268d54b73a7ed8df"
+    },
+    {
+      "id": "05-19",
+      "title": "AIランタイム解体新書｜19｜付録F｜6 RuntimeのBottom-up判定一覧",
+      "url": "https://note.com/gpt_novel_line/n/n9c523d1a41f8",
+      "published_jst": "2026-08-14 20:18:01",
+      "path": "ARTICLES/05-19_n9c523d1a41f8.txt",
+      "body_chars": 11158,
+      "body_sha256": "8acea0c6a0f61ab9d10e17ef5aa79d104b04ea8578e29b8daa220e0e4c131413",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-19_n9c523d1a41f8.txt",
+      "filename": "05-19_n9c523d1a41f8.txt",
+      "bytes": 21211,
+      "sha256": "6977fa84d3dbed7c29c8972d1a1b10049eb4b79a84b62898a7fbbae1f1616f0c"
+    },
+    {
+      "id": "05-20",
+      "title": "AIランタイム解体新書｜20｜付録G｜証拠レベルと確認済みの定義",
+      "url": "https://note.com/gpt_novel_line/n/n9e40e6bd51a7",
+      "published_jst": "2026-08-14 20:26:10",
+      "path": "ARTICLES/05-20_n9e40e6bd51a7.txt",
+      "body_chars": 14141,
+      "body_sha256": "c351259152c16c98b0877138d593339aac54dc7f43fdcbeb1bf529cdda9f1df2",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-20_n9e40e6bd51a7.txt",
+      "filename": "05-20_n9e40e6bd51a7.txt",
+      "bytes": 32119,
+      "sha256": "b9e0cc6d8be39a7857db8783e5b932e50b6bdd43299df3296755102be04dc4c3"
+    },
+    {
+      "id": "05-21",
+      "title": "AIランタイム解体新書｜21｜付録H｜資料種別と参照地図",
+      "url": "https://note.com/gpt_novel_line/n/n575fefa5e8fa",
+      "published_jst": "2026-08-14 20:34:43",
+      "path": "ARTICLES/05-21_n575fefa5e8fa.txt",
+      "body_chars": 8719,
+      "body_sha256": "9f047e15f250fb4828ce9fd6102191ed6aef16373a59fb42b6ee6bcfab2ee6f5",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/05-21_n575fefa5e8fa.txt",
+      "filename": "05-21_n575fefa5e8fa.txt",
+      "bytes": 21816,
+      "sha256": "c1819a051e3ef43afdfc5a0dc178d52accea56d1327b13b575410054b7e72cb9"
+    },
+    {
+      "id": "06-11",
+      "title": "話レイヤー｜11｜連載をGPTで書いた制作記録",
+      "url": "https://note.com/gpt_novel_line/n/n75a09b9623cc",
+      "published_jst": "2026-08-19 22:36:35",
+      "path": "ARTICLES/06-11_n75a09b9623cc.txt",
+      "body_chars": 4806,
+      "body_sha256": "9fc52e076f9fd351a86dd2c6dff2774c304806f0b3461d512e909ad711762adf",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/06-11_n75a09b9623cc.txt",
+      "filename": "06-11_n75a09b9623cc.txt",
+      "bytes": 16125,
+      "sha256": "4bc7248c657d092b96454771bf1057a5f01de8c87b1096f61ec8dbef242d359a"
+    },
+    {
+      "id": "07-01",
+      "title": "記事工房｜17 Skill構成と話レイヤー対応",
+      "url": "https://note.com/gpt_novel_line/n/n122af65688d8",
+      "published_jst": "2026-08-15 16:18:37",
+      "path": "ARTICLES/07-01_n122af65688d8.txt",
+      "body_chars": 9640,
+      "body_sha256": "1363a4bc0d1041bb0339a2221da26fca6d4384d8e8e01b5bc7001f6675125992",
+      "modules": [
+        "05B"
+      ],
+      "href": "/education/materials/ARTICLES/07-01_n122af65688d8.txt",
+      "filename": "07-01_n122af65688d8.txt",
+      "bytes": 27065,
+      "sha256": "f5f0786bcc74b8e9f2d0dc867f3836712fe3ab5dd40abbeef040681be50aa1b7"
+    },
+    {
+      "id": "07-02",
+      "title": "記事工房｜外部事例を取り込んだv003設計",
+      "url": "https://note.com/gpt_novel_line/n/n2a596af3455e",
+      "published_jst": "2026-08-15 22:06:15",
+      "path": "ARTICLES/07-02_n2a596af3455e.txt",
+      "body_chars": 11405,
+      "body_sha256": "8f469af0a2a3c87112798e8391e7b2de5dc5ab1624b8183690fa62ece43f1e30",
+      "modules": [
+        "05B"
+      ],
+      "href": "/education/materials/ARTICLES/07-02_n2a596af3455e.txt",
+      "filename": "07-02_n2a596af3455e.txt",
+      "bytes": 29840,
+      "sha256": "6ae6e688f3cb3dbb377ad8e01044d31d62a179dde82d46ca59d6d58b16945ec2"
+    },
+    {
+      "id": "08-01",
+      "title": "ChatGPT Skills｜記事工房からSS工房へ拡張した経緯",
+      "url": "https://note.com/gpt_novel_line/n/n3df00133dc2e",
+      "published_jst": "2026-08-16 16:12:05",
+      "path": "ARTICLES/08-01_n3df00133dc2e.txt",
+      "body_chars": 8189,
+      "body_sha256": "749875ac7b3ee36e9095bc0ea045701af16ba7824aa0378d9ef38acdc9144e70",
+      "modules": [
+        "05B"
+      ],
+      "href": "/education/materials/ARTICLES/08-01_n3df00133dc2e.txt",
+      "filename": "08-01_n3df00133dc2e.txt",
+      "bytes": 24460,
+      "sha256": "2d8bef4f2aa52e2808fd59dc08f9ed27eb8033665899b2687375bd61c11059f3"
+    },
+    {
+      "id": "08-02",
+      "title": "SS工房｜01｜短編生成Workflowの設計",
+      "url": "https://note.com/gpt_novel_line/n/n39db475b91af",
+      "published_jst": "2026-08-21 07:13:32",
+      "path": "ARTICLES/08-02_n39db475b91af.txt",
+      "body_chars": 4918,
+      "body_sha256": "2071ffaf0b032d0cb9a22447ba451bdbfe72f9520a8f380e907e6eff5f63f3b5",
+      "modules": [
+        "05B"
+      ],
+      "href": "/education/materials/ARTICLES/08-02_n39db475b91af.txt",
+      "filename": "08-02_n39db475b91af.txt",
+      "bytes": 16191,
+      "sha256": "9a1766ae586ae9f8c15a5b12553ca518cf6d45b566351494367858ddf5ae3a76"
+    },
+    {
+      "id": "08-03",
+      "title": "SS工房｜02｜14 Skill構成と使い方",
+      "url": "https://note.com/gpt_novel_line/n/n49b999142c3a",
+      "published_jst": "2026-08-21 07:15:21",
+      "path": "ARTICLES/08-03_n49b999142c3a.txt",
+      "body_chars": 5067,
+      "body_sha256": "921719daeef7f41335516786c2bb7918d73d77ee2c9da8fe5e4cb78886ffb19b",
+      "modules": [
+        "05B"
+      ],
+      "href": "/education/materials/ARTICLES/08-03_n49b999142c3a.txt",
+      "filename": "08-03_n49b999142c3a.txt",
+      "bytes": 15584,
+      "sha256": "6294ede866c6185d3ea298783c3c9897978f035d49d4661e5ef3a3aadce0e755"
+    },
+    {
+      "id": "10-01",
+      "title": "NW22 野良ちゃん｜SS工房と記事工房を統合した運用",
+      "url": "https://note.com/gpt_novel_line/n/nd82db30b4202",
+      "published_jst": "2026-08-29 22:34:53",
+      "path": "ARTICLES/10-01_nd82db30b4202.txt",
+      "body_chars": 22494,
+      "body_sha256": "7b7c983899a0e63e3bf5e49764f68fa5aba495bf5809063af6497e8620517e37",
+      "modules": [
+        "05B"
+      ],
+      "href": "/education/materials/ARTICLES/10-01_nd82db30b4202.txt",
+      "filename": "10-01_nd82db30b4202.txt",
+      "bytes": 63851,
+      "sha256": "fe1bd20256e997291ac881af0fe520b43fc1b3d8eac593689263d2aef4ce6fa2"
+    },
+    {
+      "id": "11-01",
+      "title": "汎用設計｜非創作業務Runtimeの初期構想",
+      "url": "https://note.com/gpt_novel_line/n/n1fbbc5dc9847",
+      "published_jst": "2026-09-05 08:56:26",
+      "path": "ARTICLES/11-01_n1fbbc5dc9847.txt",
+      "body_chars": 4067,
+      "body_sha256": "eab4e9704e28f5a0b108fb7015dbafcfc66d22a438b5abcd0edcb7efcd1f814b",
+      "modules": [
+        "05C"
+      ],
+      "href": "/education/materials/ARTICLES/11-01_n1fbbc5dc9847.txt",
+      "filename": "11-01_n1fbbc5dc9847.txt",
+      "bytes": 13804,
+      "sha256": "6143e9c526a72888c8af32f1da6f894f7c89c5cc3eff2d736822a51133be37c0"
+    },
+    {
+      "id": "11-02",
+      "title": "汎用設計｜試作Runtimeと長期状態管理の中間報告",
+      "url": "https://note.com/gpt_novel_line/n/n6f4349c63a7d",
+      "published_jst": "2026-09-05 22:05:27",
+      "path": "ARTICLES/11-02_n6f4349c63a7d.txt",
+      "body_chars": 6491,
+      "body_sha256": "78498a1975afdf2292bbaf9da03346ef73fdab93316f7778faa0c087b40a8a5e",
+      "modules": [
+        "05C"
+      ],
+      "href": "/education/materials/ARTICLES/11-02_n6f4349c63a7d.txt",
+      "filename": "11-02_n6f4349c63a7d.txt",
+      "bytes": 18974,
+      "sha256": "2416d27c77ca63d32219a8b591cb9b573313cbf53578cc8e357e896d0c1eb144"
+    },
+    {
+      "id": "11-03",
+      "title": "BL90 司書さん｜汎用設計から情報整理とVAULTを分離",
+      "url": "https://note.com/gpt_novel_line/n/nb768a7a0804a",
+      "published_jst": "2026-09-07 13:30:52",
+      "path": "ARTICLES/11-03_nb768a7a0804a.txt",
+      "body_chars": 17046,
+      "body_sha256": "18afb71c7f7dd048f0a9e9e18e60c25c9aa74adbdda9f4746bd3df40be19c6b6",
+      "modules": [
+        "05C"
+      ],
+      "href": "/education/materials/ARTICLES/11-03_nb768a7a0804a.txt",
+      "filename": "11-03_nb768a7a0804a.txt",
+      "bytes": 42019,
+      "sha256": "b752b5ecfe1ddd7f7402af076f0dbe2c6d2965d971377c6f9d71337d5d52de49"
+    },
+    {
+      "id": "12-01",
+      "title": "IM80 絵師さん｜正本画像・生成前レビュー・検品で画像生成を運用する",
+      "url": "https://note.com/gpt_novel_line/n/n6ba02d2bdb1e",
+      "published_jst": "2026-09-13 23:08:14",
+      "path": "ARTICLES/12-01_n6ba02d2bdb1e.txt",
+      "body_chars": 5215,
+      "body_sha256": "6b09f5eef23911b9d95ec48da16742c760368d1e315f4f96b8f0f2a4c0965d5c",
+      "modules": [
+        "05D"
+      ],
+      "href": "/education/materials/ARTICLES/12-01_n6ba02d2bdb1e.txt",
+      "filename": "12-01_n6ba02d2bdb1e.txt",
+      "bytes": 16196,
+      "sha256": "7cea12f6dfb6df4eef842b8f92c88f3ba14f62bab72689e5f08e6177b416b1ae"
+    },
+    {
+      "id": "12-02",
+      "title": "IM80 絵師さん｜絵師さん、10日で仕事が増えた。IM80 v013の話",
+      "url": "https://note.com/gpt_novel_line/n/n0ca102c84e52",
+      "published_jst": "2026-09-23 13:48:16",
+      "path": "ARTICLES/12-02_n0ca102c84e52.txt",
+      "body_chars": 6725,
+      "body_sha256": "7c9a2e471507d51d57795257f05fd024771dfc1ec9529972fc4a6e9e1985af99",
+      "modules": [
+        "05D"
+      ],
+      "href": "/education/materials/ARTICLES/12-02_n0ca102c84e52.txt",
+      "filename": "12-02_n0ca102c84e52.txt",
+      "bytes": 18118,
+      "sha256": "85674944f89f9bcad1cd1922e94df8268d64c35ed5622ef8da3b32b8ba33ebf6"
+    },
+    {
+      "id": "13-01",
+      "title": "AI運用設計｜第１回｜AIを増やす前に、実装階層を下げてみろ",
+      "url": "https://note.com/gpt_novel_line/n/n22806a520d13",
+      "published_jst": "2026-10-10 11:55:26",
+      "path": "ARTICLES/13-01_n22806a520d13.txt",
+      "body_chars": 6029,
+      "body_sha256": "3c47c631741a48e4ba1df6274c558cb4bfbf040884d977de6dfdf67d7264e085",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/13-01_n22806a520d13.txt",
+      "filename": "13-01_n22806a520d13.txt",
+      "bytes": 17812,
+      "sha256": "840f1727a5c80d8a7cf4875f2bcabd0a42ff48a05b83920d5f3e7414a14edeed"
+    },
+    {
+      "id": "13-02",
+      "title": "AI運用設計｜第2回｜権限を細かく切ることと、仕事を細かく分断することは違う",
+      "url": "https://note.com/gpt_novel_line/n/n7a88cc6d0add",
+      "published_jst": "2026-10-10 12:25:51",
+      "path": "ARTICLES/13-02_n7a88cc6d0add.txt",
+      "body_chars": 4689,
+      "body_sha256": "982b9e9d4456d18fb91bcf109c5a16a1fc4af773b2b08d7323f803aae462451b",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/13-02_n7a88cc6d0add.txt",
+      "filename": "13-02_n7a88cc6d0add.txt",
+      "bytes": 14272,
+      "sha256": "7de0adfc5d5448d0129fee0024abc1120a514fa14a906dc1bc326692c973608a"
+    },
+    {
+      "id": "13-03",
+      "title": "AI運用設計｜第3回｜「AならB」はコードでいい。生成AIに全部考えさせるな",
+      "url": "https://note.com/gpt_novel_line/n/nebed50f271e0",
+      "published_jst": "2026-10-10 12:49:03",
+      "path": "ARTICLES/13-03_nebed50f271e0.txt",
+      "body_chars": 6526,
+      "body_sha256": "8206059d8e69954c73f9ece77bc2524e4f02e35f2a5760c8b63f16dabd64ae86",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/13-03_nebed50f271e0.txt",
+      "filename": "13-03_nebed50f271e0.txt",
+      "bytes": 17601,
+      "sha256": "738656f21654b411e9bc130e87904a0ac1775cfe8f8de70f8d857976425c1abf"
+    },
+    {
+      "id": "13-04",
+      "title": "AI運用設計｜第4回｜AIへの移行で、昨日できたことを失わせるな",
+      "url": "https://note.com/gpt_novel_line/n/n575c96079947",
+      "published_jst": "2026-10-10 13:15:43",
+      "path": "ARTICLES/13-04_n575c96079947.txt",
+      "body_chars": 4358,
+      "body_sha256": "606cf08c8efe3477cba4afc097c98b6520a0bedde3d85104c39737188482d173",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/13-04_n575c96079947.txt",
+      "filename": "13-04_n575c96079947.txt",
+      "bytes": 13029,
+      "sha256": "bb19a2f8cb500c4fba8461f5ebbae7bb137152f1b3b1526c0c22865d2b2e357b"
+    },
+    {
+      "id": "13-05",
+      "title": "AI運用設計｜第5回｜誰が決め、誰が実行するのか。AIとコードの権限設計",
+      "url": "https://note.com/gpt_novel_line/n/nbba9776e863c",
+      "published_jst": "2026-10-10 13:35:13",
+      "path": "ARTICLES/13-05_nbba9776e863c.txt",
+      "body_chars": 4780,
+      "body_sha256": "bb4cecff612fd3af110266da01e905e122bcc44d4868f28099e4eaf4dc309e21",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/13-05_nbba9776e863c.txt",
+      "filename": "13-05_nbba9776e863c.txt",
+      "bytes": 12861,
+      "sha256": "95ca072d2b4417de2c6ffb974238bb9d051fc37fd1f5d9a850e88648d67f0889"
+    },
+    {
+      "id": "13-06",
+      "title": "AI運用設計｜外伝1｜Agentを増やす前に、その判断は本当に必要か",
+      "url": "https://note.com/gpt_novel_line/n/n5da3fe13ea55",
+      "published_jst": "2026-10-10 14:08:32",
+      "path": "ARTICLES/13-06_n5da3fe13ea55.txt",
+      "body_chars": 3411,
+      "body_sha256": "03af5f7354a541b7898289bada672f257b1218c64b8cb65538096dd9d4a9f263",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/13-06_n5da3fe13ea55.txt",
+      "filename": "13-06_n5da3fe13ea55.txt",
+      "bytes": 10434,
+      "sha256": "27f4be83b36776721c2e8c8206d68a2bcdda54c8d008175690755e56439d5f2c"
+    },
+    {
+      "id": "13-07",
+      "title": "AI運用設計｜外伝2｜自由とは枷がないことではない。その自由は何を選べるのか",
+      "url": "https://note.com/gpt_novel_line/n/nd6ef5eac7c6e",
+      "published_jst": "2026-10-10 14:13:20",
+      "path": "ARTICLES/13-07_nd6ef5eac7c6e.txt",
+      "body_chars": 3394,
+      "body_sha256": "9f67440702d47dea7c785e443c0386c72bdf1300e5077eb29d194bd13abbc2ec",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/13-07_nd6ef5eac7c6e.txt",
+      "filename": "13-07_nd6ef5eac7c6e.txt",
+      "bytes": 10605,
+      "sha256": "3dff11960a5cf5e7223c5c7ed5742278c1d90da97c81808e2597d62d3ba414d5"
+    },
+    {
+      "id": "13-08",
+      "title": "AI運用設計｜外伝3｜AIを置き換える権限は誰が持っているのか",
+      "url": "https://note.com/gpt_novel_line/n/n6225b06e3b19",
+      "published_jst": "2026-10-10 14:20:15",
+      "path": "ARTICLES/13-08_n6225b06e3b19.txt",
+      "body_chars": 3853,
+      "body_sha256": "555bb0783457dcf5e4e6c98208433eea42937d57c6a2868c71265d0a291f2e0c",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/13-08_n6225b06e3b19.txt",
+      "filename": "13-08_n6225b06e3b19.txt",
+      "bytes": 11324,
+      "sha256": "5143d55b036ae92450a95b81c153bd870159e2b364de51090fd1776cc6a73ac3"
+    },
+    {
+      "id": "13-09",
+      "title": "AI運用設計｜外伝4｜AIは賢くなった。では仕事は確実になったのか",
+      "url": "https://note.com/gpt_novel_line/n/nf10878e67dfb",
+      "published_jst": "2026-10-10 14:30:03",
+      "path": "ARTICLES/13-09_nf10878e67dfb.txt",
+      "body_chars": 3457,
+      "body_sha256": "4b6c7c857d2762b9b6f3b4db1535ac25de575b30bb03515675603566e2bff023",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/13-09_nf10878e67dfb.txt",
+      "filename": "13-09_nf10878e67dfb.txt",
+      "bytes": 10838,
+      "sha256": "c320d4575e3b91829f504faeb1edfcf84efd7af49bde92c0a58aa1c5adb755a9"
+    },
+    {
+      "id": "14-01",
+      "title": "AI運用設計｜AIに仕事を任せる前に、仕事を粉々にする｜設計ちゃんとBottom-up①",
+      "url": "https://note.com/gpt_novel_line/n/n894d7cec5f35",
+      "published_jst": "2026-11-25 21:42:59",
+      "path": "ARTICLES/14-01_n894d7cec5f35.txt",
+      "body_chars": 8224,
+      "body_sha256": "7465d4c98436e81b99c380f17b4f021bcd4e18e72ce465bbd08cdf20b35c6ad4",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-01_n894d7cec5f35.txt",
+      "filename": "14-01_n894d7cec5f35.txt",
+      "bytes": 23362,
+      "sha256": "5bb5da928ebb205a5917f3771b75239dd9c2dae1ed5f5a8b0feec3e7490b2911"
+    },
+    {
+      "id": "14-02",
+      "title": "AI運用設計｜昨日の設計ちゃんを、今日も使えるか｜設計ちゃんとBottom-up②",
+      "url": "https://note.com/gpt_novel_line/n/n9583f4c607b1",
+      "published_jst": "2026-11-25 21:45:28",
+      "path": "ARTICLES/14-02_n9583f4c607b1.txt",
+      "body_chars": 9300,
+      "body_sha256": "9417852f08d53ee7e6d4915b19464a7511b2adc6d290aa20a3bf5c5cb03467d1",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-02_n9583f4c607b1.txt",
+      "filename": "14-02_n9583f4c607b1.txt",
+      "bytes": 26370,
+      "sha256": "968ec2ef4bac62fd86386cd52acc43c91fd949c90f25e423c4dd01fc05fa9a63"
+    },
+    {
+      "id": "14-03",
+      "title": "AI運用設計｜「渡した」は「受け取れた」ではない｜設計ちゃんとBottom-up③",
+      "url": "https://note.com/gpt_novel_line/n/nd963e4346944",
+      "published_jst": "2026-11-25 21:47:12",
+      "path": "ARTICLES/14-03_nd963e4346944.txt",
+      "body_chars": 10089,
+      "body_sha256": "58779f5e97bfc29e3c3cef129f89bc267d679c7a5cc4b4d1fd060aa16a1e0a20",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-03_nd963e4346944.txt",
+      "filename": "14-03_nd963e4346944.txt",
+      "bytes": 27259,
+      "sha256": "9052e4ba6e97b59f58c2d57568c0e56a8445fc9a83a14b8340b35ba826ee981b"
+    },
+    {
+      "id": "14-04",
+      "title": "AI運用設計｜選ぶ必要がないなら、振り分け役はいらない｜設計ちゃんとBottom-up④",
+      "url": "https://note.com/gpt_novel_line/n/n92ed06dfced7",
+      "published_jst": "2026-11-25 21:51:08",
+      "path": "ARTICLES/14-04_n92ed06dfced7.txt",
+      "body_chars": 10590,
+      "body_sha256": "7c41f8cdbe5783c6a2f876f02762389cf2d933c4fcd5a53909f514251b84b3ce",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-04_n92ed06dfced7.txt",
+      "filename": "14-04_n92ed06dfced7.txt",
+      "bytes": 29442,
+      "sha256": "f786d1e7a268c8de70f9f3b9452735424a63fb564f284dc10a8b88f3d48cbbf8"
+    },
+    {
+      "id": "14-05",
+      "title": "AI運用設計｜守るために、仕事を横取りしない｜設計ちゃんとBottom-up⑤",
+      "url": "https://note.com/gpt_novel_line/n/na8a15a873988",
+      "published_jst": "2026-11-25 21:53:32",
+      "path": "ARTICLES/14-05_na8a15a873988.txt",
+      "body_chars": 9568,
+      "body_sha256": "be500e1825f12adda0c9c6bae36488a26576a960499ce660b8fd956b2260355d",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-05_na8a15a873988.txt",
+      "filename": "14-05_na8a15a873988.txt",
+      "bytes": 26800,
+      "sha256": "6a8ee929ce47cd6a84ad56faca2f27faa418f92189e49ec4e86e126330bd7f5f"
+    },
+    {
+      "id": "14-06",
+      "title": "AI運用設計｜実行計画は、仕事を発明しない｜設計ちゃんとBottom-up⑥",
+      "url": "https://note.com/gpt_novel_line/n/n9b5ef15b6daa",
+      "published_jst": "2026-11-25 21:55:31",
+      "path": "ARTICLES/14-06_n9b5ef15b6daa.txt",
+      "body_chars": 9502,
+      "body_sha256": "118db6e0e182d2a3a712f1e7b951713e35c2126ddf1ed565d932e756f2c0a44a",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-06_n9b5ef15b6daa.txt",
+      "filename": "14-06_n9b5ef15b6daa.txt",
+      "bytes": 25410,
+      "sha256": "6a854166b62efbe8fdc7e1a67a17bcbaca12775f9fda5246cd299f479a1419ee"
+    },
+    {
+      "id": "14-07",
+      "title": "AI運用設計｜「できた」が三つあっても、成功は一つとは限らない｜設計ちゃんとBottom-up⑦",
+      "url": "https://note.com/gpt_novel_line/n/n336351abda07",
+      "published_jst": "2026-11-25 21:57:46",
+      "path": "ARTICLES/14-07_n336351abda07.txt",
+      "body_chars": 10859,
+      "body_sha256": "c4cf2008f41369f1836241e05ed6d0e276d3f27a62b0c8684df62efb09b8218c",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-07_n336351abda07.txt",
+      "filename": "14-07_n336351abda07.txt",
+      "bytes": 29641,
+      "sha256": "645da2c69f4b66737b9cef0568e1103ebf76e16a1d2b9da50b1dc02bfcfe0ac6"
+    },
+    {
+      "id": "14-08",
+      "title": "AI運用設計｜ファイルができた。だから、仕事も終わった？｜設計ちゃんとBottom-up⑧",
+      "url": "https://note.com/gpt_novel_line/n/nc7ac629851fd",
+      "published_jst": "2026-11-25 22:02:37",
+      "path": "ARTICLES/14-08_nc7ac629851fd.txt",
+      "body_chars": 11009,
+      "body_sha256": "29d4dfb9e5a7f38d57b2e8022b65078e517a092a8547c1372db981240f7202af",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-08_nc7ac629851fd.txt",
+      "filename": "14-08_nc7ac629851fd.txt",
+      "bytes": 30547,
+      "sha256": "a0251fc7befbda89d502356a165b6d6bd7d4b3b545a950343a67075d29bc2890"
+    },
+    {
+      "id": "14-09",
+      "title": "AI運用設計｜台帳は仕事をしない。だけど、仕事を忘れさせない｜設計ちゃんとBottom-up⑨",
+      "url": "https://note.com/gpt_novel_line/n/n91b831b33a29",
+      "published_jst": "2026-11-25 22:04:40",
+      "path": "ARTICLES/14-09_n91b831b33a29.txt",
+      "body_chars": 9853,
+      "body_sha256": "155cad6968e472af47e5f32892a09cecf72e7279243a546585806013002c8b6b",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-09_n91b831b33a29.txt",
+      "filename": "14-09_n91b831b33a29.txt",
+      "bytes": 26575,
+      "sha256": "a6e88f3d05d95b943c23f22d64363c4d0fda2028163cbde532dae6f5f9bf22d7"
+    },
+    {
+      "id": "14-10",
+      "title": "AI運用設計｜増やした仕組みは、外してもいい｜設計ちゃんとBottom-up⑩",
+      "url": "https://note.com/gpt_novel_line/n/ndf0502c5f270",
+      "published_jst": "2026-11-25 22:08:15",
+      "path": "ARTICLES/14-10_ndf0502c5f270.txt",
+      "body_chars": 11994,
+      "body_sha256": "05887d8ad96ec45e5126a2e5e9536fb724928498048533320be1b881e81aadaf",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-10_ndf0502c5f270.txt",
+      "filename": "14-10_ndf0502c5f270.txt",
+      "bytes": 31482,
+      "sha256": "651b9aeae373c2575aabc93c15c22485a072d9a208af43bfb1957a54234753ab"
+    },
+    {
+      "id": "14-11",
+      "title": "AI運用設計｜名前をもらうのは、仕事ができてから｜設計ちゃんとBottom-up⑪",
+      "url": "https://note.com/gpt_novel_line/n/n3851d4882d8b",
+      "published_jst": "2026-11-25 22:11:33",
+      "path": "ARTICLES/14-11_n3851d4882d8b.txt",
+      "body_chars": 13017,
+      "body_sha256": "4812efcf54a3f875775dc97fcb4c2f172d72ef89d374633183a2b753051a6c3e",
+      "modules": [
+        "06"
+      ],
+      "href": "/education/materials/ARTICLES/14-11_n3851d4882d8b.txt",
+      "filename": "14-11_n3851d4882d8b.txt",
+      "bytes": 35207,
+      "sha256": "68b5e74b73a19e84c89d0ecf064430f3328a3d3c3324ffc9a56783fc561bebf5"
+    },
+    {
+      "id": "15-09",
+      "title": "応用｜昨日の続きを、昨日のチャットなしで再開してみる",
+      "url": "https://note.com/gpt_novel_line/n/ne3fc70afeae7",
+      "published_jst": "2026-12-15 21:01:10",
+      "path": "ARTICLES/15-09_ne3fc70afeae7.txt",
+      "body_chars": 4257,
+      "body_sha256": "c65926aa895e9a7bd99223defe87c09d42f319fddbea79fd043eb808fd99a58b",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/15-09_ne3fc70afeae7.txt",
+      "filename": "15-09_ne3fc70afeae7.txt",
+      "bytes": 13410,
+      "sha256": "169b403f42bfcfdbda661527df9ad30187c57ff94f609bda9c5442a82a60a34b"
+    },
+    {
+      "id": "15-10",
+      "title": "応用｜次の担当が困らない引継ぎを作る",
+      "url": "https://note.com/gpt_novel_line/n/ncd8513b447a5",
+      "published_jst": "2026-12-16 21:58:39",
+      "path": "ARTICLES/15-10_ncd8513b447a5.txt",
+      "body_chars": 4532,
+      "body_sha256": "05e0dd047b7b36227f93ec82f5e7aed2e954dd787fa7e4ea2129973be5e0450d",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/15-10_ncd8513b447a5.txt",
+      "filename": "15-10_ncd8513b447a5.txt",
+      "bytes": 14207,
+      "sha256": "afe20779995c235e18ee7bf2e88f697397e702d97fcc2fc32f0a1ff129de4598"
+    },
+    {
+      "id": "15-11",
+      "title": "応用｜仕事の途中で条件が変わったら、どこから直す？",
+      "url": "https://note.com/gpt_novel_line/n/n23a7c589aae2",
+      "published_jst": "2026-12-17 08:07:48",
+      "path": "ARTICLES/15-11_n23a7c589aae2.txt",
+      "body_chars": 5048,
+      "body_sha256": "87dc84f17d5ae2d087b71714e02ab54e1dd5dc52b095e40591d9db271483b038",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/15-11_n23a7c589aae2.txt",
+      "filename": "15-11_n23a7c589aae2.txt",
+      "bytes": 15355,
+      "sha256": "2e4fe292b7a8ce59e7d3e8e313cd90f566ec470a199fef75b71805f5d5921b0e"
+    },
+    {
+      "id": "15-12",
+      "title": "応用｜一人の仕事場を、小さな運用環境にまとめる",
+      "url": "https://note.com/gpt_novel_line/n/n300ee9fdfb2f",
+      "published_jst": "2026-12-17 19:48:01",
+      "path": "ARTICLES/15-12_n300ee9fdfb2f.txt",
+      "body_chars": 6248,
+      "body_sha256": "6b474a80f8f0239de0d68074328c15f2c226ce95c4635c7b34e6368145220f59",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/15-12_n300ee9fdfb2f.txt",
+      "filename": "15-12_n300ee9fdfb2f.txt",
+      "bytes": 18091,
+      "sha256": "f0f6b542f77115827f9ecf07e55eb66a4cd3d1f018c3e87366e34806db512d3c"
+    },
+    {
+      "id": "15-13",
+      "title": "応用｜Chat・API・Agentを仕事で使い分ける",
+      "url": "https://note.com/gpt_novel_line/n/n9c8e8080670b",
+      "published_jst": "2026-12-17 20:05:48",
+      "path": "ARTICLES/15-13_n9c8e8080670b.txt",
+      "body_chars": 4846,
+      "body_sha256": "97fd68d3212512bb23e31bb5f7a11ebd0a313a6220833b99c3eb2598b624ff0e",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/15-13_n9c8e8080670b.txt",
+      "filename": "15-13_n9c8e8080670b.txt",
+      "bytes": 15379,
+      "sha256": "8bd6beb0a81be1f6c11b9ab156c1bfa0c5f2147251203d030aeb85ab1855a980"
+    },
+    {
+      "id": "15-14",
+      "title": "応用｜一回うまくできた仕事を、継続できる仕事へ変える",
+      "url": "https://note.com/gpt_novel_line/n/n434993a949ee",
+      "published_jst": "2026-12-17 20:10:41",
+      "path": "ARTICLES/15-14_n434993a949ee.txt",
+      "body_chars": 5070,
+      "body_sha256": "55ac771892ab75caff75dfb4cdb3a89fc557130d993daec476b659631aa444a7",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/15-14_n434993a949ee.txt",
+      "filename": "15-14_n434993a949ee.txt",
+      "bytes": 16787,
+      "sha256": "26e5f51e7fd1bb913190a39cf259cbf2d6692e9733e5d70200fe83e23e2755e2"
+    },
+    {
+      "id": "15-15",
+      "title": "応用｜仕事を分けるのは、AIを増やしたいからではない",
+      "url": "https://note.com/gpt_novel_line/n/nb11d56c06c84",
+      "published_jst": "2026-12-17 20:14:31",
+      "path": "ARTICLES/15-15_nb11d56c06c84.txt",
+      "body_chars": 4835,
+      "body_sha256": "0c73013c9cdcda5185ca03790f3361ad5259e42a11f4228be2ee764db3a792c2",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/15-15_nb11d56c06c84.txt",
+      "filename": "15-15_nb11d56c06c84.txt",
+      "bytes": 15972,
+      "sha256": "dc1975d2a5390d2a724e26c4b6147a043ed5716fcc3d1324fd21cca86dab3ebe"
+    },
+    {
+      "id": "15-16",
+      "title": "管理・統治｜誰が決めていい？複数のAIを使う仕事の権限設計",
+      "url": "https://note.com/gpt_novel_line/n/nfdfae8a91718",
+      "published_jst": "2026-12-17 20:32:43",
+      "path": "ARTICLES/15-16_nfdfae8a91718.txt",
+      "body_chars": 5133,
+      "body_sha256": "95728dee67c77fe5c3fde6e27e95c48a6ab1a7dee85dfe184ff6cd74bfe7f48d",
+      "modules": [
+        "03B"
+      ],
+      "href": "/education/materials/ARTICLES/15-16_nfdfae8a91718.txt",
+      "filename": "15-16_nfdfae8a91718.txt",
+      "bytes": 15710,
+      "sha256": "b6d185e52493127688bd0e5dc6134987d51a3eae5869f92f6295acc77b81a558"
+    },
+    {
+      "id": "15-17",
+      "title": "管理・統治｜正本は誰のもの？正式な情報を管理するということ",
+      "url": "https://note.com/gpt_novel_line/n/n77572f48b9d5",
+      "published_jst": "2026-12-17 22:16:30",
+      "path": "ARTICLES/15-17_n77572f48b9d5.txt",
+      "body_chars": 5901,
+      "body_sha256": "1e81231b11cb03074d818c405bdb2d2acb90c668246f32ad2097ac974379506e",
+      "modules": [
+        "03B"
+      ],
+      "href": "/education/materials/ARTICLES/15-17_n77572f48b9d5.txt",
+      "filename": "15-17_n77572f48b9d5.txt",
+      "bytes": 17904,
+      "sha256": "cd0eaba9d768778990c982bf99a191eb37a293bbfed6bfdccb08433b9ffb9c92"
+    },
+    {
+      "id": "15-18",
+      "title": "管理・統治｜候補を正式なものにする。採用・承認・COMMITの設計",
+      "url": "https://note.com/gpt_novel_line/n/nd53605056dcc",
+      "published_jst": "2026-12-18 07:59:17",
+      "path": "ARTICLES/15-18_nd53605056dcc.txt",
+      "body_chars": 5939,
+      "body_sha256": "ec48ac1e893c0be3bc67f153461b81915e510b2cff6aa26a0bb255c7a2120ad6",
+      "modules": [
+        "03B"
+      ],
+      "href": "/education/materials/ARTICLES/15-18_nd53605056dcc.txt",
+      "filename": "15-18_nd53605056dcc.txt",
+      "bytes": 17580,
+      "sha256": "bb0735c9039328c6907350aa842128fd7a2118293e148f57286a56ddc1bff775"
+    },
+    {
+      "id": "15-19",
+      "title": "管理・統治｜複数のRuntimeとProjectを、どう管理する？",
+      "url": "https://note.com/gpt_novel_line/n/n06c567f85023",
+      "published_jst": "2026-12-18 08:13:47",
+      "path": "ARTICLES/15-19_n06c567f85023.txt",
+      "body_chars": 6922,
+      "body_sha256": "c57ee486e8728858bc569cf1f7d673784ee084cdd57e5c9b6fcb6305c8cd4820",
+      "modules": [
+        "03B"
+      ],
+      "href": "/education/materials/ARTICLES/15-19_n06c567f85023.txt",
+      "filename": "15-19_n06c567f85023.txt",
+      "bytes": 18703,
+      "sha256": "f14b40752511f4272f0f28a8a56365b56e8e49f8e13ae7220ae98e8b99fe64b4"
+    },
+    {
+      "id": "15-20",
+      "title": "管理・統治｜それぞれが成長したとき、違いをどう扱う？",
+      "url": "https://note.com/gpt_novel_line/n/n3f275f9bc7eb",
+      "published_jst": "2026-12-18 08:25:29",
+      "path": "ARTICLES/15-20_n3f275f9bc7eb.txt",
+      "body_chars": 6831,
+      "body_sha256": "755e3ece91d3f7820d95b81077602d932979d0352d76853c39febe2211045359",
+      "modules": [
+        "03B"
+      ],
+      "href": "/education/materials/ARTICLES/15-20_n3f275f9bc7eb.txt",
+      "filename": "15-20_n3f275f9bc7eb.txt",
+      "bytes": 19970,
+      "sha256": "0de61a5837753341cb8f39ab422db20e59455bd97148b312434e27c61203c597"
+    },
+    {
+      "id": "15-21",
+      "title": "構成｜モデル・Runtime・Projectは、それぞれ何を持つのか？",
+      "url": "https://note.com/gpt_novel_line/n/n76fa298a3364",
+      "published_jst": "2026-12-18 12:52:56",
+      "path": "ARTICLES/15-21_n76fa298a3364.txt",
+      "body_chars": 6544,
+      "body_sha256": "12e45be9df7c97059bef9a132e29a7bb6b58bd99d5168bfad4c02d3a23b60853",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/15-21_n76fa298a3364.txt",
+      "filename": "15-21_n76fa298a3364.txt",
+      "bytes": 18625,
+      "sha256": "14086ba5c197e8ac6d0ef197e9f462c95e6a230e46ff6a732112a425f81151e5"
+    },
+    {
+      "id": "15-22",
+      "title": "構成｜仕事をする仕組みを、どう作り、どう維持するか",
+      "url": "https://note.com/gpt_novel_line/n/n822b645e3993",
+      "published_jst": "2026-12-18 14:09:44",
+      "path": "ARTICLES/15-22_n822b645e3993.txt",
+      "body_chars": 8435,
+      "body_sha256": "d18495fabf3a48f8abb44bac92bc1f3ebafb22f530c80d479386cff9a96fa73f",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/15-22_n822b645e3993.txt",
+      "filename": "15-22_n822b645e3993.txt",
+      "bytes": 24194,
+      "sha256": "6678d771f886dcd9c9f79efe86d2302f1a6d5497de1abf50c4b6e5d5139333f9"
+    },
+    {
+      "id": "15-23",
+      "title": "構成｜単体検証と統合検証、実地確認は何が違う？",
+      "url": "https://note.com/gpt_novel_line/n/n0d4c5ee4d35f",
+      "published_jst": "2026-12-18 22:46:39",
+      "path": "ARTICLES/15-23_n0d4c5ee4d35f.txt",
+      "body_chars": 8192,
+      "body_sha256": "bb03d8e0f6d0c409523eabaea8647646cc4a8e412032aa1267e7a7395a0631b6",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/15-23_n0d4c5ee4d35f.txt",
+      "filename": "15-23_n0d4c5ee4d35f.txt",
+      "bytes": 23909,
+      "sha256": "26f711af4ca107381bdf7e6497c9db160748faf227284e566ccfe62b2f86f70d"
+    },
+    {
+      "id": "15-24",
+      "title": "構成｜外部サービスを、仕事場のどこに置くか",
+      "url": "https://note.com/gpt_novel_line/n/n3d91ecefdd18",
+      "published_jst": "2026-12-18 23:05:11",
+      "path": "ARTICLES/15-24_n3d91ecefdd18.txt",
+      "body_chars": 8612,
+      "body_sha256": "912f7eae83bf4f2a3dd62f99e42aa5d1a5f3fc757e6560329d4f6f1ce57d606c",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/15-24_n3d91ecefdd18.txt",
+      "filename": "15-24_n3d91ecefdd18.txt",
+      "bytes": 25173,
+      "sha256": "4bd0b49e6467fc0678e66a534fccc1c51aea08285edc828e4bc7f275cf568672"
+    },
+    {
+      "id": "15-25",
+      "title": "構成｜仕事場を片付けても、仕事を壊さない",
+      "url": "https://note.com/gpt_novel_line/n/nfe5404a22ae9",
+      "published_jst": "2026-12-18 23:41:58",
+      "path": "ARTICLES/15-25_nfe5404a22ae9.txt",
+      "body_chars": 8303,
+      "body_sha256": "e70a1ba379c0ba4c28d80bfad57fec43d8fb3834fcfbc45cacf65aedb03af81c",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/15-25_nfe5404a22ae9.txt",
+      "filename": "15-25_nfe5404a22ae9.txt",
+      "bytes": 24508,
+      "sha256": "2477b7feb9c7a6d70bce04ccea882810e92caf14e13cc9adf3128f0d81c464d8"
+    },
+    {
+      "id": "15-26",
+      "title": "構成｜構成工房で作った仕組みを、実際につないでみる",
+      "url": "https://note.com/gpt_novel_line/n/n1d97a038198c",
+      "published_jst": "2026-12-19 08:52:58",
+      "path": "ARTICLES/15-26_n1d97a038198c.txt",
+      "body_chars": 7780,
+      "body_sha256": "ad39d7246f2ae0586fdcefa502e74844aa1d2c12f0a02385dd3307297c3c6d47",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/15-26_n1d97a038198c.txt",
+      "filename": "15-26_n1d97a038198c.txt",
+      "bytes": 22985,
+      "sha256": "629861aadbddccccd40fc7001cccd32d603a1f0c7524478bc2cfb93bf6a597e5"
+    },
+    {
+      "id": "15-27",
+      "title": "構成｜外部接続を設定したことと、仕事で使えたこと",
+      "url": "https://note.com/gpt_novel_line/n/n820e812f5bda",
+      "published_jst": "2026-12-19 09:08:01",
+      "path": "ARTICLES/15-27_n820e812f5bda.txt",
+      "body_chars": 8444,
+      "body_sha256": "af1a43d4dae8c138718c38e69261cc8434490c8e84a24ceb7be7bcd1b19cfffb",
+      "modules": [
+        "04A"
+      ],
+      "href": "/education/materials/ARTICLES/15-27_n820e812f5bda.txt",
+      "filename": "15-27_n820e812f5bda.txt",
+      "bytes": 24251,
+      "sha256": "a6d595a4e69cd7ca31dab256fb67fa8341cabd0c7ba752b9c4466037ee0db0ba"
+    },
+    {
+      "id": "15-28",
+      "title": "構成｜正式採用と復旧まで含めてRuntimeを維持する",
+      "url": "https://note.com/gpt_novel_line/n/n00784a7b1e24",
+      "published_jst": "2026-12-19 09:42:04",
+      "path": "ARTICLES/15-28_n00784a7b1e24.txt",
+      "body_chars": 5998,
+      "body_sha256": "dc729971d9dc85a0be927f804babdbc1bc5671287b2b7a79f1daea27943d41e4",
+      "modules": [
+        "04B"
+      ],
+      "href": "/education/materials/ARTICLES/15-28_n00784a7b1e24.txt",
+      "filename": "15-28_n00784a7b1e24.txt",
+      "bytes": 18345,
+      "sha256": "af080774cf5b356b0f2d18fa62114caea5d33c6e2c3874f4bae30c6e985b34e9"
+    },
+    {
+      "id": "15-29",
+      "title": "AIと仕事をつくる｜自分が今、どこに立っているのか",
+      "url": "https://note.com/gpt_novel_line/n/nd42fd36ddcb7",
+      "published_jst": "2026-12-19 10:19:36",
+      "path": "ARTICLES/15-29_nd42fd36ddcb7.txt",
+      "body_chars": 4965,
+      "body_sha256": "c9d6107f2744502d0f8597f5dfca0b734881f32cc09d8052599de87f778caf12",
+      "modules": [
+        "03A"
+      ],
+      "href": "/education/materials/ARTICLES/15-29_nd42fd36ddcb7.txt",
+      "filename": "15-29_nd42fd36ddcb7.txt",
+      "bytes": 16132,
+      "sha256": "5927bcee210bb406309a8f5d41be18339ab075d68afc44018e4e54c47babb78c"
+    },
+    {
+      "id": "15-30",
+      "title": "冬期講習｜特別補講00｜なぜ、終わったはずの冬期講習に補講を追加するのか",
+      "url": "https://note.com/gpt_novel_line/n/n010254f06874",
+      "published_jst": "2026-12-20 13:58:55",
+      "path": "ARTICLES/15-30_n010254f06874.txt",
+      "body_chars": 4904,
+      "body_sha256": "e1623d600d1583300ffa70ea6c83380247fc6ea37299b9ad6bdc7cc2fa1dcce5",
+      "modules": [
+        "03B"
+      ],
+      "href": "/education/materials/ARTICLES/15-30_n010254f06874.txt",
+      "filename": "15-30_n010254f06874.txt",
+      "bytes": 15091,
+      "sha256": "0bb1adc832a1dc154762bc8a8aa4f0e5c1e4096f2af18d5b704ffa3623ff95dc"
+    },
+    {
+      "id": "15-31",
+      "title": "冬期講習｜特別補講01｜AIが仕事を見つけることと、仕事を任せることは違う",
+      "url": "https://note.com/gpt_novel_line/n/nefe4dfd43ca6",
+      "published_jst": "2026-12-20 14:18:00",
+      "path": "ARTICLES/15-31_nefe4dfd43ca6.txt",
+      "body_chars": 6243,
+      "body_sha256": "671c8734146979714d326bd23b722ce00cd6cbfb1fcd4d483ed81f216b3549ab",
+      "modules": [
+        "03B"
+      ],
+      "href": "/education/materials/ARTICLES/15-31_nefe4dfd43ca6.txt",
+      "filename": "15-31_nefe4dfd43ca6.txt",
+      "bytes": 19314,
+      "sha256": "48fd8ce6cd4bbc3c0e8e6994a728e31872c1cb340d19aedc0a785e1a9b926324"
+    },
+    {
+      "id": "15-32",
+      "title": "冬期講習｜特別補講02｜AIに仕事を任せて、席を外していい条件とは",
+      "url": "https://note.com/gpt_novel_line/n/n0dfec3833d01",
+      "published_jst": "2026-12-20 17:50:24",
+      "path": "ARTICLES/15-32_n0dfec3833d01.txt",
+      "body_chars": 7980,
+      "body_sha256": "3041a55cd9c21beeea07b02fb572bcc86d8369095be8b6b23b2c09bbfc17109b",
+      "modules": [
+        "03B"
+      ],
+      "href": "/education/materials/ARTICLES/15-32_n0dfec3833d01.txt",
+      "filename": "15-32_n0dfec3833d01.txt",
+      "bytes": 24543,
+      "sha256": "7dc41ae96cbfa1908e38ab082965110dfa82cafd276fb9786a4b9ec77a899aac"
+    },
+    {
+      "id": "16-04",
+      "title": "工房だより｜AIって何だっけ。1966年のチャットボットから60年分さかのぼってみる",
+      "url": "https://note.com/gpt_novel_line/n/nc3a0e05d3d1e",
+      "published_jst": "2026-09-26 21:46:30",
+      "path": "ARTICLES/16-04_nc3a0e05d3d1e.txt",
+      "body_chars": 14261,
+      "body_sha256": "b3e3712ead8b4896d9776d195de4a2525f6fa73a6b83f58f95c1b6849923017c",
+      "modules": [
+        "08"
+      ],
+      "href": "/education/materials/ARTICLES/16-04_nc3a0e05d3d1e.txt",
+      "filename": "16-04_nc3a0e05d3d1e.txt",
+      "bytes": 42059,
+      "sha256": "87d99aff3d904c5477929fc16e2a0fe145d61ee240caf302902093e1ae95578e"
+    },
+    {
+      "id": "16-06",
+      "title": "工房だより｜絵師さん、そろそろ安定版にしよう。IM80 v013の実地運用を経て",
+      "url": "https://note.com/gpt_novel_line/n/n52a17aadcac9",
+      "published_jst": "2026-10-11 09:29:12",
+      "path": "ARTICLES/16-06_n52a17aadcac9.txt",
+      "body_chars": 5956,
+      "body_sha256": "486bc20664d80713476189146f37098c80c18d0a1c23478fa89827d3d7627a6c",
+      "modules": [
+        "05D"
+      ],
+      "href": "/education/materials/ARTICLES/16-06_n52a17aadcac9.txt",
+      "filename": "16-06_n52a17aadcac9.txt",
+      "bytes": 17479,
+      "sha256": "47a36db47c2081081c25db9382c0e2c76d5646a2f35ec8f5af06847ff04a870f"
+    },
+    {
+      "id": "16-08",
+      "title": "工房だより｜執筆さんは、五話書いても「採用」とは言わない",
+      "url": "https://note.com/gpt_novel_line/n/nfc755bc58a92",
+      "published_jst": "2026-10-13 14:14:57",
+      "path": "ARTICLES/16-08_nfc755bc58a92.txt",
+      "body_chars": 4134,
+      "body_sha256": "ac581c117b8ddd41b7647e8d1e2bcd4d734ba1552be7b4417c0287c92a8d41e2",
+      "modules": [
+        "05A"
+      ],
+      "href": "/education/materials/ARTICLES/16-08_nfc755bc58a92.txt",
+      "filename": "16-08_nfc755bc58a92.txt",
+      "bytes": 12975,
+      "sha256": "a0784c9e740aee6dc924ccaaa5e804580a24b7806a18d301eadfc575611b1c01"
+    },
+    {
+      "id": "16-12",
+      "title": "工房だより｜記事の絵は、記事の説明図でなくていい",
+      "url": "https://note.com/gpt_novel_line/n/nc2b9b6ea323d",
+      "published_jst": "2026-12-15 20:22:44",
+      "path": "ARTICLES/16-12_nc2b9b6ea323d.txt",
+      "body_chars": 1969,
+      "body_sha256": "1e8c64ad5753c39c24d154478972187b71c1a6c95db20b5e375e7ec84252d2ec",
+      "modules": [
+        "05D"
+      ],
+      "href": "/education/materials/ARTICLES/16-12_nc2b9b6ea323d.txt",
+      "filename": "16-12_nc2b9b6ea323d.txt",
+      "bytes": 7606,
+      "sha256": "57a4b35633a05eaf93459cf35c4ef393d3cf30581bd9472e4b8cb4ce2ba7157d"
+    }
+  ],
+  "beginner": [
+    {
+      "href": "/education/materials/beginner/TMP_AI_EDU_00_WELL_INTRO_v004.txt",
+      "filename": "TMP_AI_EDU_00_WELL_INTRO_v004.txt",
+      "bytes": 10185,
+      "sha256": "11b9b4d61663c6f20500c5649d9239e58dea582ff27eef257fb9a3dae62b2ee2",
+      "code": "00",
+      "kind": "explain",
+      "title": "井戸から始める",
+      "description": "身近な井戸の話で、資源・点検・異変・停止・結果の確認を理解する。",
+      "version": "v004"
+    },
+    {
+      "href": "/education/materials/beginner/TMP_AI_EDU_01_BASIC_EXPLAIN_v003.txt",
+      "filename": "TMP_AI_EDU_01_BASIC_EXPLAIN_v003.txt",
+      "bytes": 10745,
+      "sha256": "bebbaa8ec510ba4cd914e85c64804457656b25d808e4a96fefa0bf1bd2d82587",
+      "code": "01",
+      "kind": "explain",
+      "title": "一般・基礎｜解説編",
+      "description": "目的・根拠・任せる範囲・検査・停止・引継ぎを自分の用途で解説してもらう。",
+      "version": "v003"
+    },
+    {
+      "href": "/education/materials/beginner/TMP_AI_EDU_01_BASIC_PRACTICE_v003.txt",
+      "filename": "TMP_AI_EDU_01_BASIC_PRACTICE_v003.txt",
+      "bytes": 7928,
+      "sha256": "92daccb80e252cc75b1bb9db867219cba32fd89fe3dac39ba84c8693b0e857b5",
+      "code": "01",
+      "kind": "practice",
+      "title": "一般・基礎｜実習編",
+      "description": "模擬出力を見て「あれ？」に気づく。一問ずつ、利用者の反応に合わせる。",
+      "version": "v003"
+    },
+    {
+      "href": "/education/materials/beginner/TMP_AI_EDU_02_EXPRESSION_EXPLAIN_v003.txt",
+      "filename": "TMP_AI_EDU_02_EXPRESSION_EXPLAIN_v003.txt",
+      "bytes": 10624,
+      "sha256": "d50d6a538c60040dd945d729aefe64b3e3b6ad6165fdfa85e9e70ff6a40e209e",
+      "code": "02",
+      "kind": "explain",
+      "title": "表現・創作｜解説編",
+      "description": "曖昧な表現要求を分け、保持したい条件と変えてよい条件を区別する。",
+      "version": "v003"
+    },
+    {
+      "href": "/education/materials/beginner/TMP_AI_EDU_02_EXPRESSION_PRACTICE_v003.txt",
+      "filename": "TMP_AI_EDU_02_EXPRESSION_PRACTICE_v003.txt",
+      "bytes": 7786,
+      "sha256": "5c125ab24405bdfc08ecebec9e96399464feeb6b9c5c9e39cd9eeb45d5870bb4",
+      "code": "02",
+      "kind": "practice",
+      "title": "表現・創作｜実習編",
+      "description": "異なる妥当な出力を比較し、何を変えるとどんな違いが生まれるか試す。",
+      "version": "v003"
+    }
+  ],
+  "packages": [
+    {
+      "href": "/education/materials/packages/TMP_AI_EDU_03_PLUS_STANDALONE_EXPLAIN_v001.zip",
+      "filename": "TMP_AI_EDU_03_PLUS_STANDALONE_EXPLAIN_v001.zip",
+      "bytes": 872318,
+      "sha256": "7b420bd96f398f7c2d1f9a1952f55aa2934b5b72aec44d695b83c82450e7eb49",
+      "title": "独立TXT一括版",
+      "description": "展開して必要なTXTを1本ずつ添付。",
+      "version": "v001"
+    },
+    {
+      "href": "/education/materials/packages/TMP_AI_EDU_GOVERNANCE_EXPLAIN_RUNTIME_v001.zip",
+      "filename": "TMP_AI_EDU_GOVERNANCE_EXPLAIN_RUNTIME_v001.zip",
+      "bytes": 881522,
+      "sha256": "36b603c1fe51bf9795f1cb7a1f4e31a3d15e00f7afc8d8aa40ad4527a2046e82",
+      "title": "教育Runtime版",
+      "description": "質問に応じて必要な資料を参照。ZIPを読めない環境では展開して使う。",
+      "version": "v001"
+    }
+  ],
+  "catalogDate": "2026-12-31",
+  "publicScope": "current educational materials only; raw exports, private source material, older prompts not published",
+  "expressionRuntime": {
+    "href": "/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001.zip",
+    "filename": "TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001.zip",
+    "bytes": 52227,
+    "sha256": "f2069706d327afc635ea63fa8ecdb19b37aa362b583859c53ff966d7dac49ffc",
+    "code": "02",
+    "title": "表現の実験室 Runtime v001",
+    "version": "v001",
+    "description": "同じ事実・条件を保った複数の表現を見比べ、利用者が欲しい差を自分のAIと探す実習用Runtime。",
+    "start": "ZIPを読めるチャットに添付し「起動」。読めない場合は展開し、START_HERE.txtから必須3ファイルを読み込ませる。",
+    "scope": "任意の追加教材。02の解説・実習TXTを置き換えない。03以降の解説専用Runtimeとも別。",
+    "validation": {
+      "href": "/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001_VALIDATION.txt",
+      "filename": "TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001_VALIDATION.txt",
+      "bytes": 2253,
+      "sha256": "071cf803f0f11163638dd8043b1716632a73562ed01334c9d0c4c19e2bbffd22",
+      "status": "ZIP整合性・記録形状31件・見本の3稿の実読照合を確認。各社モデルでの起動・指示追従、長期再現性、文学的効果は未試験。"
+    }
+  },
+  "runtimeStatus": "static verified; model behavior not tested on all providers",
+  "routeIndex": {
+    "href": "/education/materials/ROUTE_INDEX.txt",
+    "filename": "ROUTE_INDEX.txt",
+    "bytes": 1775,
+    "sha256": "479c3c3161ff77f6b026d42f59891706567ee2b5ffab9e08f17fc07e4460d76b"
+  }
+}

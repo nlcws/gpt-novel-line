@@ -1,0 +1,13 @@
+{
+  "status": "STRUCTURAL_PASS",
+  "target": "/mnt/data/kousei_work/forge_runtime_smoke/SAMPLE_RUNTIME_v001.zip",
+  "issues": [],
+  "scope": "MANIFEST_CONTENT_HASH_ZIP_LAYOUT_CRC_ONLY",
+  "not_verified": [
+    "runtime capability",
+    "Project execution",
+    "semantic requirements",
+    "independent quality",
+    "adoption"
+  ]
+}

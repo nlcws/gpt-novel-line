@@ -1,0 +1,17 @@
+TITLE: UTF8_TEXT_AUDIT.md
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 05-024_V_v002-3-.zip
+SOURCE_PATH: 024_V_v002/34_ENCODING_AUDIT/UTF8_TEXT_AUDIT.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# UTF8_TEXT_AUDIT
+
+タグ棚: 文字コード / 本文確認
+検索タグ: #DS:UTF8 #SHELF:024 #STATE:確認済み #PROJECT:GPT小説執筆ライン
+
+- text-data UTF-8 checked files: 1417
+- decode or replacement-character problems: 0
+- サイト同梱の本文TXTは UTF-8 として読める。

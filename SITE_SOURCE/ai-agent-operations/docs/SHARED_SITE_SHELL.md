@@ -1,0 +1,10 @@
+# Shared website frame
+The authoring source for the common shell is `app/shared-shell.css`, `app/shared-footer.tsx`, `app/shared-mobile-menu.tsx` in AIエージェント運用設計. Deploy identical copies into the four sibling sites when changing this shared source. This is build-time inclusion, not a remote browser iframe; unavailable network connections cannot suppress the footer. The local site frame in the footer is selected by the site/education route. The second header only is sticky; the global network bar scrolls away. Desktop content width 1200px, desktop local header 76px, mobile local header 64px. Preserve each site's design, content and download bytes. Article text may deliberately use a narrower reading measure. Validate the public HTML, links, widths, scroll behavior, and compare the shared-file digests across all repositories before publication.
+
+Page-level SNS sharing: the canonical component and data are app/shared-page-share.tsx and app/shared-share-data.ts. Copy both alongside shared-shell.css to all five sites; mount exactly once inside the common footer at its top. The education material-specific buttons remain independent and must share their exact TXT URLs.
+
+Operations root layout mounts OpsLocalNav once, outside the page content, choosing the education nav for /education and its descendants. Ops anchors use root-relative paths so they remain valid from articles and detail routes. Do not reintroduce header markup into individual pages.
+
+All site-level use conditions link to one central policy at /public-release-policy on the operations hub. Original site wording and the existing bilingual novel release declaration are retained there; the archive machine-readable license declaration remains unchanged. No implied widening of license scope. The shared SNS controls use explicit row direction on desktop/tablet and grid on narrow screens.
+
+The novel portal uses /resources as its single resources and public-links directory. Retired routes retain redirects; raw verification and history evidence is not deleted. The English guide remains separate for language access.

@@ -6,7 +6,7 @@ Canonical source bytes (TXT/JSON/ZIP etc.) are preserved. Published HTML is
 adapted to static hosting; primary-source portable UI bundles are copied exactly.
 """
 import argparse, concurrent.futures, hashlib, json, mimetypes, os, pathlib
-import re, shutil, sys, urllib.parse as U, urllib.request as R, urllib.error as E
+import re, shutil, sys, subprocess, urllib.parse as U, urllib.request as R, urllib.error as E
 import xml.etree.ElementTree as ET
 from lxml import html, etree
 
@@ -34,6 +34,22 @@ MAX_BYTES=80*1024*1024
 MAX_FILES=10000
 MAX_TOTAL=900*1024*1024
 RETRY=1
+# Git-first mode: every owned origin is served by a local build of SITE_SOURCE.
+# Never fall back to the live GPT Sites when this mapping is present.
+LOCAL_ORIGINS=json.loads(os.environ.get("GIT_SITE_ORIGINS","{}"))
+if LOCAL_ORIGINS:
+    if set(LOCAL_ORIGINS)!=set(ORIGINS):raise RuntimeError("incomplete Git-local origin map")
+    if any(not re.fullmatch(r"http://127\.0\.0\.1:[0-9]{1,5}",v) for v in LOCAL_ORIGINS.values()):raise RuntimeError("invalid local origin")
+def local_fetch_url(url):
+    p=U.urlsplit(url);origin=f"{p.scheme}://{p.netloc}"
+    if not LOCAL_ORIGINS:return url
+    if origin in LOCAL_ORIGINS:return LOCAL_ORIGINS[origin]+p.path+("?" + p.query if p.query else "")
+    if origin in LOCAL_ORIGINS.values():return url
+    raise RuntimeError("Git-first fetch outside local builds")
+class LocalRedirect(R.HTTPRedirectHandler):
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        return super().redirect_request(req,fp,code,msg,headers,local_fetch_url(newurl))
+LOCAL_OPENER=R.build_opener(R.ProxyHandler({}),LocalRedirect()) if LOCAL_ORIGINS else None
 def sha(b):return hashlib.sha256(b).hexdigest()
 def norm(url):
     p=U.urlsplit(url)
@@ -60,8 +76,11 @@ def local_url(url):
 def fetch(url):
     for i in range(RETRY+1):
         try:
-            with R.urlopen(R.Request(url,headers=HDR),timeout=35) as r:
-                if norm(r.url) is None:raise RuntimeError(f'outside owned origins: {r.url}')
+            request=R.Request(local_fetch_url(url),headers=HDR)
+            opener=LOCAL_OPENER.open if LOCAL_OPENER else R.urlopen
+            with opener(request,timeout=35) as r:
+                if LOCAL_ORIGINS:local_fetch_url(r.url)
+                elif norm(r.url) is None:raise RuntimeError(f'outside owned origins: {r.url}')
                 b=r.read(MAX_BYTES+1)
                 if len(b)>MAX_BYTES:raise RuntimeError(f'file too large: {url}')
                 return b,r.headers.get('Content-Type','').split(';')[0].strip(),r.headers.get('ETag'),r.headers.get('Last-Modified')
@@ -87,6 +106,9 @@ def discover(doc,url):
             for part in e.get('srcset').split(','):
                 u=norm(U.urljoin(url,part.strip().split(' ')[0]))
                 if u:found.add(u)
+    for e in doc.xpath('//meta[@property="og:image" or @name="twitter:image"]'):
+        n=norm(U.urljoin(url,e.get('content','')))
+        if n:found.add(n)
     return found
 def css_links(b,url):
     s=b.decode('utf-8','replace');out=set()
@@ -181,8 +203,11 @@ def main():
     out.mkdir(parents=True)
     labels=dict(zip(SLUGS,('AIエージェント運用設計・教育','GPT小説執筆ライン','Runtime Public Archive','司書さん / BL90','AI画像生成・画像編集Runtime')))
     lookup={}
-    for p in repo.rglob('*'):
-        if p.is_file() and '.git' not in p.relative_to(repo).parts and p.stat().st_size<=MAX_BYTES and not p.is_symlink():
+    # Only Git-tracked files, not node_modules or private build directories.
+    for name in subprocess.check_output(['git','-C',str(repo),'ls-files','-z']).decode('utf-8').split('\0'):
+        if not name:continue
+        p=repo/name
+        if p.is_file() and p.stat().st_size<=MAX_BYTES and not p.is_symlink():
             lookup.setdefault(sha(p.read_bytes()),p)
     # The archive has explicit per-file SHA-256; use Git content where identical.
     checksum_url=ARCH+'/runtime-checksum.json'
@@ -245,7 +270,7 @@ def main():
                     elif ct=='text/css' or u.endswith('.css'):
                         css[u]=b;wanted.update(css_links(b,u))
                     else:write(out,u,b)
-                    done[u]={'sha256':sha(b),'bytes':len(b),'source':'github' if fromgit else 'site_or_verified_cache','type':ct}
+                    done[u]={'sha256':sha(b),'bytes':len(b),'source':'github' if fromgit else ('git_local_build' if LOCAL_ORIGINS else 'site_or_verified_cache'),'type':ct}
                     gitcount+=int(fromgit);networkcount+=int(not fromgit)
                 except Exception as e:failed[u]=str(e)
             wanted.difference_update(done);wanted.difference_update(failed)

@@ -1,4 +1,4 @@
-name: Update public-site standby mirror
+name: Publish Git-controlled public-site mirror
 on:
   workflow_dispatch:
   push:
@@ -9,6 +9,7 @@ on:
       - 'STABLE_RELEASE_20261230.json'
       - 'TOOLS/AI_SPLIT_WORKBENCH/**'
       - 'TOOLS/SITE_MIRROR/**'
+      - 'SITE_SOURCE/**'
       - '.github/workflows/site-mirror.yml'
   schedule:
     - cron: '20 18 * * 0'
@@ -18,7 +19,7 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 55
     permissions:
       contents: write
     steps:
@@ -35,13 +36,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
       - name: Install pinned parser
         run: python -m pip install lxml==6.1.1
       - name: Build and validate static mirror
         run: |
           python source/TOOLS/SITE_MIRROR/test_sync.py
-          python source/TOOLS/SITE_MIRROR/sync.py --repo source --previous previous --out output --workers 12
-          python source/TOOLS/SITE_MIRROR/enhance.py output
+          python source/TOOLS/SITE_MIRROR/build_from_git.py --repo source --previous previous --out output
           test -s output/index.html
           test -s output/mirror-index.html
           test -s output/mirror-manifest.json
@@ -53,7 +56,7 @@ jobs:
           rsync -a --delete --exclude='.git' output/ previous/
           git -C previous add -A
           if ! git -C previous diff --cached --quiet; then
-            git -C previous -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Sync verified public-site standby mirror'
+            git -C previous -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish verified Git source mirror'
             git -C previous push origin HEAD:pages-standby
           fi
       - uses: actions/upload-pages-artifact@v3

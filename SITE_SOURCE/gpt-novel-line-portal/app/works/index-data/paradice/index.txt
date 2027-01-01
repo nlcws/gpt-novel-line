@@ -1,0 +1,18 @@
+# ROLE: INDEX_TXT
+# WORK: PARA:DICE
+# SCOPE: FOUNDATION EP001-EP012
+# SOURCE: https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b
+# POLICY: TALES掲載稿を公開先とし、ポータルには各話への正規リンクを保持する。
+ID	TITLE	SOURCE_URL
+EP001	テンション値、37	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/emw7kgyavlz34
+EP002	入場するためのアトラクション	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/e8i22wcblpqh5
+EP003	できます	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/e0gf8edjhb2wz
+EP004	楽しませます	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/e22rpe3uhq845
+EP005	見るだけでも参加	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/eq2cleqh689i5
+EP006	面白いから、やらない	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/ei5kgk20wuprg
+EP007	選べるパーク	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/ew2hrak3dpchy
+EP008	もっと面白くできます	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/e26v1s3305yim
+EP009	門が迷う	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/e1hlq0w4rwnnn
+EP010	入場	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/ea19nf5fyjjzc
+EP011	テンション値、測定不能	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/ee9aov0oo68xq
+EP012	門でいて	https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/eere9fd9jes4t

@@ -1,0 +1,70 @@
+{
+  "item_id": "ONEE-081130-v0016-SOURCE-MOUNT-INDEX",
+  "bundle_id": "ONEECHAN-081-130-v0016-NLCORE-NEWGEN-LOCKED",
+  "structure": "V2_EPISODE_FOLDER_PROJECTLOCKED_REAL_PACK",
+  "usedAsReadSubstitute": false,
+  "usedAsStorySource": false,
+  "source_mounts": [
+    {
+      "mount_id": "PROJECT_SIDE_FULL_CONVERGENCE_LOCKED",
+      "file": "ONEECHAN_MOUNT_081_130_v0011_20260625_PROJECT_SIDE_FULL_CONVERGENCE_LOCKED.zip",
+      "role": "project side full convergence / world_axis / layer / source authority / design registry",
+      "canon_status": "embedded_project_snapshot_verified_at_pack_cutout_generation",
+      "sha256_verified_at_generation": "fd7547cda5aa967800e192c5a99e805e884452172268666688678d09d1a86a40",
+      "external_mount_required_before_write": false,
+      "current_conditions_internalized": true,
+      "read_substitute": false,
+      "required_for": [
+        "PROJECT_SOURCE_CONFIRMATION_ALREADY_EMBEDDED"
+      ]
+    },
+    {
+      "mount_id": "DESIGNER_RUNTIME_NLCORE_LOCKED",
+      "file": "DS90_v019_14f_NLCORE_LOCKED.zip",
+      "role": "designer runtime with embedded PACK_CUTOUT / PACKAGER_WRITER_HANDOFF_SCHEMA_v1 / NLCORE",
+      "canon_status": "runtime_current_locked / packager_generation_provenance",
+      "sha256_verified_at_generation": "aea87a74f5fa71d83205414ea2d73205e295fd84911b88633d1905fd6c8a422a",
+      "external_mount_required_before_write": false,
+      "read_substitute": false
+    },
+    {
+      "mount_id": "PW90_WRITABLE_ZIP_PACK_CURRENT",
+      "file": "PW90_WRITABLE_ZIP_PACK_CURRENT",
+      "role": "executing writer runtime family contract / artifact based writer acceptance / not story source",
+      "canon_status": "runtime_contract_target / satisfied_by_executing_writer_family",
+      "external_source_mount": false,
+      "read_substitute": false,
+      "writer_runtime_target": "PW90_WRITABLE_ZIP_PACK_CURRENT"
+    },
+    {
+      "mount_id": "O8_SOURCE_MATERIAL",
+      "file": "o8.zip",
+      "role": "source_origin_only / already internalized into 01_ready.md and current source addresses",
+      "canon_status": "source_origin_only_not_external_requirement",
+      "read_substitute": false,
+      "external_mount_required_before_write": false,
+      "read_required_for_pack_cutout": false,
+      "read_required_for_write": false,
+      "note": "O8 is provenance only. This v0016 pack reads source_file_current inside the ZIP."
+    }
+  ],
+  "source_records": [
+    {
+      "source_id": "INTERNAL_STORY_PACK_RECORD",
+      "present": true,
+      "exists": true,
+      "read": true,
+      "root": "07_episodes",
+      "episode_count": 50
+    }
+  ],
+  "write_gate_policy": {
+    "external_story_source_required_before_write": false,
+    "project_source_status": "embedded_snapshot_verified",
+    "runtime_status": "writer_runtime_family_target_PW90",
+    "no_precleared_flags_used": true,
+    "stop_flags_removed_by_hack": false,
+    "storyPackSelfContained": true
+  },
+  "notes": "New generation pack. No sourceMountIndex missing gate is used as a substitute for unresolved sources; required story sources are internalized and SHA recorded."
+}

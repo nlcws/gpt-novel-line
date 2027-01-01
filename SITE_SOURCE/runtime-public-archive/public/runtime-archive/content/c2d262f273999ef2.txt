@@ -1,0 +1,56 @@
+{
+  "status": "BETA_STRUCTURAL_TESTED_NOT_ADOPTED",
+  "runtime": "構成工房 β v001",
+  "unit_test_cases": 24,
+  "unit_test_result": "PASS",
+  "real_mount_smoke": {
+    "TEXT_ROOT_INSPECT": {
+      "status": "PASS",
+      "issue_count": 0,
+      "archive_count": 6,
+      "route_findings": 0
+    },
+    "TEXT_ROOT_AUDIT": {
+      "status": "PASS",
+      "issue_count": 0,
+      "archive_count": 0,
+      "route_findings": 0
+    },
+    "IMAGE_ROOT_INSPECT": {
+      "status": "PASS",
+      "issue_count": 0,
+      "archive_count": 7,
+      "route_findings": 0
+    },
+    "IMAGE_ROOT_AUDIT": {
+      "status": "WARN",
+      "issue_count": 28,
+      "archive_count": 0,
+      "route_findings": 28
+    }
+  },
+  "findings": {
+    "image_root": "Known version-specific cross-shelf references were surfaced as WARN; no image shelf modified",
+    "text_root": "Required current text shelves read, SHA+CRC verified; routing scan PASS"
+  },
+  "unchanged": [
+    "000_C.zip",
+    "000_IC_v012.zip",
+    "021_G_v004.zip",
+    "024_V_v007.zip",
+    "PKDB_VOLUME_0001.zip",
+    "DS90 v0436 candidate"
+  ],
+  "not_tested": [
+    "Automated code modifications",
+    "full natural-language runtime operation",
+    "PKDB commit",
+    "full MT00 transfer",
+    "semantic fitness",
+    "end-user acceptance",
+    "cross-chat startup",
+    "measured workload reduction"
+  ],
+  "input_status": "V2 user-uploaded text used and SHA-matched to DS90 v0436; v4.1 user chat source used as design basis; freeze draft remains candidate",
+  "python_version": "3.13.5"
+}

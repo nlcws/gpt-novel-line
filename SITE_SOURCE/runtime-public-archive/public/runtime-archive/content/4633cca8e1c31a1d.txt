@@ -1,0 +1,112 @@
+{
+  "id": "DS90_V0300_CLEAN_BASELINE_MACHINE",
+  "status": "ACTIVE_ALWAYS_READ",
+  "version": "v0300",
+  "supersedes_patch_chain": "v0201-v0210",
+  "git_required": false,
+  "codex_required": false,
+  "dropbox_required": false,
+  "execution_surface": "ChatGPT Project + public runtime portal/archive + specialist runtime ZIP + returned specialist artifacts",
+  "public_runtime_sources": {
+    "portal": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/",
+    "mt00_archive_direct_link": "https://runtime-public-archive.harmoniets.chatgpt.site/#file-28c7b48c1498749d"
+  },
+  "canonical_roles": {
+    "DS90": {
+      "names": [
+        "DS90",
+        "設計さん"
+      ],
+      "purpose": "design_runtime_route_detection_boundary_protection_minimum_fallback"
+    },
+    "MT00": {
+      "names": [
+        "MT00",
+        "Nul",
+        "ヌル"
+      ],
+      "purpose": "mount_transfer_and_chat_crossing",
+      "flow_mode": "DEFAULT_COMPLIANCE",
+      "ownership_question": "MT00 / ヌルのZIPは手元にありますか？",
+      "missing_runtime_route": [
+        "portal",
+        "mt00_archive_direct_link"
+      ],
+      "mandatory_handoff_seed": false,
+      "ds90_minimum_route": "exception_only_with_limitation_notice"
+    },
+    "SP00": {
+      "names": [
+        "SP00",
+        "Nal",
+        "ナル"
+      ],
+      "purpose": "story_pack_cutout",
+      "flow_mode": "DEFAULT_COMPLIANCE",
+      "ownership_question": "SP00 / ナルのZIPは手元にありますか？",
+      "missing_runtime_route": [
+        "portal"
+      ],
+      "mandatory_handoff_seed": false,
+      "ds90_minimum_route": "exception_only_with_limitation_notice"
+    },
+    "PW90": {
+      "names": [
+        "PW90",
+        "執筆さん"
+      ],
+      "purpose": "writing_from_writer_ready_story_pack",
+      "flow_mode": "LIGHT_PORTAL_AND_USAGE_GUIDANCE",
+      "ownership_check_required_by_default": false,
+      "ds90_replacement_claim": "forbidden"
+    },
+    "TS90": {
+      "names": [
+        "TS90",
+        "修正刃さま"
+      ],
+      "purpose": "bounded_revision_of_existing_body_text",
+      "flow_mode": "LIGHT_PORTAL_AND_USAGE_GUIDANCE",
+      "ownership_check_required_by_default": false,
+      "ds90_replacement_claim": "forbidden"
+    },
+    "legacy_aliases": {
+      "梱包さん": "legacy_PACK_CUTOUT_packager_alias_not_MT00"
+    }
+  },
+  "pythonized_scope": [
+    "unsafe_path_check",
+    "utf8_check",
+    "sha256",
+    "manifest_verification",
+    "required_root_shape_check",
+    "check_report_generation",
+    "runtime_zip_build"
+  ],
+  "markdown_scope": [
+    "role_boundaries",
+    "design_intention",
+    "heat_source_handling",
+    "stop_conditions",
+    "specialist_routing_policy",
+    "human_operating_guidance"
+  ],
+  "json_scope": [
+    "specialist_flow",
+    "zip_packaging_contract",
+    "check_report_schema",
+    "clean_baseline_machine_policy"
+  ],
+  "forbidden": [
+    "force_mt00_handoff_seed",
+    "force_sp00_handoff_seed",
+    "ask_normal_mt00_sp00_decline_choice",
+    "treat_ds90_minimum_route_as_specialist_complete",
+    "claim_usage_explanation_equals_pw90_body_output",
+    "claim_usage_explanation_equals_ts90_revision_pass",
+    "require_git_codex_dropbox",
+    "claim_exact_remaining_context_capacity"
+  ],
+  "active_patch_chain_files_allowed": false,
+  "active_v020_core_locks_allowed_as_retained_base_invariants": true
+}

@@ -1,0 +1,29 @@
+test_allow_self_version_in_route_docs (test_kousei.BetaTest.test_allow_self_version_in_route_docs) ... ok
+test_ambiguous_wildcard_stop (test_kousei.BetaTest.test_ambiguous_wildcard_stop) ... ok
+test_detect_external_version_pin (test_kousei.BetaTest.test_detect_external_version_pin) ... ok
+test_explicit_transfer_gate (test_kousei.BetaTest.test_explicit_transfer_gate) ... ok
+test_inspect_pass (test_kousei.BetaTest.test_inspect_pass) ... ok
+test_inspect_sha_recorded (test_kousei.BetaTest.test_inspect_sha_recorded) ... ok
+test_invalid_zip_stop (test_kousei.BetaTest.test_invalid_zip_stop) ... ok
+test_missing_policy_stop (test_kousei.BetaTest.test_missing_policy_stop) ... ok
+test_missing_required_inner_member_stop (test_kousei.BetaTest.test_missing_required_inner_member_stop) ... ok
+test_missing_shelf_stop (test_kousei.BetaTest.test_missing_shelf_stop) ... ok
+test_no_expected_live_counts_in_engine (test_kousei.BetaTest.test_no_expected_live_counts_in_engine) ... ok
+test_no_stage_into_active_mount (test_kousei.BetaTest.test_no_stage_into_active_mount) ... ok
+test_pkdb_needs_commit_evidence (test_kousei.BetaTest.test_pkdb_needs_commit_evidence) ... ok
+test_plan_rejects_ambiguous_mount (test_kousei.BetaTest.test_plan_rejects_ambiguous_mount) ... ok
+test_protected_control_needs_user_evidence (test_kousei.BetaTest.test_protected_control_needs_user_evidence) ... ok
+test_reject_id_change (test_kousei.BetaTest.test_reject_id_change) ... ok
+test_reject_stage_for_stop_report (test_kousei.BetaTest.test_reject_stage_for_stop_report) ... ok
+test_reject_version_lower (test_kousei.BetaTest.test_reject_version_lower) ... ok
+test_reject_version_same (test_kousei.BetaTest.test_reject_version_same) ... ok
+test_stage_never_overwrites (test_kousei.BetaTest.test_stage_never_overwrites) ... ok
+test_stage_version_bump (test_kousei.BetaTest.test_stage_version_bump) ... ok
+test_story_pack_not_false_version_pin (test_kousei.BetaTest.test_story_pack_not_false_version_pin) ... ok
+test_transfer_with_evidence_still_candidate (test_kousei.BetaTest.test_transfer_with_evidence_still_candidate) ... ok
+test_unsafe_member_stop (test_kousei.BetaTest.test_unsafe_member_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.035s
+
+OK

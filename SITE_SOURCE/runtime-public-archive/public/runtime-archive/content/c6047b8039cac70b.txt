@@ -1,0 +1,76 @@
+{
+  "schema": "SHA256_MANIFEST_v1",
+  "root": "DS90_PUBLIC_WRITING_PATCH_v004",
+  "files": [
+    {
+      "path": "00_README.md",
+      "sha256": "9e160d164e3714786703b7892160f83017b08934353e39bd2c5a1b48c7689c4d",
+      "bytes": 3231
+    },
+    {
+      "path": "ACTIVATION/ATOMIC_COLOAD_BINDING_CONTRACT_v004.md",
+      "sha256": "cc7d38761ab09d553a37ce491041c0e797301ace8284f1ef4d6e5907871068c2",
+      "bytes": 2514
+    },
+    {
+      "path": "ACTIVATION/ATOMIC_COLOAD_BINDING_v004.json",
+      "sha256": "32756d9990615093ee72284c6bdf421c24f3c47722beffb338b40dff00e74005",
+      "bytes": 1403
+    },
+    {
+      "path": "PATCH/DS90_PUBLIC_WRITING_PATCH_v004.json",
+      "sha256": "80e275fce1f6bc41cdee57c60f8ee421cc67b1d404a77eeb03a42102140732d4",
+      "bytes": 3130
+    },
+    {
+      "path": "PATCH/DS90_PUBLIC_WRITING_PATCH_v004.md",
+      "sha256": "7d81afe894cfa60cdba400992b7c8514edb9c73173e8d8508e0491e9cf195d13",
+      "bytes": 6524
+    },
+    {
+      "path": "PATCH/PRE_TURN_GATE_CLASSIFIER_v004.mjs",
+      "sha256": "91118046856af4af24b49b0dafb31e61535a9e3fafdfc4706c6c55aab11569af",
+      "bytes": 3459
+    },
+    {
+      "path": "PATCH/PRE_TURN_GATE_CONTRACT_v004.md",
+      "sha256": "3338ac7ccf168f4c8b9bf0b78cf1f79d84d3feda3d3594e19c84e2f857cadc62",
+      "bytes": 1197
+    },
+    {
+      "path": "POLICY/SCOPE_MATRIX.md",
+      "sha256": "f381b5329c5a62f86b32c4e66287b128f81f1bfaf3385ca02b21062df5afbbff",
+      "bytes": 1041
+    },
+    {
+      "path": "POLICY/SOURCE_AND_CAST_BOUNDARY.md",
+      "sha256": "321b6242858e55e1d19b79ae3c7de1309b722e990ef480c73734b971591e177b",
+      "bytes": 1566
+    },
+    {
+      "path": "TESTS/check_atomic_coload.py",
+      "sha256": "9012458f7e90384f7950aac0f6e5f537f0840aefe041beab77285381edf3ef67",
+      "bytes": 3217
+    },
+    {
+      "path": "TESTS/run_activation_tests.py",
+      "sha256": "619a5af451e436691e08a480a4c4a3ba931842ce4451df9129802da5a62b695d",
+      "bytes": 1417
+    },
+    {
+      "path": "TESTS/run_compatibility_tests.py",
+      "sha256": "3825f2466c94f125c33e2d6ba3e72d53fca4c175a323f14697c90d09380b50cc",
+      "bytes": 2661
+    },
+    {
+      "path": "TESTS/run_tests.mjs",
+      "sha256": "75a925a9ba1d8763d60442e18e1a320dd4eded814c73ecc9faf6e0d553ffae35",
+      "bytes": 643
+    },
+    {
+      "path": "TESTS/test_vectors.json",
+      "sha256": "fb8aa02e87ae402f590a418f26b532aeed3142f40bd80469a55a45b1d52eb52f",
+      "bytes": 3149
+    }
+  ]
+}

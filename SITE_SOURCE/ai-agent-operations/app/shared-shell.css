@@ -1,0 +1,92 @@
+/* Canonical network shell. Replicated unchanged across the five sites. */
+:root{--shared-frame:1200px;--shared-gutter:24px;--shared-content:min(var(--shared-frame),calc(100% - 2 * var(--shared-gutter)));--shared-pad:max(var(--shared-gutter),calc((100% - var(--shared-frame))/2));--shared-header-height:76px;}
+@media(max-width:900px){:root{--shared-gutter:16px;--shared-header-height:64px;}}
+body[data-site] .network-bar-inner{width:var(--shared-content);max-width:none;padding-inline:0;}
+body[data-site] .shared-local-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:12px;height:var(--shared-header-height);min-height:var(--shared-header-height);box-sizing:border-box;padding:0 var(--shared-pad);}
+body[data-site="novel"] .portal-header{border-bottom:0;box-shadow:inset 0 -1px 0 var(--portal-rule);}
+body[data-site="novel"] .portal-header-inner.shared-local-header{width:var(--shared-content);max-width:none;padding-inline:0;}
+body[data-site] .shared-local-header > :first-child{min-width:0}
+body[data-site] .shared-local-header > nav{align-items:center;}
+body[data-site] .shared-local-header > nav a{min-height:44px;display:inline-flex;align-items:center;}
+body[data-site] .shared-local-header .shared-mobile-menu{display:none;}
+body[data-site] .shared-local-header .shared-mobile-menu summary,
+body[data-site] .shared-local-header .mobile-nav summary,
+body[data-site] .shared-local-header .portal-mobile-menu summary{background:#fffdf8;color:#303b38;border:1px solid #c9cfca;border-radius:5px;box-sizing:border-box;min-height:44px;display:flex;align-items:center;justify-content:center;padding:6px 12px;font:700 14px/1.4 system-ui,sans-serif;cursor:pointer;list-style:none;white-space:nowrap;}
+body[data-site] .shared-local-header details summary::-webkit-details-marker{display:none}
+@media(max-width:900px){
+ body[data-site] .shared-local-header{gap:10px;}
+ body[data-site] .shared-local-header > nav,body[data-site] .shared-local-header > .edu-local-links{display:none;}
+ body[data-site] .shared-local-header .shared-mobile-menu,
+ body[data-site] .shared-local-header .mobile-nav,
+ body[data-site] .shared-local-header .portal-mobile-menu{display:block;position:relative;flex:0 0 auto;}
+ body[data-site] .shared-local-header details[open] > nav{position:absolute;display:grid;gap:0;min-width:180px;max-width:calc(100vw - 32px);max-height:calc(100dvh - 160px);overflow:auto;right:0;top:calc(100% + 6px);background:#fffdf8;color:#303b38;border:1px solid #d4d9d4;box-shadow:0 12px 24px #233a3220;border-radius:7px;padding:5px;z-index:35;}
+ body[data-site] .shared-local-header details[open] > nav a{display:flex;align-items:center;min-height:44px;white-space:normal;padding:8px 12px;color:#303b38;font-size:14px;text-decoration:none}
+ body[data-site] .shared-local-header > :first-child{max-width:calc(100% - 88px);white-space:normal;overflow-wrap:anywhere;}
+ body[data-site="archive"] .brandBlock h1{font-size:clamp(17px,4.4vw,21px);line-height:1.2;}
+ body[data-site="archive"] .brandBlock p{font-size:10px}
+ body[data-site="archive"] .brandBlock{padding-left:39px;}
+ body[data-site="archive"] .brandBlock::before{width:30px;height:36px;font-size:21px;}
+ body[data-site="ops"] .edu-brand{font-size:1rem;line-height:1.25;}
+}
+body[data-site="ops"] :is(.hero-inner,.section,.implementation-inner,.detail-section,.article-layout,.site-share-footer){width:var(--shared-content);margin-inline:auto;}
+body[data-site="ops"] .ops-home .gateway-choices{padding-inline:var(--shared-pad);}
+body[data-site="ops"] .ops-home .gateway-inner{max-width:var(--shared-frame);}
+body[data-site="ops"] .detail-page .detail-hero,body[data-site="ops"] .education-page .education-hero{padding-inline:var(--shared-pad);}
+body[data-site="ops"] .detail-page .detail-hero-inner,body[data-site="ops"] .education-page .education-hero .detail-hero-inner{width:100%;max-width:var(--shared-frame);}
+body[data-site="ops"] .edu-steps-strip{padding-inline:var(--shared-pad);}
+body[data-site="ops"] .education-page [id]{scroll-margin-top:calc(var(--shared-header-height) + 20px);}
+body[data-site="image"]{--shell:var(--shared-content);}
+body[data-site="image"] :is(.distribution-notice,.open-use){padding-inline:var(--shared-pad);}
+body[data-site="librarian"]{--max:var(--shared-frame);}
+body[data-site="librarian"] .hero{width:var(--shared-content);max-width:none;padding-inline:0;}
+body[data-site="librarian"] :is(.band,.distribution-notice,.share-band){padding-inline:var(--shared-pad);}
+body[data-site="novel"] .page-shell{max-width:calc(var(--shared-frame) + 2 * var(--shared-gutter));width:100%;padding-inline:var(--shared-gutter);}
+body[data-site="archive"]{--reading:var(--shared-frame);}
+body[data-site="archive"] :is(.archiveHero,.firstUseNotice,.archive-shortcuts,.familyCatalog,.currentDownloads,.layerTabs,.runtimeTabs,.viewerGrid,.aiHeader,.mobileJumps,.sharePanel){width:var(--shared-content);max-width:var(--shared-frame);margin-inline:auto;}
+html:has(body[data-site="image"]),html:has(body[data-site="archive"]),html:has(body[data-site="librarian"]),html:has(body[data-site="novel"]){scroll-padding-top:calc(var(--shared-header-height) + 16px);}
+/* Identical common footer; local context is a distinct frame. */
+body[data-site] .shared-footer{display:block;background:#eef0ed;color:#34433e;border:0;border-top:1px solid #cbd1cc;padding:0;margin:0;max-width:none;width:100%;font:500 14px/1.6 system-ui,sans-serif;text-align:left;}
+body[data-site] .shared-footer-inner{display:block;width:var(--shared-content);margin:0 auto;padding:28px 0 20px;}
+body[data-site] .shared-footer-local{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:center;gap:16px;padding:0 0 20px;margin:0 0 20px;border-bottom:1px solid #cbd1cc;}
+body[data-site] .shared-footer-identity{display:block;}
+body[data-site] .shared-footer-identity strong{display:block;font-size:16px;color:#253a32;}
+body[data-site] .shared-footer p{color:#53615a;font-size:13px;margin:5px 0 0;}
+body[data-site] .shared-footer nav{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:center;color:#30473e;font-size:14px;margin:0;}
+body[data-site] .shared-footer-local nav{justify-content:flex-end;}
+body[data-site] .shared-footer a{color:#344b40;font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:normal;overflow-wrap:anywhere;}
+body[data-site] .shared-footer a:hover{text-decoration:underline;text-underline-offset:3px;}
+body[data-site] .shared-footer-network{display:grid;grid-template-columns:1fr;gap:1px;}
+body[data-site] .shared-footer-network strong{color:#253a32;font-size:15px;}
+body[data-site] .shared-footer .shared-footer-utility{gap:4px 16px;border-top:1px solid #dadfda;padding-top:3px;}
+body[data-site] .shared-footer .shared-footer-disclaimer{border-top:1px solid #dadfda;margin:8px 0 0;padding-top:13px;}
+@media(max-width:700px){body[data-site] .shared-footer-local{grid-template-columns:1fr;gap:5px;padding-bottom:10px;margin-bottom:14px;}body[data-site] .shared-footer-local nav{justify-content:flex-start;}body[data-site] .shared-footer-inner{padding-top:20px;}body[data-site] .shared-footer nav{gap:0 12px;}}
+
+/* Shared page-level sharing, distinct from education's material-only controls. */
+body[data-site] .shared-page-share{width:var(--shared-content);margin:24px auto 24px;padding:18px 20px;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 16px;color:#2f443b;background:#fffdf8;border:1px solid #d2d9d4;border-radius:8px;font:500 14px/1.6 system-ui,sans-serif;}
+body[data-site] .shared-share-intro strong{font-size:16px;font-weight:750;}
+body[data-site] .shared-share-intro p{font-size:13px;color:#53615a;margin:3px 0 0;}
+body[data-site] .shared-share-controls{display:flex;flex-direction:row;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;}
+body[data-site] .shared-share-controls a,body[data-site] .shared-share-controls button{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 12px;border:1px solid #aebdb4;border-radius:6px;background:#fff;color:#30483e;text-decoration:none;font:650 14px/1.4 system-ui,sans-serif;cursor:pointer;}
+body[data-site] .shared-share-controls a{background:#314e43;color:white;border-color:#314e43;}
+body[data-site] .shared-share-controls :is(a,button):hover{border-color:#61796b;}
+body[data-site] .shared-share-controls button:disabled{opacity:.48;cursor:not-allowed;}
+body[data-site] .shared-share-note,body[data-site] .shared-share-status{grid-column:1/-1;font-size:13px;color:#53615a;margin:0;}
+body[data-site] .shared-share-status:empty{display:none;}
+body[data-site] .shared-share-manual{grid-column:1/-1;width:100%;max-width:100%;border:1px solid #aebdb4;border-radius:5px;padding:8px;color:#30483e;background:#fff;overflow-wrap:anywhere;}
+@media(max-width:900px){body[data-site] .shared-page-share{grid-template-columns:minmax(0,1fr);padding:14px;}body[data-site] .shared-share-controls{justify-content:flex-start;}}
+@media(max-width:560px){body[data-site] .shared-share-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;}body[data-site] .shared-share-controls a,body[data-site] .shared-share-controls button{padding:6px 4px;font-size:13px;white-space:normal;overflow-wrap:anywhere;}}
+
+/* Page sharing and optional site terms are part of the shared footer itself. */
+body[data-site] .shared-footer .shared-page-share{width:100%;margin:0 0 20px;background:#fffdf8;}
+body[data-site] .shared-footer .shared-share-controls a{color:#fff;font-weight:650;}
+body[data-site] .shared-footer .shared-share-controls button{font-weight:650;}
+body[data-site] .shared-footer .shared-share-intro p{margin:3px 0 0;}
+body[data-site] .shared-footer-terms{grid-column:1/-1;font-size:13px;color:#53615a;}
+body[data-site] .shared-footer-terms summary{display:inline-block;cursor:pointer;font-weight:650;color:#344b40;min-height:44px;line-height:44px;text-decoration:underline;text-underline-offset:3px;}
+body[data-site] .shared-footer-terms ul{display:flex;flex-wrap:wrap;gap:6px 15px;margin:0;padding:0;list-style:none;}
+body[data-site] .shared-footer-terms li{margin:0;}
+body[data-site] .shared-footer-terms p{margin:8px 0 0;}
+
+/* The same slim disclosure on every route, including the education branch. */
+body[data-site] .shared-footer-terms{scroll-margin-top:calc(var(--shared-header-height) + 20px);overflow-wrap:anywhere;}
+body[data-site] .shared-footer-terms[open]{padding-bottom:8px;}

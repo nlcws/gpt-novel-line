@@ -1,0 +1,3 @@
+import { teaching } from "../education/education-materials";
+import { course,materials,why,practical,advanced,articleCatalog } from "../education/data";
+export function GET(){return Response.json({schema:"AI_OPERATIONS_EDUCATION_INDEX_v2",canonical:"https://ai-agent-operations.harmoniets.chatgpt.site/education",baseUrl:"https://ai-agent-operations.harmoniets.chatgpt.site",networkIndex:"https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json",purpose:"公開学習記事・教材・定義の背景・検証資料の入口。原本の状態と現行版を個別に確認する。",course,materials,why,practical,advanced,articleCatalog,teaching,library:"https://ai-agent-operations.harmoniets.chatgpt.site/education/library",policy:"00解説、01・02解説と実習、03以降解説のみ。必要なTXTを個別に参照し、索引だけで実読・動作確認としない。"})}

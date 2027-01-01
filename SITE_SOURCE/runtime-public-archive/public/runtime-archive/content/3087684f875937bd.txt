@@ -1,0 +1,11 @@
+{
+  "mode": "DIFF_UPDATE",
+  "intent": "Example only; paths are placeholders and are not executable as-is",
+  "changes": [
+    {
+      "current_archive": "021_G_v004.zip",
+      "candidate_archive": "/ABSOLUTE/PATH/TO/021_G_v005.zip",
+      "reason": "Update G handoff and tag index only; other semantic shelves unchanged"
+    }
+  ]
+}

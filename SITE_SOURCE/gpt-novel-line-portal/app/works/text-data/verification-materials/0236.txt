@@ -1,0 +1,42 @@
+TITLE: REJECTED_AND_PENDING_DECISIONS.md
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 04-028_H_v002-3-.zip
+SOURCE_PATH: 028_H_v002/10_HOLD/REJECTED_AND_PENDING_DECISIONS.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# REJECTED_AND_PENDING_DECISIONS
+
+タグ棚: 保留 / 却下 / 判定待ち
+関連タグ棚: 021 / 024
+検索タグ: #DS:保留 #SHELF:028 #STATE:整理済み #SOURCE:USER_CHAT #PROJECT:GPT小説執筆ライン
+検索索引: 021_G_v002/TAG_INDEX.txt / HOLD-002
+
+## 却下済み
+
+- `GPT_NOVEL_LINE_PORTAL_MOUNT_TRANSFER_v032_20260719.zip`
+  - 理由: 作業メモとDS90添付が中心で、棚ZIPを読んだ移管ではなかった。
+- `GPT_NOVEL_LINE_PORTAL_MOUNT_TRANSFER_v032_SOURCE_LOCKED_20260719.zip`
+  - 理由: サイトソース梱包へ寄りすぎ、MOUNT_TRANSFER_BACKPACKの棚移管になっていなかった。
+- `GPT_NOVEL_LINE_MOUNT_TRANSFER_v001_20260719.zip`
+  - 理由: 021/028/024に移管上の逃げ札を残し、実体の同梱と監査を完了条件へ入れていなかった。
+
+## ユーザー固定の注意
+
+- ランタイムZIPが来たら最初に読む。
+- ランタイムに記載されていないものをマウント移管と呼ばない。
+- 反映先、棚番号、ZIP名の判断をユーザーへ丸投げしない。
+- 090/DS90を作品棚へ混ぜない。
+- ZIP名のブラウザ重複サフィックスを成果物名に使わない。
+- LINK確認は404確認だけではなく、必要な場所に入口が設置されているかを見る。
+
+## 判定待ち
+
+判定待ちは移管の不成立ではない。v002では素材を024へ置いたうえで、次工程として扱う。
+
+- 検証素材の SOURCE_BODY / GPT_COMMENT / GPT_INSTRUCTION / CODEX_COMMENT / ACTION 分解。
+- 分解後のGPT再判定。
+- Codex視点コメントの追加。
+- 風待町シリーズの寺 / 猫 / 雪の粒度整理。

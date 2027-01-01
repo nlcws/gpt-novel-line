@@ -1,0 +1,202 @@
+{
+  "intro": {
+    "url": "https://note.com/gpt_novel_line/n/naea81a146b43",
+    "label": "AIを仕事で使うために、何から学び、どこまで進めるのか全体像を見たい",
+    "title": "冬期講習｜AIに仕事を頼むところから、続けて使うところまで"
+  },
+  "position": {
+    "url": "https://note.com/gpt_novel_line/n/nd42fd36ddcb7",
+    "label": "AIを使うだけの段階から、工程・運用・統治まで、自分の現在地を確認したい",
+    "title": "AIと仕事をつくる｜自分が今、どこに立っているのか"
+  },
+  "stages": [
+    {
+      "id": "personal",
+      "title": "個人作業",
+      "summary": "一つの仕事を、頼む・止める・確認する・直す。",
+      "lessons": [
+        {
+          "url": "https://note.com/gpt_novel_line/n/n361b7540d9fe",
+          "title": "冬期講習｜AIに頼む前に、何ができたら終わりか決めてみる",
+          "label": "AIに頼む前に、欲しい成果物と完成条件を決めたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n610c3205556e",
+          "title": "冬期講習｜AIに渡す資料を、正本と参考に分けてみる",
+          "label": "AIに渡す資料を、正本と参考資料に分けたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n1b62d7e2c4c9",
+          "title": "冬期講習｜下書きは作っていい。でも、公開していいとは言っていない",
+          "label": "下書き・確認・公開を分け、AIに任せる範囲を決めたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n4961f3abbb1d",
+          "title": "冬期講習｜AIが止まったとき、何を渡せば再開できる？",
+          "label": "AIが止まった理由を見つけ、必要な情報を渡して再開したい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n45a4a0f0291c",
+          "title": "冬期講習｜AIの答えを、元の資料と照らし合わせてみる",
+          "label": "AIの成果物を元の資料と照合して、誤りや不足を確かめたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/nc151e811f268",
+          "title": "冬期講習｜間違った答えを、全部作り直さずに直してみる",
+          "label": "間違った答えを全部作り直さず、原因に応じて修正したい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/nc39d3d1f826c",
+          "title": "冬期講習｜一つの仕事を、頼むところから確認まで通してみる",
+          "label": "一つの仕事を、依頼・実行・停止・確認・修正まで通して練習したい"
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": "運用",
+      "summary": "昨日の仕事を、条件と状態から再開し続ける。",
+      "lessons": [
+        {
+          "url": "https://note.com/gpt_novel_line/n/ne3fc70afeae7",
+          "title": "応用｜昨日の続きを、昨日のチャットなしで再開してみる",
+          "label": "昨日のチャットがなくても、作業状態から仕事を再開したい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/ncd8513b447a5",
+          "title": "応用｜次の担当が困らない引継ぎを作る",
+          "label": "次の担当が実際に仕事を再開できる引継ぎを作りたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n23a7c589aae2",
+          "title": "応用｜仕事の途中で条件が変わったら、どこから直す？",
+          "label": "途中で条件が変わった仕事を、必要な範囲だけ直したい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n300ee9fdfb2f",
+          "title": "応用｜一人の仕事場を、小さな運用環境にまとめる",
+          "label": "一人の仕事を、小さな継続運用環境としてまとめたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n9c8e8080670b",
+          "title": "応用｜Chat・API・Agentを仕事で使い分ける",
+          "label": "同じ仕事をChat・API・Agentでどう扱うか比較して選びたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n434993a949ee",
+          "title": "応用｜一回うまくできた仕事を、継続できる仕事へ変える",
+          "label": "一度成功した仕事を、繰り返し続けられる仕事にしたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/nb11d56c06c84",
+          "title": "応用｜仕事を分けるのは、AIを増やしたいからではない",
+          "label": "仕事の分担が必要な場所と、AIを増やす必要のない場所を決めたい"
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": "管理・統治",
+      "summary": "複数担当の権限・正本・採用・反映を分ける。",
+      "lessons": [
+        {
+          "url": "https://note.com/gpt_novel_line/n/nfdfae8a91718",
+          "title": "管理・統治｜誰が決めていい？複数のAIを使う仕事の権限設計",
+          "label": "複数の担当で、作成・検証・採用・反映の権限を分けたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n77572f48b9d5",
+          "title": "管理・統治｜正本は誰のもの？正式な情報を管理するということ",
+          "label": "正式な情報の所有者・管理者・保管場所を区別したい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/nd53605056dcc",
+          "title": "管理・統治｜候補を正式なものにする。採用・承認・COMMITの設計",
+          "label": "作った候補を、承認して正式なものへ反映する工程を設計したい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n06c567f85023",
+          "title": "管理・統治｜複数のRuntimeとProjectを、どう管理する？",
+          "label": "複数のRuntimeとProjectを、混同せずに管理したい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n3f275f9bc7eb",
+          "title": "管理・統治｜それぞれが成長したとき、違いをどう扱う？",
+          "label": "ProjectやRuntimeが別々に成長して生じた差異を扱いたい"
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "title": "構成",
+      "summary": "仕事場を組み、検証し、保守・復旧できるようにする。",
+      "lessons": [
+        {
+          "url": "https://note.com/gpt_novel_line/n/n76fa298a3364",
+          "title": "構成｜モデル・Runtime・Projectは、それぞれ何を持つのか？",
+          "label": "モデル・Runtime・Project・Hostに何を持たせるか分けたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n822b645e3993",
+          "title": "構成｜仕事をする仕組みを、どう作り、どう維持するか",
+          "label": "仕事の仕組みを小さな機能から製造し、保守・撤去まで設計したい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n0d4c5ee4d35f",
+          "title": "構成｜単体検証と統合検証、実地確認は何が違う？",
+          "label": "静的・単体・統合・実地の検証で、何が証明できるのか分けたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n3d91ecefdd18",
+          "title": "構成｜外部サービスを、仕事場のどこに置くか",
+          "label": "外部サービスを仕事場の設備として配置し、責務と権限を決めたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/nfe5404a22ae9",
+          "title": "構成｜仕事場を片付けても、仕事を壊さない",
+          "label": "仕事場の旧資料や成果物を整理しても、安全に復旧できるようにしたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n1d97a038198c",
+          "title": "構成｜構成工房で作った仕組みを、実際につないでみる",
+          "label": "Runtime・Project・成果物の統合が、実際の接続試験でどう検証されたか読みたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n820e812f5bda",
+          "title": "構成｜外部接続を設定したことと、仕事で使えたこと",
+          "label": "外部接続の設定と、実際の仕事で利用できたことを分けて確かめたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n00784a7b1e24",
+          "title": "構成｜正式採用と復旧まで含めてRuntimeを維持する",
+          "label": "Runtimeの正式採用・不採用・復旧まで含めて維持したい"
+        }
+      ]
+    },
+    {
+      "id": "autonomy",
+      "title": "自律の特別補講",
+      "summary": "仕事の発見・着手・委任・停止・検収を分けて考える。",
+      "lessons": [
+        {
+          "url": "https://note.com/gpt_novel_line/n/n010254f06874",
+          "title": "冬期講習｜特別補講00｜なぜ、終わったはずの冬期講習に補講を追加するのか",
+          "label": "自分で仕事を見つけるAIが現れたとき、従来のAI運用に何を足すべきか考えたい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/nefe4dfd43ca6",
+          "title": "冬期講習｜特別補講01｜AIが仕事を見つけることと、仕事を任せることは違う",
+          "label": "AIによる仕事の発見・着手・委任・成果物の受入を分けて設計したい"
+        },
+        {
+          "url": "https://note.com/gpt_novel_line/n/n0dfec3833d01",
+          "title": "冬期講習｜特別補講02｜AIに仕事を任せて、席を外していい条件とは",
+          "label": "AIに仕事を任せて席を外すため、監視・停止・利用上限・再開条件を決めたい"
+        }
+      ]
+    }
+  ],
+  "source": "https://note.com/gpt_novel_line/n/n680aaeaddfcd",
+  "magazine": "https://note.com/gpt_novel_line/m/m10bdcea7f869",
+  "verifiedAt": "2026-12-30"
+}

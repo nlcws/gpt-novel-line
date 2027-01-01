@@ -1,0 +1,35 @@
+GPT_NOVEL_LINE_VERIFICATION_MATERIAL
+ID: 0047
+TITLE: 8. ZIP内ファイル構成の見本.txt
+CATEGORY: templates
+CATEGORY_LABEL: テンプレート
+SOURCE_KIND: zip_entry
+SOURCE_CONTAINER: 単話readyカード・空欄テンプレ.zip
+SOURCE_PATH: 単話readyカード・空欄テンプレ/8. ZIP内ファイル構成の見本.txt
+SOURCE_ENCODING: utf-8-sig
+CANON_STATUS: verification_material_not_canonical_body
+POLICY: This is a verification, operation, report, template, or comparison material. Do not treat it as work canon or runtime canon.
+
+--- BODY ---
+
+8. ZIP内ファイル構成の見本
+pack_001/
+  00_pack_profile.md
+  01_work_profile.md
+  02_band_profiles/
+    band_001_profile.md
+    band_002_profile.md
+  03_continuity/
+    continuity_001_to_002.md
+    continuity_002_to_003.md
+  04_episode_ready/
+    episode_001_ready.md
+    episode_002_ready.md
+    episode_003_ready.md
+  05_layer_profiles/
+    episode_001_layer.md
+    episode_002_layer.md
+  06_aux/
+    terms.md
+    place_state.md
+    character_state.md

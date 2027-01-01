@@ -1,0 +1,293 @@
+{
+  "siteTitle": "GPT小説執筆ライン ポータル",
+  "work": {
+    "slug": "tension",
+    "title": "テンション値、未達",
+    "label": "NAROU_CANON",
+    "sourceUrl": "https://ncode.syosetu.com/n9825lr/"
+  },
+  "total": 31,
+  "pending": 0,
+  "textBodies": [
+    {
+      "id": "0001",
+      "title": "第1話 テンションが足りません",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0001.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/1/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0002",
+      "title": "第2話 即興ステージと謎サークル",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0002.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/2/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0003",
+      "title": "第3話 学園祭委員会、開幕前から閉幕寸前",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0003.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/3/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0004",
+      "title": "第4話 パーティー禁止令と、言い換え地獄",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0004.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/4/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0005",
+      "title": "第5話 企画書という名の呪文",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0005.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/5/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0006",
+      "title": "第6話 ミニ未来絵巻、試作にしては大惨事",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0006.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/6/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0007",
+      "title": "第7話 固定台詞の朝、固定できない人生",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0007.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/7/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0008",
+      "title": "第8話 暗転は演出じゃない",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0008.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/8/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0009",
+      "title": "第9話 盛り上げAIのルール改稿",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0009.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/9/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0010",
+      "title": "第10話 期待生成、学内が勝手に前のめり",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0010.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/10/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0011",
+      "title": "第11話 申請フォームが勝手にドラマを生む",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0011.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/11/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0012",
+      "title": "第12話 十人の席と、門柱の参加希望",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0012.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/12/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0013",
+      "title": "第13話 未来絵巻β、十人の静かな熱",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0013.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/13/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0014",
+      "title": "第14話 成功のあとに来る、最悪に明るい増殖",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0014.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/14/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0015",
+      "title": "第15話 二十人βと、引きの正体が「宣言」だった件",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0015.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/15/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0016",
+      "title": "第16話 三日目テーマ争奪戦、門柱が最強の候補を出す",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0016.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/16/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0017",
+      "title": "第17話 三日目候補テスト、雨が優しくて入場がずるい",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0017.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/17/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0018",
+      "title": "第18話 三日目「入場」決定、でも門柱が主役は許さない",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0018.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/18/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0019",
+      "title": "第19話 三日目リハーサル、入口が渋滞して門柱が詩人になる",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0019.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/19/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0020",
+      "title": "第20話 学園祭初日、星が空に刺さる",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0020.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/20/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0021",
+      "title": "第21話 学園祭二日目、花が暴走しかけて香りが復活しかける",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0021.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/21/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0022",
+      "title": "第22話 学園祭最終日、入場で泣かせに来る門柱を止めろ",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0022.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/22/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0023",
+      "title": "第23話 打ち上げは打ち上げ",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0023.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/23/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0024",
+      "title": "第24話 余韻会、たった一時間で伝説を作りかける",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0024.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/24/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0025",
+      "title": "第25話 理事会へ提出、文章が固くて門柱が柔らかい",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0025.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/25/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0026",
+      "title": "第26話 公式になりたい門柱と、監査担当が笑わない",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0026.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/26/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0027",
+      "title": "第27話 新入生歓迎mini当日、監査の目が光って門柱が黙りすぎる",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0027.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/27/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0028",
+      "title": "第28話 監査報告、合格。なのに門柱が“成長”を宣言しようとする",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0028.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/28/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0029",
+      "title": "第29話 理事会・本承認、そして「恒例化」の誘惑が来る",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0029.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/29/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "narou_html"
+    },
+    {
+      "id": "0030",
+      "title": "第30話 恒例化会議、未来の「入口文化」を作るとか言い出すな",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0030.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/30/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "jina_reader_markdown_from_narou_url"
+    },
+    {
+      "id": "0031",
+      "title": "第31話 最終回、入口はいつも開いてる",
+      "category": "narou-episode",
+      "rawPath": "/works/tension/text/0031.txt",
+      "sourceUrl": "https://ncode.syosetu.com/n9825lr/31/",
+      "mirrorStatus": "mirrored_text_body",
+      "extractionMethod": "jina_reader_markdown_from_narou_url"
+    }
+  ],
+  "pendingTextBodies": []
+}

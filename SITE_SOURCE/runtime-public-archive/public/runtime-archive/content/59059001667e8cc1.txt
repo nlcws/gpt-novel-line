@@ -1,0 +1,19 @@
+{
+  "command": "python3 -m unittest discover -s tests -v",
+  "date": "2026-11-24",
+  "exclusions": [
+    "host mount",
+    "human permission",
+    "independent verification",
+    "domain task end-to-end",
+    "project canonical adoption"
+  ],
+  "new_tests": 7,
+  "status": "PASS_LOCAL_ONLY",
+  "test_count": 65,
+  "unchanged_modules": [
+    "runtime/kousei.py",
+    "runtime/forge.py",
+    "runtime/robustness.py"
+  ]
+}

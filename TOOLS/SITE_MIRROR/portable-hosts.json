@@ -27,5 +27,17 @@
       "slug": "ai-image-runtime",
       "primary": "https://ai-image-runtime.harmoniets.chatgpt.site"
     }
-  ]
+  ],
+  "shared_source": {
+    "slug": "ai-agent-operations",
+    "files": [
+      "app/shared-page-share.tsx",
+      "app/shared-share-data.ts",
+      "app/shared-mobile-menu.tsx",
+      "app/shared-shell.css",
+      "app/shared-footer.tsx",
+      "app/network-nav.tsx",
+      "app/network-nav.css"
+    ]
+  }
 }

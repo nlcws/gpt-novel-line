@@ -1,0 +1,73 @@
+TITLE: LINK_PLACEMENT_AUDIT.tsv
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 05-024_V_v002-3-.zip
+SOURCE_PATH: 024_V_v002/33_LINK_AUDIT/LINK_PLACEMENT_AUDIT.tsv
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+path	kind	status	note
+/	page	OK	static page route exists
+/portal-manifest.json	route	OK	portal-manifest.json/route.ts
+/works	page	OK	static page route exists
+/works-index.json	route	OK	works-index.json/route.ts
+/works/hope-return	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/hope-return/index.json	index_route	OK	app/works/index-data/hope-return/index.json + app/works/[slug]/index.json/route.ts
+/works/hope-return/index.txt	index_route	OK	app/works/index-data/hope-return/index.txt + app/works/[slug]/index.txt/route.ts
+/works/hope-return/texts	texts_page	OK	app/works/hope-return/texts/page.tsx
+/works/hope-return/texts-index.json	index_route	OK	app/works/index-data/hope-return/texts-index.json + app/works/[slug]/texts-index.json/route.ts
+/works/hope-return/texts-index.txt	index_route	OK	app/works/index-data/hope-return/texts-index.txt + app/works/[slug]/texts-index.txt/route.ts
+/works/judgement-series	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/judgement-series/index.json	index_route	OK	app/works/index-data/judgement-series/index.json + app/works/[slug]/index.json/route.ts
+/works/judgement-series/index.txt	index_route	OK	app/works/index-data/judgement-series/index.txt + app/works/[slug]/index.txt/route.ts
+/works/judgement-series/texts	texts_page	OK	app/works/judgement-series/texts/page.tsx
+/works/judgement-series/texts-index.json	index_route	OK	app/works/index-data/judgement-series/texts-index.json + app/works/[slug]/texts-index.json/route.ts
+/works/judgement-series/texts-index.txt	index_route	OK	app/works/index-data/judgement-series/texts-index.txt + app/works/[slug]/texts-index.txt/route.ts
+/works/kei	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/kz-series	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/kz-series/index.json	index_route	OK	app/works/index-data/kz-series/index.json + app/works/[slug]/index.json/route.ts
+/works/kz-series/index.txt	index_route	OK	app/works/index-data/kz-series/index.txt + app/works/[slug]/index.txt/route.ts
+/works/kz-series/texts	texts_page	OK	app/works/kz-series/texts/page.tsx
+/works/kz-series/texts-index.json	index_route	OK	app/works/index-data/kz-series/texts-index.json + app/works/[slug]/texts-index.json/route.ts
+/works/kz-series/texts-index.txt	index_route	OK	app/works/index-data/kz-series/texts-index.txt + app/works/[slug]/texts-index.txt/route.ts
+/works/nt90-workshop	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/other	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/short-collection-2	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/sis-project	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/sis-project/index.json	index_route	OK	app/works/index-data/sis-project/index.json + app/works/[slug]/index.json/route.ts
+/works/sis-project/index.txt	index_route	OK	app/works/index-data/sis-project/index.txt + app/works/[slug]/index.txt/route.ts
+/works/sis-project/texts	texts_page	OK	app/works/sis-project/texts/page.tsx
+/works/sis-project/texts-index.json	index_route	OK	app/works/index-data/sis-project/texts-index.json + app/works/[slug]/texts-index.json/route.ts
+/works/sis-project/texts-index.txt	index_route	OK	app/works/index-data/sis-project/texts-index.txt + app/works/[slug]/texts-index.txt/route.ts
+/works/ss-collection	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/ss-collection/index.json	index_route	OK	app/works/index-data/ss-collection/index.json + app/works/[slug]/index.json/route.ts
+/works/ss-collection/index.txt	index_route	OK	app/works/index-data/ss-collection/index.txt + app/works/[slug]/index.txt/route.ts
+/works/ss-collection/texts	texts_page	OK	app/works/ss-collection/texts/page.tsx
+/works/ss-collection/texts-index.json	index_route	OK	app/works/index-data/ss-collection/texts-index.json + app/works/[slug]/texts-index.json/route.ts
+/works/ss-collection/texts-index.txt	index_route	OK	app/works/index-data/ss-collection/texts-index.txt + app/works/[slug]/texts-index.txt/route.ts
+/works/still-here-tomorrow	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/still-here-tomorrow/index.json	index_route	OK	app/works/index-data/still-here-tomorrow/index.json + app/works/[slug]/index.json/route.ts
+/works/still-here-tomorrow/index.txt	index_route	OK	app/works/index-data/still-here-tomorrow/index.txt + app/works/[slug]/index.txt/route.ts
+/works/still-here-tomorrow/texts	texts_page	OK	app/works/still-here-tomorrow/texts/page.tsx
+/works/still-here-tomorrow/texts-index.json	index_route	OK	app/works/index-data/still-here-tomorrow/texts-index.json + app/works/[slug]/texts-index.json/route.ts
+/works/still-here-tomorrow/texts-index.txt	index_route	OK	app/works/index-data/still-here-tomorrow/texts-index.txt + app/works/[slug]/texts-index.txt/route.ts
+/works/tension	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/tension/index.json	index_route	OK	app/works/index-data/tension/index.json + app/works/[slug]/index.json/route.ts
+/works/tension/index.txt	index_route	OK	app/works/index-data/tension/index.txt + app/works/[slug]/index.txt/route.ts
+/works/tension/texts	texts_page	OK	app/works/tension/texts/page.tsx
+/works/tension/texts-index.json	index_route	OK	app/works/index-data/tension/texts-index.json + app/works/[slug]/texts-index.json/route.ts
+/works/tension/texts-index.txt	index_route	OK	app/works/index-data/tension/texts-index.txt + app/works/[slug]/texts-index.txt/route.ts
+/works/tsuishin	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/tsuishin/index.json	index_route	OK	app/works/index-data/tsuishin/index.json + app/works/[slug]/index.json/route.ts
+/works/tsuishin/index.txt	index_route	OK	app/works/index-data/tsuishin/index.txt + app/works/[slug]/index.txt/route.ts
+/works/tsuishin/texts	texts_page	OK	app/works/tsuishin/texts/page.tsx
+/works/tsuishin/texts-index.json	index_route	OK	app/works/index-data/tsuishin/texts-index.json + app/works/[slug]/texts-index.json/route.ts
+/works/tsuishin/texts-index.txt	index_route	OK	app/works/index-data/tsuishin/texts-index.txt + app/works/[slug]/texts-index.txt/route.ts
+/works/verification-materials	dynamic_work_page	OK	app/works/[slug]/page.tsx + works/data.ts
+/works/verification-materials/index.json	index_route	OK	app/works/index-data/verification-materials/index.json + app/works/[slug]/index.json/route.ts
+/works/verification-materials/index.txt	index_route	OK	app/works/index-data/verification-materials/index.txt + app/works/[slug]/index.txt/route.ts
+/works/verification-materials/texts	texts_page	OK	app/works/verification-materials/texts/page.tsx
+/works/verification-materials/texts-index.json	index_route	OK	app/works/index-data/verification-materials/texts-index.json + app/works/[slug]/texts-index.json/route.ts
+/works/verification-materials/texts-index.txt	index_route	OK	app/works/index-data/verification-materials/texts-index.txt + app/works/[slug]/texts-index.txt/route.ts
+RAW_TEXT_BODY_TOTAL	text_body_route	OK	checked 1417 rawPath entries; missing=0

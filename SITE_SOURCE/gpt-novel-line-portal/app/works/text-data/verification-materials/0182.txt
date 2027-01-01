@@ -1,0 +1,22 @@
+TITLE: 短編ガチャ素材パック_目次.md
+CATEGORY: gacha-materials
+CATEGORY_LABEL: 短編ガチャ素材
+SOURCE_CONTAINER: ガチャ素材パック一式_v0009.zip
+SOURCE_PATH: 短編ガチャ素材パック_目次.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# 短編ガチャ素材パック｜目次
+
+- 花言葉リスト_短編MIX用_大拡張版.md
+- 色言葉リスト_短編MIX用_大拡張版.md
+- 主体リスト_短編MIX用_拡張版.md
+- 場リスト_短編MIX用_拡張版.md
+- 動作リスト_短編MIX用_拡張版.md
+- 補正札リスト_短編MIX用_完全版.md
+- 短編ガチャ_話カードテンプレ.md
+- 短編ガチャ_設計運用ルール.md
+- 短編ガチャ_軽中重タグ表.md
+- 短編ガチャ_拡張候補メモ.md
+- 短編ガチャ_PACK一覧.md

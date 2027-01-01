@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+AI-Entry: https://gpt-novel-line-portal.harmoniets.chatgpt.site/llms.txt
+Sitemap: https://gpt-novel-line-portal.harmoniets.chatgpt.site/sitemap.xml

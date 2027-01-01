@@ -1,0 +1,25 @@
+GPT_NOVEL_LINE_VERIFICATION_MATERIAL
+ID: 0046
+TITLE: 7. 項目管理用テーブル.txt
+CATEGORY: templates
+CATEGORY_LABEL: テンプレート
+SOURCE_KIND: zip_entry
+SOURCE_CONTAINER: 単話readyカード・空欄テンプレ.zip
+SOURCE_PATH: 単話readyカード・空欄テンプレ/7. 項目管理用テーブル.txt
+SOURCE_ENCODING: utf-8-sig
+CANON_STATUS: verification_material_not_canonical_body
+POLICY: This is a verification, operation, report, template, or comparison material. Do not treat it as work canon or runtime canon.
+
+--- BODY ---
+
+7. 項目管理用テーブル
+| 階層 | 項目 | 値 | 強度 | 入力源 | 今回使う/使わない | 衝突有無 | 備考 |
+|---|---|---|---|---|---|---|---|
+| 作品 | 主 |  | 標準 |  | 使う | なし |  |
+| 作品 | 地の文温度 |  | 標準 |  | 使う | なし |  |
+| 帯 | 前景 |  | 強 |  | 使う | なし |  |
+| 帯 | 背景降格 |  | 強 |  | 使う | なし |  |
+| 単話 | 今回の核 |  | 最強 |  | 使う | なし |  |
+| 単話 | 必須要素 |  | 最強 |  | 使う | なし |  |
+| 単話 | 禁止線 |  | 最強 |  | 使う | なし |  |
+| 単話 | 戻し先 |  | 強 |  | 使う | なし |  |

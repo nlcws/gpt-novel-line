@@ -1,0 +1,1548 @@
+{
+  "siteTitle": "GPT小説執筆ライン ポータル",
+  "work": {
+    "slug": "hope-return",
+    "title": "ちゃんと戻る、っていう希望",
+    "label": "SS_CANON",
+    "sourceZip": "001_ちゃんと戻る、っていう希望.zip"
+  },
+  "purpose": "ちゃんと戻る、っていう希望のTXT本文本体へ直接到達するための棚。",
+  "sourceIndex": null,
+  "importPolicy": [
+    "TXT本文本体だけをサイト側へミラーする。",
+    "README、制作ログ、サマリ、レポート、MD、内包ZIPは今回の本文投入から除外する。",
+    "本文TXT以外は本文本体として扱わない。"
+  ],
+  "totals": {
+    "indexedTxt": 168,
+    "mirroredTextBodies": 168,
+    "pendingTextBodies": 0,
+    "excluded": 0,
+    "sourceTxtEntries": 168
+  },
+  "categories": [
+    {
+      "category": "hope-return-body",
+      "label": "本文",
+      "count": 168,
+      "mirroredTextBodies": 168,
+      "pendingTextBodies": 0,
+      "itemIds": [
+        "0001",
+        "0002",
+        "0003",
+        "0004",
+        "0005",
+        "0006",
+        "0007",
+        "0008",
+        "0009",
+        "0010",
+        "0011",
+        "0012",
+        "0013",
+        "0014",
+        "0015",
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022",
+        "0023",
+        "0024",
+        "0025",
+        "0026",
+        "0027",
+        "0028",
+        "0029",
+        "0030",
+        "0031",
+        "0032",
+        "0033",
+        "0034",
+        "0035",
+        "0036",
+        "0037",
+        "0038",
+        "0039",
+        "0040",
+        "0041",
+        "0042",
+        "0043",
+        "0044",
+        "0045",
+        "0046",
+        "0047",
+        "0048",
+        "0049",
+        "0050",
+        "0051",
+        "0052",
+        "0053",
+        "0054",
+        "0055",
+        "0056",
+        "0057",
+        "0058",
+        "0059",
+        "0060",
+        "0061",
+        "0062",
+        "0063",
+        "0064",
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0069",
+        "0070",
+        "0071",
+        "0072",
+        "0073",
+        "0074",
+        "0075",
+        "0076",
+        "0077",
+        "0078",
+        "0079",
+        "0080",
+        "0081",
+        "0082",
+        "0083",
+        "0084",
+        "0085",
+        "0086",
+        "0087",
+        "0088",
+        "0089",
+        "0090",
+        "0091",
+        "0092",
+        "0093",
+        "0094",
+        "0095",
+        "0096",
+        "0097",
+        "0098",
+        "0099",
+        "0100",
+        "0101",
+        "0102",
+        "0103",
+        "0104",
+        "0105",
+        "0106",
+        "0107",
+        "0108",
+        "0109",
+        "0110",
+        "0111",
+        "0112",
+        "0113",
+        "0114",
+        "0115",
+        "0116",
+        "0117",
+        "0118",
+        "0119",
+        "0120",
+        "0121",
+        "0122",
+        "0123",
+        "0124",
+        "0125",
+        "0126",
+        "0127",
+        "0128",
+        "0129",
+        "0130",
+        "0131",
+        "0132",
+        "0133",
+        "0134",
+        "0135",
+        "0136",
+        "0137",
+        "0138",
+        "0139",
+        "0140",
+        "0141",
+        "0142",
+        "0143",
+        "0144",
+        "0145",
+        "0146",
+        "0147",
+        "0148",
+        "0149",
+        "0150",
+        "0151",
+        "0152",
+        "0153",
+        "0154",
+        "0155",
+        "0156",
+        "0157",
+        "0158",
+        "0159",
+        "0160",
+        "0161",
+        "0162",
+        "0163",
+        "0164",
+        "0165",
+        "0166",
+        "0167",
+        "0168"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "0001",
+      "title": "SS_20260127_002_two_eyes.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0001.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_002_two_eyes.txt"
+    },
+    {
+      "id": "0002",
+      "title": "SS_20260127_003_bitter_kindness.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0002.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_003_bitter_kindness.txt"
+    },
+    {
+      "id": "0003",
+      "title": "SS_20260127_004_love_on_fire_escape.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0003.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_004_love_on_fire_escape.txt"
+    },
+    {
+      "id": "0004",
+      "title": "SS_20260127_005_necktie_anthem.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0004.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_005_necktie_anthem.txt"
+    },
+    {
+      "id": "0005",
+      "title": "SS_20260127_006_unmasking_day.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0005.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_006_unmasking_day.txt"
+    },
+    {
+      "id": "0006",
+      "title": "SS_20260127_007_three_words_practic.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0006.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_007_three_words_practic.txt"
+    },
+    {
+      "id": "0007",
+      "title": "SS_20260127_008_words_i_didnt_mean.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0007.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_008_words_i_didnt_mean.txt"
+    },
+    {
+      "id": "0008",
+      "title": "SS_20260127_009_open_the_gate.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0008.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_009_open_the_gate.txt"
+    },
+    {
+      "id": "0009",
+      "title": "SS_20260127_010_jump_with_me.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0009.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_010_jump_with_me.txt"
+    },
+    {
+      "id": "0010",
+      "title": "SS_20260127_011_unsent_on_my_tongue.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0010.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_011_unsent_on_my_tongue.txt"
+    },
+    {
+      "id": "0011",
+      "title": "SS_20260127_012_tea_pause_protocol.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0011.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_012_tea_pause_protocol.txt"
+    },
+    {
+      "id": "0012",
+      "title": "SS_20260127_013_overdue_confession.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0012.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_013_overdue_confession.txt"
+    },
+    {
+      "id": "0013",
+      "title": "SS_20260127_014_heart_forecast_stat.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0013.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_014_heart_forecast_stat.txt"
+    },
+    {
+      "id": "0014",
+      "title": "SS_20260127_015_paper_sky_contract.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0014.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_015_paper_sky_contract.txt"
+    },
+    {
+      "id": "0015",
+      "title": "SS_20260127_016_ridges_and_grooves.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0015.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_016_ridges_and_grooves.txt"
+    },
+    {
+      "id": "0016",
+      "title": "SS_20260127_017_two_meddlers_in_my_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0016.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_017_two_meddlers_in_my_.txt"
+    },
+    {
+      "id": "0017",
+      "title": "SS_20260127_018_yes_day_bang.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0017.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_018_yes_day_bang.txt"
+    },
+    {
+      "id": "0018",
+      "title": "SS_20260127_019_the_thief_who_retur.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0018.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_019_the_thief_who_retur.txt"
+    },
+    {
+      "id": "0019",
+      "title": "SS_20260127_020_rookie_hero_on_the_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0019.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_020_rookie_hero_on_the_.txt"
+    },
+    {
+      "id": "0020",
+      "title": "SS_20260127_021_mood_switch_quadran.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0020.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_021_mood_switch_quadran.txt"
+    },
+    {
+      "id": "0021",
+      "title": "SS_20260127_022_signal_reaches_me.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0021.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_022_signal_reaches_me.txt"
+    },
+    {
+      "id": "0022",
+      "title": "SS_20260127_023_quiet_sos_receiver.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0022.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_023_quiet_sos_receiver.txt"
+    },
+    {
+      "id": "0023",
+      "title": "SS_20260127_024_starred_monster_man.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0023.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_024_starred_monster_man.txt"
+    },
+    {
+      "id": "0024",
+      "title": "SS_20260127_025_not_a_good_girl_tod.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0024.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_025_not_a_good_girl_tod.txt"
+    },
+    {
+      "id": "0025",
+      "title": "SS_20260127_026_the_shop_of_one_phr.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0025.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_026_the_shop_of_one_phr.txt"
+    },
+    {
+      "id": "0026",
+      "title": "SS_20260127_027_the_day_i_keep_in_m.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0026.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_027_the_day_i_keep_in_m.txt"
+    },
+    {
+      "id": "0027",
+      "title": "SS_20260127_028_fivefold_stomp.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0027.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_028_fivefold_stomp.txt"
+    },
+    {
+      "id": "0028",
+      "title": "SS_20260127_029_before_the_first_st.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0028.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_029_before_the_first_st.txt"
+    },
+    {
+      "id": "0029",
+      "title": "SS_20260127_030_bloom_like_you_mean.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0029.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260127_030_bloom_like_you_mean.txt"
+    },
+    {
+      "id": "0030",
+      "title": "SS_20260128_031_rough_edges_and_war.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0030.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_031_rough_edges_and_war.txt"
+    },
+    {
+      "id": "0031",
+      "title": "SS_20260128_032_crunchy_rules_for_a.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0031.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_032_crunchy_rules_for_a.txt"
+    },
+    {
+      "id": "0032",
+      "title": "SS_20260128_033_the_art_of_falling_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0032.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_033_the_art_of_falling_.txt"
+    },
+    {
+      "id": "0033",
+      "title": "SS_20260128_034_the_day_my_stride_g.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0033.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_034_the_day_my_stride_g.txt"
+    },
+    {
+      "id": "0034",
+      "title": "SS_20260128_035_the_seconds_between.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0034.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_035_the_seconds_between.txt"
+    },
+    {
+      "id": "0035",
+      "title": "SS_20260128_036_two_good_answers_an.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0035.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_036_two_good_answers_an.txt"
+    },
+    {
+      "id": "0036",
+      "title": "SS_20260128_037_brass_and_spice_rac.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0036.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_037_brass_and_spice_rac.txt"
+    },
+    {
+      "id": "0037",
+      "title": "SS_20260128_038_light_in_the_gap.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0037.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_038_light_in_the_gap.txt"
+    },
+    {
+      "id": "0038",
+      "title": "SS_20260128_039_a_line_i_can_hold.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0038.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_039_a_line_i_can_hold.txt"
+    },
+    {
+      "id": "0039",
+      "title": "SS_20260128_040_thats_a_bit_unfair_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0039.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_040_thats_a_bit_unfair_.txt"
+    },
+    {
+      "id": "0040",
+      "title": "SS_20260128_041_goodbye_for_now_not.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0040.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_041_goodbye_for_now_not.txt"
+    },
+    {
+      "id": "0041",
+      "title": "SS_20260128_042_just_that_and_every.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0041.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_042_just_that_and_every.txt"
+    },
+    {
+      "id": "0042",
+      "title": "SS_20260128_043_say_it_before_it_tu.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0042.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260128_043_say_it_before_it_tu.txt"
+    },
+    {
+      "id": "0043",
+      "title": "SS_20260129_044_just_a_little_left_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0043.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_044_just_a_little_left_.txt"
+    },
+    {
+      "id": "0044",
+      "title": "SS_20260129_045_doubt_protocol_with.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0044.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_045_doubt_protocol_with.txt"
+    },
+    {
+      "id": "0045",
+      "title": "SS_20260129_046_click_and_release_v.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0045.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_046_click_and_release_v.txt"
+    },
+    {
+      "id": "0046",
+      "title": "SS_20260129_047_meet_me_where_the_w.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0046.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_047_meet_me_where_the_w.txt"
+    },
+    {
+      "id": "0047",
+      "title": "SS_20260129_048_the_boy_in_my_pocke.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0047.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_048_the_boy_in_my_pocke.txt"
+    },
+    {
+      "id": "0048",
+      "title": "SS_20260129_049_the_interrogation_r.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0048.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_049_the_interrogation_r.txt"
+    },
+    {
+      "id": "0049",
+      "title": "SS_20260129_050_kidnap_the_clock_no.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0049.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_050_kidnap_the_clock_no.txt"
+    },
+    {
+      "id": "0050",
+      "title": "SS_20260129_051_the_question_that_p.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0050.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_051_the_question_that_p.txt"
+    },
+    {
+      "id": "0051",
+      "title": "SS_20260129_052_no_age_on_the_playb.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0051.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_052_no_age_on_the_playb.txt"
+    },
+    {
+      "id": "0052",
+      "title": "SS_20260129_053_two_levels_up_and_s.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0052.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_053_two_levels_up_and_s.txt"
+    },
+    {
+      "id": "0053",
+      "title": "SS_20260129_054_the_game_of_who_get.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0053.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_054_the_game_of_who_get.txt"
+    },
+    {
+      "id": "0054",
+      "title": "SS_20260129_055_a_small_bug_you_can.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0054.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_055_a_small_bug_you_can.txt"
+    },
+    {
+      "id": "0055",
+      "title": "SS_20260129_056_the_balance_board_b.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0055.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_056_the_balance_board_b.txt"
+    },
+    {
+      "id": "0056",
+      "title": "SS_20260129_057_one_mug_two_hearts_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0056.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_057_one_mug_two_hearts_.txt"
+    },
+    {
+      "id": "0057",
+      "title": "SS_20260129_058_the_two_words_i_say.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0057.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_058_the_two_words_i_say.txt"
+    },
+    {
+      "id": "0058",
+      "title": "SS_20260129_059_two_people_and_thei.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0058.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_059_two_people_and_thei.txt"
+    },
+    {
+      "id": "0059",
+      "title": "SS_20260129_060_the_day_the_coat_ge.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0059.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_060_the_day_the_coat_ge.txt"
+    },
+    {
+      "id": "0060",
+      "title": "SS_20260129_061_fifth_buzzer_and_a_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0060.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_061_fifth_buzzer_and_a_.txt"
+    },
+    {
+      "id": "0061",
+      "title": "SS_20260129_062_between_two_blacks_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0061.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_062_between_two_blacks_.txt"
+    },
+    {
+      "id": "0062",
+      "title": "SS_20260129_063_ticket_for_my_priva.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0062.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_063_ticket_for_my_priva.txt"
+    },
+    {
+      "id": "0063",
+      "title": "SS_20260129_064_the_line_only_i_can.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0063.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_064_the_line_only_i_can.txt"
+    },
+    {
+      "id": "0064",
+      "title": "SS_20260129_065_still_not_done_yet_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0064.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_065_still_not_done_yet_.txt"
+    },
+    {
+      "id": "0065",
+      "title": "SS_20260129_066_the_lady_named_if_o.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0065.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_066_the_lady_named_if_o.txt"
+    },
+    {
+      "id": "0066",
+      "title": "SS_20260129_067_the_message_i_leave.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0066.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_067_the_message_i_leave.txt"
+    },
+    {
+      "id": "0067",
+      "title": "SS_20260129_068_the_firmness_that_s.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0067.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_068_the_firmness_that_s.txt"
+    },
+    {
+      "id": "0068",
+      "title": "SS_20260129_069_not_soft_just_sprin.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0068.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_069_not_soft_just_sprin.txt"
+    },
+    {
+      "id": "0069",
+      "title": "SS_20260129_070_ready_set_not_yet_g.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0069.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_070_ready_set_not_yet_g.txt"
+    },
+    {
+      "id": "0070",
+      "title": "SS_20260129_071_the_rabbit_in_my_su.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0070.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_071_the_rabbit_in_my_su.txt"
+    },
+    {
+      "id": "0071",
+      "title": "SS_20260129_072_rabbitman_returns_w.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0071.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_072_rabbitman_returns_w.txt"
+    },
+    {
+      "id": "0072",
+      "title": "SS_20260129_073_a_runner_who_knows_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0072.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_073_a_runner_who_knows_.txt"
+    },
+    {
+      "id": "0073",
+      "title": "SS_20260129_074_a_dot_that_finds_it.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0073.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_074_a_dot_that_finds_it.txt"
+    },
+    {
+      "id": "0074",
+      "title": "SS_20260129_075_lets_make_contact_n.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0074.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_075_lets_make_contact_n.txt"
+    },
+    {
+      "id": "0075",
+      "title": "SS_20260129_076_the_reply_with_surf.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0075.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_076_the_reply_with_surf.txt"
+    },
+    {
+      "id": "0076",
+      "title": "SS_20260129_077_a_lightness_with_we.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0076.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_077_a_lightness_with_we.txt"
+    },
+    {
+      "id": "0077",
+      "title": "SS_20260129_078_the_same_jacket_wit.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0077.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_078_the_same_jacket_wit.txt"
+    },
+    {
+      "id": "0078",
+      "title": "SS_20260129_079_love_is_the_small_t.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0078.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_079_love_is_the_small_t.txt"
+    },
+    {
+      "id": "0079",
+      "title": "SS_20260129_080_the_cat_without_a_n.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0079.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_080_the_cat_without_a_n.txt"
+    },
+    {
+      "id": "0080",
+      "title": "SS_20260129_081_the_button_that_say.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0080.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_081_the_button_that_say.txt"
+    },
+    {
+      "id": "0081",
+      "title": "SS_20260129_082_the_day_we_put_beau.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0081.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_082_the_day_we_put_beau.txt"
+    },
+    {
+      "id": "0082",
+      "title": "SS_20260129_083_the_phrase_that_mak.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0082.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_083_the_phrase_that_mak.txt"
+    },
+    {
+      "id": "0083",
+      "title": "SS_20260129_084_the_pause_button_be.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0083.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_084_the_pause_button_be.txt"
+    },
+    {
+      "id": "0084",
+      "title": "SS_20260129_085_the_whirlpool_we_na.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0084.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_085_the_whirlpool_we_na.txt"
+    },
+    {
+      "id": "0085",
+      "title": "SS_20260129_086_the_truth_that_was_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0085.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_086_the_truth_that_was_.txt"
+    },
+    {
+      "id": "0086",
+      "title": "SS_20260129_087_a_song_without_a_st.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0086.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260129_087_a_song_without_a_st.txt"
+    },
+    {
+      "id": "0087",
+      "title": "SS_20260131_416_one_piece_that_fits.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0087.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_416_one_piece_that_fits.txt"
+    },
+    {
+      "id": "0088",
+      "title": "SS_20260131_417_wind_carry_our_smal.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0088.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_417_wind_carry_our_smal.txt"
+    },
+    {
+      "id": "0089",
+      "title": "SS_20260131_418_the_empty_cup_is_st.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0089.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_418_the_empty_cup_is_st.txt"
+    },
+    {
+      "id": "0090",
+      "title": "SS_20260131_419_the_map_drawn_by_sc.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0090.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_419_the_map_drawn_by_sc.txt"
+    },
+    {
+      "id": "0091",
+      "title": "SS_20260131_420_you_are_the_star_so.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0091.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_420_you_are_the_star_so.txt"
+    },
+    {
+      "id": "0092",
+      "title": "SS_20260131_421_the_waveform_that_h.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0092.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_421_the_waveform_that_h.txt"
+    },
+    {
+      "id": "0093",
+      "title": "SS_20260131_422_the_one_who_can_pul.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0093.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_422_the_one_who_can_pul.txt"
+    },
+    {
+      "id": "0094",
+      "title": "SS_20260131_423_the_cut_that_is_not.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0094.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_423_the_cut_that_is_not.txt"
+    },
+    {
+      "id": "0095",
+      "title": "SS_20260131_424_sneeze_makes_a_seat.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0095.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_424_sneeze_makes_a_seat.txt"
+    },
+    {
+      "id": "0096",
+      "title": "SS_20260131_425_addicted_to_the_sma.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0096.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_425_addicted_to_the_sma.txt"
+    },
+    {
+      "id": "0097",
+      "title": "SS_20260131_426_feather_black_and_t.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0097.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_426_feather_black_and_t.txt"
+    },
+    {
+      "id": "0098",
+      "title": "SS_20260131_427_keep_breathing_betw.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0098.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_427_keep_breathing_betw.txt"
+    },
+    {
+      "id": "0099",
+      "title": "SS_20260131_428_the_day_the_coin_la.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0099.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_428_the_day_the_coin_la.txt"
+    },
+    {
+      "id": "0100",
+      "title": "SS_20260131_429_the_bud_we_did_not_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0100.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_429_the_bud_we_did_not_.txt"
+    },
+    {
+      "id": "0101",
+      "title": "SS_20260131_430_when_the_whistle_sa.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0101.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260131_430_when_the_whistle_sa.txt"
+    },
+    {
+      "id": "0102",
+      "title": "SS_20260201_430_the_reward_is_a_sma.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0102.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_430_the_reward_is_a_sma.txt"
+    },
+    {
+      "id": "0103",
+      "title": "SS_20260201_501_the_stairs_named_my.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0103.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_501_the_stairs_named_my.txt"
+    },
+    {
+      "id": "0104",
+      "title": "SS_20260201_502_the_bell_that_start.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0104.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_502_the_bell_that_start.txt"
+    },
+    {
+      "id": "0105",
+      "title": "SS_20260201_503_the_promise_we_keep.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0105.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_503_the_promise_we_keep.txt"
+    },
+    {
+      "id": "0106",
+      "title": "SS_20260201_504_three_marks_on_the_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0106.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_504_three_marks_on_the_.txt"
+    },
+    {
+      "id": "0107",
+      "title": "SS_20260201_505_ten_small_steps_to_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0107.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_505_ten_small_steps_to_.txt"
+    },
+    {
+      "id": "0108",
+      "title": "SS_20260201_506_this_is_not_a_joke_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0108.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_506_this_is_not_a_joke_.txt"
+    },
+    {
+      "id": "0109",
+      "title": "SS_20260201_507_the_fire_that_knows.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0109.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_507_the_fire_that_knows.txt"
+    },
+    {
+      "id": "0110",
+      "title": "SS_20260201_508_the_third_choice_be.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0110.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_508_the_third_choice_be.txt"
+    },
+    {
+      "id": "0111",
+      "title": "SS_20260201_509_the_switch_is_not_o.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0111.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_509_the_switch_is_not_o.txt"
+    },
+    {
+      "id": "0112",
+      "title": "SS_20260201_510_put_your_toe_on_the.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0112.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_510_put_your_toe_on_the.txt"
+    },
+    {
+      "id": "0113",
+      "title": "SS_20260201_511_a_rainbow_you_can_s.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0113.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_511_a_rainbow_you_can_s.txt"
+    },
+    {
+      "id": "0114",
+      "title": "SS_20260201_512_we_dont_cry_over_th.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0114.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_512_we_dont_cry_over_th.txt"
+    },
+    {
+      "id": "0115",
+      "title": "SS_20260201_513_a_line_is_a_kind_ki.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0115.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_513_a_line_is_a_kind_ki.txt"
+    },
+    {
+      "id": "0116",
+      "title": "SS_20260201_514_sit_straight_and_li.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0116.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_514_sit_straight_and_li.txt"
+    },
+    {
+      "id": "0117",
+      "title": "SS_20260201_515_the_unnameable_wind.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0117.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_515_the_unnameable_wind.txt"
+    },
+    {
+      "id": "0118",
+      "title": "SS_20260201_516_the_small_ok_that_m.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0118.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_516_the_small_ok_that_m.txt"
+    },
+    {
+      "id": "0119",
+      "title": "SS_20260201_517_beyond_the_next_sma.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0119.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_517_beyond_the_next_sma.txt"
+    },
+    {
+      "id": "0120",
+      "title": "SS_20260201_518_goodbye_is_a_small_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0120.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_518_goodbye_is_a_small_.txt"
+    },
+    {
+      "id": "0121",
+      "title": "SS_20260201_519_the_way_we_float_wi.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0121.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_519_the_way_we_float_wi.txt"
+    },
+    {
+      "id": "0122",
+      "title": "SS_20260201_520_the_important_thing.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0122.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_520_the_important_thing.txt"
+    },
+    {
+      "id": "0123",
+      "title": "SS_20260201_521_the_grip_that_doesn.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0123.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_521_the_grip_that_doesn.txt"
+    },
+    {
+      "id": "0124",
+      "title": "SS_20260201_522_what_we_wont_let_th.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0124.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_522_what_we_wont_let_th.txt"
+    },
+    {
+      "id": "0125",
+      "title": "SS_20260201_523_a_slit_between_yest.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0125.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_523_a_slit_between_yest.txt"
+    },
+    {
+      "id": "0126",
+      "title": "SS_20260201_524_the_small_heap_we_m.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0126.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_524_the_small_heap_we_m.txt"
+    },
+    {
+      "id": "0127",
+      "title": "SS_20260201_525_the_words_you_can_a.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0127.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_525_the_words_you_can_a.txt"
+    },
+    {
+      "id": "0128",
+      "title": "SS_20260201_526_the_phrase_we_use_t.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0128.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_526_the_phrase_we_use_t.txt"
+    },
+    {
+      "id": "0129",
+      "title": "SS_20260201_527_the_manual_for_disa.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0129.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_527_the_manual_for_disa.txt"
+    },
+    {
+      "id": "0130",
+      "title": "SS_20260201_528_the_pause_before_th.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0130.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_528_the_pause_before_th.txt"
+    },
+    {
+      "id": "0131",
+      "title": "SS_20260201_529_the_gentle_line_tha.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0131.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_529_the_gentle_line_tha.txt"
+    },
+    {
+      "id": "0132",
+      "title": "SS_20260201_530_the_chorus_that_kee.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0132.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_530_the_chorus_that_kee.txt"
+    },
+    {
+      "id": "0133",
+      "title": "SS_20260201_531_the_question_that_c.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0133.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_531_the_question_that_c.txt"
+    },
+    {
+      "id": "0134",
+      "title": "SS_20260201_601_the_bulletin_on_our.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0134.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_601_the_bulletin_on_our.txt"
+    },
+    {
+      "id": "0135",
+      "title": "SS_20260201_602_a_stitch_for_the_ga.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0135.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_602_a_stitch_for_the_ga.txt"
+    },
+    {
+      "id": "0136",
+      "title": "SS_20260201_603_the_lamp_we_turn_do.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0136.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_603_the_lamp_we_turn_do.txt"
+    },
+    {
+      "id": "0137",
+      "title": "SS_20260201_604_the_volume_knob_for.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0137.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_604_the_volume_knob_for.txt"
+    },
+    {
+      "id": "0138",
+      "title": "SS_20260201_605_the_hexagon_of_awkw.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0138.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_605_the_hexagon_of_awkw.txt"
+    },
+    {
+      "id": "0139",
+      "title": "SS_20260201_606_the_half_step_that_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0139.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_606_the_half_step_that_.txt"
+    },
+    {
+      "id": "0140",
+      "title": "SS_20260201_607_the_knot_we_dont_ti.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0140.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_607_the_knot_we_dont_ti.txt"
+    },
+    {
+      "id": "0141",
+      "title": "SS_20260201_608_two_fake_smiles_mak.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0141.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_608_two_fake_smiles_mak.txt"
+    },
+    {
+      "id": "0142",
+      "title": "SS_20260201_609_the_practice_of_say.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0142.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_609_the_practice_of_say.txt"
+    },
+    {
+      "id": "0143",
+      "title": "SS_20260201_610_the_day_we_found_sp.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0143.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_610_the_day_we_found_sp.txt"
+    },
+    {
+      "id": "0144",
+      "title": "SS_20260201_611_the_small_launch_pa.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0144.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_611_the_small_launch_pa.txt"
+    },
+    {
+      "id": "0145",
+      "title": "SS_20260201_612_the_tears_i_keep_as.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0145.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_612_the_tears_i_keep_as.txt"
+    },
+    {
+      "id": "0146",
+      "title": "SS_20260201_613_the_frame_we_leave_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0146.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_613_the_frame_we_leave_.txt"
+    },
+    {
+      "id": "0147",
+      "title": "SS_20260201_614_the_peaceful_things.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0147.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_614_the_peaceful_things.txt"
+    },
+    {
+      "id": "0148",
+      "title": "SS_20260201_615_a_clumsy_cheer_that.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0148.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_615_a_clumsy_cheer_that.txt"
+    },
+    {
+      "id": "0149",
+      "title": "SS_20260201_616_the_flame_knob_we_s.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0149.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_616_the_flame_knob_we_s.txt"
+    },
+    {
+      "id": "0150",
+      "title": "SS_20260201_617_the_small_waves_tha.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0150.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_617_the_small_waves_tha.txt"
+    },
+    {
+      "id": "0151",
+      "title": "SS_20260201_618_the_recipe_for_a_ge.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0151.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_618_the_recipe_for_a_ge.txt"
+    },
+    {
+      "id": "0152",
+      "title": "SS_20260201_619_the_sentence_that_p.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0152.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_619_the_sentence_that_p.txt"
+    },
+    {
+      "id": "0153",
+      "title": "SS_20260201_620_the_shrug_that_save.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0153.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_620_the_shrug_that_save.txt"
+    },
+    {
+      "id": "0154",
+      "title": "SS_20260201_621_the_small_spells_we.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0154.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_621_the_small_spells_we.txt"
+    },
+    {
+      "id": "0155",
+      "title": "SS_20260201_622_the_day_nodding_bec.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0155.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_622_the_day_nodding_bec.txt"
+    },
+    {
+      "id": "0156",
+      "title": "SS_20260201_623_still_not_yet_and_t.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0156.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_623_still_not_yet_and_t.txt"
+    },
+    {
+      "id": "0157",
+      "title": "SS_20260201_624_a_capsule_for_black.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0157.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_624_a_capsule_for_black.txt"
+    },
+    {
+      "id": "0158",
+      "title": "SS_20260201_625_lets_try_it_in_the_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0158.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_625_lets_try_it_in_the_.txt"
+    },
+    {
+      "id": "0159",
+      "title": "SS_20260201_626_the_promise_we_can_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0159.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_626_the_promise_we_can_.txt"
+    },
+    {
+      "id": "0160",
+      "title": "SS_20260201_627_the_door_we_leave_h.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0160.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_627_the_door_we_leave_h.txt"
+    },
+    {
+      "id": "0161",
+      "title": "SS_20260201_628_the_commute_we_lear.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0161.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_628_the_commute_we_lear.txt"
+    },
+    {
+      "id": "0162",
+      "title": "SS_20260201_629_the_shape_that_feel.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0162.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_629_the_shape_that_feel.txt"
+    },
+    {
+      "id": "0163",
+      "title": "SS_20260201_630_the_birthday_we_kee.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0163.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_630_the_birthday_we_kee.txt"
+    },
+    {
+      "id": "0164",
+      "title": "SS_20260201_701_the_third_route_we_.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0164.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_701_the_third_route_we_.txt"
+    },
+    {
+      "id": "0165",
+      "title": "SS_20260201_702_the_room_that_knows.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0165.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_702_the_room_that_knows.txt"
+    },
+    {
+      "id": "0166",
+      "title": "SS_20260201_703_the_syringe_of_ligh.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0166.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_703_the_syringe_of_ligh.txt"
+    },
+    {
+      "id": "0167",
+      "title": "SS_20260201_704_restart_is_not_a_bi.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0167.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/SS_20260201_704_restart_is_not_a_bi.txt"
+    },
+    {
+      "id": "0168",
+      "title": "感想回（編集後記）ドラフト.txt",
+      "category": "hope-return-body",
+      "categoryLabel": "本文",
+      "rawPath": "/works/hope-return/text/0168.txt",
+      "sourceZipPath": "/001_ちゃんと戻る、っていう希望/感想回（編集後記）ドラフト.txt"
+    }
+  ]
+}

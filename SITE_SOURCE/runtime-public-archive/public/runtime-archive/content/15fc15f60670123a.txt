@@ -1,0 +1,13 @@
+# Unresolved Backlog
+
+STATUS: NO_KNOWN_RUNTIME_BLOCKER
+APPLIES_TO_RUNTIME: DS90-v0300-NLCORE-CLEAN-BASELINE-SPECIALIST-PORTAL-LOCKED
+
+No unresolved implementation item remains in the active v0300 clean-baseline runtime route.
+
+Preserved explicit-decision boundaries:
+
+- Keep the nine-file episode folder contract until real-project context-loss evidence supports a replacement.
+- Keep the supplied layer canon filename/version as a compatibility identity until an explicit replacement decision exists.
+- Repeated episode-only layer findings may enter backlog, but cannot be promoted automatically.
+- External project acceptance and project-specific shelf contents remain external context, not runtime implementation debt.

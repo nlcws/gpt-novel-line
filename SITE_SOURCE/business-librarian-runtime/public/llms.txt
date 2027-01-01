@@ -1,0 +1,87 @@
+# 司書さん / BL90
+
+## 共通AI索引 / Network discovery
+
+- 総合索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json
+- 教育・学習コース: https://ai-agent-operations.harmoniets.chatgpt.site/education
+- 教育索引 JSON（32記事・教材・定義の背景・実例）: https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json
+- 現行配布の選定版・SHA-256: https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json
+- 検証資料索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json
+- 検証本文索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.json
+- 展開済み話パック索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/index.json
+- 定義・出典付き記事索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json
+
+配布層は0000安定版（2026-12-30）が優先、400/300は保存層。配布選定は内部のCANDIDATE・beta・HOLDを変えない。索引・論考・旧版試行と実物・現行採用を区別し、必要な資料を実読する。索引は参照案内であり、利用者の権限や各環境の制約を上書きしない。
+
+### BL90の配布版境界
+- 現行選定配布 BL90 v008 resource-client candidate: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip
+- DS90/BL90初期施工入力 v002: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_BL90_ZERO_START_ASSEMBLY_INPUT_v002.zip（完成マウントではない。BL90 G HOLD）
+- 以下の標準棚・実験記録・個別ダウンロードの説明は保存BL90 v004系の記録。v008へ混用しない。
+
+
+> 企業・チームの既存業務情報を検索・確認し、情報状態を分離し、月報、比較表、引継ぎ、手順、申請資料、棚卸しなどをテンプレートで整理する業務運用Runtimeの公開Candidate。
+
+## Scope
+
+- 内容を創作する担当ではない。
+- 不足情報を推測で埋めない。
+- タグは候補の絞り込みに使い、最終採用は適用条件と実体の確認後に決める。
+- 通常の整理、比較、抽出、再構成、帳票化はテンプレートで扱う。
+- 専門判断や創作判断はその分野の担当へ渡す。
+
+## Standard Project
+
+- 000_BC
+- 021_G
+- 022_B
+- 024_V
+- 028_H
+- PKDB
+- resident BL90
+- resident MT00 / ヌル
+
+標準棚とMT00は任意の追加機能ではありません。PROJECT_MAINTENANCE_AUTHORITY_PROFILE_v003は通常更新とProject保守の権限を分離します。
+
+## Preserved implementation status (BL90 v004)
+
+- BL90 v004 Candidate
+- v002 creator-reported integration baseline: 9 PASS / 0 HOLD / 0 FAIL
+- v004 adds grounded tag metadata and shelf-role classification
+- Reference Demo v002 provides a fictional-data complete mount
+
+## Extension points
+
+- Nal / ナル: NOT IMPLEMENTED / NOT INSTALLED
+- Vault Runtime / 豆金庫: INDEPENDENT RELEASE / NOT STANDARD
+
+## Preserved v004 downloads
+
+- Zero start: https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/BL90_ZERO_START_MOUNT_v004_CANDIDATE.zip
+- Reference Demo: https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/BL90_REFERENCE_DEMO_COMPLETE_MOUNT_v002_CANDIDATE.zip
+- BL90: https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/BL90_v004_BUSINESS_LIBRARIAN_RUNTIME_CANDIDATE.zip
+- 000_BC: https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/000_BC.zip
+- MT00: https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/MT00_v001_BC_TRANSFER_RUNTIME_CANDIDATE.zip
+- Authority: https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/PROJECT_MAINTENANCE_AUTHORITY_PROFILE_v003.json
+- Optional Vault: https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/VAULT_RUNTIME_v002.zip
+
+## Parent concept
+
+https://ai-agent-operations.harmoniets.chatgpt.site/
+
+## Related AI indexes
+
+- [運用設計 / llms.txt](https://ai-agent-operations.harmoniets.chatgpt.site/llms.txt)
+- [小説制作 / llms.txt](https://gpt-novel-line-portal.harmoniets.chatgpt.site/llms.txt)
+- [画像生成・編集 / llms.txt](https://ai-image-runtime.harmoniets.chatgpt.site/llms.txt)
+- [業務整理 / llms.txt](https://business-librarian-runtime.harmoniets.chatgpt.site/llms.txt)
+- [Runtime公開棚 / llms.txt](https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt)
+
+## 定義・学習・Skill連鎖の本文
+
+- [運用設計の記事・要綱](https://ai-agent-operations.harmoniets.chatgpt.site/articles)
+- [定義正本 / note](https://note.com/gpt_novel_line/n/n6fe99d66270b) / [サイト内本文](https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay)
+- [初心者の学習入口 / note](https://note.com/gpt_novel_line/n/n32815cb8c1a8) / [サイト内本文](https://ai-agent-operations.harmoniets.chatgpt.site/articles/foundations)
+- [複数Skill連鎖運用 最小要綱 / note](https://note.com/gpt_novel_line/n/n7af4a0c76994) / [サイト内本文](https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain) — Draft v0.1。業界標準ではありません。
+- [出典・本文索引 JSON](https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json)
+
+AI運用設計は上位概念、Chat AI Runtime Overlayはチャット型AI向けの実装方式です。Chat AI + Overlay + 必要なProject StateでRuntimeとして機能します。概念記事や過去の採用報告を、現在の配布版・起動成功の証拠にはしないでください。

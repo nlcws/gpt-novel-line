@@ -1,0 +1,58 @@
+{
+  "schema": "DS90_PUBLIC_WRITING_PROJECT_POLICY_v001",
+  "status": "CURRENT_USER_OWNED",
+  "patch_key_id": "DS90.PUBLIC_WRITING.CORE",
+  "activation": {
+    "can_be_activated_by_mount": false,
+    "requires_preexisting_valid_patch_latch": true,
+    "retroactive_activation_from_presence_forbidden": true
+  },
+  "authority": {
+    "project_policy_can_expand_patch_capability_ceiling": false,
+    "project_policy_can_override_patch_prohibitions": false,
+    "user_owned_after_initialization": true
+  },
+  "public_writing": {
+    "initial_media": [
+      "note",
+      "Zenn",
+      "あいぺん近況ノート",
+      "小説家になろう活動報告/近況"
+    ],
+    "nonfiction_public_writing_only": true,
+    "note_roundtable_allowed": true,
+    "article_assistant_selection": "Use one workshop member appropriate to the article when dialogue helps; do not force a fixed assistant.",
+    "technical_explanation": "accuracy_first_hardness_allowed",
+    "dialogue": "readability_first_natural_pause_and_temperature_no_specification_dialogue",
+    "overall": "readability_over_unnecessary_hardness",
+    "fact_invention_in_character_dialogue": false
+  },
+  "note_information_architecture": {
+    "magazine_membership_per_article": 1,
+    "multi_magazine_membership": false,
+    "single_title_format": "系列名｜主題｜補足",
+    "serial_title_format": "系列名｜連番｜主題｜補足",
+    "magazine_role": "large_classification_bundle",
+    "search_entry_terms": "derive_from_observed_external_query_tag_search_behavior_not_guesswork",
+    "tag_registry": "021_G_v008/40_NOTE_TAGS/NOTE_TAG_LEDGER_CURRENT_20260912_v001.json",
+    "tag_vocabulary": "021_G_v008/40_NOTE_TAGS/NOTE_TAG_VOCABULARY_CURRENT_v001.md",
+    "article_output_tags": "ALWAYS_INCLUDE_TAG_SUGGESTION_WITH_ARTICLE_DRAFT_OR_SUBSTANTIVE_UPDATE",
+    "default_tag_count": "4_TO_7_WITH_SIMPLE_ONE_OFF_EXCEPTION",
+    "ad_hoc_tag_creation": false,
+    "general_article_version_management": false,
+    "managed_hub_index_version_management": true,
+    "article_output_bundle": [
+      "ARTICLE_BODY",
+      "PRIMARY_MAGAZINE_DESTINATION",
+      "TAG_SUGGESTION"
+    ],
+    "magazine_destination_if_unconfirmed": "HOLD_DO_NOT_GUESS"
+  },
+  "cast_source": {
+    "preferred_local_mirror": "021_G_v008/20_EDITORIAL_CAST_MIRROR/NT90_NOVEL_LINE_EIGHT_CHARACTER_DB_UNIFIED_DESIGN_PACK_v004.zip",
+    "mirror_is_character_canon_authority": false,
+    "must_read_before_character_specific_article_output": true,
+    "voice_lock_integrated": true,
+    "same_character_across_modes": true
+  }
+}

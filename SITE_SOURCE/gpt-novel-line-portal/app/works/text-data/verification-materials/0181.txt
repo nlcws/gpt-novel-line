@@ -1,0 +1,28 @@
+TITLE: 短編ガチャ_追加PACK一覧.md
+CATEGORY: gacha-materials
+CATEGORY_LABEL: 短編ガチャ素材
+SOURCE_CONTAINER: ガチャ素材パック一式_v0009.zip
+SOURCE_PATH: 短編ガチャ_追加PACK一覧.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# 短編ガチャ｜追加PACK一覧
+
+## 体感を足すPACK
+- 小物PACK
+- 匂いPACK
+- 音PACK
+- 触感PACK
+
+## 生活を足すPACK
+- 天気PACK
+- 食PACK
+- 関係位相PACK
+
+## 読後感を散らすPACK
+- 終着PACK
+
+## 備考
+一話につき全部を使う必要はない。
+足りないところに一枚だけ差す運用が基本。

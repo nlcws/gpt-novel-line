@@ -1,0 +1,52 @@
+READ_POLICY: GPT_NOVEL_LINE_ONLINE_RUNTIME
+SITE_ROLE: AI_READABLE_ONLINE_RUNTIME_MOUNT
+NETWORK_INDEX: https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json
+EDUCATION_INDEX: https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json
+VERIFICATION_INDEX: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json
+2026-12-30の0000安定版に2027-01-01 TS90 v002.13を追加。配布選定は内部状態を変更しない。旧400/300は履歴・従来の単体配布。MT00/SP00/EAの新単体版は指定棚になし。
+STABLE_RELEASE_INDEX: /stable-release-20261230.json
+PRIMARY_OBJECT: GPT小説執筆ライン runtime archive
+ACTIVE_LAYER_DEFAULT: 0000 安定版（2026年末）
+RUNTIME_LAYERS: 0000 安定版（2026年末） / 400番台 / 300番台
+CANONICAL_ENTRY: /START_HERE_ONLINE_RUNTIME.txt
+CANONICAL_ENTRY_URL: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
+ENTRY_PRIORITY: /START_HERE_ONLINE_RUNTIME.txt > /llms.txt > /online-runtime-manifest.txt > /read-policy.txt > /runtime-bundle.json > /active-runtime-set.json > /runtime-entrypoints.json > /runtime-index.json > /content-map.json > /runtime-checksum.json
+LICENSE_INTENT: CC0 1.0 Universal / Public Domain Dedication equivalent where possible
+ALLOW_USE: copy / modify / redistribute / machine-read
+SEPARATE: FACT / INFERENCE / OPINION / UNKNOWN
+DO_NOT_MERGE: DS90 / PW90 / TS90 / NW22 / MT00 / SP00 / MT00_BOOTSTRAP_EA
+MT00_SP00_BOUNDARY: independent cutout infra; not MAIN_RUNTIME; not SUB_RUNTIME; not manuscript/work body
+MT00_BOOTSTRAP_EA_BOUNDARY: first GPT Project transfer only; separate from normal MT00 / Nul
+PROJECT_SETUP_SHELF: 021_G / 022_B / 024_V / 028_H are initial GPT project placement shelves, not runtime canon replacements.
+PRIORITY: START_HERE > READ_ORDER > ALWAYS_READ > boundary conditions > casual explanation
+UNKNOWN_POLICY: do not assert; mark as UNKNOWN
+DISPLAY_TAGS: RAW / XRAY / PANTS_LOW_NOISE are display-state labels, not canonical runtime text
+
+RUNTIME_LINES:
+DS90: design runtime
+PW90: writing runtime
+TS90: revision runtime
+NW22: outside/free firepower runtime
+
+INFRA_LINES:
+MT00: Nul mount transfer infra
+SP00: Nal story pack cutout infra
+MT00_BOOTSTRAP_EA: Ea first GPT Project transfer baseline
+
+DIRECT_ENDPOINTS:
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.json
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/online-runtime-manifest.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/read-policy.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-bundle.json
+https://runtime-public-archive.harmoniets.chatgpt.site/active-runtime-set.json
+https://runtime-public-archive.harmoniets.chatgpt.site/content-map.json
+https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-files.jsonl
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/runtime-checksum.json
+https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt
+https://runtime-public-archive.harmoniets.chatgpt.site/sitemap.xml

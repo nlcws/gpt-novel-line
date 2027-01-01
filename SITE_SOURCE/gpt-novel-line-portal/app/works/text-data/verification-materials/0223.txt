@@ -1,0 +1,29 @@
+TITLE: 00_このZIPをプロジェクト知識にUP.md
+CATEGORY: portal-transfer-shelves
+CATEGORY_LABEL: 公開棚移管セット
+SOURCE_CONTAINER: 02-021_G_v002-3-.zip
+SOURCE_PATH: 021_G_v002/00_このZIPをプロジェクト知識にUP.md
+SOURCE_ENCODING: utf-8-sig
+
+---
+
+# 00_このZIPをプロジェクト知識にUP
+
+このZIPは、プロジェクト情報源へ置く初回整備棚の1つです。
+
+初回にプロジェクト情報源へ置く棚ZIPは次の4点です。
+
+- `021_G_v000.zip`
+- `022_B_v000.zip`
+- `024_V_v000.zip`
+- `028_H_v000.zip`
+
+この4点は、作品資料を入れる前に、設計さんとユーザーが入口・棚分け・停止条件・カード基準・構成基準を確認するための初期棚です。
+
+作品資料、企画書、プロット、キャラ表、本文、世界観資料は、設計さんが投入可を出すまで入れないでください。
+
+初回チャットでは、`project_design_san_first_run_bundle_v002_20260504.zip` をZIPのまま添付して送信します。
+
+この初回バンドルには、設計さん起動・運用束 `project_design_san_bundle_v2_2_20260504.zip` が内包されています。
+
+ユーザーに、バンドル内のZIPを解凍・選別・探索させないでください。

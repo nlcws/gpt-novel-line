@@ -1,0 +1,14 @@
+03以降 解説モジュール選択表（全教材の一括読込は不要）
+利用者の質問を優先し、必要なテーマだけ開く。原文記事が必要な場合は選択したMODULESの出典欄とINDEX.txtまたはINDEX.jsonを参照する。
+
+03A｜継続運用：状態 引継ぎ 正本 変更 再開 継続 複数担当｜MODULES/03A_EXPLAIN_v001.txt
+03B｜権限と統治・自律稼働：権限 採用 承認 COMMIT 統治 委任 自律 停止 監視 予算｜MODULES/03B_EXPLAIN_v001.txt
+04A｜構築・実装階層：実装階層 コード API Agent 構築 外部サービス Runtime Project Skill｜MODULES/04A_EXPLAIN_v001.txt
+04B｜構築・検証・維持：検査 単体 統合 実地 証拠 PASS 検収 回帰 ロールバック 監査｜MODULES/04B_EXPLAIN_v001.txt
+05A｜事例・小説制作：小説 連載 設計 執筆 修正 話パック 移管 正史｜MODULES/05A_EXPLAIN_v001.txt
+05B｜事例・記事制作と短編工房：記事 note 公開 ファクトチェック 短編 Skill 工房 タグ 扉絵｜MODULES/05B_EXPLAIN_v001.txt
+05C｜事例・業務情報整理：業務 情報整理 司書 BL90 VAULT 保留 確度 状態｜MODULES/05C_EXPLAIN_v001.txt
+05D｜事例・画像生成と編集：画像 生成 編集 IM80 絵師 正本 参照画像 検品 部分修正｜MODULES/05D_EXPLAIN_v001.txt
+06｜Bottom-up Runtime構築原則：Bottom-up SKILL CHAIN ROUTER GUARD RUNNER TERMINAL 台帳 dual plane persona｜MODULES/06_EXPLAIN_v001.txt
+07｜要綱・RuntimeとSkill連鎖：要綱 Overlay Runtime Skill 連鎖 Capability Authority Handoff Contract｜MODULES/07_EXPLAIN_v001.txt
+08｜AIの歴史と運用の視点：歴史 ELIZA PARRY XCON 人工無脳 第五世代 Deep Blue ChatGPT Transformer｜MODULES/08_EXPLAIN_v001.txt
