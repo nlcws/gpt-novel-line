@@ -1,0 +1,11 @@
+{
+  "schema": "GPT_NL_PORTABLE_UI_V1",
+  "asset": "/portable-archive.js",
+  "sha256": "badce235483bbe147384f2832fd4ea58a645c1994eeb947145abbb8c1bf5f6bb",
+  "bytes": 2901896,
+  "source": [
+    "app/page.tsx",
+    "app/runtime-data.json"
+  ],
+  "configuration": "GPT_NL_MIRROR_CONFIG_V1"
+}

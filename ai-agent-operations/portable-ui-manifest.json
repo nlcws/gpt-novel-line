@@ -1,0 +1,14 @@
+{
+  "schema": "GPT_NL_PORTABLE_UI_V1",
+  "asset": "/portable-ui.js",
+  "sha256": "081bf36180638432900f6941b8b7b83e196449b29e482dc6348ef82585ab9461",
+  "bytes": 280060,
+  "source": [
+    "shared-page-share.tsx",
+    "shared-share-data.ts",
+    "education/copy-prompt.tsx",
+    "education/library/search.tsx",
+    "share-panel.tsx"
+  ],
+  "configuration": "GPT_NL_MIRROR_CONFIG_V1"
+}
