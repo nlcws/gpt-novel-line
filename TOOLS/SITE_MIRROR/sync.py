@@ -94,7 +94,7 @@ def css_links(b,url):
         a=norm(U.urljoin(url,m.group(2).strip()))
         if a:out.add(a)
     return out
-def make_html(doc,url,out,known):
+def make_html(doc,url,out,known,portable_hashes=None):
     # Strip original server/client hydration: it is not portable to Pages.
     for e in doc.xpath('//script[not(@type="application/ld+json")]|//link[@rel="modulepreload"]|//link[@rel="preload" and @as="script"]'):
         e.drop_tree()
@@ -143,9 +143,15 @@ def make_html(doc,url,out,known):
     config.text=json.dumps(portable_config(url),ensure_ascii=False,separators=(',',':'))
     # The public portable bundle is built from the original Site components.
     # It is copied byte-for-byte, never rewritten or reimplemented by the mirror.
-    etree.SubElement(body,'script',src=local_url(OPS+'/portable-ui.js'),defer='defer')
+    def portable_script(origin,asset):
+        source=origin+asset
+        digest=(portable_hashes or {}).get(source)
+        # The version is the verified primary artifact SHA; browser/CDN caches
+        # cannot combine newly mirrored HTML with a prior UI bundle.
+        return local_url(source)+('?v='+digest if digest else '')
+    etree.SubElement(body,'script',src=portable_script(OPS,'/portable-ui.js'),defer='defer')
     if url==ARCH+'/':
-        etree.SubElement(body,'script',src=local_url(ARCH+'/portable-archive.js'),defer='defer')
+        etree.SubElement(body,'script',src=portable_script(ARCH,'/portable-archive.js'),defer='defer')
     write(out,url,etree.tostring(doc,encoding='utf-8',method='html',doctype='<!doctype html>'))
 def page(title,body):
     return ('<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>'+title+'</title><style>body{font:16px/1.65 system-ui,sans-serif;background:#f7f9fc;color:#20304b;margin:0}main{max-width:1000px;margin:auto;padding:36px 22px}a{color:#1356a5;overflow-wrap:anywhere}li{margin:7px 0}input{width:min(100%,550px);padding:12px;font:inherit}details{background:white;border:1px solid #d8e0eb;border-radius:8px;padding:12px 16px;margin:12px 0}summary{cursor:pointer;font-weight:700}.muted{color:#54647c}</style><main>'+body+'</main></html>').encode()
@@ -259,7 +265,7 @@ def main():
         # Never replace a good mirror with missing advertised content.
         if missing:raise RuntimeError(f'{len(missing)} required URLs unavailable')
     known=set(done)
-    for u,d in docs.items():make_html(d,u,out,known)
+    for u,d in docs.items():make_html(d,u,out,known,expected)
     for u,b in css.items():
         s=b.decode('utf-8','replace')
         def rewrite(m):

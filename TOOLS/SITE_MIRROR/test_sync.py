@@ -27,13 +27,13 @@ class TestMirror(unittest.TestCase):
         url='https://runtime-public-archive.harmoniets.chatgpt.site/'
         doc=html.fromstring('<html><head><title>test</title></head><body><main>test</main></body></html>')
         with tempfile.TemporaryDirectory() as d:
-            out=pathlib.Path(d);sync.make_html(doc,url,out,{url})
+            out=pathlib.Path(d);sync.make_html(doc,url,out,{url},{sync.OPS+'/portable-ui.js':'a'*64,sync.ARCH+'/portable-archive.js':'b'*64})
             result=html.fromstring((out/sync.relpath(url)).read_bytes())
             import json
             config=json.loads(result.xpath('//script[@id="gpt-nl-portable-config"]')[0].text)
             self.assertEqual(config['site'],'archive')
             self.assertEqual(config['roots']['ops'],'/gpt-novel-line/ai-agent-operations')
-            self.assertEqual(result.xpath('//script[@src]/@src'),['/gpt-novel-line/ai-agent-operations/portable-ui.js','/gpt-novel-line/runtime-public-archive/portable-archive.js'])
+            self.assertEqual(result.xpath('//script[@src]/@src'),['/gpt-novel-line/ai-agent-operations/portable-ui.js?v='+'a'*64,'/gpt-novel-line/runtime-public-archive/portable-archive.js?v='+'b'*64])
             self.assertNotIn('mirror.js',' '.join(result.xpath('//script[@src]/@src')))
             self.assertEqual(result.xpath('//a[@data-portable-original]/@href'),[url])
     def test_write_bytes(self):

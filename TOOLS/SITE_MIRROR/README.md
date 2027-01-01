@@ -31,3 +31,6 @@ python TOOLS/SITE_MIRROR/sync.py --repo . --out /tmp/gpt-novel-line-mirror
 Static navigation is rewritten once during export. Portable React islands only
 resolve paths within their own mounted roots; the explicitly labeled original
 site link remains an external canonical destination.
+
+Portable asset references include the verified source SHA-256 as a version query,
+so a browser cache cannot mix a new mirror page with an earlier UI bundle.
