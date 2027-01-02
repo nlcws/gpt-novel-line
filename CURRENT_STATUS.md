@@ -20,12 +20,12 @@ GPT小説執筆ライン公開棚の現在状況です。
 
 | 対象 | 状態 | URL | 確認範囲 |
 | --- | --- | --- | --- |
-| AI Agent Operations | active / public / Sites v18 | https://ai-agent-operations.harmoniets.chatgpt.site/ | Sites状態確認 |
-| GPT小説執筆ライン Portal | active / public / Sites v67 | https://gpt-novel-line-portal.harmoniets.chatgpt.site/ | Sites状態確認 |
-| AI Image Runtime | active / public / Sites v4 | https://ai-image-runtime.harmoniets.chatgpt.site/ | Sites状態確認 |
-| Business Librarian Runtime | active / public / Sites v5 | https://business-librarian-runtime.harmoniets.chatgpt.site/ | Sites状態確認 |
-| Runtime Public Shelf | active / public / Sites v26 | https://runtime-public-archive.harmoniets.chatgpt.site/ | Sites状態確認と公開ページ実読 |
-| Public Release Policy | Portal配下 | https://gpt-novel-line-portal.harmoniets.chatgpt.site/public-release-policy | URL導線として確認。本文の法的解釈は追加しない |
+| AI Agent Operations | active / public / Sites v18 | https://nlcws.github.io/gpt-novel-line/ai-agent-operations/ | Sites状態確認 |
+| GPT小説執筆ライン Portal | active / public / Sites v67 | https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/ | Sites状態確認 |
+| AI Image Runtime | active / public / Sites v4 | https://nlcws.github.io/gpt-novel-line/ai-image-runtime/ | Sites状態確認 |
+| Business Librarian Runtime | active / public / Sites v5 | https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/ | Sites状態確認 |
+| Runtime Public Shelf | active / public / Sites v26 | https://nlcws.github.io/gpt-novel-line/runtime-public-archive/ | Sites状態確認と公開ページ実読 |
+| Public Release Policy | Portal配下 | https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy/ | URL導線として確認。本文の法的解釈は追加しない |
 | note | 公開ページあり | https://note.com/gpt_novel_line | 公開ページ到達確認 |
 | GitHub公開棚 | public repository | https://github.com/nlcws/gpt-novel-line | GitHub APIで現行main確認 |
 
@@ -99,7 +99,7 @@ GitHub側にも現行ZIPミラーを置きます。公開サイト側の導線�
 | `RUNTIME_ZIP/VAULT_RUNTIME_v002.zip` | Vault Runtime / 豆金庫 v002 |
 | `RUNTIME_ZIP/ROBUSTNESS_AUDIT_RUNTIME_v002_MINIMAL.zip` | 堅牢性監査Runtime |
 
-最新版を読む場合は [Runtime Public Shelf](https://runtime-public-archive.harmoniets.chatgpt.site/) の400番台を確認してください。
+最新版を読む場合は [Runtime Public Shelf](https://nlcws.github.io/gpt-novel-line/runtime-public-archive/) の400番台を確認してください。
 
 ## Runtime関連ディレクトリ
 

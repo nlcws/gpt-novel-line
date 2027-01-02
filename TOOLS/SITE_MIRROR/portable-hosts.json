@@ -43,5 +43,5 @@
     ]
   },
   "search_primary": "github-pages",
-  "display_preference": "gpt-sites-when-healthy"
+  "display_preference": "github-pages-only"
 }

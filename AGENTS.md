@@ -21,3 +21,6 @@
 ## 倉庫分離後の正本
 - Runtime実体・ZIP・公開用検証資料は https://github.com/nlcws/runtime-public-archive の正本。サイトは warehouse-lock.json のコミット・ツリーSHA・件数・サイズを固定し、ビルド時だけ一時的に配置する。倉庫への変更時はサイト側の固定参照、公開索引、配布チェックサムを同一公開契約として照合する。
 - 旧Runtime実体をSITE_SOURCEやRUNTIME_ZIPに再コピーしてコミットしない。合成した一時コミットは絶対にpushしない。
+
+## Git公開一本化（2027-01-02）
+- GitHub Pagesが唯一の公開先。旧GPT Sitesへの通常転送、通常同期・再公開は行わない。旧ドメインはビルド内識別子・来歴としてのみ保持する。公開導線・SNS共有・AI向け現行索引の旧ドメインをGitの実在ルートに変換し、Runtime配布原本・歴史的本文は改変しない。

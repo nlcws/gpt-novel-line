@@ -216,6 +216,7 @@ def sitemap_discovery(origin, xml):
     return result
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--repo',required=True);ap.add_argument('--out',required=True);ap.add_argument('--workers',type=int,default=12);ap.add_argument('--previous');ap.add_argument('--limit',type=int,default=0,help='diagnostic only; never publish');args=ap.parse_args()
+    if not LOCAL_ORIGINS:raise RuntimeError("Git-only publication requires Git-local origins; live GPT Sites are retired")
     repo=pathlib.Path(args.repo).resolve();out=pathlib.Path(args.out).resolve()
     if out.exists():raise SystemExit('output must not exist')
     out.mkdir(parents=True)

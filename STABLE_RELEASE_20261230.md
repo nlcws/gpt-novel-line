@@ -2,7 +2,7 @@
 
 ※ 2027-01-02：Runtime実体・ZIP・検証資料は [公開資材倉庫](https://github.com/nlcws/runtime-public-archive) へ移管。以下の `RUNTIME/`・`RUNTIME_ZIP/` は倉庫内パス。公開サイトのURLと版・SHAは不変。
 
-公開先: [Runtime Public Archive](https://runtime-public-archive.harmoniets.chatgpt.site/) / [配布索引 JSON](STABLE_RELEASE_20261230.json)。
+公開先: [Runtime Public Archive](https://nlcws.github.io/gpt-novel-line/runtime-public-archive/) / [配布索引 JSON](STABLE_RELEASE_20261230.json)。
 
 2026-12-30選定17 ZIPに2027-01-01 TS90 v002.13を追加、計18 ZIPをバイト同一で配布。内部のCANDIDATE・beta・HOLD・RELEASED_RUNTIME_CANON_UNCHANGEDは変更しない。旧公開層のMT00、SP00、EA等の単体ZIPは今回の指定棚になく、履歴・既存配布として保持。独立のIM80/BL90ポータルは今回の更新対象外。
 

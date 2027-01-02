@@ -46,16 +46,30 @@ class TestMirror(unittest.TestCase):
         url='https://ai-agent-operations.harmoniets.chatgpt.site/a%20b.txt'
         self.assertEqual(str(sync.relpath(url)),'ai-agent-operations/a b.txt')
         self.assertEqual(sync.local_url(url),'/gpt-novel-line/ai-agent-operations/a%20b.txt')
+    def test_git_only_active_routes(self):
+        from git_only_publication import current_url, map_origins, compact_sha
+        from index_gate import BASE
+        from gateway import render
+        old=sync.OPS+'/education'
+        with tempfile.TemporaryDirectory() as d:
+            out=pathlib.Path(d)
+            target=out/sync.relpath(old);target.parent.mkdir(parents=True)
+            target.write_text('source')
+            self.assertEqual(current_url(out,old+'#lab'),BASE+'ai-agent-operations/education/#lab')
+            self.assertIsNone(current_url(out,sync.OPS+'/no-such-page'))
+            self.assertEqual(map_origins(old),BASE+'ai-agent-operations/education')
+            self.assertEqual(target.read_text(),'source')
+        self.assertEqual(len(compact_sha({'title':'井戸'})),64)
     def test_gateway(self):
         from gateway import render
         doc=html.fromstring(render(sync.HOSTS),parser=html.HTMLParser(encoding='utf-8'))
-        links=doc.xpath('//a[@data-primary]')
+        links=doc.xpath('//a[@class="card"]')
+        self.assertFalse(doc.xpath('//*[@data-primary]'))
         self.assertEqual(len(links),6)
         self.assertEqual(len(set(a.get('href') for a in links)),6)
         for a in links:
             self.assertTrue(a.get('href').startswith(sync.ROOT))
-            self.assertIn(sync.norm(a.get('data-primary')).split('/')[2], {x.split('/')[2] for x in sync.ORIGINS})
-        self.assertEqual(doc.xpath('//a[@data-primary="'+sync.OPS+'/education"]/@href'),[sync.ROOT+'ai-agent-operations/education/'])
+        self.assertIn(sync.ROOT+'ai-agent-operations/education/',[a.get('href') for a in links])
         self.assertNotIn('ミラー',html.tostring(doc,encoding='unicode'))
         self.assertEqual(doc.xpath('//link[@rel="icon"]/@href'),[sync.ROOT+'gateway-icon.svg'])
         self.assertEqual(doc.xpath('//header//img/@src'),[sync.ROOT+'gateway-icon.svg'])

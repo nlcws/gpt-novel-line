@@ -188,6 +188,9 @@ def verify_built(out,repo=None):
  need(sitemap(out/'sitemap.xml')==all_pages,'root sitemap set mismatch')
  for slug in BY_SLUG:need(sitemap(out/slug/'sitemap.xml')==actual.get(slug,set()),'site sitemap mismatch '+slug)
  need(not excluded.intersection(all_pages),'external canonical page in sitemap')
+ if CONFIG.get('display_preference')=='github-pages-only':
+  from git_only_publication import verify
+  verify(out)
  print(f'BUILT_INDEX_GATE=PASS declared_indexes={len(REQUIRED_INDEXES)} index_targets={len(required)} canonical_html={len(all_pages)} external_canonical={len(excluded)}')
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--repo');ap.add_argument('--out');a=ap.parse_args()

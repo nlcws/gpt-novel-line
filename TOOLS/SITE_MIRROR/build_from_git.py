@@ -84,6 +84,8 @@ def build(args,view,out):
             article_urls=build_articles(repo,out)
             run([sys.executable,str(ROOT/'enhance.py'),str(out)],env=env)
             finish_articles(repo,out,article_urls)
+            from git_only_publication import publish
+            publish(out)
             # Bind the verified artifact to the actual immutable Git input, not
             # to the most recent main head at an arbitrary later time.
             manifest=out/'mirror-manifest.json'

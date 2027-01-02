@@ -1,4 +1,4 @@
-"""Render the public front door. Primary routing is decided per click, not by a watcher."""
+"""Render the public front door. Every card links directly to the sole public GitHub Pages site."""
 import html
 from urllib.parse import urlsplit, urlencode
 from pathlib import Path
@@ -20,10 +20,8 @@ def render(hosts):
     for key,path,category,name,desc,color,icon in CARDS:
         site=records['ops' if key=='education' else key]
         fallback=root+site['slug']+path+('/' if not path.endswith('/') else '')
-        primary=site['primary']+path
-        cards.append(f'<a class="card" style="--accent:{color}" href="{e(fallback)}" data-primary="{e(primary)}"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{e(icon)}"/></svg></span><span class="category">{e(category)}</span><h2>{e(name)}</h2><p>{e(desc)}</p><span class="open">開く</span></a>')
+        cards.append(f'<a class="card" style="--accent:{color}" href="{e(fallback)}"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{e(icon)}"/></svg></span><span class="category">{e(category)}</span><h2>{e(name)}</h2><p>{e(desc)}</p><span class="open">開く</span></a>')
     sheet=(Path(__file__).with_name('gateway.css')).read_text()
-    js=(Path(__file__).with_name('gateway.js')).read_text()
     share_title='GPT Novel Line｜総合玄関'
     share_url=hosts['mirror_base']
     share_intent='https://x.com/intent/tweet?'+urlencode({'text':share_title,'url':share_url})
@@ -37,8 +35,8 @@ def render(hosts):
     <details class="header-share" id="gateway-share" data-title="{e(share_title)}" data-url="{e(share_url)}"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 12v8h14v-8"/></svg><span>共有</span></summary><div class="share-popover"><p class="share-title">総合玄関を共有</p><div class="share-options"><a href="{e(share_intent)}" target="_blank" rel="noopener noreferrer">Xで紹介する</a><button type="button" data-share="native" disabled>端末共有（非対応）</button><button type="button" data-share="intro" disabled>紹介文をコピー</button><button type="button" data-share="link" disabled>リンクをコピー</button></div><p class="share-note">投稿はご自身で確認して行ってください。</p><p id="share-notice" role="status" aria-live="polite"></p><textarea id="share-manual" aria-label="共有用テキスト" readonly rows="3" hidden></textarea></div></details>
     </div></header>
     <main class="shell"><section class="hero"><div><p class="eyebrow">AI × WORK × CREATION</p><h1>AIと、<br>仕事をつくる。</h1><p class="lead">学ぶ。つくる。使いこなす。<br>目的に合わせて、行きたい場所を選んでください。</p></div><div class="hero-art" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="hero-mark">AI<span>WORKSHOP</span></div><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i></div></section>
-    <div class="section-title"><h2>行き先を選ぶ</h2><p id="route-status" role="status" aria-live="polite"></p></div>
+    <div class="section-title"><h2>行き先を選ぶ</h2></div>
     <section class="cards" aria-label="公開コンテンツ">{''.join(cards)}</section>
     <section class="resources"><div><h2>資料を直接探す</h2><p>公開されている教材、Runtime、本文、索引を横断して確認できます。</p></div><div><a href="{e(root+'articles/')}">記事・資料庫・RSS</a><a href="{e(root+'mirror-index.html')}">公開資料・本文索引</a><a href="{e(root+'llms.txt')}">AI向け索引</a><a href="{e(root+'mirror-manifest.json')}">ファイル・SHA-256索引</a><a href="https://github.com/nlcws/gpt-novel-line">サイト・記事の正本</a><a href="https://github.com/nlcws/runtime-public-archive">Runtime公開資材倉庫</a><a href="https://github.com/nlcws/skill-chain-registry">Skill部品庫</a></div></section>
     </main><footer class="shell footer"><span>GPT NOVEL LINE</span><nav aria-label="公開方針"><a href="{e(root+'ai-agent-operations/public-release-policy/')}">公開・利用方針</a> <a href="{e(root+'ai-agent-operations/terms/')}">用語集</a> <a href="{e(root+'ai-agent-operations/contact/')}">お問い合わせ</a></nav></footer>
-    <script>{js}</script><script>{share_js}</script></body></html>'''.encode("utf-8")
+    <script>{share_js}</script></body></html>'''.encode("utf-8")

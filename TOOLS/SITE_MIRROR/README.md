@@ -1,6 +1,6 @@
 # Git-first public Sites
 
-**Editing source: SITE_SOURCE in main.** GitHub Pages is the canonical public/search host. GPT Sites remain an optional display destination, selected when the gateway confirms a healthy response. Both use the same React/TypeScript, page content, public files,
+**Editing source: SITE_SOURCE in main.** GitHub Pages is the sole public/search host. Legacy GPT Sites origins are build-local aliases and historical identities only. The retained React/TypeScript, page content, public files,
 and UI components, with destination URLs in portable-hosts.json. Common shell and gateway probe files have a single canonical copy in SITE_SOURCE/ai-agent-operations; build and stage copy these into the other four projects.
 Never import live GPT Sites back into Git as an automatic update.
 
@@ -21,7 +21,7 @@ Never import live GPT Sites back into Git as an automatic update.
   Failed builds do not overwrite it. Runtime archive bytes are checked against
   the published SHA-256 list. No writes to visitor DBs or AI inference routes.
 
-GitHub Actions runs after relevant main changes, weekly, and manually. The public root is a normal gateway: each of its navigation cards checks the actual destination with an explicit credential-free HEAD probe, and navigates to GPT Sites only on a verified 200 HTML response marker. A timeout, CORS failure, redirect or non-success uses the independent local URL. No background polling. The gateway itself and direct search results use the Git canonical URLs; healthy GPT displays remain optional. To
+GitHub Actions runs after relevant main changes, weekly, and manually. The public root is a normal gateway: each navigation card links directly to the GitHub Pages destination. No probes, redirects to legacy hosting, or background polling. To
 publish native GPT Sites, first ensure the current project/edition/audience
 matches the last published state, stage changed site(s) from the same Git
 commit, run the native tests/build, push through Sites' authorized source
@@ -39,3 +39,6 @@ See repository [AGENTS.md](../../AGENTS.md). A change is not complete until its 
 
 ## Runtime資材倉庫の参照
 [Runtime公開資材倉庫](https://github.com/nlcws/runtime-public-archive) の固定コミットとツリーSHA・件数・サイズを `warehouse-lock.json` に記録。公開ビルド・索引検査・ネイティブ反映はいずれも `warehouse_mount.py` で一時的な合成ビューを作り、公開URL・配布ファイル・ネイティブ用ツリーを維持する。元リポジトリを変更せず、合成コミットはpushしない。倉庫の更新時は新コミット・各ツリーのSHA、安定版JSONの一致、サイト索引を確認してから固定参照を更新する。停止時は最後の正常公開が残る。
+
+## Git-only publication (2027-01-02)
+GPT Sites general public access is retired. All current public links and share URLs, active AI discovery indexes, and article HTML links are rendered to the GitHub Pages counterpart. Raw Runtime ZIPs/TXT and original note article source are unchanged. Legacy origin identifiers are retained only for source mapping and provenance; derived indexes record both source and public hashes. Native Sites staging remains a historical recovery path and is not part of the normal publishing workflow.

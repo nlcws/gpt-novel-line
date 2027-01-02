@@ -16,23 +16,23 @@ GPT小説執筆ライン公開棚の索引です。
 
 この公開棚は、小説制作を実験場として運用している **AIエージェント / マルチエージェント / AI Runtime** の公開資料置き場です。
 
-GitHubは公開玄関とRuntimeミラーを置く棚です。現行Runtime本体の正本導線は、オンラインの [Runtime Public Shelf](https://runtime-public-archive.harmoniets.chatgpt.site/) を優先してください。
+GitHubは公開玄関とRuntimeミラーを置く棚です。現行Runtime本体の正本導線は、オンラインの [Runtime Public Shelf](https://nlcws.github.io/gpt-novel-line/runtime-public-archive/) を優先してください。
 
 ## 初めて来た方
 
 - [README.md](README.md)  
   人間向けの玄関。何を作っているのか、何に使えるのかを最初に説明します。
 
-- [GPT小説執筆ライン ポータル](https://gpt-novel-line-portal.harmoniets.chatgpt.site/)  
+- [GPT小説執筆ライン ポータル](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/)
   作品、公開方針、概念説明、Runtime公開棚への総合入口。
 
-- [Runtime Public Shelf](https://runtime-public-archive.harmoniets.chatgpt.site/)  
+- [Runtime Public Shelf](https://nlcws.github.io/gpt-novel-line/runtime-public-archive/)
   現行Runtimeを使うための公開棚。`START_HERE_ONLINE_RUNTIME.txt` から開始します。
 
 - [Runtime Family Catalog](RUNTIME_FAMILY_CATALOG.md)  
   GPT小説執筆ライン、絵師さん / IM80、司書さん / BL90、Vault Runtime / 豆金庫の用途別索引。
 
-- [Public Release Policy](https://gpt-novel-line-portal.harmoniets.chatgpt.site/public-release-policy)  
+- [Public Release Policy](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy/)
   利用・改変・再配布・商用利用・作者表記などの公開方針。
 
 - [note](https://note.com/gpt_novel_line)  
@@ -42,7 +42,7 @@ GitHubは公開玄関とRuntimeミラーを置く棚です。現行Runtime本体
 
 現行Runtimeはオンライン棚を優先します。
 
-- Runtime Public Shelf: https://runtime-public-archive.harmoniets.chatgpt.site/
+- Runtime Public Shelf: https://nlcws.github.io/gpt-novel-line/runtime-public-archive/
 - Current layer: `400番台`
 - Preserved layer: `300番台`
 
@@ -83,16 +83,16 @@ GitHubの `RUNTIME_ZIP/` と `RUNTIME/` は、2026-09-01時点で現行Runtime�
 | SP00 / ナル | 話パック切り出し・梱包 |
 | MT00_BOOTSTRAP_EA / エーア | 新規Project初期配置 |
 
-現行正本は [Runtime Public Shelf](https://runtime-public-archive.harmoniets.chatgpt.site/) を優先してください。
+現行正本は [Runtime Public Shelf](https://nlcws.github.io/gpt-novel-line/runtime-public-archive/) を優先してください。
 
 ## 用途別公開Runtime
 
 | 用途 | Runtime | 現行導線 |
 | --- | --- | --- |
-| 小説制作 | GPT小説執筆ライン | https://gpt-novel-line-portal.harmoniets.chatgpt.site/ |
-| 画像生成・画像編集 | 絵師さん / IM80 | https://ai-image-runtime.harmoniets.chatgpt.site/ |
-| 非創作・業務整理 | 司書さん / BL90 | https://business-librarian-runtime.harmoniets.chatgpt.site/ |
-| 保護・整合性・復旧 | Vault Runtime / 豆金庫 | https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/VAULT_RUNTIME_v002.zip |
+| 小説制作 | GPT小説執筆ライン | https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/ |
+| 画像生成・画像編集 | 絵師さん / IM80 | https://nlcws.github.io/gpt-novel-line/ai-image-runtime/ |
+| 非創作・業務整理 | 司書さん / BL90 | https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/ |
+| 保護・整合性・復旧 | Vault Runtime / 豆金庫 | https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/downloads/VAULT_RUNTIME_v002.zip |
 
 詳細は [RUNTIME_FAMILY_CATALOG.md](RUNTIME_FAMILY_CATALOG.md) を参照してください。
 
@@ -123,7 +123,7 @@ GitHubの `RUNTIME_ZIP/` と `RUNTIME/` は、2026-09-01時点で現行Runtime�
 
 **Free Runtime. Free Use. No Attribution Required. Use at Your Own Responsibility.**
 
-公開方針の詳細は [Public Release Policy](https://gpt-novel-line-portal.harmoniets.chatgpt.site/public-release-policy) を参照してください。
+公開方針の詳細は [Public Release Policy](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy/) を参照してください。
 
 ## 注意
 

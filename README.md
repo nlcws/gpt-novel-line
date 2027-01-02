@@ -2,7 +2,7 @@
 
 **公式サイト・総合玄関：** [GPT Novel Line](https://nlcws.github.io/gpt-novel-line/) ／ [教育](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/) ／ [AI向け索引](https://nlcws.github.io/gpt-novel-line/llms.txt)
 
-GitHub Pagesを検索・公開の正規入口とし、GPT Sitesは閲覧用の併設公開先です。Runtimeの採用版・配布原本は下記の現行配布記録を参照してください。
+GitHub Pagesを唯一の公開・閲覧先とします。GPT Sites側の一般公開は終了方針。Runtimeの採用版・配布原本は下記の現行配布記録を参照してください。
 
 **レポジトリ構成：** このリポジトリ＝サイト・記事・公開索引・生成コード ／ [Runtime公開資材倉庫](https://github.com/nlcws/runtime-public-archive)＝実体・ZIP・検証資料 ／ [Skill部品庫](https://github.com/nlcws/skill-chain-registry)。公開サイトURLは不変。倉庫はビルド時に固定コミットを参照。旧Gitパスの履歴は[移管直前コミット](https://github.com/nlcws/gpt-novel-line/tree/6e6d9bab393435358daac356a79a22c5d6ed53c8)に保持。
 
@@ -67,7 +67,7 @@ Runtime本体の公開資料入口は [Runtime Public Shelf](https://nlcws.githu
 | GPT小説執筆ライン | https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/ |
 | 絵師さん / IM80 | https://nlcws.github.io/gpt-novel-line/ai-image-runtime/ |
 | 司書さん / BL90 | https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/ |
-| Vault Runtime / 豆金庫 | https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/VAULT_RUNTIME_v002.zip |
+| Vault Runtime / 豆金庫 | https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/downloads/VAULT_RUNTIME_v002.zip |
 
 一覧とchecksumは [RUNTIME_FAMILY_CATALOG.md](RUNTIME_FAMILY_CATALOG.md) にまとめています。Runtime Public Shelf側の機械可読一覧は `runtime-family-catalog.json` / `runtime-family-catalog.txt` を参照してください。
 
@@ -101,7 +101,7 @@ Runtime本体の公開資料入口は [Runtime Public Shelf](https://nlcws.githu
 
 ## Runtimeの役割
 
-Runtime群はキャラクター紹介ではなく、責務分離のために分かれています。現行正本と版は [Runtime Public Shelf](https://runtime-public-archive.harmoniets.chatgpt.site/) を優先してください。
+Runtime群はキャラクター紹介ではなく、責務分離のために分かれています。現行正本と版は [Runtime Public Shelf](https://nlcws.github.io/gpt-novel-line/runtime-public-archive/) を優先してください。
 
 | Runtime | 役割 |
 | --- | --- |
@@ -149,12 +149,12 @@ GPT小説執筆ラインは小説制作を主な実験場にしていますが�
 
 ## 公開サイト
 
-- Portal: https://gpt-novel-line-portal.harmoniets.chatgpt.site/
-- AI Agent Operations: https://ai-agent-operations.harmoniets.chatgpt.site/
-- AI Image Runtime: https://ai-image-runtime.harmoniets.chatgpt.site/
-- Business Librarian Runtime: https://business-librarian-runtime.harmoniets.chatgpt.site/
-- Runtime Public Shelf: https://runtime-public-archive.harmoniets.chatgpt.site/
-- Public Release Policy: https://gpt-novel-line-portal.harmoniets.chatgpt.site/public-release-policy
+- Portal: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/
+- AI Agent Operations: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/
+- AI Image Runtime: https://nlcws.github.io/gpt-novel-line/ai-image-runtime/
+- Business Librarian Runtime: https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/
+- Runtime Public Shelf: https://nlcws.github.io/gpt-novel-line/runtime-public-archive/
+- Public Release Policy: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy/
 - note: https://note.com/gpt_novel_line
 
 ## 非公式プロジェクト
