@@ -57,4 +57,17 @@ class TestMirror(unittest.TestCase):
             self.assertIn(sync.norm(a.get('data-primary')).split('/')[2], {x.split('/')[2] for x in sync.ORIGINS})
         self.assertEqual(doc.xpath('//a[@data-primary="'+sync.OPS+'/education"]/@href'),[sync.ROOT+'ai-agent-operations/education/'])
         self.assertNotIn('ミラー',html.tostring(doc,encoding='unicode'))
+        self.assertEqual(doc.xpath('//link[@rel="icon"]/@href'),[sync.ROOT+'gateway-icon.svg'])
+        self.assertEqual(doc.xpath('//header//img/@src'),[sync.ROOT+'gateway-icon.svg'])
+        share=doc.xpath('//*[@id="gateway-share"]')[0]
+        self.assertEqual(share.get('data-url'),sync.HOSTS['mirror_base'])
+        from urllib.parse import urlsplit,parse_qs
+        intent=urlsplit(share.xpath('.//a/@href')[0])
+        self.assertEqual(intent.netloc,'x.com')
+        self.assertEqual(parse_qs(intent.query)['url'],[sync.HOSTS['mirror_base']])
+        self.assertEqual(share.xpath('.//button/@data-share'),['native','intro','link'])
+        with tempfile.TemporaryDirectory() as d:
+            out=pathlib.Path(d)
+            sync.index_pages(out,set(),{},dict.fromkeys(sync.SLUGS,'test'))
+            self.assertEqual((out/'gateway-icon.svg').read_bytes(),pathlib.Path(sync.__file__).with_name('gateway-icon.svg').read_bytes())
 if __name__=='__main__':unittest.main()

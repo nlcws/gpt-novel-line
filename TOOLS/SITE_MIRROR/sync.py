@@ -182,6 +182,7 @@ def esc(s):
 def index_pages(out,known,records,labels):
     from gateway import render
     (out/'index.html').write_bytes(render(HOSTS))
+    (out/'gateway-icon.svg').write_bytes(pathlib.Path(__file__).with_name('gateway-icon.svg').read_bytes())
     # Search Console ownership proof supplied by the site owner; preserve exact 53 bytes.
     (out/'google0745a3033158a745.html').write_bytes(b'google-site-verification: google0745a3033158a745.html')
     by={s:[] for s in SLUGS}

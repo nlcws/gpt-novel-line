@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>GPT Novel Line 総合玄関</title>
+  <rect width="64" height="64" rx="13" fill="#163e43"/>
+  <rect x="9" y="10" width="13" height="19" rx="3" fill="#97d5cb"/>
+  <rect x="25.5" y="10" width="13" height="19" rx="3" fill="#c7e9b2"/>
+  <rect x="42" y="10" width="13" height="19" rx="3" fill="#e3b0a5"/>
+  <rect x="9" y="35" width="13" height="19" rx="3" fill="#edbd9d"/>
+  <rect x="25.5" y="35" width="13" height="19" rx="3" fill="#b6d5a8"/>
+  <rect x="42" y="35" width="13" height="19" rx="3" fill="#9bc4e4"/>
+</svg>
