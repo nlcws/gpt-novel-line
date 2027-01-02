@@ -1,10 +1,11 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 import { operationsSocial } from "../social-metadata";
 const base="https://ai-agent-operations.harmoniets.chatgpt.site";
 export const metadata:Metadata={
  title:"お問い合わせ｜AIエージェント運用設計",
  description:"公開サイト、教材、Runtime配布物に関するお問い合わせの共通窓口です。",
- alternates:{canonical:base+"/contact"},
+ alternates:{canonical: publicCanonical("ai-agent-operations", "/contact") },
  openGraph:{title:"お問い合わせ｜AIエージェント運用設計",description:"公開サイト、教材、Runtime配布物に関するお問い合わせの共通窓口です。",url:base+"/contact",type:"website",images:[operationsSocial]},
  twitter:{card:"summary_large_image",title:"お問い合わせ｜AIエージェント運用設計",description:"公開サイト、教材、Runtime配布物に関するお問い合わせの共通窓口です。",images:[{url:operationsSocial.url,alt:operationsSocial.alt}]},
 };

@@ -1,3 +1,4 @@
+import { publicCanonical } from "../../public-canonical";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { workShelves } from "../data";
@@ -26,7 +27,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps) {
   const { slug } = await params;
   const work = workShelves.find((item) => item.slug === slug);
-  return work ? { title: `${work.title} | GPT小説執筆ライン`, description: publicDescriptions[slug] ?? work.summary } : {};
+  return work ? { title: `${work.title} | GPT小説執筆ライン`, description: publicDescriptions[slug] ?? work.summary, alternates: { canonical: publicCanonical("gpt-novel-line-portal", "/works/" + slug) } } : {};
 }
 
 export default async function WorkDetailPage({ params }: PageProps) {

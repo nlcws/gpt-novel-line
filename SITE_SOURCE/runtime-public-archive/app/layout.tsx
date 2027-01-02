@@ -1,3 +1,4 @@
+import { publicCanonical } from "./public-canonical";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -18,7 +19,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://runtime-public-archive.harmoniets.chatgpt.site/"),
-  alternates: { canonical: "/" },
+  alternates: { canonical: publicCanonical("runtime-public-archive", "/") },
   robots: { index: true, follow: true },
   title: "AI Runtimeの配布・仕様・原文資料｜Runtime Public Archive",
   description:

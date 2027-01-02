@@ -1,8 +1,9 @@
+import { publicCanonical } from "../../public-canonical";
 import type { Metadata } from "next";
 import { bottomUp, noteArticle } from "../reading-routes";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "https://ai-agent-operations.harmoniets.chatgpt.site/articles/bottom-up" },
+  alternates: { canonical: publicCanonical("ai-agent-operations", "/articles/bottom-up") },
   title: "Bottom-upを第1回から読む | AIエージェント運用設計",
   description: "仕事の切り分けから受け渡し、検収、保守まで。設計さんとBottom-up全11回の原典を順に読む案内。",
 };

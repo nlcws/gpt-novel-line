@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "OAI-SearchBot", allow: "/" },
       { userAgent: "ChatGPT-User", allow: "/" },
     ],
-    sitemap: "https://ai-agent-operations.harmoniets.chatgpt.site/sitemap.xml",
+    sitemap: "https://nlcws.github.io/gpt-novel-line/sitemap.xml",
   };
 }

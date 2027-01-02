@@ -1,6 +1,7 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 const origin = "https://ai-agent-operations.harmoniets.chatgpt.site";
-const canonical = origin + "/ai-split-workbench";
+const canonical = publicCanonical("ai-agent-operations", "/ai-split-workbench");
 const download = "/ai-split-workbench/downloads/ASW_extension_v1.1.7.zip";
 const previousDownload = "/ai-split-workbench/downloads/ASW_extension_v1.0.2.zip";
 const source = "https://github.com/nlcws/gpt-novel-line/tree/main/TOOLS/AI_SPLIT_WORKBENCH";

@@ -1,3 +1,4 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 
 const lifecycleRules = [
@@ -24,7 +25,7 @@ const namingRules = [
 export const metadata: Metadata = {
   title: "File Lifecycle｜AIエージェント運用設計",
   description: "ChatGPT LibraryやProjectへ置いたファイルを、置く、読む、捨てる工程に分けて扱う長期運用ルール。",
-  alternates: { canonical: "/file-lifecycle" },
+  alternates: { canonical: publicCanonical("ai-agent-operations", "/file-lifecycle") },
 };
 
 export default function FileLifecyclePage() {

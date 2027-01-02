@@ -1,3 +1,4 @@
+import { publicCanonical } from "../../../public-canonical";
 import Link from "next/link";
 import index from "../../index-data/verification-materials/writing-engine-verification-extracted.json";
 
@@ -33,7 +34,7 @@ function formatBytes(size: number) {
 }
 
 export const metadata = {
-  alternates: { canonical: "/works/verification-materials/writing-engine-verification" },
+  alternates: { canonical: publicCanonical("gpt-novel-line-portal", "/works/verification-materials/writing-engine-verification") },
   title: "執筆エンジン検証 / 展開済み話パック | GPT小説執筆ライン ポータル",
   description:
     "検証素材棚の執筆エンジン検証配下に、検証で使った話パックrootのみを展開した公開入口。",

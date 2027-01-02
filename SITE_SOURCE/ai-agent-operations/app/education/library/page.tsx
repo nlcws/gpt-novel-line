@@ -1,3 +1,4 @@
+import { publicCanonical } from "../../public-canonical";
 import type { Metadata } from "next";
 import { educationSocial } from "../../social-metadata";
 import { modules, evidence, teaching, moduleNotes, expressionRuntime } from "../education-materials";
@@ -6,7 +7,7 @@ import CopyPrompt from "../copy-prompt";
 export const metadata:Metadata={
  title:"AI運用・統治・構築・検証の教材と記事｜AIと仕事をつくる",
  description:"03以降の単体解説TXT11本、公開記事由来の98本の解説用TXT。用途別に探して、必要な教材だけAIに渡す。",
- alternates:{canonical:"https://ai-agent-operations.harmoniets.chatgpt.site/education/library"},
+ alternates:{canonical: publicCanonical("ai-agent-operations", "/education/library") },
  openGraph:{type:"website",locale:"ja_JP",siteName:"AIエージェント運用設計",url:"https://ai-agent-operations.harmoniets.chatgpt.site/education/library",title:"AI運用・統治・構築・検証の教材と記事｜AIと仕事をつくる",description:"03以降の単体解説TXT11本、公開記事由来の98本の解説用TXT。用途別に探して、必要な教材だけAIに渡す。",images:[educationSocial]},
  twitter:{card:"summary_large_image",title:"AI運用・統治・構築・検証の教材と記事｜AIと仕事をつくる",description:"03以降の単体解説TXT11本、公開記事由来の98本の解説用TXT。用途別に探して、必要な教材だけAIに渡す。",images:[{url:educationSocial.url,alt:educationSocial.alt}]}
 };

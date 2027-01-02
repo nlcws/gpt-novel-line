@@ -1,3 +1,4 @@
+import { publicCanonical } from "../../public-canonical";
 const magazineUrl = "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b";
 
 const episodes = [
@@ -18,7 +19,7 @@ const episodes = [
 export const metadata = {
   title: "PARA:DICE | GPT小説執筆ライン",
   description: "PARA:DICE Foundation編 EP001〜EP012の公開本文一覧。",
-  alternates: { canonical: "/works/paradice" },
+  alternates: { canonical: publicCanonical("gpt-novel-line-portal", "/works/paradice") },
 };
 
 export default function ParadicePage() {

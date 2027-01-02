@@ -1,3 +1,4 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { firstUseFiles } from "../components/quick-start";
@@ -7,7 +8,7 @@ const runtimeUrl = "https://runtime-public-archive.harmoniets.chatgpt.site";
 export const metadata: Metadata = {
   title: "使う | GPT小説執筆ライン",
   description: "やりたい小説制作の作業から、使うRuntimeを選ぶ入口。",
-  alternates: { canonical: "/start" },
+  alternates: { canonical: publicCanonical("gpt-novel-line-portal", "/start") },
 };
 
 const tasks = [

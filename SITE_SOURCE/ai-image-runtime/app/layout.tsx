@@ -1,3 +1,4 @@
+import { publicCanonical } from "./public-canonical";
 import type { Metadata } from "next";
 import "./globals.css";
 import "./network-nav.css";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "AI画像生成・画像編集・キャラクター設定の管理｜絵師さん / IM80",
   description: "キャラクターの参照画像や文章設定を管理し、画像生成・画像編集・生成前確認・採用済み画像の管理・移管を分けるチャットAI用Runtime。現行IM80 v013と初回投入セットを公開。",
-  alternates: { canonical: siteUrl },
+  alternates: { canonical: publicCanonical("ai-image-runtime", "/") },
   robots: { index: true, follow: true },
   openGraph: {
     type: "website", locale: "ja_JP", url: siteUrl, siteName: "AI画像生成・画像編集Runtime",

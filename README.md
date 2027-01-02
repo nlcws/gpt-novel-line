@@ -1,5 +1,9 @@
 # GPT小説執筆ライン
 
+**公式サイト・総合玄関：** [GPT Novel Line](https://nlcws.github.io/gpt-novel-line/) ／ [教育](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/) ／ [AI向け索引](https://nlcws.github.io/gpt-novel-line/llms.txt)
+
+GitHub Pagesを検索・公開の正規入口とし、GPT Sitesは閲覧用の併設公開先です。Runtimeの採用版・配布原本は下記の現行配布記録を参照してください。
+
 **ブラウザ拡張：** [AI Split Workbench v1.1.7（Chrome分割表示・参照転送・画像確認／手動配布）](TOOLS/AI_SPLIT_WORKBENCH/)
 
 ## 2026-12-30 年末安定版（現行配布）
@@ -32,10 +36,10 @@ GPT小説執筆ラインは、小説制作から生まれた公開プロジェ�
 
 | 目的 | 入口 |
 | --- | --- |
-| 全体を人間向けに見る | [GPT小説執筆ライン ポータル](https://gpt-novel-line-portal.harmoniets.chatgpt.site/) |
-| Runtime本体を読む・使う | [Runtime Public Shelf](https://runtime-public-archive.harmoniets.chatgpt.site/) |
+| 全体を人間向けに見る | [GPT Novel Line 総合玄関](https://nlcws.github.io/gpt-novel-line/) |
+| Runtime本体を読む・使う | [Runtime Public Shelf](https://nlcws.github.io/gpt-novel-line/runtime-public-archive/) |
 | 用途別Runtimeを見る | [Runtime Family Catalog](RUNTIME_FAMILY_CATALOG.md) |
-| 自由利用・改変・再配布の方針を見る | [Public Release Policy](https://gpt-novel-line-portal.harmoniets.chatgpt.site/public-release-policy) |
+| 自由利用・改変・再配布の方針を見る | [Public Release Policy](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy/) |
 | 運用メモや記事を読む | [note](https://note.com/gpt_novel_line) |
 | GitHub上の公開資料を見る | このリポジトリ |
 
@@ -45,7 +49,7 @@ GPT小説執筆ラインは、小説制作から生まれた公開プロジェ�
 
 ## 現在のRuntime導線
 
-Runtime本体の現在の正本導線は、オンラインの [Runtime Public Shelf](https://runtime-public-archive.harmoniets.chatgpt.site/) を優先します。GitHub側にも現行Runtime束をミラーとして置き、内容を参照できるようにしています。
+Runtime本体の公開資料入口は [Runtime Public Shelf](https://nlcws.github.io/gpt-novel-line/runtime-public-archive/) です。採用版は上の年末安定版の配布記録で確認できます。次は過去の公開状態です。
 
 2026-09-01時点でオンライン棚では、`ACTIVE_LAYER_DEFAULT: 400番台`、`RUNTIME_LAYERS: 400番台 / 300番台` が確認できます。
 
@@ -58,9 +62,9 @@ GitHub内では、ZIP本体を [`RUNTIME_ZIP/`](RUNTIME_ZIP/) に、展開済み
 
 | Family | Portal / Download |
 | --- | --- |
-| GPT小説執筆ライン | https://gpt-novel-line-portal.harmoniets.chatgpt.site/ |
-| 絵師さん / IM80 | https://ai-image-runtime.harmoniets.chatgpt.site/ |
-| 司書さん / BL90 | https://business-librarian-runtime.harmoniets.chatgpt.site/ |
+| GPT小説執筆ライン | https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/ |
+| 絵師さん / IM80 | https://nlcws.github.io/gpt-novel-line/ai-image-runtime/ |
+| 司書さん / BL90 | https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/ |
 | Vault Runtime / 豆金庫 | https://business-librarian-runtime.harmoniets.chatgpt.site/downloads/VAULT_RUNTIME_v002.zip |
 
 一覧とchecksumは [RUNTIME_FAMILY_CATALOG.md](RUNTIME_FAMILY_CATALOG.md) にまとめています。Runtime Public Shelf側の機械可読一覧は `runtime-family-catalog.json` / `runtime-family-catalog.txt` を参照してください。

@@ -38,7 +38,10 @@
       "app/shared-footer.tsx",
       "app/network-nav.tsx",
       "app/network-nav.css",
-      "worker/public-gateway.ts"
+      "worker/public-gateway.ts",
+      "app/public-canonical.ts"
     ]
-  }
+  },
+  "search_primary": "github-pages",
+  "display_preference": "gpt-sites-when-healthy"
 }

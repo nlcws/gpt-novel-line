@@ -1,7 +1,8 @@
+import { publicCanonical } from "../public-canonical";
 import Link from "next/link";
 
 export const metadata = {
-  alternates: { canonical: "/works" },
+  alternates: { canonical: publicCanonical("gpt-novel-line-portal", "/works") },
   title: "作品 | GPT小説執筆ライン",
   description: "GPT小説執筆ラインから生まれた作品を読む入口。",
 };

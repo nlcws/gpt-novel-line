@@ -53,7 +53,7 @@ test("renders the public concept and named implementation", async () => {
   assert.match(html, /application\/ld\+json/);
   assert.match(html, /スマートフォン用ページ内ナビゲーション/);
   assert.doesNotMatch(html, /アカデミー/);
-  assert.match(html, /<link rel="canonical" href="https:\/\/ai-agent-operations\.harmoniets\.chatgpt\.site\/"/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/nlcws\.github\.io\/gpt-novel-line\/ai-agent-operations\/"/);
 });
 
 test("renders the generic infrastructure detail pages", async () => {

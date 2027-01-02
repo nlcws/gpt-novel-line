@@ -1,3 +1,4 @@
+import { publicCanonical } from "./public-canonical";
 import type { Metadata } from "next";
 import "./globals.css";
 import "./network-nav.css";
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   description:
     "企業・チームの既存業務情報を検索・実読・確認し、保留や確認済み状態を分けて整理するAI業務運用Runtime。現行配布BL90 v008接続候補と旧v004セットを区別して案内。",
   alternates: {
-    canonical: "/",
+    canonical: publicCanonical("business-librarian-runtime", "/") ,
   },
   openGraph: {
     type: "website",

@@ -39,6 +39,10 @@ const removedArchivePaths = new Set([
 const worker = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
+    if (url.origin === "https://runtime-public-archive.harmoniets.chatgpt.site" && url.pathname === "/sitemap.xml" && (request.method === "GET" || request.method === "HEAD")) {
+      return Response.redirect("https://nlcws.github.io/gpt-novel-line/runtime-public-archive/sitemap.xml", 302);
+    }
+
 
     if (removedArchivePaths.has(url.pathname)) {
       return new Response("Not found\n", {

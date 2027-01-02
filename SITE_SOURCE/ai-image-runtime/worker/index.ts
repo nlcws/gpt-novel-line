@@ -29,6 +29,10 @@ interface ExecutionContext {
 const worker = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
+    if (url.origin === "https://ai-image-runtime.harmoniets.chatgpt.site" && url.pathname === "/sitemap.xml" && (request.method === "GET" || request.method === "HEAD")) {
+      return Response.redirect("https://nlcws.github.io/gpt-novel-line/ai-image-runtime/sitemap.xml", 302);
+    }
+
 
     if (url.pathname === "/google0745a3033158a745.html") {
       return new Response("google-site-verification: google0745a3033158a745.html\n", {

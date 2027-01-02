@@ -41,7 +41,7 @@ test("renders the image runtime portal and downloads", async () => {
 
   assert.match(html, /ai-agent-operations\.harmoniets\.chatgpt\.site/);
   assert.match(html, /application\/ld\+json/);
-  assert.match(html, /<link rel="canonical" href="https:\/\/ai-image-runtime\.harmoniets\.chatgpt\.site\/"/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/nlcws\.github\.io\/gpt-novel-line\/ai-image-runtime\/"/);
 });
 
 test("publishes AI discovery files", async () => {

@@ -1,3 +1,4 @@
+import { publicCanonical } from "../../../public-canonical";
 import type { Metadata } from "next";
 import record from "../../../../public/articles/pw90-skill-chain.json";
 
@@ -5,7 +6,7 @@ const origin = "https://ai-agent-operations.harmoniets.chatgpt.site";
 export const metadata: Metadata = {
   title: "PW90を13のSkillシェルから読む | 複数Skill連鎖の実例",
   description: "執筆さんのSkill梱包版を分解し、依存・経路・権限・成果物・停止の境界を、実ファイルへ対応づける。",
-  alternates: { canonical: `${origin}/articles/skill-chain/pw90` },
+  alternates: { canonical: publicCanonical("ai-agent-operations", "/articles/skill-chain/pw90") },
 };
 
 const roles: Record<string, string> = {

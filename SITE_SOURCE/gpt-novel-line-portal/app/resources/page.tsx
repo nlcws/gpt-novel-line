@@ -1,8 +1,9 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 import {setupDownloads,runtimeLayerRoutes,externalPublicLinks} from "../links/data";
 const hub="https://ai-agent-operations.harmoniets.chatgpt.site";
 const archive="https://runtime-public-archive.harmoniets.chatgpt.site";
-export const metadata:Metadata={title:"資料・公開リンク | GPT小説執筆ライン",description:"小説制作の検証資料、Runtime配布正本、初期配置保存層、工程解説、作品外部公開先を一か所から確認。",alternates:{canonical:"/resources"}};
+export const metadata:Metadata={title:"資料・公開リンク | GPT小説執筆ライン",description:"小説制作の検証資料、Runtime配布正本、初期配置保存層、工程解説、作品外部公開先を一か所から確認。",alternates:{canonical: publicCanonical("gpt-novel-line-portal", "/resources") }};
 const groups=[
  {id:"verification",title:"検証と実例を読む",links:[
  ["検証資料棚","/works/verification-materials","話レイヤー・比較・執筆エンジン・運用レポートへの入口。"],

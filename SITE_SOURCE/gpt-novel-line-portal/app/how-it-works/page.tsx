@@ -1,3 +1,4 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {conceptPages} from "../ja/concepts/data";
@@ -7,7 +8,7 @@ const operationsUrl = "https://ai-agent-operations.harmoniets.chatgpt.site";
 export const metadata: Metadata = {
   title: "仕組み | GPT小説執筆ライン",
   description: "設計・執筆・修正・移管を分けて長編制作を継続する仕組み。",
-  alternates: { canonical: "/how-it-works" },
+  alternates: { canonical: publicCanonical("gpt-novel-line-portal", "/how-it-works") },
 };
 
 const roles = [

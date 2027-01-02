@@ -1,10 +1,11 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 import { articles, articleOrigin, articleGroups } from "./data";
 
 export const metadata: Metadata = {
   title: "運用設計の記事・要綱 | AIエージェント運用設計",
   description: "定義正本、初心者教材、複数Skill連鎖、Bottom-up、構成工房の公開記事を用途から探す。",
-  alternates: { canonical: `${articleOrigin}/articles` },
+  alternates: { canonical: publicCanonical("ai-agent-operations", "/articles") },
 };
 
 export default function ArticlesPage() {

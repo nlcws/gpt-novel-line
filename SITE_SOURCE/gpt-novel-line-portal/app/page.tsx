@@ -1,3 +1,4 @@
+import { publicCanonical } from "./public-canonical";
 import type { Metadata } from "next";
 import Link from "next/link";
 import QuickStart from "./components/quick-start";
@@ -6,7 +7,7 @@ const runtimeUrl = "https://runtime-public-archive.harmoniets.chatgpt.site";
 const operationsUrl = "https://ai-agent-operations.harmoniets.chatgpt.site";
 const noteUrl = "https://note.com/gpt_novel_line";
 
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+export const metadata: Metadata = { alternates: { canonical: publicCanonical("gpt-novel-line-portal", "/") } };
 
 const problems = [
   "途中で設定や条件が薄れる",

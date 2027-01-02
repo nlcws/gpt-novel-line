@@ -1,3 +1,4 @@
+import { publicCanonical } from "../../public-canonical";
 import {socialImage} from "../../social-image";
 const runtimeUrl="https://runtime-public-archive.harmoniets.chatgpt.site";
 const runtimes = [
@@ -44,7 +45,7 @@ const runtimes = [
     href: "/works/runtime-infra",
   },
 ];
-export const metadata={title:"GPT Novel Line | English fiction workflow guide",description:"An English guide to GPT Novel Line's role-separated fiction workflow and the current runtime distribution.",alternates:{canonical:"/en/runtime",languages:{en:"/en/runtime",ja:"/how-it-works","x-default":"/en/runtime"}},openGraph:{images:[socialImage],title:"GPT Novel Line | English fiction workflow guide",description:"Story design, prose drafting, revision and handoff. Read the canonical runtime archive before use.",url:"/en/runtime",type:"website"}};
+export const metadata={title:"GPT Novel Line | English fiction workflow guide",description:"An English guide to GPT Novel Line's role-separated fiction workflow and the current runtime distribution.",alternates:{canonical: publicCanonical("gpt-novel-line-portal", "/en/runtime") ,languages:{en:publicCanonical("gpt-novel-line-portal", "/en/runtime"),ja:publicCanonical("gpt-novel-line-portal", "/how-it-works"),"x-default":publicCanonical("gpt-novel-line-portal", "/en/runtime")}},openGraph:{images:[socialImage],title:"GPT Novel Line | English fiction workflow guide",description:"Story design, prose drafting, revision and handoff. Read the canonical runtime archive before use.",url:"/en/runtime",type:"website"}};
 export default function EnglishRuntimePage(){return <main className="portal-main" lang="en">
  <header className="page-hero page-shell"><p className="section-kicker">ENGLISH GUIDE</p><h1>GPT Novel Line</h1><p>A role-separated AI workflow for human-led long-form fiction. Story design, drafting, revision and transfer are distinct tasks. The human author retains creative and publication decisions.</p></header>
  <section className="page-section page-shell split-section"><div><h2>Current distribution</h2></div><div className="reading-copy"><p>The current selected distribution is the 0000 stable release dated 2026-12-30. The 400 and 300 layers are preserved historical sets. The selection does not change internal CANDIDATE, beta or HOLD labels. The verified 400-layer fiction Quick Start is not an installation recipe for 0000.</p><p>Read the source files, manifest and read order before using a runtime. This page is an English guide, not the canonical runtime source.</p><div className="inline-links"><a href={runtimeUrl+"/#current-downloads"}>Runtime Public Archive</a><a href={runtimeUrl+"/stable-release-20261230.json"}>Selected ZIPs and SHA-256</a></div></div></section>

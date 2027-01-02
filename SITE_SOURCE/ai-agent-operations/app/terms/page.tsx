@@ -1,7 +1,8 @@
+import { publicCanonical } from "../public-canonical";
 import type {Metadata} from "next";
 import {operationsSocial} from "../social-metadata";
 const base="https://ai-agent-operations.harmoniets.chatgpt.site";
-const canonical=base+"/terms";
+const canonical = publicCanonical("ai-agent-operations", "/terms");
 export const metadata:Metadata={
  title:"AI運用の用語対照表｜AIエージェント運用設計",
  description:"一般的なAIエージェント運用用語と、GPT小説執筆ラインの制作現場で使う呼び方・担当Runtimeを対応づける用語対照表。",

@@ -1,9 +1,10 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "保護・保全サービス｜AIエージェント運用設計",
   description: "重要な対象だけを明示権限、段階更新、完全性検査、復旧可能な状態で守る保護・保管・受付・搬送の設計。",
-  alternates: { canonical: "/protection-and-custody" },
+  alternates: { canonical: publicCanonical("ai-agent-operations", "/protection-and-custody") },
 };
 
 export default function ProtectionAndCustody() {

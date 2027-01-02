@@ -1,3 +1,4 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 import { educationSocial } from "../social-metadata";
 import { course, materials, why, practical, advanced, articleCatalog } from "./data";
@@ -8,7 +9,7 @@ import WellIllustration from "./well-illustration";
 export const metadata:Metadata = {
   title:"AIの使い方を基礎から学ぶ｜AIと仕事をつくる・教育教材",
   description:"ChatGPTなど普段のAIと学ぶ初心者向け教材。AIの間違いへの気づき、指示の出し方、出力の確認、創作の実習、運用設計と検証の解説をTXT・ZIPで公開。",
-  alternates:{canonical:"https://ai-agent-operations.harmoniets.chatgpt.site/education"},
+  alternates:{canonical: publicCanonical("ai-agent-operations", "/education") },
  openGraph:{type:"website",locale:"ja_JP",siteName:"AIエージェント運用設計",url:"https://ai-agent-operations.harmoniets.chatgpt.site/education",title:"AIの使い方を基礎から学ぶ｜AIと仕事をつくる・教育教材",description:"ChatGPTなど普段のAIと学ぶ初心者向け教材。AIの間違いへの気づき、指示の出し方、出力の確認、創作の実習、運用設計と検証の解説をTXT・ZIPで公開。",images:[educationSocial]},
  twitter:{card:"summary_large_image",title:"AIの使い方を基礎から学ぶ｜AIと仕事をつくる・教育教材",description:"ChatGPTなど普段のAIと学ぶ初心者向け教材。AIの間違いへの気づき、指示の出し方、出力の確認、創作の実習、運用設計と検証の解説をTXT・ZIPで公開。",images:[{url:educationSocial.url,alt:educationSocial.alt}]}
 };

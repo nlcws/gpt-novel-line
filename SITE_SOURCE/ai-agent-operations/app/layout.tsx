@@ -1,3 +1,4 @@
+import { publicCanonical } from "./public-canonical";
 import type { Metadata } from "next";
 import "./globals.css";
 import "./network-nav.css";
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "AIエージェント運用設計｜チャットAIの使い方・業務フロー・教育",
   description: "AIの使い方を基礎から学ぶ教材、チャットAIの役割分担・作業手順・情報管理・停止条件・検証の設計と、小説・画像制作・業務整理の公開実装を紹介します。",
-  alternates: { canonical: siteUrl },
+  alternates: { canonical: publicCanonical("ai-agent-operations", "/") },
   robots: { index: true, follow: true },
   openGraph: {
     type: "website", locale: "ja_JP", url: siteUrl, siteName: "AIエージェント運用設計", images:[operationsSocial],

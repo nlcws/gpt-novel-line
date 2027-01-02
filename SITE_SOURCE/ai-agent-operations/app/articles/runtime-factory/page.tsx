@@ -1,8 +1,9 @@
+import { publicCanonical } from "../../public-canonical";
 import type { Metadata } from "next";
 import { noteArticle } from "../reading-routes";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory" },
+  alternates: { canonical: publicCanonical("ai-agent-operations", "/articles/runtime-factory") },
   title: "Runtimeを作るRuntime、構成工房 | AIエージェント運用設計",
   description: "Runtimeの製造・改修・検証・保守を担う構成工房について、公開記事への読書案内。",
 };

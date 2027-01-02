@@ -1,7 +1,8 @@
+import { publicCanonical } from "../public-canonical";
 import type {Metadata} from "next";
 import {operationsSocial} from "../social-metadata";
 const base="https://ai-agent-operations.harmoniets.chatgpt.site";
-const canonical=base+"/public-release-policy";
+const canonical = publicCanonical("ai-agent-operations", "/public-release-policy");
 export const metadata:Metadata={
  title:"利用条件・公開方針｜AIエージェント運用設計・公開サイト共通",
  description:"GPT小説執筆ライン、AIエージェント運用設計、教育、絵師さん、司書さん、Runtime Public Archiveの共通利用条件と既存の公開宣言。",

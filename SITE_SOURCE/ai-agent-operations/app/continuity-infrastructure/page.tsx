@@ -1,9 +1,10 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "継続運用基盤｜AIエージェント運用設計",
   description: "Projectの現在状態、担当、権限、監査を分離し、差分ではなく再開可能な全状態として次の環境へ移す運用基盤。",
-  alternates: { canonical: "/continuity-infrastructure" },
+  alternates: { canonical: publicCanonical("ai-agent-operations", "/continuity-infrastructure") },
 };
 
 export default function ContinuityInfrastructure() {

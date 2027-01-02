@@ -81,6 +81,8 @@ def finish(out):
    '元TXT・JSON・ZIPは原本のバイトを保持。HTML/CSSは表示用に変換した別物。sha256 は元ファイル、mirror_sha256 はミラー物。\n'
    'ファイルが見つからない場合は推測で補わず不足として示す。版・内部状態・採用条件は原資料のまま確認する。\n'
    '人間向け索引: https://nlcws.github.io/gpt-novel-line/mirror-index.html\n',encoding='utf-8')
+ from seo import apply
+ manifest['search_publication']=apply(out,rows)
  for u,m in rows.items():
   p=out/relpath(u);m['mirror_sha256']=sha(p.read_bytes())
   if u in records:m['label']=records[u]['label']

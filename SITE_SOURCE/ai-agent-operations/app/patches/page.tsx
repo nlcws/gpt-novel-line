@@ -1,3 +1,4 @@
+import { publicCanonical } from "../public-canonical";
 import type { Metadata } from "next";
 
 const publicWritingPatchUrl = "/patches/ds90-public-writing-core";
@@ -13,7 +14,7 @@ const patchPrinciples = [
 export const metadata: Metadata = {
   title: "Patch Extension｜AIエージェント運用設計",
   description: "AIエージェント運用設計で、基礎Runtimeを作り直さず用途別条件を外側に重ねる公開Patch一覧。",
-  alternates: { canonical: "/patches" },
+  alternates: { canonical: publicCanonical("ai-agent-operations", "/patches") },
 };
 
 export default function PatchesPage() {

@@ -1,5 +1,6 @@
+import { publicCanonical } from "../../public-canonical";
 import type { Metadata } from "next";
-const canonical = "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/privacy";
+const canonical = publicCanonical("ai-agent-operations", "/ai-split-workbench/privacy");
 export const metadata: Metadata = {
   title: "AI Split Workbench｜プライバシーポリシー / Privacy Policy",
   description: "AI Split Workbench v1.1.7（手動配布版）と v1.0.2（ストア審査提出版）が取り扱う情報、保存、転送、削除、限定利用に関する方針。Japanese and English.",

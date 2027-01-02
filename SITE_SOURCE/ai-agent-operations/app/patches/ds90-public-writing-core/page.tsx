@@ -1,3 +1,4 @@
+import { publicCanonical } from "../../public-canonical";
 import type { Metadata } from "next";
 
 const portalUrl = "https://gpt-novel-line-portal.harmoniets.chatgpt.site/";
@@ -28,7 +29,7 @@ const outputs = [
 export const metadata: Metadata = {
   title: "DS90.PUBLIC_WRITING.CORE｜Patch Extension",
   description: "AIエージェント運用設計から派生した公開文章用Patch。マウント存在だけでは起動せず、非フィクション公開文章の条件を狭く固定する。",
-  alternates: { canonical: "/patches/ds90-public-writing-core" },
+  alternates: { canonical: publicCanonical("ai-agent-operations", "/patches/ds90-public-writing-core") },
 };
 
 export default function Ds90PublicWritingPatchPage() {
