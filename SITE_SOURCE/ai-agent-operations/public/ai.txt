@@ -61,6 +61,9 @@ AI運用設計は広い概念です。Chat AI Runtime Overlayは、既存のチ�
 
 - 定義正本: https://note.com/gpt_novel_line/n/n6fe99d66270b （2026-09-15固定。独自に再定義しない）
 - 記事・要綱の本文入口: https://ai-agent-operations.harmoniets.chatgpt.site/articles
+- 構成工房 / KC90 本体の使い方・任意Skill資材庫: https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory
+- 構成工房索引: https://ai-agent-operations.harmoniets.chatgpt.site/construction-index.json （配布実体・Git索引の日時固定スナップショット、採用・実行権限ではない）
+- 独立Skill部品庫: https://github.com/nlcws/skill-chain-registry/blob/main/CATALOG.md
 - 出典・本文索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json
 
 - [AI運用設計｜Chat AI Runtime Overlay 要綱](https://note.com/gpt_novel_line/n/n6fe99d66270b): 2026-09-15固定 / 公開 2026-08-09。既存のチャット型AIへ外部運用層を重ねる方式の定義。8つの構成機能と、Prompt・Skill・Workflow・Agentとの境界。

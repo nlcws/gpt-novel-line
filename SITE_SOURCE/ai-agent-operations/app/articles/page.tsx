@@ -44,7 +44,7 @@ export default function ArticlesPage() {
         <p>新しい仕組みが必要な理由から、実際の仕事と継続の条件まで順に読めます。</p>
         <div className="article-cards">
           <a className="article-card" href="/articles/bottom-up"><span className="article-category">連載案内 / 全11回</span><h3>設計さんとBottom-up</h3><p>仕事の切り分け、受け渡し、検収、保守を第1回から原典で読む。</p><strong>順番に読む →</strong></a>
-          <a className="article-card" href="/articles/runtime-factory"><span className="article-category">思想・設計 / 2026年11月</span><h3>Runtimeを作るRuntime。構成工房</h3><p>複数Runtimeの製造・改修・検証・保守を考える公開記事へ。</p><strong>記事を読む →</strong></a>
+          <a className="article-card" href="/articles/runtime-factory"><span className="article-category">公開Runtime / 構成工房 KC90</span><h3>Runtimeを作るRuntime。構成工房</h3><p>本体の使い方、スキル資材庫、構築原則、製造・改修・検証の公開入口。</p><strong>構成工房を開く</strong></a>
           <a className="article-card" href="https://note.com/gpt_novel_line/n/n8cd2e3899377"><span className="article-category">解説 / note原典</span><h3>道具を買っても、仕事は続かない</h3><p>Runtime Overlayの定義を、仕事場の作り方から読む。</p><strong>原典を読む →</strong></a>
           <a className="article-card" href="https://note.com/gpt_novel_line/n/n83f3599f3716"><span className="article-category">解説 / note原典</span><h3>AIを何体つないでも、それだけでは仕事にならない</h3><p>複数Skillの連鎖と、完成させる仕事の関係を考える。</p><strong>原典を読む →</strong></a>
           <a className="article-card" href="https://note.com/gpt_novel_line/n/ne73e279b2b99"><span className="article-category">設計論 / note原典</span><h3>個人開発は制作主体で考える。運用は成果構造で考える</h3><p>制作する人の単位と、運用で引き受ける成果の単位を整理する。</p><strong>原典を読む →</strong></a>

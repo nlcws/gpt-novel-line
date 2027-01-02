@@ -10,14 +10,14 @@ BY_KEY={x['key']:x['primary'] for x in CONFIG['sites']}
 BY_SLUG={v:k for k,v in ORIGINS.items()}
 # Operational indexes only: don't crawl historical article prose or planned private material.
 INDEX_PATHS={
- 'ops':['ai.txt','llms.txt','index.txt','site-index.json','education-index.json','articles/index.json'],
+ 'ops':['ai.txt','llms.txt','index.txt','site-index.json','education-index.json','construction-index.json','articles/index.json'],
  'novel':['ai.txt','llms.txt','portal-manifest.json','works-index.json'],
  'archive':['START_HERE_ONLINE_RUNTIME.txt','llms.txt','online-runtime-manifest.txt','read-policy.txt','runtime-bundle.json','active-runtime-set.json','runtime-entrypoints.json','runtime-entrypoints.txt','runtime-index.json','runtime-index.txt','runtime-files.jsonl','content-map.json','runtime-checksum.json','runtime-family-catalog.json','runtime-family-catalog.txt','stable-release-20261230.json'],
  'librarian':['ai.txt','llms.txt','index.txt'],
  'image':['ai.txt','llms.txt','index.txt']}
 REQUIRED_INDEXES={BY_KEY[k]+'/'+name for k,paths in INDEX_PATHS.items() for name in paths}
 # These selected JSONs contain public discovery paths, not the entire runtime file payload.
-DISCOVERY_JSON={'site-index.json','education-index.json','articles/index.json','portal-manifest.json','works-index.json','runtime-family-catalog.json'}
+DISCOVERY_JSON={'site-index.json','education-index.json','construction-index.json','articles/index.json','portal-manifest.json','works-index.json','runtime-family-catalog.json'}
 LINK_FIELDS={'href','extraHref','page','text','article','zip','json','textsJson','textsText','textsPage','writingEngineVerificationExtractedPage','writingEngineVerificationExtractedIndex','writingEngineVerificationExtractedFilelist','activeIndexes','primaryRoutes','runtimeCommentaryPage','runtimeCommentaryCategory','helperRuntimePage'}
 URL_RE=re.compile(r'https?://[^\s"<>\[\]()（）「」『』、。]+')
 class Invalid(RuntimeError):pass
@@ -67,6 +67,21 @@ def path_for(out,u):
  return q if pathlib.PurePosixPath(rel).suffix else q/'index.html'
 def assert_dateset_unique(values,label):
  need(len(values)==len(set(values)),label+' duplicate')
+def verify_construction_index(repo,net,rows):
+ ops=repo/'SITE_SOURCE/ai-agent-operations/public';c=load(ops/'construction-index.json');k=c['runtime'];shelf=c['skillRegistry']
+ need(c['role']=='PUBLIC_DISCOVERY_ONLY','construction index authority')
+ release=next((x for x in rows if x['series']=='KC90'),None)
+ need(release and (k['archiveId'],k['filename'],k['sha256'],k['bytes'])==(release['id'],release['filename'],release['sha256'],release['bytes']),'KC90 distribution mismatch')
+ need(net['topics']['construction']['index']==BY_KEY['ops']+'/construction-index.json','missing construction discovery')
+ items=shelf['items'];need(shelf['total']==len(items),'construction item count mismatch')
+ assert_dateset_unique([a['id'] for a in items],'construction ID')
+ assert_dateset_unique([a['execution_label'] for a in items],'construction label')
+ have={kind:sum(a['kind']==kind for a in items) for kind in ('line','stage','part','unit','chain')}
+ need(shelf['counts']==have,'construction shelf counts mismatch')
+ need(re.fullmatch(r'[0-9a-f]{40}',shelf['snapshotCommit']) is not None and re.fullmatch(r'[0-9a-f]{64}',shelf['sourceSHA256']) is not None,'construction snapshot identity')
+ for a in items:
+  need(a['verification'] in ('REGISTERED','MECHANICAL_TESTED','MANUAL_SKILL_TRIAL') and a['state'] in ('ACTIVE','RETIRED'),'construction proof state invalid')
+  need(a['source'].startswith(shelf['repository']+'/blob/'+shelf['snapshotCommit']+'/components/') and a['source'].endswith('/'+a['id']+'/'+a['version']+'/entry.json'),'construction part reference mismatch')
 def verify_source(repo):
  repo=pathlib.Path(repo);archive=repo/'SITE_SOURCE/runtime-public-archive/public'
  release=load(repo/'STABLE_RELEASE_20261230.json'); rows=release['archives']
@@ -78,6 +93,7 @@ def verify_source(repo):
  need(dist['count']==len(rows),f'network release count {dist["count"]}, actual {len(rows)}')
  active_series={a['series'] for a in rows}
  need(not active_series.intersection(dist['absentCurrentStandalone']),'active release series listed as absent')
+ verify_construction_index(repo,net,rows)
  need(set(ORIGINS)=={s['origin'].rstrip('/') for s in net['sites']} and len(net['sites'])==len(ORIGINS),'site network map mismatch')
  checks=load(archive/'runtime-checksum.json');index=load(archive/'runtime-index.json')
  entries=load(archive/'runtime-entrypoints.json')

@@ -117,6 +117,13 @@
       "sha256": "8732d24004f6f44f4ea2505821791f882efea42259bccc3819668547094bbfb9",
       "state": "DIRECT_DISTRIBUTION; CHROME_WEB_STORE_REVIEW_SUBMITTED_2027-01-01",
       "description": "Chrome拡張。Runtime配布体系とは独立。Chrome 155以降、手動導入、ストア審査提出時点の版。"
+    },
+    "construction": {
+      "human": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory",
+      "index": "https://ai-agent-operations.harmoniets.chatgpt.site/construction-index.json",
+      "runtime": "KC90 v001 FORMAL_RELEASE",
+      "skillRegistry": "https://github.com/nlcws/skill-chain-registry",
+      "scope": "構成工房の公開本体・任意資材庫・構築原則。Git部品庫が管理正本。登録と実動を分離。"
     }
   },
   "sites": [

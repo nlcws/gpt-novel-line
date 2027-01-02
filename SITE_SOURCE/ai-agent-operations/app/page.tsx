@@ -75,6 +75,7 @@ export default function Home() {
           <a className="ops-gate archive" href="https://runtime-public-archive.harmoniets.chatgpt.site/#current-downloads"><RouteIcon kind="archive"/><div><small>ファイルを利用する</small><strong>Runtime本体・配布物</strong><p>0000安定版 / 過去版 / SHA-256</p></div></a>
           <a className="ops-gate verify" href="https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials"><RouteIcon kind="verify"/><div><small>実際の記録を確かめる</small><strong>検証資料・実例を読む</strong><p>話レイヤー・比較・執筆エンジン</p></div></a>
         </div>
+        <a className="kc-gateway" href="/articles/runtime-factory"><div><small>Runtimeをつくる・直す・検証する</small><strong>構成工房 / KC90</strong></div><span>公開Runtime・任意のスキル資材庫</span></a>
       </div></section>
 
       <section className="section ops-method-detail" aria-label="Chat AI Runtime Overlayの説明">

@@ -1,0 +1,1544 @@
+{
+  "schema": "KC90_CONSTRUCTION_WORKSHOP_INDEX_v001",
+  "role": "PUBLIC_DISCOVERY_ONLY",
+  "updated": "2027-01-02",
+  "human": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory",
+  "runtime": {
+    "id": "KC90",
+    "name": "構成工房 Runtime",
+    "version": "v001",
+    "status": "FORMAL_RELEASE",
+    "archiveId": "kc90-0000",
+    "zip": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_KC90_RUNTIME_v001.zip",
+    "filename": "TMP_KC90_RUNTIME_v001.zip",
+    "sha256": "519535438d6e5b709b5c0ead9e28f9bb674bf5ee5fe4ebe4ff3d512b71c07cb0",
+    "bytes": 191482,
+    "releaseManifest": "https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json"
+  },
+  "skillRegistry": {
+    "repository": "https://github.com/nlcws/skill-chain-registry",
+    "snapshotCommit": "01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd",
+    "sourceIndex": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/REGISTRY.json",
+    "sourceSHA256": "9710e95b81164a39dc75fb8a194eb1d536184966e88f5b65ac6cd17338555fab",
+    "catalog": "https://github.com/nlcws/skill-chain-registry/blob/main/CATALOG.md",
+    "buildGuide": "https://github.com/nlcws/skill-chain-registry/blob/main/docs/principles/README.md",
+    "principlesIndex": "https://github.com/nlcws/skill-chain-registry/blob/main/docs/principles/index.json",
+    "counts": {
+      "line": 10,
+      "stage": 19,
+      "part": 110,
+      "unit": 10,
+      "chain": 1
+    },
+    "total": 150,
+    "scope": "固定された公開索引の表示スナップショット。部品庫Gitが管理正本。実行・採用・自動更新・機能同等性を保証しない。",
+    "items": [
+      {
+        "id": "L0001",
+        "version": "v001",
+        "kind": "line",
+        "name": "記事Skill受渡試験ライン",
+        "execution_label": "RUN_ARTICLE_SKILL_TRIAL",
+        "verification": "MANUAL_SKILL_TRIAL",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/L/L0001/v001/entry.json"
+      },
+      {
+        "id": "L0002",
+        "version": "v001",
+        "kind": "line",
+        "name": "ZIP受領・検査ライン",
+        "execution_label": "CHECK_ZIP_INTAKE_LINE",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/L/L0002/v001/entry.json"
+      },
+      {
+        "id": "L0003",
+        "version": "v001",
+        "kind": "line",
+        "name": "改稿の固定条件・文字数検査ライン",
+        "execution_label": "CHECK_REVISION_LINE",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/L/L0003/v001/entry.json"
+      },
+      {
+        "id": "L0004",
+        "version": "v001",
+        "kind": "line",
+        "name": "執筆さん起動ライン",
+        "execution_label": "RUN_PW90_BOOT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/L/L0004/v001/entry.json"
+      },
+      {
+        "id": "L0005",
+        "version": "v001",
+        "kind": "line",
+        "name": "執筆さん初稿ライン",
+        "execution_label": "RUN_PW90_FULLBURN",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/L/L0005/v001/entry.json"
+      },
+      {
+        "id": "L0006",
+        "version": "v001",
+        "kind": "line",
+        "name": "執筆さん二稿ライン",
+        "execution_label": "RUN_PW90_SECOND_DRAFT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/L/L0006/v001/entry.json"
+      },
+      {
+        "id": "L0007",
+        "version": "v001",
+        "kind": "line",
+        "name": "設計さん起動ライン",
+        "execution_label": "RUN_DS90_BOOT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/L/L0007/v001/entry.json"
+      },
+      {
+        "id": "L0008",
+        "version": "v001",
+        "kind": "line",
+        "name": "設計さん根拠検索ライン",
+        "execution_label": "RUN_DS90_PROJECT_SEARCH",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/L/L0008/v001/entry.json"
+      },
+      {
+        "id": "L0009",
+        "version": "v001",
+        "kind": "line",
+        "name": "設計さん話カード検査ライン",
+        "execution_label": "RUN_DS90_CARD_VALIDATION",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/L/L0009/v001/entry.json"
+      },
+      {
+        "id": "L0010",
+        "version": "v001",
+        "kind": "line",
+        "name": "C常駐配車証明ライン",
+        "execution_label": "RUN_C_RESIDENT_PROOF",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/L/L0010/v001/entry.json"
+      },
+      {
+        "id": "S0001",
+        "version": "v001",
+        "kind": "stage",
+        "name": "試験記事の根拠検査",
+        "execution_label": "STAGE_ARTICLE_FACT_CHECK",
+        "verification": "MANUAL_SKILL_TRIAL",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0001/v001/entry.json"
+      },
+      {
+        "id": "S0002",
+        "version": "v001",
+        "kind": "stage",
+        "name": "試験記事の公開素材",
+        "execution_label": "STAGE_ARTICLE_ASSETS",
+        "verification": "MANUAL_SKILL_TRIAL",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0002/v001/entry.json"
+      },
+      {
+        "id": "S0003",
+        "version": "v001",
+        "kind": "stage",
+        "name": "試験記事の整合検査",
+        "execution_label": "STAGE_ARTICLE_INTEGRITY",
+        "verification": "MANUAL_SKILL_TRIAL",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0003/v001/entry.json"
+      },
+      {
+        "id": "S0004",
+        "version": "v001",
+        "kind": "stage",
+        "name": "ZIP物理受領検査",
+        "execution_label": "STAGE_ZIP_PHYSICAL_INTAKE",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0004/v001/entry.json"
+      },
+      {
+        "id": "S0005",
+        "version": "v001",
+        "kind": "stage",
+        "name": "改稿固定条件・長さ検査",
+        "execution_label": "STAGE_REVISION_CONSTRAINTS",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0005/v001/entry.json"
+      },
+      {
+        "id": "S0006",
+        "version": "v001",
+        "kind": "stage",
+        "name": "工程受領枠確認",
+        "execution_label": "STAGE_RECEIPT_COMPLETENESS",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0006/v001/entry.json"
+      },
+      {
+        "id": "S0007",
+        "version": "v001",
+        "kind": "stage",
+        "name": "明示選択受付",
+        "execution_label": "STAGE_EXPLICIT_SELECTION",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0007/v001/entry.json"
+      },
+      {
+        "id": "S0008",
+        "version": "v001",
+        "kind": "stage",
+        "name": "資料と生成前条件整理",
+        "execution_label": "STAGE_SOURCE_PREWRITE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0008/v001/entry.json"
+      },
+      {
+        "id": "S0009",
+        "version": "v001",
+        "kind": "stage",
+        "name": "観測と再観測",
+        "execution_label": "STAGE_OBSERVE_REOBSERVE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0009/v001/entry.json"
+      },
+      {
+        "id": "S0010",
+        "version": "v001",
+        "kind": "stage",
+        "name": "執筆起動",
+        "execution_label": "STAGE_PW90_BOOT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0010/v001/entry.json"
+      },
+      {
+        "id": "S0011",
+        "version": "v001",
+        "kind": "stage",
+        "name": "新話受領・条件検査",
+        "execution_label": "STAGE_PW90_ACCEPT_PREWRITE",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0011/v001/entry.json"
+      },
+      {
+        "id": "S0012",
+        "version": "v001",
+        "kind": "stage",
+        "name": "初稿生成",
+        "execution_label": "STAGE_PW90_FIRST_DRAFT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0012/v001/entry.json"
+      },
+      {
+        "id": "S0013",
+        "version": "v001",
+        "kind": "stage",
+        "name": "二稿生成",
+        "execution_label": "STAGE_PW90_SECOND_DRAFT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0013/v001/entry.json"
+      },
+      {
+        "id": "S0014",
+        "version": "v001",
+        "kind": "stage",
+        "name": "実本文・収束検査",
+        "execution_label": "STAGE_PW90_VERIFY_CONVERGENCE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0014/v001/entry.json"
+      },
+      {
+        "id": "S0015",
+        "version": "v001",
+        "kind": "stage",
+        "name": "成果物・接続・受渡",
+        "execution_label": "STAGE_PW90_BUILD_DELIVER",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0015/v001/entry.json"
+      },
+      {
+        "id": "S0016",
+        "version": "v001",
+        "kind": "stage",
+        "name": "設計起動",
+        "execution_label": "STAGE_DS90_BOOT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0016/v001/entry.json"
+      },
+      {
+        "id": "S0017",
+        "version": "v001",
+        "kind": "stage",
+        "name": "設計・根拠検索",
+        "execution_label": "STAGE_DS90_PROJECT_SEARCH",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0017/v001/entry.json"
+      },
+      {
+        "id": "S0018",
+        "version": "v001",
+        "kind": "stage",
+        "name": "設計・カード根拠検証",
+        "execution_label": "STAGE_DS90_CARD_VALIDATION",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0018/v001/entry.json"
+      },
+      {
+        "id": "S0019",
+        "version": "v001",
+        "kind": "stage",
+        "name": "C常駐配車証明工程",
+        "execution_label": "STAGE_C_RESIDENT_PROOF",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/S/S0019/v001/entry.json"
+      },
+      {
+        "id": "P0001",
+        "version": "v001",
+        "kind": "part",
+        "name": "SHA-256照合",
+        "execution_label": "VERIFY_FILE_SHA256",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0001/v001/entry.json"
+      },
+      {
+        "id": "P0002",
+        "version": "v001",
+        "kind": "part",
+        "name": "本文文字数範囲検査",
+        "execution_label": "CHECK_BODY_LENGTH_RANGE",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0002/v001/entry.json"
+      },
+      {
+        "id": "P0003",
+        "version": "v001",
+        "kind": "part",
+        "name": "ZIP受入予備検査",
+        "execution_label": "CHECK_ZIP_PREFLIGHT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0003/v001/entry.json"
+      },
+      {
+        "id": "P0004",
+        "version": "v001",
+        "kind": "part",
+        "name": "候補選択受付",
+        "execution_label": "ACCEPT_OPTION_SELECTION",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0004/v001/entry.json"
+      },
+      {
+        "id": "P0005",
+        "version": "v001",
+        "kind": "part",
+        "name": "固定条件変更検査",
+        "execution_label": "CHECK_FIXED_FIELD_CHANGES",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0005/v001/entry.json"
+      },
+      {
+        "id": "P0006",
+        "version": "v001",
+        "kind": "part",
+        "name": "受領枠完了検査",
+        "execution_label": "CHECK_REQUIRED_REPORTS",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0006/v001/entry.json"
+      },
+      {
+        "id": "P0007",
+        "version": "v001",
+        "kind": "part",
+        "name": "汎用資料正規化",
+        "execution_label": "NORMALIZE_SOURCE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0007/v001/entry.json"
+      },
+      {
+        "id": "P0008",
+        "version": "v001",
+        "kind": "part",
+        "name": "生成前条件構築",
+        "execution_label": "BUILD_PREWRITE_CONDITIONS",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0008/v001/entry.json"
+      },
+      {
+        "id": "P0009",
+        "version": "v001",
+        "kind": "part",
+        "name": "成果物観測",
+        "execution_label": "OBSERVE_ARTIFACT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0009/v001/entry.json"
+      },
+      {
+        "id": "P0010",
+        "version": "v001",
+        "kind": "part",
+        "name": "修正後再観測",
+        "execution_label": "REOBSERVE_REVISION",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0010/v001/entry.json"
+      },
+      {
+        "id": "P0011",
+        "version": "v001",
+        "kind": "part",
+        "name": "変更影響判定",
+        "execution_label": "ASSESS_CHANGE_IMPACT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0011/v001/entry.json"
+      },
+      {
+        "id": "P0012",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・起動検査",
+        "execution_label": "PW90_MOUNT_BOOT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0012/v001/entry.json"
+      },
+      {
+        "id": "P0013",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・新話フル起動",
+        "execution_label": "PW90_NEW_EPISODE_BOOT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0013/v001/entry.json"
+      },
+      {
+        "id": "P0014",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・話パック受領",
+        "execution_label": "PW90_STORY_PACK_ACCEPT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0014/v001/entry.json"
+      },
+      {
+        "id": "P0015",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・生成前条件検査",
+        "execution_label": "PW90_PREWRITE_GATE",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0015/v001/entry.json"
+      },
+      {
+        "id": "P0016",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・初稿全展開",
+        "execution_label": "PW90_FULLBURN_GENERATE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0016/v001/entry.json"
+      },
+      {
+        "id": "P0017",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・外部二稿展開",
+        "execution_label": "PW90_SECOND_DRAFT_GENERATE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0017/v001/entry.json"
+      },
+      {
+        "id": "P0018",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・実本文監査",
+        "execution_label": "PW90_POSTTEXT_AUDIT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0018/v001/entry.json"
+      },
+      {
+        "id": "P0019",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・収束採否判定",
+        "execution_label": "PW90_CONVERGENCE_AUTHORITY",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0019/v001/entry.json"
+      },
+      {
+        "id": "P0020",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・採用済成果物梱包",
+        "execution_label": "PW90_BUILD_ACCEPTED_ARTIFACT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0020/v001/entry.json"
+      },
+      {
+        "id": "P0021",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・次話接続",
+        "execution_label": "PW90_NEXT_EPISODE_BRIDGE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0021/v001/entry.json"
+      },
+      {
+        "id": "P0022",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆・採用成果物受渡",
+        "execution_label": "PW90_DELIVERY_ACCEPTED_ARTIFACT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0022/v001/entry.json"
+      },
+      {
+        "id": "P0023",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・起動検査",
+        "execution_label": "DS90_BOOT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0023/v001/entry.json"
+      },
+      {
+        "id": "P0024",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・統一資料検索",
+        "execution_label": "DS90_PROJECT_SEARCH",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0024/v001/entry.json"
+      },
+      {
+        "id": "P0025",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・根拠・権限・完了検査",
+        "execution_label": "DS90_CHECK",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0025/v001/entry.json"
+      },
+      {
+        "id": "P0026",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・話カード構築検査",
+        "execution_label": "DS90_CARD_BUILD",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0026/v001/entry.json"
+      },
+      {
+        "id": "P0027",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・話カード比較検証",
+        "execution_label": "DS90_CARD_TEST",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0027/v001/entry.json"
+      },
+      {
+        "id": "P0028",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・因果・状態LOG管理",
+        "execution_label": "DS90_LOG",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0028/v001/entry.json"
+      },
+      {
+        "id": "P0029",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・退避候補判定",
+        "execution_label": "DS90_ARCHIVE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0029/v001/entry.json"
+      },
+      {
+        "id": "P0030",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・単話プロファイル作成可否",
+        "execution_label": "DS90_EPISODE_PROFILE_GATE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0030/v001/entry.json"
+      },
+      {
+        "id": "P0031",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・移管委譲",
+        "execution_label": "DS90_TRANSFER_REQUEST",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0031/v001/entry.json"
+      },
+      {
+        "id": "P0032",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・初回棚構築委譲",
+        "execution_label": "DS90_BOOTSTRAP_REQUEST",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0032/v001/entry.json"
+      },
+      {
+        "id": "P0033",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・専門工程委譲",
+        "execution_label": "DS90_SPECIALIST_REQUEST",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0033/v001/entry.json"
+      },
+      {
+        "id": "P0034",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・話パック委譲",
+        "execution_label": "DS90_PACK_CUTOUT_REQUEST",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0034/v001/entry.json"
+      },
+      {
+        "id": "P0035",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・PKDB参照札要求",
+        "execution_label": "DS90_PKDB_ACCESS",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0035/v001/entry.json"
+      },
+      {
+        "id": "P0036",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・SOURCE実体fallback",
+        "execution_label": "DS90_MATERIALIZE_FALLBACK",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0036/v001/entry.json"
+      },
+      {
+        "id": "P0037",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・PKDB登録候補",
+        "execution_label": "DS90_PROPOSE_PKDB_INPUT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0037/v001/entry.json"
+      },
+      {
+        "id": "P0038",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・現行棚実読検査",
+        "execution_label": "DS90_SHELF_SOURCE_READ",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0038/v001/entry.json"
+      },
+      {
+        "id": "P0039",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・現行C配車証明",
+        "execution_label": "DS90_RESOLVE_CURRENT_DISPATCH",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0039/v001/entry.json"
+      },
+      {
+        "id": "P0040",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・専門受渡",
+        "execution_label": "DS90_DISPATCH_SPECIALIST",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0040/v001/entry.json"
+      },
+      {
+        "id": "P0041",
+        "version": "v001",
+        "kind": "part",
+        "name": "設計・成立因果と供給設計",
+        "execution_label": "DS90_DESIGN_CAUSAL_CONSTRUCTION",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0041/v001/entry.json"
+      },
+      {
+        "id": "P0042",
+        "version": "v001",
+        "kind": "part",
+        "name": "修正刃・資料受領",
+        "execution_label": "TS90_INTAKE_SOURCES",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0042/v001/entry.json"
+      },
+      {
+        "id": "P0043",
+        "version": "v001",
+        "kind": "part",
+        "name": "修正刃・全文診断",
+        "execution_label": "TS90_MAP_AUDIT_TEXT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0043/v001/entry.json"
+      },
+      {
+        "id": "P0044",
+        "version": "v001",
+        "kind": "part",
+        "name": "修正刃・比較試作と改稿",
+        "execution_label": "TS90_PLAN_COMPARE_EDIT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0044/v001/entry.json"
+      },
+      {
+        "id": "P0045",
+        "version": "v001",
+        "kind": "part",
+        "name": "修正刃・第二次校正",
+        "execution_label": "TS90_ADAPTIVE_SECOND_PASS",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0045/v001/entry.json"
+      },
+      {
+        "id": "P0046",
+        "version": "v001",
+        "kind": "part",
+        "name": "修正刃・表面表現とタイトル",
+        "execution_label": "TS90_SURFACE_AND_TITLE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0046/v001/entry.json"
+      },
+      {
+        "id": "P0047",
+        "version": "v001",
+        "kind": "part",
+        "name": "修正刃・文学的最終判定",
+        "execution_label": "TS90_FINAL_LITERARY_REVIEW",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0047/v001/entry.json"
+      },
+      {
+        "id": "P0048",
+        "version": "v001",
+        "kind": "part",
+        "name": "野良・試走受領と候補",
+        "execution_label": "NW22_INTAKE_TRIAL",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0048/v001/entry.json"
+      },
+      {
+        "id": "P0049",
+        "version": "v001",
+        "kind": "part",
+        "name": "野良・別枠本文生成",
+        "execution_label": "NW22_TRIAL_FULL_FIRE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0049/v001/entry.json"
+      },
+      {
+        "id": "P0050",
+        "version": "v001",
+        "kind": "part",
+        "name": "野良・本文残渣と火種",
+        "execution_label": "NW22_SWEEP_TRIAL",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0050/v001/entry.json"
+      },
+      {
+        "id": "P0051",
+        "version": "v001",
+        "kind": "part",
+        "name": "野良・試走V2返却",
+        "execution_label": "NW22_RETURN_TRIAL_V2",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0051/v001/entry.json"
+      },
+      {
+        "id": "P0052",
+        "version": "v001",
+        "kind": "part",
+        "name": "絵師・制作目的と正本意図選択",
+        "execution_label": "IM80_ROUTE_CANON_INTENT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0052/v001/entry.json"
+      },
+      {
+        "id": "P0053",
+        "version": "v001",
+        "kind": "part",
+        "name": "絵師・正本と可視部位照合",
+        "execution_label": "IM80_BIND_VISUAL_REFERENCES",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0053/v001/entry.json"
+      },
+      {
+        "id": "P0054",
+        "version": "v001",
+        "kind": "part",
+        "name": "絵師・生成条件と実ツール計画",
+        "execution_label": "IM80_COMPILE_IMAGE_PLAN",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0054/v001/entry.json"
+      },
+      {
+        "id": "P0055",
+        "version": "v001",
+        "kind": "part",
+        "name": "絵師・PRE承認と一回の生成",
+        "execution_label": "IM80_PRE_APPROVAL_ONE_CALL",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0055/v001/entry.json"
+      },
+      {
+        "id": "P0056",
+        "version": "v001",
+        "kind": "part",
+        "name": "絵師・実画像検品とLKG保持",
+        "execution_label": "IM80_POST_INSPECT_LKG",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0056/v001/entry.json"
+      },
+      {
+        "id": "P0057",
+        "version": "v001",
+        "kind": "part",
+        "name": "絵師・正本資料化・採用境界",
+        "execution_label": "IM80_CANON_ADOPTION",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0057/v001/entry.json"
+      },
+      {
+        "id": "P0058",
+        "version": "v001",
+        "kind": "part",
+        "name": "司書・情報検索と実資料選択",
+        "execution_label": "BL90_SELECT_READ_SOURCES",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0058/v001/entry.json"
+      },
+      {
+        "id": "P0059",
+        "version": "v001",
+        "kind": "part",
+        "name": "司書・情報状態分離",
+        "execution_label": "BL90_CLASSIFY_INFORMATION_STATE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0059/v001/entry.json"
+      },
+      {
+        "id": "P0060",
+        "version": "v001",
+        "kind": "part",
+        "name": "司書・テンプレートで整理",
+        "execution_label": "BL90_APPLY_TEMPLATE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0060/v001/entry.json"
+      },
+      {
+        "id": "P0061",
+        "version": "v001",
+        "kind": "part",
+        "name": "司書・棚役割と所在解決",
+        "execution_label": "BL90_CLASSIFY_ROUTE_SHELF",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0061/v001/entry.json"
+      },
+      {
+        "id": "P0062",
+        "version": "v001",
+        "kind": "part",
+        "name": "司書・登録検証と専門返却",
+        "execution_label": "BL90_VERIFY_OR_HANDOFF",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0062/v001/entry.json"
+      },
+      {
+        "id": "P0063",
+        "version": "v001",
+        "kind": "part",
+        "name": "構成・本体と棚検査",
+        "execution_label": "KC90_INSPECT_RUNTIME",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0063/v001/entry.json"
+      },
+      {
+        "id": "P0064",
+        "version": "v001",
+        "kind": "part",
+        "name": "構成・改修影響と計画",
+        "execution_label": "KC90_PLAN_CHANGE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0064/v001/entry.json"
+      },
+      {
+        "id": "P0065",
+        "version": "v001",
+        "kind": "part",
+        "name": "構成・製造と候補展開",
+        "execution_label": "KC90_FORGE_STAGE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0065/v001/entry.json"
+      },
+      {
+        "id": "P0066",
+        "version": "v001",
+        "kind": "part",
+        "name": "構成・独立機械監査",
+        "execution_label": "KC90_AUDIT_CANDIDATE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0066/v001/entry.json"
+      },
+      {
+        "id": "P0067",
+        "version": "v001",
+        "kind": "part",
+        "name": "構成・再開とラリー移管",
+        "execution_label": "KC90_HANDOFF_LIFECYCLE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0067/v001/entry.json"
+      },
+      {
+        "id": "P0068",
+        "version": "v001",
+        "kind": "part",
+        "name": "構成・外部リソース要求",
+        "execution_label": "KC90_RESOURCE_BOUNDARY",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0068/v001/entry.json"
+      },
+      {
+        "id": "P0069",
+        "version": "v001",
+        "kind": "part",
+        "name": "掃除屋・所有ファイル走査",
+        "execution_label": "CL10_SCOPE_SCAN",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0069/v001/entry.json"
+      },
+      {
+        "id": "P0070",
+        "version": "v001",
+        "kind": "part",
+        "name": "掃除屋・清掃候補比較",
+        "execution_label": "CL10_SELECT_CLEANUP_CANDIDATES",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0070/v001/entry.json"
+      },
+      {
+        "id": "P0071",
+        "version": "v001",
+        "kind": "part",
+        "name": "掃除屋・削除前後の確認",
+        "execution_label": "CL10_VERIFY_TRASH_AUTHORITY",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0071/v001/entry.json"
+      },
+      {
+        "id": "P0072",
+        "version": "v001",
+        "kind": "part",
+        "name": "豆金庫・対象と権限検査",
+        "execution_label": "VAULT_VALIDATE_AUTHORITY",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0072/v001/entry.json"
+      },
+      {
+        "id": "P0073",
+        "version": "v001",
+        "kind": "part",
+        "name": "豆金庫・全体候補の検証",
+        "execution_label": "VAULT_STAGE_WHOLE_TARGET",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0073/v001/entry.json"
+      },
+      {
+        "id": "P0074",
+        "version": "v001",
+        "kind": "part",
+        "name": "豆金庫・LKG保持と復旧",
+        "execution_label": "VAULT_RECOVER_LKG",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0074/v001/entry.json"
+      },
+      {
+        "id": "P0075",
+        "version": "v001",
+        "kind": "part",
+        "name": "配送・TALES無改稿変換",
+        "execution_label": "TALES_IMPORT_PACK_TALES_TEXT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0075/v001/entry.json"
+      },
+      {
+        "id": "P0076",
+        "version": "v001",
+        "kind": "part",
+        "name": "配送・TALES変換照合",
+        "execution_label": "TALES_IMPORT_VERIFY_TALES_PACKAGE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0076/v001/entry.json"
+      },
+      {
+        "id": "P0077",
+        "version": "v001",
+        "kind": "part",
+        "name": "C配車先の安全な受領検査",
+        "execution_label": "VERIFY_C_RESIDENT_ROUTE",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0077/v001/entry.json"
+      },
+      {
+        "id": "P0078",
+        "version": "v001",
+        "kind": "part",
+        "name": "ヌル・移管実棚と権限検査",
+        "execution_label": "MT00_VERIFY_TRANSFER_INVENTORY",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0078/v001/entry.json"
+      },
+      {
+        "id": "P0079",
+        "version": "v001",
+        "kind": "part",
+        "name": "ヌル・G配置変更候補",
+        "execution_label": "MT00_PREPARE_LAYOUT_CANDIDATE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0079/v001/entry.json"
+      },
+      {
+        "id": "P0080",
+        "version": "v001",
+        "kind": "part",
+        "name": "ヌル・同一バイト移管梱包",
+        "execution_label": "MT00_BUILD_TRANSFER_CONTAINER",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0080/v001/entry.json"
+      },
+      {
+        "id": "P0081",
+        "version": "v001",
+        "kind": "part",
+        "name": "ヌル・受領実体検査",
+        "execution_label": "MT00_VERIFY_TARGET_RECEIPT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0081/v001/entry.json"
+      },
+      {
+        "id": "P0082",
+        "version": "v001",
+        "kind": "part",
+        "name": "エーア・初回構成と棚役割",
+        "execution_label": "EA_PREPARE_INITIAL_PROFILE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0082/v001/entry.json"
+      },
+      {
+        "id": "P0083",
+        "version": "v001",
+        "kind": "part",
+        "name": "エーア・DS90初回G候補",
+        "execution_label": "EA_PREPARE_DS90_GATE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0083/v001/entry.json"
+      },
+      {
+        "id": "P0084",
+        "version": "v001",
+        "kind": "part",
+        "name": "エーア・任意司書G候補",
+        "execution_label": "EA_PREPARE_OPTIONAL_KNOWLEDGE_GATE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0084/v001/entry.json"
+      },
+      {
+        "id": "P0085",
+        "version": "v001",
+        "kind": "part",
+        "name": "エーア・初回棚梱包",
+        "execution_label": "EA_BOOTSTRAP_INITIAL_SHELVES",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0085/v001/entry.json"
+      },
+      {
+        "id": "P0086",
+        "version": "v001",
+        "kind": "part",
+        "name": "ナル・設計から話パック投影",
+        "execution_label": "SP00_PROJECT_STORY_PACK",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0086/v001/entry.json"
+      },
+      {
+        "id": "P0087",
+        "version": "v001",
+        "kind": "part",
+        "name": "ナル・話レイヤー・出典役割分離",
+        "execution_label": "SP00_RESOLVE_LAYER_SOURCE_ROLE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0087/v001/entry.json"
+      },
+      {
+        "id": "P0088",
+        "version": "v001",
+        "kind": "part",
+        "name": "ナル・梱包実体検査",
+        "execution_label": "SP00_VERIFY_STORY_PACK_BYTES",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0088/v001/entry.json"
+      },
+      {
+        "id": "P0089",
+        "version": "v001",
+        "kind": "part",
+        "name": "ナル・受領前の収束と返却",
+        "execution_label": "SP00_HANDOFF_NAL_TO_WRITER",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0089/v001/entry.json"
+      },
+      {
+        "id": "P0090",
+        "version": "v001",
+        "kind": "part",
+        "name": "執筆側・受領チェッカー",
+        "execution_label": "PW90_RECEIVER_ACCEPT_STORY_PACK",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0090/v001/entry.json"
+      },
+      {
+        "id": "P0091",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・読取ヘッダと索引検証",
+        "execution_label": "PKDB_CORE_VALIDATE_READ_HEADERS",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0091/v001/entry.json"
+      },
+      {
+        "id": "P0092",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・対象レコード抽出",
+        "execution_label": "PKDB_CORE_EXACT_LOOKUP_RESOLVE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0092/v001/entry.json"
+      },
+      {
+        "id": "P0093",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・統一検索ゲートウェイ",
+        "execution_label": "PKDB_CORE_UNIFIED_PROJECT_SEARCH",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0093/v001/entry.json"
+      },
+      {
+        "id": "P0094",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・SOURCE登録準備",
+        "execution_label": "PKDB_CORE_PREPARE_SOURCE_INGEST",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0094/v001/entry.json"
+      },
+      {
+        "id": "P0095",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・増分候補検査",
+        "execution_label": "PKDB_CORE_VALIDATE_INCREMENTAL",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0095/v001/entry.json"
+      },
+      {
+        "id": "P0096",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・copy-on-write COMMIT境界",
+        "execution_label": "PKDB_CORE_COMMIT_COW_BOUNDARY",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0096/v001/entry.json"
+      },
+      {
+        "id": "P0097",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・明示時の全監査",
+        "execution_label": "PKDB_CORE_FULL_AUDIT",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0097/v001/entry.json"
+      },
+      {
+        "id": "P0098",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・読み出し配送",
+        "execution_label": "PKDB_ACCESS_DELIVER_READ_FUEL",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0098/v001/entry.json"
+      },
+      {
+        "id": "P0099",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・明示意味を正規化要求へ",
+        "execution_label": "PKDB_INPUT_NORMALIZATION_REQUEST",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0099/v001/entry.json"
+      },
+      {
+        "id": "P0100",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・構造正規化",
+        "execution_label": "PKDB_NORMALIZER_NORMALIZE_EXPLICIT_RECORDS",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0100/v001/entry.json"
+      },
+      {
+        "id": "P0101",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・原バイトSOURCE束生成",
+        "execution_label": "PKDB_SOURCE_INGEST_BUILD_SOURCE_BUNDLE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0101/v001/entry.json"
+      },
+      {
+        "id": "P0102",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・SOURCE実バイト配送",
+        "execution_label": "PKDB_SOURCE_MATERIALIZE_MATERIALIZE_EXACT_SOURCE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0102/v001/entry.json"
+      },
+      {
+        "id": "P0103",
+        "version": "v001",
+        "kind": "part",
+        "name": "DB・旧資料の移行準備",
+        "execution_label": "PKDB_LEGACY_MIGRATOR_CAPTURE_LEGACY_SOURCE",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0103/v001/entry.json"
+      },
+      {
+        "id": "P0104",
+        "version": "v001",
+        "kind": "part",
+        "name": "司書・任意知識接続要求",
+        "execution_label": "NOVEL_KNOWLEDGE_PREPARE_KNOWLEDGE_REQUEST",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0104/v001/entry.json"
+      },
+      {
+        "id": "P0105",
+        "version": "v001",
+        "kind": "part",
+        "name": "C・外部接続要求準備",
+        "execution_label": "COMMON_C_PREPARE_RESOURCE_REQUEST",
+        "verification": "REGISTERED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P0105/v001/entry.json"
+      },
+      {
+        "id": "P6110",
+        "version": "v005",
+        "kind": "part",
+        "name": "記事事実確認",
+        "execution_label": "CHECK_ARTICLE_FACTS",
+        "verification": "MANUAL_SKILL_TRIAL",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P6110/v005/entry.json"
+      },
+      {
+        "id": "P7110",
+        "version": "v004",
+        "kind": "part",
+        "name": "記事タイトル案",
+        "execution_label": "PROPOSE_ARTICLE_TITLES",
+        "verification": "MANUAL_SKILL_TRIAL",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P7110/v004/entry.json"
+      },
+      {
+        "id": "P7120",
+        "version": "v004",
+        "kind": "part",
+        "name": "記事タグ",
+        "execution_label": "SUGGEST_ARTICLE_TAGS",
+        "verification": "MANUAL_SKILL_TRIAL",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P7120/v004/entry.json"
+      },
+      {
+        "id": "P7130",
+        "version": "v004",
+        "kind": "part",
+        "name": "記事カバー設計",
+        "execution_label": "BUILD_ARTICLE_COVER_BRIEF",
+        "verification": "MANUAL_SKILL_TRIAL",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P7130/v004/entry.json"
+      },
+      {
+        "id": "P9100",
+        "version": "v002",
+        "kind": "part",
+        "name": "記事整合管制",
+        "execution_label": "CHECK_ARTICLE_INTEGRITY",
+        "verification": "MANUAL_SKILL_TRIAL",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/P/P9100/v002/entry.json"
+      },
+      {
+        "id": "U0001",
+        "version": "v001",
+        "kind": "unit",
+        "name": "SHA-256算出",
+        "execution_label": "HASH_FILE_SHA256",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/U/U0001/v001/entry.json"
+      },
+      {
+        "id": "U0002",
+        "version": "v001",
+        "kind": "unit",
+        "name": "本文Unicode文字計数",
+        "execution_label": "COUNT_BODY_CODEPOINTS",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/U/U0002/v001/entry.json"
+      },
+      {
+        "id": "U0003",
+        "version": "v001",
+        "kind": "unit",
+        "name": "候補・選択ID照合",
+        "execution_label": "MATCH_SELECTION_IDS",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/U/U0003/v001/entry.json"
+      },
+      {
+        "id": "U0004",
+        "version": "v001",
+        "kind": "unit",
+        "name": "ZIP単層現物検査",
+        "execution_label": "INSPECT_ZIP_STRUCTURE",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/U/U0004/v001/entry.json"
+      },
+      {
+        "id": "U0005",
+        "version": "v001",
+        "kind": "unit",
+        "name": "固定JSON項目差分",
+        "execution_label": "DIFF_FIXED_JSON_FIELDS",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/U/U0005/v001/entry.json"
+      },
+      {
+        "id": "U0006",
+        "version": "v001",
+        "kind": "unit",
+        "name": "必須受領枠・状態検査",
+        "execution_label": "VALIDATE_REQUIRED_RECEIPTS",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/U/U0006/v001/entry.json"
+      },
+      {
+        "id": "U0007",
+        "version": "v001",
+        "kind": "unit",
+        "name": "PW90ネイティブ一工程進行",
+        "execution_label": "ADVANCE_PW90_NATIVE_STEP",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/U/U0007/v001/entry.json"
+      },
+      {
+        "id": "U0008",
+        "version": "v001",
+        "kind": "unit",
+        "name": "DS90ネイティブ操作進行",
+        "execution_label": "ADVANCE_DS90_NATIVE_OPERATION",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/U/U0008/v001/entry.json"
+      },
+      {
+        "id": "U0009",
+        "version": "v001",
+        "kind": "unit",
+        "name": "施工単位の構造検査",
+        "execution_label": "VALIDATE_CONSTRUCTION_UNIT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/U/U0009/v001/entry.json"
+      },
+      {
+        "id": "U0010",
+        "version": "v001",
+        "kind": "unit",
+        "name": "C内配車先の実体照合",
+        "execution_label": "RESOLVE_DECLARED_C_RESIDENT",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/U/U0010/v001/entry.json"
+      },
+      {
+        "id": "C0001",
+        "version": "v003",
+        "kind": "chain",
+        "name": "汎用Skillチェイン",
+        "execution_label": "HANDOFF_CHAIN",
+        "verification": "MECHANICAL_TESTED",
+        "state": "ACTIVE",
+        "source": "https://github.com/nlcws/skill-chain-registry/blob/01b6d2ef2b83604d45e3ab0b88d4fc22094c04dd/components/C/C0001/v003/entry.json"
+      }
+    ]
+  },
+  "reading": {
+    "bottomUp": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/bottom-up",
+    "overlay": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay",
+    "chainRequirements": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain",
+    "historical": "https://note.com/gpt_novel_line/n/nb7dd75d48538"
+  }
+}

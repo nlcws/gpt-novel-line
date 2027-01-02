@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${articleOrigin}/articles/skill-chain/pw90`, lastModified: new Date("2026-11-03T00:00:00Z"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${articleOrigin}/articles`, lastModified: new Date("2026-11-28T00:00:00Z"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${articleOrigin}/articles/bottom-up`, lastModified: new Date("2026-12-31T00:00:00Z"), changeFrequency: "monthly", priority: 0.8 },
-    { url: `${articleOrigin}/articles/runtime-factory`, lastModified: new Date("2026-12-31T00:00:00Z"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${articleOrigin}/articles/runtime-factory`, lastModified: new Date("2027-01-02T00:00:00Z"), changeFrequency: "monthly", priority: 0.8 },
     ...articles.map((a) => ({ url: `${articleOrigin}/articles/${a.slug}`, lastModified: new Date("2026-11-03T00:00:00Z"), changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: "https://ai-agent-operations.harmoniets.chatgpt.site/", lastModified: new Date("2026-12-31T00:00:00Z"), changeFrequency: "monthly", priority: 1 },
     { url: "https://ai-agent-operations.harmoniets.chatgpt.site/continuity-infrastructure", lastModified: new Date("2026-09-07T00:00:00Z"), changeFrequency: "monthly", priority: 0.8 },

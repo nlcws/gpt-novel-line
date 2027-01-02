@@ -26,6 +26,17 @@ class IndexGateTests(unittest.TestCase):
    (r/'mirror-manifest.json').write_text(json.dumps({'original_to_mirror':{u:{}}}))
    with patch.object(g,'REQUIRED_INDEXES',{u}):
     with self.assertRaisesRegex(g.Invalid,'undelivered AI index target'):g.verify_built(r)
+ def test_construction_snapshot_count_stops(self):
+  from copy import deepcopy
+  source=Path(__file__).resolve().parents[2]
+  complete=g.load(source/'SITE_SOURCE/ai-agent-operations/public/construction-index.json')
+  rows=g.load(source/'STABLE_RELEASE_20261230.json')['archives']
+  net=g.load(source/'SITE_SOURCE/ai-agent-operations/public/site-index.json')
+  with tempfile.TemporaryDirectory() as d:
+   r=Path(d);p=r/'SITE_SOURCE/ai-agent-operations/public/construction-index.json';p.parent.mkdir(parents=True)
+   p.write_text(json.dumps(complete));g.verify_construction_index(r,net,rows)
+   broken=deepcopy(complete);broken['skillRegistry']['counts']['part']+=1;p.write_text(json.dumps(broken))
+   with self.assertRaisesRegex(g.Invalid,'construction shelf counts mismatch'):g.verify_construction_index(r,net,rows)
  def test_root_generated_path_not_rediscovered(self):
   self.assertIsNone(g.own_source(g.BASE+'mirror-manifest.json',g.BY_KEY['ops']))
 if __name__=='__main__':unittest.main()
