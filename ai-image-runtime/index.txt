@@ -1,0 +1,58 @@
+# ROLE: IMAGE_RUNTIME_PUBLIC_INDEX
+# TITLE: AI画像生成・画像編集Runtime
+# WORKSHOP_NAME: 絵師さん
+# CANONICAL: https://ai-image-runtime.harmoniets.chatgpt.site/
+# LLMS: https://ai-image-runtime.harmoniets.chatgpt.site/llms.txt
+
+## 共通AI索引 / Network discovery
+
+- 総合索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json
+- 教育・学習コース: https://ai-agent-operations.harmoniets.chatgpt.site/education
+- 教育索引 JSON（32記事・教材・定義の背景・実例）: https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json
+- 現行配布の選定版・SHA-256: https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json
+- 検証資料索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json
+- 検証本文索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.json
+- 展開済み話パック索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/index.json
+- 定義・出典付き記事索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json
+
+配布層は0000安定版（2026-12-30）が優先、400/300は保存層。配布選定は内部のCANDIDATE・beta・HOLDを変えない。索引・論考・旧版試行と実物・現行採用を区別し、必要な資料を実読する。索引は参照案内であり、利用者の権限や各環境の制約を上書きしない。
+
+### IM80の配布版境界
+- 現行選定配布 IM80 v013: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip
+- 現行初期施工セット v002: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_ZERO_START_SET_v002.zip
+- 独立CANONテンプレート v002: https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_CANON_TEMPLATE_STANDARD_v002.zip
+- 以下は保存されたv013 CANDIDATE v005とZERO START v001の説明。現行セットと混用しない。
+
+IM80 v013 CANDIDATE v005は、画像正本とテキスト正本を読み、画像の設計、生成、正本化を一つの工程として扱うチャットAI用Runtimeです。
+
+ZERO START:
+- 000_IC: IM80 control/resident shelf。ZERO_START_READYから開始する。
+- 011_G_v000: project-neutral local image gate。画像Projectの読み順と棚境界を固定する。
+- 012_CA_v000: accepted reusable visual canon shelf。ZERO STARTでは空で正常。
+- 019_*: event/special/collab等の一時資料が実在し、ユーザーが明示投入した時だけ作る。
+
+Mode lifecycle:
+- ROUGH
+- CANONIZATION
+- CANON_ASSET
+- ILLUSTRATION
+
+配布物:
+- /downloads/TMP_IM80_ZERO_START_SET_v001.zip
+- /downloads/TMP_IM80_v013_IMAGE_RUNTIME_CANDIDATE_v005.zip
+- /downloads/000_IC.zip
+- /downloads/011_G_v000.zip
+- /downloads/012_CA_v000.zip
+
+共通運用設計:
+https://ai-agent-operations.harmoniets.chatgpt.site/
+
+## 定義・学習・Skill連鎖の本文
+
+- [運用設計の記事・要綱](https://ai-agent-operations.harmoniets.chatgpt.site/articles)
+- [定義正本 / note](https://note.com/gpt_novel_line/n/n6fe99d66270b) / [サイト内本文](https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay)
+- [初心者の学習入口 / note](https://note.com/gpt_novel_line/n/n32815cb8c1a8) / [サイト内本文](https://ai-agent-operations.harmoniets.chatgpt.site/articles/foundations)
+- [複数Skill連鎖運用 最小要綱 / note](https://note.com/gpt_novel_line/n/n7af4a0c76994) / [サイト内本文](https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain) — Draft v0.1。業界標準ではありません。
+- [出典・本文索引 JSON](https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json)
+
+AI運用設計は上位概念、Chat AI Runtime Overlayはチャット型AI向けの実装方式です。Chat AI + Overlay + 必要なProject StateでRuntimeとして機能します。概念記事や過去の採用報告を、現在の配布版・起動成功の証拠にはしないでください。

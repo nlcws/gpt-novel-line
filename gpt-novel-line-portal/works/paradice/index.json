@@ -1,0 +1,34 @@
+{
+  "siteTitle": "GPT小説執筆ライン ポータル",
+  "work": {
+    "slug": "paradice",
+    "title": "PARA:DICE",
+    "label": "FOUNDATION_001_012",
+    "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b",
+    "sourceSite": "note"
+  },
+  "totals": {
+    "sourceEpisodes": 12,
+    "linkedPublishedEpisodes": 12,
+    "mirroredTextBodies": 0
+  },
+  "policy": [
+    "EP001〜EP012はTALES掲載稿を公開先として扱う。",
+    "ポータルには本文を複製せず、各話への正規リンクを保持する。",
+    "EP000は作品紹介であり、Foundation全12話の話数には含めない。"
+  ],
+  "included": [
+    { "id": "EP001", "title": "テンション値、37", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/emw7kgyavlz34" },
+    { "id": "EP002", "title": "入場するためのアトラクション", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/e8i22wcblpqh5" },
+    { "id": "EP003", "title": "できます", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/e0gf8edjhb2wz" },
+    { "id": "EP004", "title": "楽しませます", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/e22rpe3uhq845" },
+    { "id": "EP005", "title": "見るだけでも参加", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/eq2cleqh689i5" },
+    { "id": "EP006", "title": "面白いから、やらない", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/ei5kgk20wuprg" },
+    { "id": "EP007", "title": "選べるパーク", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/ew2hrak3dpchy" },
+    { "id": "EP008", "title": "もっと面白くできます", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/e26v1s3305yim" },
+    { "id": "EP009", "title": "門が迷う", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/e1hlq0w4rwnnn" },
+    { "id": "EP010", "title": "入場", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/ea19nf5fyjjzc" },
+    { "id": "EP011", "title": "テンション値、測定不能", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/ee9aov0oo68xq" },
+    { "id": "EP012", "title": "門でいて", "sourceUrl": "https://tales.note.com/gpt_novel_line/wr0jwvvlpjv0b/episodes/eere9fd9jes4t" }
+  ]
+}

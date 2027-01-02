@@ -1,6 +1,6 @@
 {
   "schema": "GPT_NOVEL_LINE_PUBLIC_NETWORK_INDEX_v001",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "canonical": "https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json",
   "commonEntrance": "https://ai-agent-operations.harmoniets.chatgpt.site/",
   "contactPage": "https://ai-agent-operations.harmoniets.chatgpt.site/contact",
@@ -49,9 +49,8 @@
         "400",
         "300"
       ],
-      "count": 17,
+      "count": 18,
       "absentCurrentStandalone": [
-        "TS90",
         "MT00",
         "SP00",
         "MT00_BOOTSTRAP_EA"
