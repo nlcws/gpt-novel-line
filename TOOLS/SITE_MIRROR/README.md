@@ -11,7 +11,7 @@ Never import live GPT Sites back into Git as an automatic update.
   publish succeeds; do not label it live early.
 - `build_from_git.py`: independently rebuilds all five native apps from the
   committed source with local Workers, then renders and verifies the Pages
-  publication; no request to the GPT Sites production origins. The Pages build publishes self-canonical indexable HTML and a root sitemap plus llms.txt. Reproduced articles whose canonical is the original note article retain that canonical and remain noindex on Pages. Only search metadata/sitemaps are transformed; distributable source files remain exact.
+  publication; no request to the GPT Sites production origins. The retained XML under discovery/ is a build-only inventory seed, not a second search sitemap; search sitemaps list only canonical indexable HTML. The Pages build publishes self-canonical indexable HTML and a root sitemap plus llms.txt. Reproduced articles whose canonical is the original note article retain that canonical and remain noindex on Pages. Only search metadata/sitemaps are transformed; distributable source files remain exact.
 - `stage_site_source.py`: stages the exact Git tree into a separately opened
   native Sites checkout after checking its expected HEAD and clean status.
   The authorized Dot/native Sites workflow builds, packages, saves, deploys

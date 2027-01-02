@@ -195,6 +195,23 @@ def index_pages(out,known,records,labels):
     for s,l in by.items():body+=f'<details open><summary>{esc(labels[s])}（{len(l)}件）</summary><ul>'+''.join(l)+'</ul></details>'
     body+= '<script>const q=document.querySelector("#q");q.addEventListener("input",()=>{let c=0;const v=q.value.toLowerCase();for(const li of document.querySelectorAll("li")){li.hidden=!li.textContent.toLowerCase().includes(v);if(!li.hidden)c++;}document.querySelector("#count").textContent=c+"件";});</script>'
     (out/'mirror-index.html').write_bytes(page('公開資料・本文索引',body))
+def sitemap_discovery(origin, xml):
+    """Read canonical search sitemap plus the retained source-discovery map."""
+    slug=ORIGINS[origin]
+    prefix=HOSTS['mirror_base']+slug+'/'
+    inputs=[xml]
+    legacy=pathlib.Path(__file__).with_name('discovery')/(slug+'.xml')
+    if legacy.is_file():inputs.append(legacy.read_bytes())
+    result=set()
+    for data in inputs:
+        for e in ET.fromstring(data).iter():
+            if not e.tag.endswith('}loc'):continue
+            value=(e.text or '').strip()
+            if value.startswith(prefix):
+                value=origin+'/'+value[len(prefix):]
+            n=norm(value)
+            if n and n.startswith(origin+'/'):result.add(n)
+    return result
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--repo',required=True);ap.add_argument('--out',required=True);ap.add_argument('--workers',type=int,default=12);ap.add_argument('--previous');ap.add_argument('--limit',type=int,default=0,help='diagnostic only; never publish');args=ap.parse_args()
     repo=pathlib.Path(args.repo).resolve();out=pathlib.Path(args.out).resolve()
@@ -231,10 +248,7 @@ def main():
     wanted=set(expected)|set(pre)|{checksum_url}
     for origin in ORIGINS:
         u=origin+'/sitemap.xml';s,*_=fetch(u);pre[u]=(s,'application/xml',None,None);wanted.add(u)
-        for e in ET.fromstring(s).iter():
-            if e.tag.endswith('}loc'):
-                n=norm(e.text or '')
-                if n:wanted.add(n)
+        wanted.update(sitemap_discovery(origin,s))
         wanted.add(origin+'/')
     # Previous branch may be reused only when exact expected SHA matches.
     previous=pathlib.Path(args.previous) if args.previous else None
@@ -281,8 +295,7 @@ def main():
     for origin in ORIGINS:
         required.add(origin+'/')
         xml=pre[origin+'/sitemap.xml'][0]
-        for e in ET.fromstring(xml).iter():
-            if e.tag.endswith('}loc') and norm(e.text or ''):required.add(norm(e.text))
+        required.update(sitemap_discovery(origin,xml))
     missing=required-set(done)
     if (missing or failed) and not args.limit:
         print(json.dumps({'required_missing':sorted(missing),'failed':failed},ensure_ascii=False,indent=2),file=sys.stderr)
