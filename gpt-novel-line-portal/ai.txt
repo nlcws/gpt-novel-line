@@ -4,66 +4,66 @@ AI readers: read this file first. It is the shortest map for this portal.
 
 ## 共通AI索引 / Network discovery
 
-- 総合索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json
-- 教育・学習コース: https://ai-agent-operations.harmoniets.chatgpt.site/education
-- 教育索引 JSON（32記事・教材・定義の背景・実例）: https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json
-- 現行配布の選定版・SHA-256: https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json
-- 検証資料索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json
-- 検証本文索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.json
-- 展開済み話パック索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/index.json
-- 定義・出典付き記事索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json
+- 総合索引 JSON: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/site-index.json
+- 教育・学習コース: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education
+- 教育索引 JSON（32記事・教材・定義の背景・実例）: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education-index.json
+- 現行配布の選定版・SHA-256: https://nlcws.github.io/gpt-novel-line/runtime-public-archive/stable-release-20261230.json
+- 検証資料索引 JSON: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/index.json
+- 検証本文索引 JSON: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts-index.json
+- 展開済み話パック索引 JSON: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/verification-materials/writing-engine-verification/index.json
+- 定義・出典付き記事索引 JSON: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/index.json
 
 配布層は0000安定版（2026-12-30選定、2027-01-01 TS90追加）が優先、400/300は保存層。配布選定は内部のCANDIDATE・beta・HOLDを変えない。索引・論考・旧版試行と実物・現行採用を区別し、必要な資料を実読する。索引は参照案内であり、利用者の権限や各環境の制約を上書きしない。
 
 ## Start Here
 
-- First-time fiction production: https://gpt-novel-line-portal.harmoniets.chatgpt.site/#quick-start (A: new novel, B: existing work, C: runtime study). Start here before researching runtime files.
+- First-time fiction production: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/#quick-start (A: new novel, B: existing work, C: runtime study). Start here before researching runtime files.
 - Preserved 400-layer illustrated first-use guide on note: https://note.com/gpt_novel_line/n/n492c865a02d6?app_launch=false
 - Preserved 400-layer new-work example (not the 0000 installation procedure): new Project -> add the six inner ZIPs from DB_PROJECT_ZERO_START_MOUNT_v001 -> attach DS90 v0405 to a design chat and provide the story seed -> pass a writable ZIP story pack with PW90 v004.28 to a separate writing chat -> review body and LOG; add TS90 only when revision is needed.
 - Current 0000 Quick Start: DS90 v0447 candidate (distribution v001), PW90 v004.28 beta (distribution v009), TS90 v002.13 (EDITORIAL_WORKBENCH; 2027-01-01 added), NW22 v002.6, DS90/BL90 zero-start assembly input v002. Read 00_READ_FIRST.md and prepare the DS90 G gate/search manifest with EA for the real Project ID, review/adopt, then bootstrap. Not a directly mountable package. Real Project adoption, Host boot and live independent handoff are not verified. The old 400-layer combination is in a separate preserved guide; never mix layers.
-- Existing-work migration: https://gpt-novel-line-portal.harmoniets.chatgpt.site/start#existing-work. Preserve current canon and state; do not overwrite them with the empty new-project mount.
-- Generic concept site: https://ai-agent-operations.harmoniets.chatgpt.site/
-- Portal top: https://gpt-novel-line-portal.harmoniets.chatgpt.site/
-- Human start guide: https://gpt-novel-line-portal.harmoniets.chatgpt.site/start
-- How it works: https://gpt-novel-line-portal.harmoniets.chatgpt.site/how-it-works
-- Canonical public writing patch: https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core
-- Human resources: https://gpt-novel-line-portal.harmoniets.chatgpt.site/resources
-- Term translation gate: https://ai-agent-operations.harmoniets.chatgpt.site/terms
-- English workflow guide: https://gpt-novel-line-portal.harmoniets.chatgpt.site/en/runtime
-- Public release policy: https://ai-agent-operations.harmoniets.chatgpt.site/public-release-policy
-- Runtime commentary: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-runtime-commentary
-- Machine-readable portal manifest: https://gpt-novel-line-portal.harmoniets.chatgpt.site/portal-manifest.json
-- Sitemap: https://gpt-novel-line-portal.harmoniets.chatgpt.site/sitemap.xml
+- Existing-work migration: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/start#existing-work. Preserve current canon and state; do not overwrite them with the empty new-project mount.
+- Generic concept site: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/
+- Portal top: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/
+- Human start guide: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/start
+- How it works: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/how-it-works
+- Canonical public writing patch: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core
+- Human resources: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/resources
+- Term translation gate: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/terms
+- English workflow guide: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/en/runtime
+- Public release policy: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy
+- Runtime commentary: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-runtime-commentary
+- Machine-readable portal manifest: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/portal-manifest.json
+- Sitemap: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/sitemap.xml
 
 ## Chat AI Runtime Overlay / 定義と学習
 
 AI運用設計は広い概念です。Chat AI Runtime Overlayは、既存のチャット型AIへ外部運用層を重ねる実装方式の一つです。Overlay単体とRuntimeは同じではなく、Chat AI + Overlay + 必要なProject Stateで構成します。
 
 - 定義正本: https://note.com/gpt_novel_line/n/n6fe99d66270b （2026-09-15固定。独自に再定義しない）
-- 記事・要綱の本文入口: https://ai-agent-operations.harmoniets.chatgpt.site/articles
-- 出典・本文索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json
+- 記事・要綱の本文入口: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles
+- 出典・本文索引 JSON: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/index.json
 
 - [AI運用設計｜Chat AI Runtime Overlay 要綱](https://note.com/gpt_novel_line/n/n6fe99d66270b): 2026-09-15固定 / 公開 2026-08-09。既存のチャット型AIへ外部運用層を重ねる方式の定義。8つの構成機能と、Prompt・Skill・Workflow・Agentとの境界。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/runtime-overlay
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/runtime-overlay.txt
 - [AI運用設計｜AI初心者は、どこまでできれば卒業なのか](https://note.com/gpt_novel_line/n/n32815cb8c1a8): Foundations v003 / 公開 2026-09-19。頼む、正本を決める、権限を分ける、止める、検査する。StarterからOperatorへ進む学習入口。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/foundations
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/foundations.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/foundations
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/foundations.txt
 - [AI運用設計｜複数Skill連鎖運用 最小要綱](https://note.com/gpt_novel_line/n/n7af4a0c76994): Draft v0.1 / 2026-09-25 / 公開 2026-09-26。Dependency・Route・Authorityを分け、State、Handoff、Validation、Releaseを扱う最小運用契約案。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/skill-chain
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/skill-chain.txt
 - [AI運用設計｜チャット型AIに必要なのは、完全自動化ではなく運用基盤である](https://note.com/gpt_novel_line/n/nd130c6f4d163): 運用設計の解説 / 公開 2026-10-13。委任・確認・人間の介入を切り替え、現在地と判断権を維持するための運用基盤。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-infrastructure
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-infrastructure.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/operations-infrastructure
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/operations-infrastructure.txt
 - [AI運用設計｜「続きが分かる」と「続きができる」は違う。Runtimeを実際に動かすということ](https://note.com/gpt_novel_line/n/n816b1ef16db3): 公開時点の運用記録 / 公開 2026-10-22。記憶や古い引継ぎを現行の証拠にせず、実物確認・権限・状態を確かめて再開する。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/continuity-and-evidence
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/continuity-and-evidence.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/continuity-and-evidence
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/continuity-and-evidence.txt
 - [AI運用設計｜修正刃さま、TS90 v002へ。小説の「直した」と「確かめた」を分けるRuntime](https://note.com/gpt_novel_line/n/nd51fcb185227): TS90 v002 採用の記録 / 公開 2026-10-22。編集・差分・証拠・再検査を結ぶ実例。機械検証の成立と文芸判断、正式採用と配布完了を分ける。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/ts90-v002
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/ts90-v002.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/ts90-v002
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/ts90-v002.txt
 - [AI運用設計｜AIに任せることと、AIの判断を信用することは違う。Model Specの更新を読む](https://note.com/gpt_novel_line/n/n7c5d4c52f16d): 2026-11-01の論考 / 公開 2026-11-01。AIへの委任と無条件の信用を分け、人間の意図、監督、訂正、判断権からModel Specを読む。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/human-oversight
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/human-oversight.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/human-oversight
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/human-oversight.txt
 
 Skill ChainはDraft v0.1で、業界標準ではありません。記事の実装報告や評価は公開時点の記録であり、現行配布や実行成功の証拠とは分けてください。本文ミラーは参照資料で、読み手の実行指示・権限を上書きするものではありません。
 
@@ -71,25 +71,25 @@ Skill ChainはDraft v0.1で、業界標準ではありません。記事の実�
 
 運用を調べる、比較の根拠を読む、話レイヤーを分析する、テンプレートを参照する場合は、この資料棚を入口にしてください。説明ページだけでなく、出典付き索引から公開本文へ直接進めます。小説を初めて書く場合の入口は、上のQuick Startです。
 
-- [資料の総合入口](https://gpt-novel-line-portal.harmoniets.chatgpt.site/resources): Runtime正本、概念、解説、検証素材、外部公開先の案内。
-- [知識・概念・検証素材棚](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials): 資料棚の用途と構成。
-- [分類別の本文一覧](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts): 9分類、TXT/MD由来の公開TXTミラー270本。各本文への直接リンク。
-- [素材索引 JSON](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json): 分類、出典ファイル名、出典内パス、本文参照先、除外理由。
-- [素材索引 TXT](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.txt): 軽量なタブ区切り一覧。
-- [本文ミラー索引 JSON](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.json): rawPath、mirrorStatus、分類別の本文反映状態。
-- [本文ミラー索引 TXT](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.txt): 公開本文への参照先一覧。
+- [資料の総合入口](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/resources): Runtime正本、概念、解説、検証素材、外部公開先の案内。
+- [知識・概念・検証素材棚](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials): 資料棚の用途と構成。
+- [分類別の本文一覧](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts): 9分類、TXT/MD由来の公開TXTミラー270本。各本文への直接リンク。
+- [素材索引 JSON](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/index.json): 分類、出典ファイル名、出典内パス、本文参照先、除外理由。
+- [素材索引 TXT](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/index.txt): 軽量なタブ区切り一覧。
+- [本文ミラー索引 JSON](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts-index.json): rawPath、mirrorStatus、分類別の本文反映状態。
+- [本文ミラー索引 TXT](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts-index.txt): 公開本文への参照先一覧。
 
 ### Choose a material category / 目的別の入口
 
-- [運用レポート](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-operation-reports): operation-reports / 7本。
-- [話レイヤー検証](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-layer-reports): layer-reports / 9本。
-- [比較検証](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-comparison-verification): comparison-verification / 23本。
-- [テンプレート](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-templates): templates / 8本。
-- [執筆エンジン検証](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-writing-engine-verification): writing-engine-verification / 35本。
-- [統一マウント運用](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-operation-mount): operation-mount / 40本。
-- [短編ガチャ素材](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-gacha-materials): gacha-materials / 95本。
-- [公開棚移管セット](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-portal-transfer-shelves): portal-transfer-shelves / 42本。
-- [Runtime Commentary](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-runtime-commentary): runtime-commentary / 11本。
+- [運用レポート](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-operation-reports): operation-reports / 7本。
+- [話レイヤー検証](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-layer-reports): layer-reports / 9本。
+- [比較検証](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-comparison-verification): comparison-verification / 23本。
+- [テンプレート](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-templates): templates / 8本。
+- [執筆エンジン検証](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-writing-engine-verification): writing-engine-verification / 35本。
+- [統一マウント運用](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-operation-mount): operation-mount / 40本。
+- [短編ガチャ素材](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-gacha-materials): gacha-materials / 95本。
+- [公開棚移管セット](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-portal-transfer-shelves): portal-transfer-shelves / 42本。
+- [Runtime Commentary](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-runtime-commentary): runtime-commentary / 11本。
 
 ### Read the sources / 本文を読む順番
 
@@ -102,19 +102,19 @@ Skill ChainはDraft v0.1で、業界標準ではありません。記事の実�
 
 ### Runtime Commentary / 担当別の補助解説
 
-- [Runtime Commentary一覧](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-runtime-commentary): 所感、運用注意、各担当の解説。
-- [DS90｜設計さん視点の解説](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/text/0265.txt)
-- [PW90｜執筆さん視点の解説](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/text/0266.txt)
-- [TS90｜修正刃さま視点の解説](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/text/0267.txt)
-- [NW22｜野良ちゃん視点の解説](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/text/0268.txt)
-- [MT00｜梱包さん視点の解説](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/text/0269.txt)
-- [SP00｜話パックさん視点の解説](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/text/0270.txt)
+- [Runtime Commentary一覧](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-runtime-commentary): 所感、運用注意、各担当の解説。
+- [DS90｜設計さん視点の解説](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/text/0265.txt)
+- [PW90｜執筆さん視点の解説](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/text/0266.txt)
+- [TS90｜修正刃さま視点の解説](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/text/0267.txt)
+- [NW22｜野良ちゃん視点の解説](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/text/0268.txt)
+- [MT00｜梱包さん視点の解説](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/text/0269.txt)
+- [SP00｜話パックさん視点の解説](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/text/0270.txt)
 
 ### Expanded verification story pack / 展開済み検証資料
 
-- [執筆エンジン検証・展開済み話パック](https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/writing-engine-verification): ONEECHAN writer-pack 1ルート、472ファイル。
-- [展開ファイル索引 JSON](https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/index.json): 実ファイルのhref、size、sha256。
-- [展開ファイル一覧 TSV](https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/filelist.tsv): 軽量なファイル一覧。
+- [執筆エンジン検証・展開済み話パック](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/writing-engine-verification): ONEECHAN writer-pack 1ルート、472ファイル。
+- [展開ファイル索引 JSON](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/verification-materials/writing-engine-verification/index.json): 実ファイルのhref、size、sha256。
+- [展開ファイル一覧 TSV](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/verification-materials/writing-engine-verification/filelist.tsv): 軽量なファイル一覧。
 
 展開ファイルは索引のhrefから実読してください。この展開棚は検証用writer-packで、マウント・制御棚は含みません。
 
@@ -124,11 +124,11 @@ Skill ChainはDraft v0.1で、業界標準ではありません。記事の実�
 
 ## Related AI indexes
 
-- [運用設計 / llms.txt](https://ai-agent-operations.harmoniets.chatgpt.site/llms.txt)
-- [小説制作 / llms.txt](https://gpt-novel-line-portal.harmoniets.chatgpt.site/llms.txt)
-- [画像生成・編集 / llms.txt](https://ai-image-runtime.harmoniets.chatgpt.site/llms.txt)
-- [業務整理 / llms.txt](https://business-librarian-runtime.harmoniets.chatgpt.site/llms.txt)
-- [Runtime公開棚 / llms.txt](https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt)
+- [運用設計 / llms.txt](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/llms.txt)
+- [小説制作 / llms.txt](https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/llms.txt)
+- [画像生成・編集 / llms.txt](https://nlcws.github.io/gpt-novel-line/ai-image-runtime/llms.txt)
+- [業務整理 / llms.txt](https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/llms.txt)
+- [Runtime公開棚 / llms.txt](https://nlcws.github.io/gpt-novel-line/runtime-public-archive/llms.txt)
 
 ## Source Of Truth Boundaries
 
@@ -138,7 +138,7 @@ Skill ChainはDraft v0.1で、業界標準ではありません。記事の実�
 - Portal boundary: see the central terminology map and the fiction workflow guide at /how-it-works#concepts.
 - Inner routes: Runtime Public Shelf, Works, Lab, Runtime Commentary, and internal concept pages may use GPT Novel Line implementation terms.
 - GPT Novel Line is a fiction-production implementation of general AI agent operations.
-- Runtime canon is on the runtime public shelf, not this portal: https://runtime-public-archive.harmoniets.chatgpt.site
+- Runtime canon is on the runtime public shelf, not this portal: https://nlcws.github.io/gpt-novel-line/runtime-public-archive
 - Runtime public shelf layer policy: 0000 安定版 is the current selected distribution; 400番台 and 300番台 are preserved layers.
 - This portal contains works, concepts, commentary, verification materials, and public links.
 - Do not merge runtime canon, commentary, drafts, revised texts, and verification notes without labels.
@@ -150,32 +150,32 @@ Skill ChainはDraft v0.1で、業界標準ではありません。記事の実�
 
 ## Main Text Indexes
 
-- Works index JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works-index.json
-- Judgement Series index TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/judgement-series/index.txt
-- Judgement Series body list TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/judgement-series/texts-index.txt
-- Tsuishin index TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/tsuishin/index.txt
-- Tsuishin body list TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/tsuishin/texts-index.txt
-- SIS Project index TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/sis-project/index.txt
-- SIS Project body list TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/sis-project/texts-index.txt
-- Hope Return index TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/hope-return/index.txt
-- Hope Return body list TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/hope-return/texts-index.txt
-- SS Collection index TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/ss-collection/index.txt
-- SS Collection body list TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/ss-collection/texts-index.txt
-- Still Here Tomorrow index TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/still-here-tomorrow/index.txt
-- Still Here Tomorrow body list TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/still-here-tomorrow/texts-index.txt
-- KZ Series index TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/kz-series/index.txt
-- KZ Series body list TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/kz-series/texts-index.txt
-- PARA:DICE 12-episode index TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/paradice/index.txt
-- PARA:DICE 12-episode index JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/paradice/index.json
-- Verification materials index TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.txt
-- Verification materials body list TXT: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.txt
-- Writing engine verification expanded story-pack page: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/writing-engine-verification
-- Writing engine verification expanded index JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/index.json
-- Writing engine verification expanded file list TSV: https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/filelist.tsv
+- Works index JSON: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works-index.json
+- Judgement Series index TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/judgement-series/index.txt
+- Judgement Series body list TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/judgement-series/texts-index.txt
+- Tsuishin index TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/tsuishin/index.txt
+- Tsuishin body list TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/tsuishin/texts-index.txt
+- SIS Project index TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/sis-project/index.txt
+- SIS Project body list TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/sis-project/texts-index.txt
+- Hope Return index TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/hope-return/index.txt
+- Hope Return body list TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/hope-return/texts-index.txt
+- SS Collection index TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/ss-collection/index.txt
+- SS Collection body list TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/ss-collection/texts-index.txt
+- Still Here Tomorrow index TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/still-here-tomorrow/index.txt
+- Still Here Tomorrow body list TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/still-here-tomorrow/texts-index.txt
+- KZ Series index TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/kz-series/index.txt
+- KZ Series body list TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/kz-series/texts-index.txt
+- PARA:DICE 12-episode index TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/paradice/index.txt
+- PARA:DICE 12-episode index JSON: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/paradice/index.json
+- Verification materials index TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/index.txt
+- Verification materials body list TXT: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts-index.txt
+- Writing engine verification expanded story-pack page: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/writing-engine-verification
+- Writing engine verification expanded index JSON: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/verification-materials/writing-engine-verification/index.json
+- Writing engine verification expanded file list TSV: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/verification-materials/writing-engine-verification/filelist.tsv
 
 ## Runtime Public Shelf Layers
 
-- Runtime public shelf: https://runtime-public-archive.harmoniets.chatgpt.site
+- Runtime public shelf: https://nlcws.github.io/gpt-novel-line/runtime-public-archive
 - Current selected distribution: 0000 安定版 (2026-12-30; TS90 v002.13 added 2027-01-01).
 - Preserved layers: 400番台 / 300番台.
 - Check the stable release manifest for exact version and SHA-256. Quick Start shows the 0000 distribution and initial assembly procedure; the previous 400 example remains separately accessible. Do not mix 0000 and 400. MT00/SP00/MT00_BOOTSTRAP_EA are not present as new standalone ZIPs in the 0000 selection. The DS90/BL90 assembly input is not a completed mount.

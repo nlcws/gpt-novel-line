@@ -1,9 +1,9 @@
 {
   "schema": "GPT_NOVEL_LINE_PUBLIC_NETWORK_INDEX_v001",
   "updated": "2027-01-02",
-  "canonical": "https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json",
-  "commonEntrance": "https://ai-agent-operations.harmoniets.chatgpt.site/",
-  "contactPage": "https://ai-agent-operations.harmoniets.chatgpt.site/contact",
+  "canonical": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/site-index.json",
+  "commonEntrance": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/",
+  "contactPage": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/contact",
   "contactPolicy": "公開資料に関する人間向けの問い合わせ窓口。自動送信や個別支援の保証はしない。",
   "policy": {
     "indexRole": "PUBLIC_DISCOVERY_ONLY",
@@ -12,37 +12,37 @@
     "version": "0000は2026-12-30配布選定版。400/300は保存層。CANDIDATE・beta・HOLD等の内部状態を昇格させない。別版の組み合わせを推測しない。",
     "evidence": "定義正本、公開時点の記事、試行・比較資料、現行配布物、作品正本を分ける。欠落・未確認・PENDINGは明示し、補完しない。"
   },
-  "readFirst": "https://ai-agent-operations.harmoniets.chatgpt.site/llms.txt",
+  "readFirst": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/llms.txt",
   "topics": {
     "education": {
-      "human": "https://ai-agent-operations.harmoniets.chatgpt.site/education",
-      "index": "https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json",
+      "human": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education",
+      "index": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education-index.json",
       "sourceIndex": "https://note.com/gpt_novel_line/n/n680aaeaddfcd",
       "description": "教育特設：00〜02入門・実習、02表現の実験室Runtime、03以降解説11本・原文記事98本、従来教材3種、冬期講習32記事、定義の背景と実例。",
-      "library": "https://ai-agent-operations.harmoniets.chatgpt.site/education/library",
-      "routeIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/education/materials/ROUTE_INDEX.txt",
-      "expressionRuntime": "https://ai-agent-operations.harmoniets.chatgpt.site/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001.zip",
-      "expressionRuntimeValidation": "https://ai-agent-operations.harmoniets.chatgpt.site/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001_VALIDATION.txt"
+      "library": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/library",
+      "routeIndex": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/materials/ROUTE_INDEX.txt",
+      "expressionRuntime": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001.zip",
+      "expressionRuntimeValidation": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001_VALIDATION.txt"
     },
     "definitions": {
-      "human": "https://ai-agent-operations.harmoniets.chatgpt.site/articles",
-      "index": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json",
+      "human": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles",
+      "index": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/index.json",
       "overlayDefinition": "https://note.com/gpt_novel_line/n/n6fe99d66270b",
-      "skillChain": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain",
+      "skillChain": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/skill-chain",
       "skillChainStatus": "DRAFT v0.1"
     },
     "distribution": {
-      "human": "https://runtime-public-archive.harmoniets.chatgpt.site/#current-downloads",
-      "releaseManifest": "https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json",
-      "activeSet": "https://runtime-public-archive.harmoniets.chatgpt.site/active-runtime-set.json",
-      "startHere": "https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt",
-      "readPolicy": "https://runtime-public-archive.harmoniets.chatgpt.site/read-policy.txt",
-      "runtimeIndex": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json",
-      "entrypoints": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json",
-      "files": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-files.jsonl",
-      "contentMap": "https://runtime-public-archive.harmoniets.chatgpt.site/content-map.json",
-      "checksums": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-checksum.json",
-      "families": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.json",
+      "human": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/#current-downloads",
+      "releaseManifest": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/stable-release-20261230.json",
+      "activeSet": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/active-runtime-set.json",
+      "startHere": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/START_HERE_ONLINE_RUNTIME.txt",
+      "readPolicy": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/read-policy.txt",
+      "runtimeIndex": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-index.json",
+      "entrypoints": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-entrypoints.json",
+      "files": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-files.jsonl",
+      "contentMap": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/content-map.json",
+      "checksums": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-checksum.json",
+      "families": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-family-catalog.json",
       "gitRelease": "https://github.com/nlcws/gpt-novel-line/blob/main/STABLE_RELEASE_20261230.md",
       "defaultLayer": "0000",
       "preservedLayers": [
@@ -58,61 +58,61 @@
       "setupBoundary": "DS90/BL90初期施工入力は完成マウントではなくBL90 GはHOLD。400の旧Quick Startとは別。"
     },
     "verification": {
-      "human": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials",
-      "sourceIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json",
-      "textIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.json",
-      "textList": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts",
-      "layerReports": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-layer-reports",
-      "comparison": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-comparison-verification",
-      "writingEngine": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts#category-writing-engine-verification",
-      "expanded": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/index.json",
-      "expandedHuman": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/writing-engine-verification",
+      "human": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials",
+      "sourceIndex": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/index.json",
+      "textIndex": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts-index.json",
+      "textList": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts",
+      "layerReports": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-layer-reports",
+      "comparison": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-comparison-verification",
+      "writingEngine": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts#category-writing-engine-verification",
+      "expanded": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/verification-materials/writing-engine-verification/index.json",
+      "expandedHuman": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/writing-engine-verification",
       "state": "REFERENCE_AND_VERIFICATION_MATERIAL_ONLY"
     },
     "fiction": {
-      "human": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/#quick-start",
-      "workIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works-index.json",
-      "portalManifest": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/portal-manifest.json",
+      "human": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/#quick-start",
+      "workIndex": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works-index.json",
+      "portalManifest": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/portal-manifest.json",
       "quickStartState": "PRESERVED_400_LAYER_VERIFIED_COMBINATION; current0000 is separate; no verified cross-version recipe."
     },
     "images": {
-      "human": "https://ai-image-runtime.harmoniets.chatgpt.site/",
+      "human": "https://nlcws.github.io/gpt-novel-line/ai-image-runtime/",
       "currentRuntime": {
         "archiveId": "im80-0000",
-        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip",
+        "url": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip",
         "internalStatus": "本体"
       },
       "currentSetup": {
         "archiveId": "im80-setup-0000",
-        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_ZERO_START_SET_v002.zip",
+        "url": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_IM80_ZERO_START_SET_v002.zip",
         "internalStatus": "初期施工セット"
       },
       "currentCanonTemplate": {
         "archiveId": "im80-canon-0000",
-        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_CANON_TEMPLATE_STANDARD_v002.zip",
+        "url": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_IM80_CANON_TEMPLATE_STANDARD_v002.zip",
         "internalStatus": "独立テンプレート"
       },
       "individualSiteStatus": "PRESERVED_v013_CANDIDATE_v005_AND_ZERO_START_v001"
     },
     "business": {
-      "human": "https://business-librarian-runtime.harmoniets.chatgpt.site/",
+      "human": "https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/",
       "currentRuntime": {
         "archiveId": "bl90-0000",
-        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip",
+        "url": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip",
         "internalStatus": "配布選定版・内部候補"
       },
       "assemblyInput": {
         "archiveId": "ds90-bl90-setup-0000",
-        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_BL90_ZERO_START_ASSEMBLY_INPUT_v002.zip",
+        "url": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_DS90_BL90_ZERO_START_ASSEMBLY_INPUT_v002.zip",
         "internalStatus": "初期施工入力・完成マウントではない・BL90 G HOLD"
       },
       "individualSiteStatus": "PRESERVED_BL90_v004_AND_HISTORICAL_REFERENCE_DEMO"
     },
     "browserTool": {
-      "human": "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench",
-      "download": "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/downloads/ASW_extension_v1.1.7.zip",
+      "human": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/ai-split-workbench",
+      "download": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/ai-split-workbench/downloads/ASW_extension_v1.1.7.zip",
       "store": "https://chromewebstore.google.com/detail/ai-split-workbench/gojondaidcbodadogehehoijccapcclm",
-      "privacy": "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/privacy",
+      "privacy": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/ai-split-workbench/privacy",
       "source": "https://github.com/nlcws/gpt-novel-line/tree/main/TOOLS/AI_SPLIT_WORKBENCH",
       "version": "1.1.7",
       "sha256": "807a2ce72a9ae4770c1f78e4c02d5270981d22beaba8344f72bf3f39186707b3",
@@ -120,70 +120,70 @@
       "description": "Chrome拡張。Runtime配布体系とは独立。Chrome 155以降、v1.1.7をストアと手動ZIPで配布。"
     },
     "construction": {
-      "human": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory",
-      "index": "https://ai-agent-operations.harmoniets.chatgpt.site/construction-index.json",
+      "human": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/runtime-factory",
+      "index": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/construction-index.json",
       "runtime": "KC90 v001 FORMAL_RELEASE",
       "skillRegistry": "https://github.com/nlcws/skill-chain-registry",
       "scope": "構成工房の公開本体・任意資材庫・構築原則。Git部品庫が管理正本。登録と実動を分離。",
-      "zeroStart": "https://ai-agent-operations.harmoniets.chatgpt.site/kc90/TMP_KC90_ZERO_START_SET_v001.zip"
+      "zeroStart": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/kc90/TMP_KC90_ZERO_START_SET_v001.zip"
     }
   },
   "sites": [
     {
       "id": "operations",
       "title": "AIエージェント運用設計",
-      "origin": "https://ai-agent-operations.harmoniets.chatgpt.site",
+      "origin": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations",
       "role": "COMMON_ENTRANCE_DEFINITIONS_EDUCATION",
-      "aiIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/llms.txt",
-      "machineIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json",
-      "articleIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json",
-      "educationIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json"
+      "aiIndex": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/llms.txt",
+      "machineIndex": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/site-index.json",
+      "articleIndex": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/index.json",
+      "educationIndex": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education-index.json"
     },
     {
       "id": "novel",
       "title": "GPT小説執筆ライン ポータル",
-      "origin": "https://gpt-novel-line-portal.harmoniets.chatgpt.site",
+      "origin": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal",
       "role": "WORKS_AND_VERIFICATION_NOT_RUNTIME_CANON",
-      "aiIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/llms.txt",
-      "machineIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/portal-manifest.json",
-      "worksIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works-index.json",
-      "verificationIndex": "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json"
+      "aiIndex": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/llms.txt",
+      "machineIndex": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/portal-manifest.json",
+      "worksIndex": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works-index.json",
+      "verificationIndex": "https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/index.json"
     },
     {
       "id": "archive",
       "title": "Runtime Public Archive",
-      "origin": "https://runtime-public-archive.harmoniets.chatgpt.site",
+      "origin": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive",
       "role": "RUNTIME_DISTRIBUTION_AND_SOURCE",
-      "aiIndex": "https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt",
-      "machineIndex": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json",
-      "releaseManifest": "https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json",
-      "entrypoints": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json"
+      "aiIndex": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/llms.txt",
+      "machineIndex": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-index.json",
+      "releaseManifest": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/stable-release-20261230.json",
+      "entrypoints": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-entrypoints.json"
     },
     {
       "id": "business",
       "title": "司書さん／BL90",
-      "origin": "https://business-librarian-runtime.harmoniets.chatgpt.site",
+      "origin": "https://nlcws.github.io/gpt-novel-line/business-librarian-runtime",
       "role": "BUSINESS_IMPLEMENTATION_AND_PRESERVED_PORTAL",
-      "aiIndex": "https://business-librarian-runtime.harmoniets.chatgpt.site/llms.txt",
+      "aiIndex": "https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/llms.txt",
       "currentDistribution": {
         "archiveId": "bl90-0000",
-        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip",
+        "url": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip",
         "internalStatus": "配布選定版・内部候補"
       }
     },
     {
       "id": "image",
       "title": "AI画像生成・画像編集Runtime",
-      "origin": "https://ai-image-runtime.harmoniets.chatgpt.site",
+      "origin": "https://nlcws.github.io/gpt-novel-line/ai-image-runtime",
       "role": "IMAGE_IMPLEMENTATION_AND_PRESERVED_PORTAL",
-      "aiIndex": "https://ai-image-runtime.harmoniets.chatgpt.site/llms.txt",
+      "aiIndex": "https://nlcws.github.io/gpt-novel-line/ai-image-runtime/llms.txt",
       "currentDistribution": {
         "archiveId": "im80-0000",
-        "url": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip",
+        "url": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip",
         "internalStatus": "本体"
       }
     }
   ],
-  "publicReleasePolicy": "https://ai-agent-operations.harmoniets.chatgpt.site/public-release-policy",
-  "termMapping": "https://ai-agent-operations.harmoniets.chatgpt.site/terms"
+  "publicReleasePolicy": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy",
+  "termMapping": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/terms"
 }

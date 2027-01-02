@@ -1,9 +1,9 @@
 {
   "siteTitle": "GPT小説執筆ライン ポータル",
   "siteRole": "HUMAN_WORKS_KNOWLEDGE_VERIFICATION_PORTAL",
-  "runtimeShelf": "https://runtime-public-archive.harmoniets.chatgpt.site",
+  "runtimeShelf": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive",
   "policy": [
-    "Generic Concept Page is hosted outside this portal at https://ai-agent-operations.harmoniets.chatgpt.site/; this portal should not duplicate it as an internal route.",
+    "Generic Concept Page is hosted outside this portal at https://nlcws.github.io/gpt-novel-line/ai-agent-operations/; this portal should not duplicate it as an internal route.",
     "External-facing routes should use generic AI agent operations terms first: AI agent, multi-agent workflow, role separation, authority boundary, source of truth, handoff, validation, quality gate, audit trail, state management, lifecycle management, and human-in-the-loop.",
     "GPT Novel Line Portal is the translation gate from generic AI operations terms to GPT Novel Line implementation terms.",
     "Portal-inner routes may use GPT Novel Line implementation terms after the translation boundary is established.",
@@ -65,10 +65,10 @@
   "activeIndexes": [
     "/llms.txt",
     "/ai.txt",
-    "https://ai-agent-operations.harmoniets.chatgpt.site/terms",
+    "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/terms",
     "/start",
     "/how-it-works",
-    "https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core",
+    "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core",
     "/resources",
     "/en/runtime",
     "/how-it-works#concept-mt00-nul-transfer-runtime",
@@ -80,7 +80,7 @@
     "/how-it-works#concept-chatgpt-novel-writing",
     "/how-it-works#concept-ai-novel",
     "/how-it-works#concepts",
-    "https://ai-agent-operations.harmoniets.chatgpt.site/public-release-policy",
+    "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy",
     "/works/verification-materials/texts#category-runtime-commentary",
     "/works",
     "/works-index.json",
@@ -180,7 +180,7 @@
   "englishRuntimeDirect": {
     "page": "/en/runtime",
     "role": "English fiction workflow guide, not a second distribution shelf.",
-    "canonicalRuntimeShelf": "https://runtime-public-archive.harmoniets.chatgpt.site",
+    "canonicalRuntimeShelf": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive",
     "keywords": [
       "GPT Novel Line",
       "GPT小説執筆ライン",
@@ -231,7 +231,7 @@
     "policy": "Entry guide only; runtime files remain the source of truth. Do not merge runtime roles."
   },
   "publicReleasePolicy": {
-    "page": "https://ai-agent-operations.harmoniets.chatgpt.site/public-release-policy",
+    "page": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy",
     "role": "Public release policy and runtime freedom declaration for GPT Novel Line.",
     "summary": "Free Runtime. Free Use. No Attribution Required. Use at Your Own Responsibility.",
     "officialStatus": "Unofficial independent project; not endorsed, supervised, approved, or guaranteed by OpenAI, ChatGPT, or GPT model providers.",
@@ -270,7 +270,7 @@
     "/llms.txt",
     "/ai.txt",
     "/en/runtime",
-    "https://ai-agent-operations.harmoniets.chatgpt.site/public-release-policy",
+    "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy",
     "/works/runtime-infra",
     "/works/verification-materials/text/0269.txt",
     "/works/verification-materials/text/0270.txt"
@@ -294,32 +294,32 @@
   "publicLinks": {
     "page": "/resources",
     "role": "Consolidated resource directory: verification, selected distribution, preserved setup files, workflow and external publishing destinations.",
-    "runtimeShelf": "https://runtime-public-archive.harmoniets.chatgpt.site",
+    "runtimeShelf": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive",
     "runtimeLayers": [
       {
         "label": "0000 年末安定版",
         "role": "current selected distribution",
-        "href": "https://runtime-public-archive.harmoniets.chatgpt.site/#current-downloads",
+        "href": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/#current-downloads",
         "policy": "2026-12-30 selection; check manifest and preserve internal states."
       },
       {
         "label": "400番台",
         "role": "preserved layer",
-        "href": "https://runtime-public-archive.harmoniets.chatgpt.site/?layer=400#reader",
+        "href": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/?layer=400#reader",
         "policy": "Previous verified combinations or comparison; not current selected distribution."
       },
       {
         "label": "300番台",
         "role": "preserved layer",
-        "href": "https://runtime-public-archive.harmoniets.chatgpt.site/?layer=300#reader",
+        "href": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/?layer=300#reader",
         "policy": "Prior-layer comparison."
       }
     ],
     "setupDownloads": [
-      "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/021_G_v000.zip",
-      "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/022_B_v000.zip",
-      "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/024_V_v000.zip",
-      "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/028_H_v000.zip"
+      "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/021_G_v000.zip",
+      "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/022_B_v000.zip",
+      "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/024_V_v000.zip",
+      "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/028_H_v000.zip"
     ],
     "verifiedExternal": [
       "https://aipen.jp/user/6a3285551593c1dd760965e5",
@@ -486,13 +486,13 @@
     "expandedStoryPack": "/verification-materials/writing-engine-verification/index.json",
     "policy": "Reference materials only. A listed file is not evidence of PASS or CURRENT adoption. Pending comments and actions remain pending; excluded entries do not imply available text bodies. Check the current selected 0000 distribution on the separate runtime public shelf; 400/300 are preserved."
   },
-  "networkIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json",
-  "educationIndex": "https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json",
-  "currentDistributionManifest": "https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json",
-  "termMapping": "https://ai-agent-operations.harmoniets.chatgpt.site/terms",
+  "networkIndex": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/site-index.json",
+  "educationIndex": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education-index.json",
+  "currentDistributionManifest": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/stable-release-20261230.json",
+  "termMapping": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/terms",
   "legacyIndexRedirects": {
-    "/terms": "https://ai-agent-operations.harmoniets.chatgpt.site/terms",
-    "/public-writing-patch": "https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core",
+    "/terms": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/terms",
+    "/public-writing-patch": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core",
     "/history": "/resources",
     "/links": "/resources",
     "/ja/concepts/mt00-nul-transfer-runtime": "/how-it-works#concept-mt00-nul-transfer-runtime",
@@ -504,7 +504,7 @@
     "/ja/concepts/chatgpt-novel-writing": "/how-it-works#concept-chatgpt-novel-writing",
     "/ja/concepts/ai-novel": "/how-it-works#concept-ai-novel",
     "/ja/concepts": "/how-it-works#concepts",
-    "/public-release-policy": "https://ai-agent-operations.harmoniets.chatgpt.site/public-release-policy",
+    "/public-release-policy": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy",
     "/runtime-commentary": "/works/verification-materials/texts#category-runtime-commentary"
   },
   "preservedUnlistedIndex": [

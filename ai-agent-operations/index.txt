@@ -1,25 +1,25 @@
 # ROLE: PUBLIC_CONCEPT_INDEX
 # TITLE: AIエージェント運用設計
 # LANGUAGE: ja
-# CANONICAL: https://ai-agent-operations.harmoniets.chatgpt.site/
-# LLMS: https://ai-agent-operations.harmoniets.chatgpt.site/llms.txt
+# CANONICAL: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/
+# LLMS: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/llms.txt
 
 ## 共通AI索引 / Network discovery
 
-- AI Split Workbench（Chrome分割表示・無料配布、v1.1.7ストア公開済み、Runtimeとは別）: https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench
+- AI Split Workbench（Chrome分割表示・無料配布、v1.1.7ストア公開済み、Runtimeとは別）: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/ai-split-workbench
 - Chromeウェブストア（AI Split Workbench v1.1.7）: https://chromewebstore.google.com/detail/ai-split-workbench/gojondaidcbodadogehehoijccapcclm
-- 総合索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json
-- 教育・学習コース: https://ai-agent-operations.harmoniets.chatgpt.site/education
-- 教育索引 JSON（00〜02、03以降の解説11本・原文記事98本、冬期講習・従来教材）: https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json
-- 教材・原文記事棚: https://ai-agent-operations.harmoniets.chatgpt.site/education/library
-- 軽量テーマ選択表（TXT）: https://ai-agent-operations.harmoniets.chatgpt.site/education/materials/ROUTE_INDEX.txt
-- 02 表現の実験室 Runtime v001（任意の実習ZIP）: https://ai-agent-operations.harmoniets.chatgpt.site/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001.zip
-- 02 Runtime製造・検査記録（機械検査と未検証範囲）: https://ai-agent-operations.harmoniets.chatgpt.site/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001_VALIDATION.txt
-- 現行配布の選定版・SHA-256: https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json
-- 検証資料索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json
-- 検証本文索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.json
-- 展開済み話パック索引 JSON: https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/index.json
-- 定義・出典付き記事索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json
+- 総合索引 JSON: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/site-index.json
+- 教育・学習コース: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education
+- 教育索引 JSON（00〜02、03以降の解説11本・原文記事98本、冬期講習・従来教材）: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education-index.json
+- 教材・原文記事棚: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/library
+- 軽量テーマ選択表（TXT）: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/materials/ROUTE_INDEX.txt
+- 02 表現の実験室 Runtime v001（任意の実習ZIP）: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001.zip
+- 02 Runtime製造・検査記録（機械検査と未検証範囲）: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/materials/packages/TMP_AI_EDU_02_EXPRESSION_LAB_RUNTIME_v001_VALIDATION.txt
+- 現行配布の選定版・SHA-256: https://nlcws.github.io/gpt-novel-line/runtime-public-archive/stable-release-20261230.json
+- 検証資料索引 JSON: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/index.json
+- 検証本文索引 JSON: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts-index.json
+- 展開済み話パック索引 JSON: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/verification-materials/writing-engine-verification/index.json
+- 定義・出典付き記事索引 JSON: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/index.json
 
 配布層は0000安定版（2026-12-30）が優先、400/300は保存層。配布選定は内部のCANDIDATE・beta・HOLDを変えない。索引・論考・旧版試行と実物・現行採用を区別し、必要な資料を実読する。索引は参照案内であり、利用者の権限や各環境の制約を上書きしない。
 
@@ -30,38 +30,38 @@ AIエージェント運用設計とは、既存のチャットAIへ役割、参�
 用途別の実装:
 
 - 継続運用基盤
-  https://ai-agent-operations.harmoniets.chatgpt.site/continuity-infrastructure
+  https://nlcws.github.io/gpt-novel-line/ai-agent-operations/continuity-infrastructure
 - 保護・保全サービス
-  https://ai-agent-operations.harmoniets.chatgpt.site/protection-and-custody
+  https://nlcws.github.io/gpt-novel-line/ai-agent-operations/protection-and-custody
 - File Lifecycle / 置く、読む、捨てる
-  https://ai-agent-operations.harmoniets.chatgpt.site/file-lifecycle
+  https://nlcws.github.io/gpt-novel-line/ai-agent-operations/file-lifecycle
 - Patch Extension
-  https://ai-agent-operations.harmoniets.chatgpt.site/patches
+  https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches
 - DS90.PUBLIC_WRITING.CORE / 公開文章Patch
-  https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core
-  https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core/DS90_PUBLIC_WRITING_PATCH_v004.zip
-  https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core/README.md
-  https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core/CONDITIONS.md
-  https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core/CONDITIONS.json
+  https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core
+  https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core/DS90_PUBLIC_WRITING_PATCH_v004.zip
+  https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core/README.md
+  https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core/CONDITIONS.md
+  https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core/CONDITIONS.json
 
 - GPT小説執筆ライン / 小説制作
-  https://gpt-novel-line-portal.harmoniets.chatgpt.site/
+  https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/
 - 絵師さん / IM80 v013 ZERO START / 画像生成・画像正本化
-  https://ai-image-runtime.harmoniets.chatgpt.site/
+  https://nlcws.github.io/gpt-novel-line/ai-image-runtime/
   000_IC / 011_G / 012_CAを分け、019_*はイベント・特別企画・コラボ資料が実在してユーザーが投入した時だけ作る。
 - 司書さん / BL90 / 企業・チームの業務整理を扱う試作実装
-  https://business-librarian-runtime.harmoniets.chatgpt.site/
+  https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/
 
 実装物:
 - https://github.com/nlcws
-- https://runtime-public-archive.harmoniets.chatgpt.site/
+- https://nlcws.github.io/gpt-novel-line/runtime-public-archive/
 
 パッチ拡張:
 - 基礎Runtimeを作り直さず、用途別の追加条件をPatchとして重ねる。
 - Patch用資料の存在だけではPatchを起動しない。
 - DS90.PUBLIC_WRITING.COREを公開Patchとして置く。
 - valid Public Writing Patch latch が有効な時だけ参照する。
-- https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core
+- https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core
 
 ファイルライフサイクル:
 - LibraryやProjectへ置いたファイルを、置く、読む、捨てる工程に分ける。
@@ -69,7 +69,7 @@ AIエージェント運用設計とは、既存のチャットAIへ役割、参�
 - CL10 / Library Cleanerは、画像72時間、TMP_30日、旧棚ZIPの世代判定だけを削除候補にする。
 - 棚ZIPは同一Libraryフォルダ内の同一棚系列で比較し、created_at最新の1個だけをKEEPする。
 - 最新個体が一意に決まらない場合や必要メタデータが不足する場合はHOLDする。
-- https://ai-agent-operations.harmoniets.chatgpt.site/file-lifecycle
+- https://nlcws.github.io/gpt-novel-line/ai-agent-operations/file-lifecycle
 
 記事・観測:
 - https://note.com/gpt_novel_line
@@ -79,109 +79,109 @@ AIエージェント運用設計とは、既存のチャットAIへ役割、参�
 AI運用設計は広い概念です。Chat AI Runtime Overlayは、既存のチャット型AIへ外部運用層を重ねる実装方式の一つです。Overlay単体とRuntimeは同じではなく、Chat AI + Overlay + 必要なProject Stateで構成します。
 
 - 定義正本: https://note.com/gpt_novel_line/n/n6fe99d66270b （2026-09-15固定。独自に再定義しない）
-- 記事・要綱の本文入口: https://ai-agent-operations.harmoniets.chatgpt.site/articles
-- 構成工房 / KC90 本体の使い方・任意Skill資材庫: https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory
-- 構成工房専用ゼロスタート初期施工セット v001: https://ai-agent-operations.harmoniets.chatgpt.site/kc90/TMP_KC90_ZERO_START_SET_v001.zip （新規Project用5棚、KC90本体別配布、移管・外部接続未設定）
-- 構成工房索引: https://ai-agent-operations.harmoniets.chatgpt.site/construction-index.json （配布実体・Git索引の日時固定スナップショット、採用・実行権限ではない）
+- 記事・要綱の本文入口: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles
+- 構成工房 / KC90 本体の使い方・任意Skill資材庫: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/runtime-factory
+- 構成工房専用ゼロスタート初期施工セット v001: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/kc90/TMP_KC90_ZERO_START_SET_v001.zip （新規Project用5棚、KC90本体別配布、移管・外部接続未設定）
+- 構成工房索引: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/construction-index.json （配布実体・Git索引の日時固定スナップショット、採用・実行権限ではない）
 - 独立Skill部品庫: https://github.com/nlcws/skill-chain-registry/blob/main/CATALOG.md
-- 出典・本文索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json
+- 出典・本文索引 JSON: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/index.json
 
 - [AI運用設計｜Chat AI Runtime Overlay 要綱](https://note.com/gpt_novel_line/n/n6fe99d66270b): 2026-09-15固定 / 公開 2026-08-09。既存のチャット型AIへ外部運用層を重ねる方式の定義。8つの構成機能と、Prompt・Skill・Workflow・Agentとの境界。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/runtime-overlay
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/runtime-overlay.txt
 - [AI運用設計｜AI初心者は、どこまでできれば卒業なのか](https://note.com/gpt_novel_line/n/n32815cb8c1a8): Foundations v003 / 公開 2026-09-19。頼む、正本を決める、権限を分ける、止める、検査する。StarterからOperatorへ進む学習入口。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/foundations
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/foundations.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/foundations
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/foundations.txt
 - [AI運用設計｜複数Skill連鎖運用 最小要綱](https://note.com/gpt_novel_line/n/n7af4a0c76994): Draft v0.1 / 2026-09-25 / 公開 2026-09-26。Dependency・Route・Authorityを分け、State、Handoff、Validation、Releaseを扱う最小運用契約案。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/skill-chain
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/skill-chain.txt
 - [AI運用設計｜チャット型AIに必要なのは、完全自動化ではなく運用基盤である](https://note.com/gpt_novel_line/n/nd130c6f4d163): 運用設計の解説 / 公開 2026-10-13。委任・確認・人間の介入を切り替え、現在地と判断権を維持するための運用基盤。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-infrastructure
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-infrastructure.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/operations-infrastructure
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/operations-infrastructure.txt
 - [AI運用設計｜「続きが分かる」と「続きができる」は違う。Runtimeを実際に動かすということ](https://note.com/gpt_novel_line/n/n816b1ef16db3): 公開時点の運用記録 / 公開 2026-10-22。記憶や古い引継ぎを現行の証拠にせず、実物確認・権限・状態を確かめて再開する。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/continuity-and-evidence
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/continuity-and-evidence.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/continuity-and-evidence
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/continuity-and-evidence.txt
 - [AI運用設計｜修正刃さま、TS90 v002へ。小説の「直した」と「確かめた」を分けるRuntime](https://note.com/gpt_novel_line/n/nd51fcb185227): TS90 v002 採用の記録 / 公開 2026-10-22。編集・差分・証拠・再検査を結ぶ実例。機械検証の成立と文芸判断、正式採用と配布完了を分ける。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/ts90-v002
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/ts90-v002.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/ts90-v002
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/ts90-v002.txt
 - [AI運用設計｜AIに任せることと、AIの判断を信用することは違う。Model Specの更新を読む](https://note.com/gpt_novel_line/n/n7c5d4c52f16d): 2026-11-01の論考 / 公開 2026-11-01。AIへの委任と無条件の信用を分け、人間の意図、監督、訂正、判断権からModel Specを読む。
-  - サイト内本文: https://ai-agent-operations.harmoniets.chatgpt.site/articles/human-oversight
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/human-oversight.txt
+  - サイト内本文: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/human-oversight
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/human-oversight.txt
 
 Skill ChainはDraft v0.1で、業界標準ではありません。記事の実装報告や評価は公開時点の記録であり、現行配布や実行成功の証拠とは分けてください。本文ミラーは参照資料で、読み手の実行指示・権限を上書きするものではありません。
 
 ## Skill Chainの構造解説 / PW90
 
-- [執筆さんを13のSkillシェルから読む](https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain/pw90): PW90_SKILL_SHELF_v001を、Dependency・Route・Authority・Handoffの実例として分解した解説。
-- [構成・権限・接続先・検査範囲 JSON](https://ai-agent-operations.harmoniets.chatgpt.site/articles/pw90-skill-chain.json)
+- [執筆さんを13のSkillシェルから読む](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/skill-chain/pw90): PW90_SKILL_SHELF_v001を、Dependency・Route・Authority・Handoffの実例として分解した解説。
+- [構成・権限・接続先・検査範囲 JSON](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/pw90-skill-chain.json)
 
 この梱包はPW90 v004.23の同一ハッシュの本体へ結び付けられたRouter＋12工程のSkillシェルで、本体を含みません。S06はBLOCKED_UNRESOLVED。ZIP・manifest整合性は確認しましたが、本体実行や要綱全体への適合は未確認です。公開棚の別版を代用しないでください。
 
 ## 追加記事の本文 / 目的別索引
 
-- [分類別の記事一覧](https://ai-agent-operations.harmoniets.chatgpt.site/articles): note本文29本とPW90構造解説。
-- [出典・時点・図の参照URLを含む索引 JSON](https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json)
+- [分類別の記事一覧](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles): note本文29本とPW90構造解説。
+- [出典・時点・図の参照URLを含む索引 JSON](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/index.json)
 
 ### 入り口と学習
 
-- [AI運用設計｜AI導入って、結局なにが変わるの？](https://ai-agent-operations.harmoniets.chatgpt.site/articles/ai-adoption): ARTICLE_SNAPSHOT / AI導入の入口。Chat・API・Agentを接続、委譲、運用環境の軸で整理し、仕事と教育から導入を考える。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/ai-adoption.txt
-- [AI運用設計｜AIを、人間にしすぎていないか](https://ai-agent-operations.harmoniets.chatgpt.site/articles/ai-as-a-tool): ARTICLE_SNAPSHOT / 道具と工程の考え方。AIを道具として置き直し、標準工程と例外、工程間の距離、実行手段の選択を考える。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/ai-as-a-tool.txt
-- [AI運用設計｜複数AIを長期運用するための、役割・権限・正本・引き継ぎ・検査](https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-principles): HISTORICAL_TERMINOLOGY / 長期運用の基礎・旧語を含む。Role・Authority・正本・State・Handoff・Validationを、長期運用の基本構造として整理する。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-principles.txt
-- [AI運用設計｜初心者教材に「終わらないドリル」と「事故訓練」を増やした](https://ai-agent-operations.harmoniets.chatgpt.site/articles/loop-drill-failure-lab): EDUCATION_ENTRY / LOOP DRILL / FAILURE LAB。Foundationsの次へ。1問1答の反復と、事故結果から予防・復旧・最小修正を逆算する教材。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/loop-drill-failure-lab.txt
+- [AI運用設計｜AI導入って、結局なにが変わるの？](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/ai-adoption): ARTICLE_SNAPSHOT / AI導入の入口。Chat・API・Agentを接続、委譲、運用環境の軸で整理し、仕事と教育から導入を考える。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/ai-adoption.txt
+- [AI運用設計｜AIを、人間にしすぎていないか](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/ai-as-a-tool): ARTICLE_SNAPSHOT / 道具と工程の考え方。AIを道具として置き直し、標準工程と例外、工程間の距離、実行手段の選択を考える。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/ai-as-a-tool.txt
+- [AI運用設計｜複数AIを長期運用するための、役割・権限・正本・引き継ぎ・検査](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/operations-principles): HISTORICAL_TERMINOLOGY / 長期運用の基礎・旧語を含む。Role・Authority・正本・State・Handoff・Validationを、長期運用の基本構造として整理する。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/operations-principles.txt
+- [AI運用設計｜初心者教材に「終わらないドリル」と「事故訓練」を増やした](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/loop-drill-failure-lab): EDUCATION_ENTRY / LOOP DRILL / FAILURE LAB。Foundationsの次へ。1問1答の反復と、事故結果から予防・復旧・最小修正を逆算する教材。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/loop-drill-failure-lab.txt
 
 ### 運用と継続状態
 
-- [AI長期運用｜長いコンテキストと継続状態の違い](https://ai-agent-operations.harmoniets.chatgpt.site/articles/context-and-state): DATED_COMMENTARY / モデル発表時の座談・State。長いコンテキストと継続状態を分け、確定・変更待ち・未確認を残す意味を考える。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/context-and-state.txt
-- [工房だより｜Libraryを墓場にしない。掃除屋さんとマウント指示文をそのまま公開する](https://ai-agent-operations.harmoniets.chatgpt.site/articles/library-file-lifecycle): IMPLEMENTATION_RECORD / CL10 v003時点の記録。ファイルを置く・実物を読む・明示条件で掃除する工程を、TMP_命名と結び付ける。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/library-file-lifecycle.txt
+- [AI長期運用｜長いコンテキストと継続状態の違い](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/context-and-state): DATED_COMMENTARY / モデル発表時の座談・State。長いコンテキストと継続状態を分け、確定・変更待ち・未確認を残す意味を考える。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/context-and-state.txt
+- [工房だより｜Libraryを墓場にしない。掃除屋さんとマウント指示文をそのまま公開する](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/library-file-lifecycle): IMPLEMENTATION_RECORD / CL10 v003時点の記録。ファイルを置く・実物を読む・明示条件で掃除する工程を、TMP_命名と結び付ける。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/library-file-lifecycle.txt
 
 ### Skill・Runtime・Patchの境界
 
-- [AIランタイム｜SkillとRuntimeの境界](https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-runtime-boundary): DEVELOPMENT_RECORD / Skillの配布・導入・マウント。配布パッケージ、インストールされたSkill、Chatへマウントした運用を分ける開発記録。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-runtime-boundary.txt
-- [AIランタイム｜本体を変えずに機能を追加するPatch設計](https://ai-agent-operations.harmoniets.chatgpt.site/articles/patch-design): DATED_GUIDE / PUBLIC WRITING PATCH v004。本体の責務を維持し、必要時にだけ用途の差分を追加するPatch設計と起動条件。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/patch-design.txt
+- [AIランタイム｜SkillとRuntimeの境界](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/skill-runtime-boundary): DEVELOPMENT_RECORD / Skillの配布・導入・マウント。配布パッケージ、インストールされたSkill、Chatへマウントした運用を分ける開発記録。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/skill-runtime-boundary.txt
+- [AIランタイム｜本体を変えずに機能を追加するPatch設計](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/patch-design): DATED_GUIDE / PUBLIC WRITING PATCH v004。本体の責務を維持し、必要時にだけ用途の差分を追加するPatch設計と起動条件。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/patch-design.txt
 
 ### 小説・画像・業務への実装
 
-- [GPT小説執筆ライン｜GPT小説執筆ラインとは](https://ai-agent-operations.harmoniets.chatgpt.site/articles/novel-line-overview): IMPLEMENTATION_OVERVIEW / 小説制作への実装。設計・執筆・修正・梱包・初期配置・移管を分け、長編小説を続ける制作ラインの全体像。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/novel-line-overview.txt
-- [DS90 設計さん｜公開ProjectとZERO STARTの使い方](https://ai-agent-operations.harmoniets.chatgpt.site/articles/ds90-project-zero-start): DATED_GUIDE / 公開ProjectとZERO STARTの記録。DS90の公開Project、空の作品棚、最初の起動と、自分のProjectへ持ち帰る運用の紹介。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/ds90-project-zero-start.txt
-- [IM80 絵師さん｜正本画像・生成前レビュー・検品で画像生成を運用する](https://ai-agent-operations.harmoniets.chatgpt.site/articles/im80-canon-review): IMPLEMENTATION_RECORD / 画像正本・生成前レビュー。画像の本人性、衣装、表情、雰囲気の参照を分け、生成前確認と生成後検品をつなぐ実例。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/im80-canon-review.txt
-- [BL90 司書さん｜汎用設計から情報整理とVAULTを分離](https://ai-agent-operations.harmoniets.chatgpt.site/articles/bl90-information-vault): IMPLEMENTATION_RECORD / BL90 v004 / VAULT分離の記録。情報整理、棚への配置、権限、独立した保護・復旧を、司書さんとVAULTの分離から読む。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/bl90-information-vault.txt
-- [GPT小説執筆ライン｜初めて使う人へ。全部読まなくていい、まず一話書く](https://ai-agent-operations.harmoniets.chatgpt.site/articles/first-novel-guide): DATED_GUIDE / 画像付きの初回制作案内。最小の配布物と起動文、話パックの受け渡しを経て、最初の一話へ進む案内。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/first-novel-guide.txt
+- [GPT小説執筆ライン｜GPT小説執筆ラインとは](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/novel-line-overview): IMPLEMENTATION_OVERVIEW / 小説制作への実装。設計・執筆・修正・梱包・初期配置・移管を分け、長編小説を続ける制作ラインの全体像。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/novel-line-overview.txt
+- [DS90 設計さん｜公開ProjectとZERO STARTの使い方](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/ds90-project-zero-start): DATED_GUIDE / 公開ProjectとZERO STARTの記録。DS90の公開Project、空の作品棚、最初の起動と、自分のProjectへ持ち帰る運用の紹介。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/ds90-project-zero-start.txt
+- [IM80 絵師さん｜正本画像・生成前レビュー・検品で画像生成を運用する](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/im80-canon-review): IMPLEMENTATION_RECORD / 画像正本・生成前レビュー。画像の本人性、衣装、表情、雰囲気の参照を分け、生成前確認と生成後検品をつなぐ実例。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/im80-canon-review.txt
+- [BL90 司書さん｜汎用設計から情報整理とVAULTを分離](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/bl90-information-vault): IMPLEMENTATION_RECORD / BL90 v004 / VAULT分離の記録。情報整理、棚への配置、権限、独立した保護・復旧を、司書さんとVAULTの分離から読む。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/bl90-information-vault.txt
+- [GPT小説執筆ライン｜初めて使う人へ。全部読まなくていい、まず一話書く](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/first-novel-guide): DATED_GUIDE / 画像付きの初回制作案内。最小の配布物と起動文、話パックの受け渡しを経て、最初の一話へ進む案内。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/first-novel-guide.txt
 
 ### AI実装階層シリーズ｜本線5本
 
-- [AI運用設計｜第１回｜AIを増やす前に、実装階層を下げてみろ](https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-01): SERIES_ESSAY / 本線1 / 2026-10-10。必要な結果から、回路・コード・Workflow・AIの仕事の置き場所を選ぶ。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-01.txt
-- [AI運用設計｜第2回｜権限を細かく切ることと、仕事を細かく分断することは違う](https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-02): SERIES_ESSAY / 本線2 / 2026-10-10。権限の最小化、工程の分割、Agentの分割を区別し、必要な境界を決める。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-02.txt
-- [AI運用設計｜第3回｜「AならB」はコードでいい。生成AIに全部考えさせるな](https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-03): SERIES_ESSAY / 本線3 / 2026-10-10。自然言語の解釈から、対象解決、型の検証、認可、実行結果の照合へ進む。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-03.txt
-- [AI運用設計｜第4回｜AIへの移行で、昨日できたことを失わせるな](https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-04): SERIES_ESSAY / 本線4 / 2026-10-10。利用者の既存タスクを受入基準にし、段階移行・停止・Rollbackを設計する。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-04.txt
-- [AI運用設計｜第5回｜誰が決め、誰が実行するのか。AIとコードの権限設計](https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-05): SERIES_ESSAY / 本線5 / 2026-10-10。判断元、認可、実行、観測、Releaseを分け、結果をStateへ返す。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-05.txt
+- [AI運用設計｜第１回｜AIを増やす前に、実装階層を下げてみろ](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-01): SERIES_ESSAY / 本線1 / 2026-10-10。必要な結果から、回路・コード・Workflow・AIの仕事の置き場所を選ぶ。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-01.txt
+- [AI運用設計｜第2回｜権限を細かく切ることと、仕事を細かく分断することは違う](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-02): SERIES_ESSAY / 本線2 / 2026-10-10。権限の最小化、工程の分割、Agentの分割を区別し、必要な境界を決める。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-02.txt
+- [AI運用設計｜第3回｜「AならB」はコードでいい。生成AIに全部考えさせるな](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-03): SERIES_ESSAY / 本線3 / 2026-10-10。自然言語の解釈から、対象解決、型の検証、認可、実行結果の照合へ進む。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-03.txt
+- [AI運用設計｜第4回｜AIへの移行で、昨日できたことを失わせるな](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-04): SERIES_ESSAY / 本線4 / 2026-10-10。利用者の既存タスクを受入基準にし、段階移行・停止・Rollbackを設計する。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-04.txt
+- [AI運用設計｜第5回｜誰が決め、誰が実行するのか。AIとコードの権限設計](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-05): SERIES_ESSAY / 本線5 / 2026-10-10。判断元、認可、実行、観測、Releaseを分け、結果をStateへ返す。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-05.txt
 
 ### AI実装階層シリーズ｜外伝4本
 
-- [AI運用設計｜外伝1｜Agentを増やす前に、その判断は本当に必要か](https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s01): SERIES_ESSAY / 外伝1 / 2026-10-10。Agentを増やす理由と、新しく生まれる受け渡し・同期・監査の負担を比較する。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s01.txt
-- [AI運用設計｜外伝2｜自由とは枷がないことではない。その自由は何を選べるのか](https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s02): SERIES_ESSAY / 外伝2 / 2026-10-10。能力、権限、今回選べる経路を分け、停止や復帰を含む選択空間を考える。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s02.txt
-- [AI運用設計｜外伝3｜AIを置き換える権限は誰が持っているのか](https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s03): SERIES_ESSAY / 外伝3 / 2026-10-10。Tool操作の権限と製品移行の権限、提供者・管理者・利用者の立場を区別する。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s03.txt
-- [AI運用設計｜外伝4｜AIは賢くなった。では仕事は確実になったのか](https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s04): SERIES_ESSAY / 外伝4 / 2026-10-10。測定条件と分母を先に決め、モデルの点数と利用者のタスク成功を分けて測る。
-  - 全文TXT: https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s04.txt
+- [AI運用設計｜外伝1｜Agentを増やす前に、その判断は本当に必要か](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s01): SERIES_ESSAY / 外伝1 / 2026-10-10。Agentを増やす理由と、新しく生まれる受け渡し・同期・監査の負担を比較する。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s01.txt
+- [AI運用設計｜外伝2｜自由とは枷がないことではない。その自由は何を選べるのか](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s02): SERIES_ESSAY / 外伝2 / 2026-10-10。能力、権限、今回選べる経路を分け、停止や復帰を含む選択空間を考える。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s02.txt
+- [AI運用設計｜外伝3｜AIを置き換える権限は誰が持っているのか](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s03): SERIES_ESSAY / 外伝3 / 2026-10-10。Tool操作の権限と製品移行の権限、提供者・管理者・利用者の立場を区別する。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s03.txt
+- [AI運用設計｜外伝4｜AIは賢くなった。では仕事は確実になったのか](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s04): SERIES_ESSAY / 外伝4 / 2026-10-10。測定条件と分母を先に決め、モデルの点数と利用者のタスク成功を分けて測る。
+  - 全文TXT: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s04.txt
 
 旧語を含む運用原則や開発記録は、固定したChat AI Runtime Overlay要綱に優先しません。共有Project、無料枠、製品仕様、配布版、評価値は記事の対象時点と区別してください。noteの表記日を最終改訂日とみなさないでください。図は原文URLへの参照で、今回画像バイト列を照合したものではありません。

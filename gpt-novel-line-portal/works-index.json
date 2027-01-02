@@ -7,7 +7,7 @@
     "If a shelf is empty, treat it as empty; do not infer hidden contents.",
     "Runtime canon remains at the runtime public shelf."
   ],
-  "runtimeShelf": "https://runtime-public-archive.harmoniets.chatgpt.site",
+  "runtimeShelf": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive",
   "works": [
     {
       "slug": "short-collection-2",

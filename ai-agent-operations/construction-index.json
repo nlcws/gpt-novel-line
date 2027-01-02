@@ -2,18 +2,18 @@
   "schema": "KC90_CONSTRUCTION_WORKSHOP_INDEX_v001",
   "role": "PUBLIC_DISCOVERY_ONLY",
   "updated": "2027-01-02",
-  "human": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory",
+  "human": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/runtime-factory",
   "runtime": {
     "id": "KC90",
     "name": "構成工房 Runtime",
     "version": "v001",
     "status": "FORMAL_RELEASE",
     "archiveId": "kc90-0000",
-    "zip": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_KC90_RUNTIME_v001.zip",
+    "zip": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_KC90_RUNTIME_v001.zip",
     "filename": "TMP_KC90_RUNTIME_v001.zip",
     "sha256": "519535438d6e5b709b5c0ead9e28f9bb674bf5ee5fe4ebe4ff3d512b71c07cb0",
     "bytes": 191482,
-    "releaseManifest": "https://runtime-public-archive.harmoniets.chatgpt.site/stable-release-20261230.json"
+    "releaseManifest": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/stable-release-20261230.json"
   },
   "skillRegistry": {
     "repository": "https://github.com/nlcws/skill-chain-registry",
@@ -1536,15 +1536,15 @@
     ]
   },
   "reading": {
-    "bottomUp": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/bottom-up",
-    "overlay": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay",
-    "chainRequirements": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain",
+    "bottomUp": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/bottom-up",
+    "overlay": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/runtime-overlay",
+    "chainRequirements": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/skill-chain",
     "historical": "https://note.com/gpt_novel_line/n/nb7dd75d48538"
   },
   "zeroStart": {
     "filename": "TMP_KC90_ZERO_START_SET_v001.zip",
     "version": "v001",
-    "zip": "https://ai-agent-operations.harmoniets.chatgpt.site/kc90/TMP_KC90_ZERO_START_SET_v001.zip",
+    "zip": "https://nlcws.github.io/gpt-novel-line/ai-agent-operations/kc90/TMP_KC90_ZERO_START_SET_v001.zip",
     "bytes": 15099,
     "sha256": "4fcb6f160be4fbf078cb3641092bed4017c028958b80f9e8aa75e6d8cbb3b146",
     "status": "INITIAL_ASSEMBLY_INPUT",

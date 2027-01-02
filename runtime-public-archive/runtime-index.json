@@ -1,9 +1,9 @@
 {
   "schema": "GPT_NOVEL_LINE_ONLINE_RUNTIME_INDEX_v1",
   "siteRole": "AI_READABLE_ONLINE_RUNTIME_MOUNT",
-  "baseUrl": "https://runtime-public-archive.harmoniets.chatgpt.site",
+  "baseUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive",
   "canonicalEntry": "/START_HERE_ONLINE_RUNTIME.txt",
-  "canonicalEntryUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt",
+  "canonicalEntryUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/START_HERE_ONLINE_RUNTIME.txt",
   "entryPriority": [
     "/START_HERE_ONLINE_RUNTIME.txt",
     "/llms.txt",
@@ -17,16 +17,16 @@
     "/runtime-checksum.json"
   ],
   "entryPriorityUrls": [
-    "https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/online-runtime-manifest.txt",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/read-policy.txt",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-bundle.json",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/active-runtime-set.json",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/content-map.json",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-checksum.json"
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/START_HERE_ONLINE_RUNTIME.txt",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/llms.txt",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/online-runtime-manifest.txt",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/read-policy.txt",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-bundle.json",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/active-runtime-set.json",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-entrypoints.json",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-index.json",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/content-map.json",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-checksum.json"
   ],
   "defaultLayer": "0000",
   "layers": [

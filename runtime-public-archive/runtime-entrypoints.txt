@@ -1,7 +1,7 @@
 RUNTIME_ENTRYPOINTS: GPT小説執筆ライン
 SCHEMA: GPT_NOVEL_LINE_RUNTIME_ENTRYPOINTS_v1
 CANONICAL_ENTRY: /START_HERE_ONLINE_RUNTIME.txt
-CANONICAL_ENTRY_URL: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
+CANONICAL_ENTRY_URL: https://nlcws.github.io/gpt-novel-line/runtime-public-archive/START_HERE_ONLINE_RUNTIME.txt
 ENTRY_PRIORITY: /START_HERE_ONLINE_RUNTIME.txt > /llms.txt > /online-runtime-manifest.txt > /read-policy.txt > /runtime-bundle.json > /active-runtime-set.json > /runtime-entrypoints.json > /runtime-index.json > /content-map.json > /runtime-checksum.json
 READ_FIRST:
   /START_HERE_ONLINE_RUNTIME.txt

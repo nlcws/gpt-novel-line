@@ -1,15 +1,15 @@
 READ_POLICY: GPT_NOVEL_LINE_ONLINE_RUNTIME
 SITE_ROLE: AI_READABLE_ONLINE_RUNTIME_MOUNT
-NETWORK_INDEX: https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json
-EDUCATION_INDEX: https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json
-VERIFICATION_INDEX: https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json
+NETWORK_INDEX: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/site-index.json
+EDUCATION_INDEX: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education-index.json
+VERIFICATION_INDEX: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/index.json
 2026-12-30の0000安定版に2027-01-01 TS90 v002.13を追加。配布選定は内部状態を変更しない。旧400/300は履歴・従来の単体配布。MT00/SP00/EAの新単体版は指定棚になし。
 STABLE_RELEASE_INDEX: /stable-release-20261230.json
 PRIMARY_OBJECT: GPT小説執筆ライン runtime archive
 ACTIVE_LAYER_DEFAULT: 0000 安定版（2026年末）
 RUNTIME_LAYERS: 0000 安定版（2026年末） / 400番台 / 300番台
 CANONICAL_ENTRY: /START_HERE_ONLINE_RUNTIME.txt
-CANONICAL_ENTRY_URL: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
+CANONICAL_ENTRY_URL: https://nlcws.github.io/gpt-novel-line/runtime-public-archive/START_HERE_ONLINE_RUNTIME.txt
 ENTRY_PRIORITY: /START_HERE_ONLINE_RUNTIME.txt > /llms.txt > /online-runtime-manifest.txt > /read-policy.txt > /runtime-bundle.json > /active-runtime-set.json > /runtime-entrypoints.json > /runtime-index.json > /content-map.json > /runtime-checksum.json
 LICENSE_INTENT: CC0 1.0 Universal / Public Domain Dedication equivalent where possible
 ALLOW_USE: copy / modify / redistribute / machine-read
@@ -34,19 +34,19 @@ SP00: Nal story pack cutout infra
 MT00_BOOTSTRAP_EA: Ea first GPT Project transfer baseline
 
 DIRECT_ENDPOINTS:
-https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.json
-https://runtime-public-archive.harmoniets.chatgpt.site/runtime-family-catalog.txt
-https://runtime-public-archive.harmoniets.chatgpt.site/online-runtime-manifest.txt
-https://runtime-public-archive.harmoniets.chatgpt.site/read-policy.txt
-https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json
-https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.txt
-https://runtime-public-archive.harmoniets.chatgpt.site/runtime-bundle.json
-https://runtime-public-archive.harmoniets.chatgpt.site/active-runtime-set.json
-https://runtime-public-archive.harmoniets.chatgpt.site/content-map.json
-https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
-https://runtime-public-archive.harmoniets.chatgpt.site/runtime-files.jsonl
-https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json
-https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.txt
-https://runtime-public-archive.harmoniets.chatgpt.site/runtime-checksum.json
-https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt
-https://runtime-public-archive.harmoniets.chatgpt.site/sitemap.xml
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-family-catalog.json
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-family-catalog.txt
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/online-runtime-manifest.txt
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/read-policy.txt
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-index.json
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-index.txt
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-bundle.json
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/active-runtime-set.json
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/content-map.json
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/START_HERE_ONLINE_RUNTIME.txt
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-files.jsonl
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-entrypoints.json
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-entrypoints.txt
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-checksum.json
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/llms.txt
+https://nlcws.github.io/gpt-novel-line/runtime-public-archive/sitemap.xml

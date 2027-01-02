@@ -1,9 +1,9 @@
 {
   "schema": "GPT_NOVEL_LINE_ACTIVE_RUNTIME_SET_v1",
   "siteRole": "AI_READABLE_ONLINE_RUNTIME_MOUNT",
-  "baseUrl": "https://runtime-public-archive.harmoniets.chatgpt.site",
+  "baseUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive",
   "canonicalEntry": "/START_HERE_ONLINE_RUNTIME.txt",
-  "canonicalEntryUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt",
+  "canonicalEntryUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/START_HERE_ONLINE_RUNTIME.txt",
   "entryPriority": [
     "/START_HERE_ONLINE_RUNTIME.txt",
     "/llms.txt",
@@ -17,16 +17,16 @@
     "/runtime-checksum.json"
   ],
   "entryPriorityUrls": [
-    "https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/online-runtime-manifest.txt",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/read-policy.txt",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-bundle.json",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/active-runtime-set.json",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-entrypoints.json",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-index.json",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/content-map.json",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-checksum.json"
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/START_HERE_ONLINE_RUNTIME.txt",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/llms.txt",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/online-runtime-manifest.txt",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/read-policy.txt",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-bundle.json",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/active-runtime-set.json",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-entrypoints.json",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-index.json",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/content-map.json",
+    "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-checksum.json"
   ],
   "defaultLayer": "0000",
   "layers": [
@@ -54,7 +54,7 @@
       "name": "設計さん DS90",
       "series": "DS90",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_v0447_OPERATIONAL_STATUS_SEPARATION_CANDIDATE_v001.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_DS90_v0447_OPERATIONAL_STATUS_SEPARATION_CANDIDATE_v001.zip",
       "fileCount": 438,
       "textCount": 431,
       "readFirst": {
@@ -553,7 +553,7 @@
       "name": "執筆さん PW90",
       "series": "PW90",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_PW90_v004_28_NLCORE_STORY_LAYER_V28_BOUND_FINALIZED_v009.zip",
       "fileCount": 69,
       "textCount": 69,
       "readFirst": {
@@ -891,7 +891,7 @@
       "name": "修正刃さま TS90",
       "series": "TS90",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_TS90_v002_13_EDITORIAL_WORKBENCH.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_TS90_v002_13_EDITORIAL_WORKBENCH.zip",
       "fileCount": 105,
       "textCount": 105,
       "readFirst": {
@@ -1010,7 +1010,7 @@
       "name": "野良ちゃん NW22",
       "series": "NW22",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED_CLEANED.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_NW22_v002_6_NLCORE_SHORT_STORY_CANDIDATE_GATE_LOCKED_CLEANED.zip",
       "fileCount": 22,
       "textCount": 22,
       "readFirst": {
@@ -1268,7 +1268,7 @@
       "name": "絵師さん IM80",
       "series": "IM80",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_IM80_v013_IMAGE_RUNTIME.zip",
       "fileCount": 33,
       "textCount": 33,
       "readFirst": {
@@ -1316,7 +1316,7 @@
       "name": "司書さん BL90",
       "series": "BL90",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_BL90_v008_RESOURCE_CLIENT_CANDIDATE.zip",
       "fileCount": 25,
       "textCount": 25,
       "readFirst": {
@@ -1373,7 +1373,7 @@
       "name": "構成工房 KC90",
       "series": "KC90",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_KC90_RUNTIME_v001.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_KC90_RUNTIME_v001.zip",
       "fileCount": 103,
       "textCount": 102,
       "readFirst": {
@@ -1553,7 +1553,7 @@
       "name": "掃除屋さん CL10",
       "series": "CL10",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CL10_v007_OWNED_LIBRARY_ADAPTER_WRAPPED_v001.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_CL10_v007_OWNED_LIBRARY_ADAPTER_WRAPPED_v001.zip",
       "fileCount": 1,
       "textCount": 0,
       "readFirst": {
@@ -1568,7 +1568,7 @@
       "name": "Vault Runtime / 豆金庫",
       "series": "VAULT",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_VAULT_RUNTIME_v002_CANDIDATE.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_VAULT_RUNTIME_v002_CANDIDATE.zip",
       "fileCount": 20,
       "textCount": 19,
       "readFirst": {
@@ -1594,7 +1594,7 @@
       "name": "堅牢性監査",
       "series": "ROBUSTNESS_AUDIT",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_ROBUSTNESS_AUDIT_RUNTIME_v002_MINIMAL.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_ROBUSTNESS_AUDIT_RUNTIME_v002_MINIMAL.zip",
       "fileCount": 4,
       "textCount": 4,
       "readFirst": {
@@ -1620,7 +1620,7 @@
       "name": "IM80 外部正本テンプレート",
       "series": "IM80_CANON",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_CANON_TEMPLATE_STANDARD_v002.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_IM80_CANON_TEMPLATE_STANDARD_v002.zip",
       "fileCount": 19,
       "textCount": 16,
       "readFirst": {
@@ -1657,7 +1657,7 @@
       "name": "DS90 公開文書パッチ",
       "series": "DS90_PUBLIC_WRITING",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_PUBLIC_WRITING_PATCH_v004.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_DS90_PUBLIC_WRITING_PATCH_v004.zip",
       "fileCount": 16,
       "textCount": 16,
       "readFirst": {
@@ -1713,7 +1713,7 @@
       "name": "TALES インポート変換",
       "series": "TALES_IMPORT",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_TALES_IMPORT_RUNTIME_v001.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_TALES_IMPORT_RUNTIME_v001.zip",
       "fileCount": 8,
       "textCount": 8,
       "readFirst": {
@@ -1750,7 +1750,7 @@
       "name": "Runtime Overlay Foundations",
       "series": "FOUNDATIONS",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_FOUNDATIONS_CHATDROP_v003.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_FOUNDATIONS_CHATDROP_v003.zip",
       "fileCount": 39,
       "textCount": 39,
       "readFirst": {
@@ -1776,7 +1776,7 @@
       "name": "Runtime Overlay LOOP DRILL",
       "series": "LOOP_DRILL",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_LOOP_DRILL_v001.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_LOOP_DRILL_v001.zip",
       "fileCount": 39,
       "textCount": 39,
       "readFirst": {
@@ -1802,7 +1802,7 @@
       "name": "Runtime Overlay FAILURE LAB",
       "series": "FAILURE_LAB",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_FAILURE_LAB_v001.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_CHAT_AI_RUNTIME_OVERLAY_FAILURE_LAB_v001.zip",
       "fileCount": 38,
       "textCount": 38,
       "readFirst": {
@@ -1831,7 +1831,7 @@
       "name": "DS90 / BL90 初期施工入力",
       "series": "DS90_BL90_SETUP",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_DS90_BL90_ZERO_START_ASSEMBLY_INPUT_v002.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_DS90_BL90_ZERO_START_ASSEMBLY_INPUT_v002.zip",
       "fileCount": 13,
       "textCount": 5,
       "boundary": "Initial GPT project placement shelf; not runtime canon replacement.",
@@ -1868,7 +1868,7 @@
       "name": "IM80 ZERO START SET",
       "series": "IM80_SETUP",
       "layer": "0000",
-      "downloadUrl": "https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/downloads/0000/TMP_IM80_ZERO_START_SET_v002.zip",
+      "downloadUrl": "https://nlcws.github.io/gpt-novel-line/runtime-public-archive/runtime-archive/downloads/0000/TMP_IM80_ZERO_START_SET_v002.zip",
       "fileCount": 6,
       "textCount": 3,
       "boundary": "Initial GPT project placement shelf; not runtime canon replacement.",
