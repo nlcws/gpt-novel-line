@@ -4,6 +4,8 @@
 
 GitHub Pagesを検索・公開の正規入口とし、GPT Sitesは閲覧用の併設公開先です。Runtimeの採用版・配布原本は下記の現行配布記録を参照してください。
 
+**レポジトリ構成：** このリポジトリ＝サイト・記事・公開索引・生成コード ／ [Runtime公開資材倉庫](https://github.com/nlcws/runtime-public-archive)＝実体・ZIP・検証資料 ／ [Skill部品庫](https://github.com/nlcws/skill-chain-registry)。公開サイトURLは不変。倉庫はビルド時に固定コミットを参照。旧Gitパスの履歴は[移管直前コミット](https://github.com/nlcws/gpt-novel-line/tree/6e6d9bab393435358daac356a79a22c5d6ed53c8)に保持。
+
 **ブラウザ拡張：** [AI Split Workbench v1.1.7（Chrome分割表示・参照転送・画像確認／ストア・手動配布）](TOOLS/AI_SPLIT_WORKBENCH/)
 
 ## 2026-12-30 年末安定版（現行配布）
@@ -40,8 +42,8 @@ GPT小説執筆ラインは、小説制作から生まれた公開プロジェ�
 | Runtime本体を読む・使う | [Runtime Public Shelf](https://nlcws.github.io/gpt-novel-line/runtime-public-archive/) |
 | 用途別Runtimeを見る | [Runtime Family Catalog](RUNTIME_FAMILY_CATALOG.md) |
 | 自由利用・改変・再配布の方針を見る | [Public Release Policy](https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy/) |
-| 運用メモや記事を読む | [note](https://note.com/gpt_novel_line) |
-| GitHub上の公開資料を見る | このリポジトリ |
+| 運用メモや記事を読む | [記事・資料庫](https://nlcws.github.io/gpt-novel-line/articles/)（[NOTE原掲載](https://note.com/gpt_novel_line)） |
+| GitHub上の公開資料を見る | [Runtime公開資材倉庫](https://github.com/nlcws/runtime-public-archive) |
 
 **Free Runtime. Free Use. No Attribution Required. Use at Your Own Responsibility.**
 
@@ -56,7 +58,7 @@ Runtime本体の公開資料入口は [Runtime Public Shelf](https://nlcws.githu
 - **400番台**: 現行のコピー更新層。新しく読む場合はこちらを優先します。
 - **300番台**: 既存ランタイム置き場の保存層。過去状態の比較や旧導線確認に使います。
 
-GitHub内では、ZIP本体を [`RUNTIME_ZIP/`](RUNTIME_ZIP/) に、展開済み資料を [`RUNTIME/`](RUNTIME/) に置いています。絵師さん / IM80、司書さん / BL90、Vault Runtime / 豆金庫の現行配布もGitHubミラーと公開ポータルの両方から参照できます。古いGitHub ZIP名や過去の版番号を現在版として扱わないでください。
+別リポジトリの[公開資材倉庫](https://github.com/nlcws/runtime-public-archive)では、ZIP本体を [`RUNTIME_ZIP/`](https://github.com/nlcws/runtime-public-archive/tree/main/RUNTIME_ZIP/) に、展開済み資料を [`RUNTIME/`](https://github.com/nlcws/runtime-public-archive/tree/main/RUNTIME/) に置いています。絵師さん / IM80、司書さん / BL90、Vault Runtime / 豆金庫の現行配布もGitHubミラーと公開ポータルの両方から参照できます。古いGitHub ZIP名や過去の版番号を現在版として扱わないでください。
 
 ## 用途別Runtime
 
@@ -142,8 +144,8 @@ GPT小説執筆ラインは小説制作を主な実験場にしていますが�
 - [CURRENT_STATUS.md](CURRENT_STATUS.md)
 - [CHANGELOG.md](CHANGELOG.md)
 - [RUNTIME_FAMILY_CATALOG.md](RUNTIME_FAMILY_CATALOG.md)
-- [RUNTIME_ZIP/](RUNTIME_ZIP/)
-- [RUNTIME/](RUNTIME/)
+- [RUNTIME_ZIP/](https://github.com/nlcws/runtime-public-archive/tree/main/RUNTIME_ZIP/)
+- [RUNTIME/](https://github.com/nlcws/runtime-public-archive/tree/main/RUNTIME/)
 
 ## 公開サイト
 

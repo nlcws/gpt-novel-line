@@ -1,0 +1,89 @@
+{
+  "schema": "GNL_WAREHOUSE_LOCK_V1",
+  "repository": "https://github.com/nlcws/runtime-public-archive.git",
+  "commit": "1ff34e9250c4982a5b566de499331e42cd9a4694",
+  "source_migration_commit": "6e6d9bab393435358daac356a79a22c5d6ed53c8",
+  "items": [
+    {
+      "path": "RUNTIME",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "61b966c2b2e1c82264632c1a81ca20cbc414bfe9",
+      "files": 1724,
+      "bytes": 15339679,
+      "warehouse_path": "RUNTIME"
+    },
+    {
+      "path": "RUNTIME_ZIP",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a8f3546378b874270a454f7a778bf510eb866ed2",
+      "files": 44,
+      "bytes": 11681502,
+      "warehouse_path": "RUNTIME_ZIP"
+    },
+    {
+      "path": "SITE_SOURCE/runtime-public-archive/public/runtime-archive",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d97da0e5491c4e44331080f794ef7f119813a2af",
+      "files": 2366,
+      "bytes": 29869162,
+      "warehouse_path": "PUBLIC_PAYLOAD/runtime-public-archive/runtime-archive"
+    },
+    {
+      "path": "SITE_SOURCE/gpt-novel-line-portal/public/verification-materials",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "97c78f86522952717214b7768b5e16b19ffbd934",
+      "files": 474,
+      "bytes": 6445558,
+      "warehouse_path": "PUBLIC_PAYLOAD/gpt-novel-line-portal/verification-materials"
+    },
+    {
+      "path": "SITE_SOURCE/ai-image-runtime/public/downloads",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d11826219897d0421783c85eb41d2a1a9acad3e8",
+      "files": 7,
+      "bytes": 2602657,
+      "warehouse_path": "PUBLIC_PAYLOAD/ai-image-runtime/downloads"
+    },
+    {
+      "path": "SITE_SOURCE/business-librarian-runtime/public/downloads",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2e7e7e727057153745b7e06e4aa8ff4132f77fb0",
+      "files": 11,
+      "bytes": 279084,
+      "warehouse_path": "PUBLIC_PAYLOAD/business-librarian-runtime/downloads"
+    },
+    {
+      "path": "SITE_SOURCE/ai-agent-operations/public/kc90",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "06c50ad7a7e2a9d599efa722699fcb0009126e9a",
+      "files": 1,
+      "bytes": 15099,
+      "warehouse_path": "PUBLIC_PAYLOAD/ai-agent-operations/kc90"
+    },
+    {
+      "path": "SITE_SOURCE/ai-agent-operations/public/patches",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "743b16dc5fbca0f85d9598645757e09f93f93e1d",
+      "files": 5,
+      "bytes": 9583,
+      "warehouse_path": "PUBLIC_PAYLOAD/ai-agent-operations/patches"
+    }
+  ],
+  "release_index": {
+    "path": "STABLE_RELEASE_20261230.json",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "a514b0cefad6358433790f859e6d5c18881027ab",
+    "files": 1,
+    "bytes": 11030,
+    "warehouse_path": "STABLE_RELEASE_20261230.json"
+  }
+}

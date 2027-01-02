@@ -17,7 +17,13 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument('--repo',required=True);p.add_argument('--slug',required=True);p.add_argument('--checkout',required=True)
     p.add_argument('--expected-site-head',required=True);p.add_argument('--check-only',action='store_true')
-    a=p.parse_args();repo=pathlib.Path(a.repo).resolve();dest=pathlib.Path(a.checkout).resolve()
+    a=p.parse_args();repo=pathlib.Path(a.repo).resolve()
+    from warehouse_mount import mount
+    with mount(repo,committed=True) as view:
+        stage(a,view)
+
+def stage(a,view):
+    repo=view.repo;dest=pathlib.Path(a.checkout).resolve()
     hosts=json.loads(pathlib.Path(__file__).with_name('portable-hosts.json').read_text())
     if a.slug not in {s['slug'] for s in hosts['sites']}:raise SystemExit('unknown site')
     if git(dest,'rev-parse','HEAD').decode().strip()!=a.expected_site_head:raise SystemExit('Sites source HEAD differs; stop, inspect drift')
@@ -55,5 +61,5 @@ def main():
         for name in removals:
             target=dest/name
             if target.is_file():target.unlink()
-    print(json.dumps({'site':a.slug,'git_commit':git(repo,'rev-parse','HEAD').decode().strip(),'git_tree':git(repo,'rev-parse','HEAD:SITE_SOURCE/'+a.slug).decode().strip(),'shared_digest':shared_digest,'files':len(items),'changed':changed,'removed':removals,'check_only':a.check_only},ensure_ascii=False))
+    print(json.dumps({'site':a.slug,'git_commit':view.site_commit,'warehouse_commit':view.warehouse_commit,'git_tree':git(repo,'rev-parse','HEAD:SITE_SOURCE/'+a.slug).decode().strip(),'shared_digest':shared_digest,'files':len(items),'changed':changed,'removed':removals,'check_only':a.check_only},ensure_ascii=False))
 if __name__=='__main__':main()

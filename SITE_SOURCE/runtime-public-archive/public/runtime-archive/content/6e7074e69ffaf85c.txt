@@ -1,9 +1,0 @@
-{
-  "status": "PASS",
-  "findings": [],
-  "issues": [],
-  "scope": "ROUTING_DOCS_SCAN_ONLY",
-  "notes": [
-    "WARN is not proof of an active reference. Human/source review required."
-  ]
-}

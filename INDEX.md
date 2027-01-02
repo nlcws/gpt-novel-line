@@ -1,5 +1,7 @@
 # INDEX
 
+※ 2027-01-02：Runtime実体・ZIP・検証資料は [公開資材倉庫](https://github.com/nlcws/runtime-public-archive) へ移管。以下の `RUNTIME/`・`RUNTIME_ZIP/` は倉庫内パス。公開サイトのURLと版・SHAは不変。
+
 ## 2026-12-30 年末安定版（現行配布）
 
 [年末安定版＋TS90追加18 ZIP・版・SHA-256](STABLE_RELEASE_20261230.md) / [JSON](STABLE_RELEASE_20261230.json)。
@@ -102,13 +104,13 @@ GitHubの `RUNTIME_ZIP/` と `RUNTIME/` は、2026-09-01時点で現行Runtime�
 - [CHANGELOG.md](CHANGELOG.md)  
   GitHub公開棚の更新履歴。
 
-- [RUNTIME_ZIP/README.md](RUNTIME_ZIP/README.md)  
+- [RUNTIME_ZIP/README.md](https://github.com/nlcws/runtime-public-archive/blob/main/RUNTIME_ZIP/README.md)
   GitHubに置いているRuntime ZIPの説明とchecksum。
 
 - [RUNTIME_FAMILY_CATALOG.md](RUNTIME_FAMILY_CATALOG.md)  
   用途別Runtimeと公開ポータル配布物の一覧。
 
-- [RUNTIME/](RUNTIME/)  
+- [RUNTIME/](https://github.com/nlcws/runtime-public-archive/tree/main/RUNTIME/)
   分解済み・参照用のRuntime資料。
 
 - [PUBLIC_FRONTDOOR_REDESIGN_v001.md](PUBLIC_FRONTDOOR_REDESIGN_v001.md)  

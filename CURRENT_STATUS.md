@@ -1,5 +1,7 @@
 # CURRENT STATUS
 
+※ 2027-01-02：Runtime実体・ZIP・検証資料は [公開資材倉庫](https://github.com/nlcws/runtime-public-archive) へ移管。以下の `RUNTIME/`・`RUNTIME_ZIP/` は倉庫内パス。公開サイトのURLと版・SHAは不変。
+
 ## 2026-12-30 年末安定版（現行配布）
 
 [年末安定版＋TS90追加18 ZIP・版・SHA-256](STABLE_RELEASE_20261230.md) / [JSON](STABLE_RELEASE_20261230.json)。

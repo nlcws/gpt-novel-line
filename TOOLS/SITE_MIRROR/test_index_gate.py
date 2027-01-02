@@ -30,11 +30,14 @@ class IndexGateTests(unittest.TestCase):
   from copy import deepcopy
   source=Path(__file__).resolve().parents[2]
   complete=g.load(source/'SITE_SOURCE/ai-agent-operations/public/construction-index.json')
-  rows=g.load(source/'STABLE_RELEASE_20261230.json')['archives']
+  rows=g.load(source/'SITE_SOURCE/runtime-public-archive/public/stable-release-20261230.json')['archives']
   net=g.load(source/'SITE_SOURCE/ai-agent-operations/public/site-index.json')
   with tempfile.TemporaryDirectory() as d:
    r=Path(d);p=r/'SITE_SOURCE/ai-agent-operations/public/construction-index.json';p.parent.mkdir(parents=True)
-   zero=complete['zeroStart'];zp=p.parent/'kc90'/zero['filename'];zp.parent.mkdir();zp.write_bytes((source/'SITE_SOURCE/ai-agent-operations/public/kc90'/zero['filename']).read_bytes())
+   zero=complete['zeroStart'];zp=p.parent/'kc90'/zero['filename'];zp.parent.mkdir();
+   from warehouse_mount import mount
+   with mount(source) as view:
+    zp.write_bytes((view.repo/'SITE_SOURCE/ai-agent-operations/public/kc90'/zero['filename']).read_bytes())
    p.write_text(json.dumps(complete));g.verify_construction_index(r,net,rows)
    good=zp.read_bytes();zp.write_bytes(b'bad')
    with self.assertRaisesRegex(g.Invalid,'KC90 zero start ZIP mismatch'):g.verify_construction_index(r,net,rows)
@@ -60,11 +63,26 @@ class ArticleGateTests(unittest.TestCase):
  def test_full_article_publication_index(self):
   import article_library as a
   source=Path(__file__).resolve().parents[2]
-  with tempfile.TemporaryDirectory() as d:
-   out=Path(d);urls=a.build(source,out);verified=a.verify_built(source,out)
+  from warehouse_mount import mount
+  with tempfile.TemporaryDirectory() as d,mount(source) as view:
+   source=view.repo;out=Path(d);urls=a.build(source,out);verified=a.verify_built(source,out)
    self.assertEqual(urls,verified)
    self.assertEqual(len(urls),len(a.read_source(source)[0])+1)
    idx=a.load(out/'articles/index.json');self.assertEqual(idx['count'],len(urls)-1)
    missing=out/'articles'/idx['articles'][0]['id']/'body.txt';missing.unlink()
    with self.assertRaisesRegex(ValueError,'TXT missing'):a.verify_built(source,out)
+class WarehouseGateTests(unittest.TestCase):
+ def test_pin_and_path_rejection(self):
+  import warehouse_mount as w
+  good={'schema':'GNL_WAREHOUSE_LOCK_V1','repository':w.URL,'commit':'a'*40,'items':[{'path':'RUNTIME','warehouse_path':'RUNTIME','sha':'b'*40,'mode':'040000','type':'tree','files':1,'bytes':1}]}
+  self.assertEqual(w.valid_lock(good),good['items'])
+  from copy import deepcopy
+  for change in ('repository','commit','path','sha','overlap'):
+   bad=deepcopy(good)
+   if change=='repository':bad[change]='https://example.org/other.git'
+   elif change=='commit':bad[change]='main'
+   elif change=='path':bad['items'][0]['path']='../private'
+   elif change=='sha':bad['items'][0]['sha']='unverified'
+   else:bad['items'].append(dict(bad['items'][0],path='RUNTIME/sub',warehouse_path='RUNTIME/sub'))
+   with self.assertRaisesRegex(ValueError,'WAREHOUSE_STOP'):w.valid_lock(bad)
 if __name__=='__main__':unittest.main()

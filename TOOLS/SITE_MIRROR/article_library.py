@@ -130,7 +130,7 @@ def finish(repo,out,urls):
  existing={e.text for e in etree.parse(str(root)).xpath('//*[local-name()="loc"]')}
  sitemap(root,existing|urls)
  for p in (out/'llms.txt',out/'START_HERE_MIRROR.txt'):
-  with p.open('a',encoding='utf-8') as f:f.write('\n記事・資料庫（Git正本）: '+ROOT+'\n記事索引: '+ROOT+'index.json\nAI向け記事索引: '+ROOT+'llms.txt\nRSS: '+ROOT+'feed.xml\n')
+  with p.open('a',encoding='utf-8') as f:f.write('\nRuntime実体・ZIP・検証資料のGit正本: https://github.com/nlcws/runtime-public-archive\nSkill部品庫: https://github.com/nlcws/skill-chain-registry\n記事・資料庫（Git正本）: '+ROOT+'\n記事索引: '+ROOT+'index.json\nAI向け記事索引: '+ROOT+'llms.txt\nRSS: '+ROOT+'feed.xml\n')
  human=out/'mirror-index.html'
  doc=html.fromstring(human.read_bytes(),parser=html.HTMLParser(encoding='utf-8'))
  main=doc.xpath('//main')

@@ -193,9 +193,13 @@ def main():
  ap=argparse.ArgumentParser();ap.add_argument('--repo');ap.add_argument('--out');a=ap.parse_args()
  if not a.repo and not a.out:ap.error('--repo or --out required')
  try:
-  if a.repo:verify_source(a.repo)
-  if a.out:verify_built(a.out,a.repo)
- except (Invalid,ValueError,KeyError,OSError,ET.ParseError) as e:
+  if a.repo:
+   from warehouse_mount import mount
+   with mount(a.repo) as view:
+    verify_source(view.repo)
+    if a.out:verify_built(a.out,view.repo)
+  elif a.out:verify_built(a.out,None)
+ except (Invalid,ValueError,KeyError,OSError,ET.ParseError, __import__('subprocess').CalledProcessError) as e:
   print('INDEX_GATE=STOP',str(e),file=sys.stderr);return 2
  return 0
 if __name__=='__main__':sys.exit(main())

@@ -36,3 +36,6 @@ Do not copy private provider metadata into public Git.
 
 ## Mandatory index gate on change
 See repository [AGENTS.md](../../AGENTS.md). A change is not complete until its indexes are checked. `python -B TOOLS/SITE_MIRROR/index_gate.py --repo .` checks current distribution count/absence, release copy and source ZIP SHA-256, archive/index checksums, content map and works-index files. `sync.py` treats declared discovery endpoints and the owned public links they advertise as required (without crawling historical/raw prose). `build_from_git.py` runs source and generated-index gates before publishing; the latter checks public index targets, root/specific sitemaps and canonical/noindex status. New index types must be registered in index_gate.py. Git-only verification does not claim native GPT Sites deployment.
+
+## Runtime資材倉庫の参照
+[Runtime公開資材倉庫](https://github.com/nlcws/runtime-public-archive) の固定コミットとツリーSHA・件数・サイズを `warehouse-lock.json` に記録。公開ビルド・索引検査・ネイティブ反映はいずれも `warehouse_mount.py` で一時的な合成ビューを作り、公開URL・配布ファイル・ネイティブ用ツリーを維持する。元リポジトリを変更せず、合成コミットはpushしない。倉庫の更新時は新コミット・各ツリーのSHA、安定版JSONの一致、サイト索引を確認してから固定参照を更新する。停止時は最後の正常公開が残る。

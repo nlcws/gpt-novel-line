@@ -14,9 +14,16 @@ def main():
     args=ap.parse_args();repo=pathlib.Path(args.repo).resolve();out=pathlib.Path(args.out).resolve()
     source=repo/'SITE_SOURCE'
     # Do not check one working tree then build another committed source.
-    dirty=subprocess.check_output(['git','-C',str(repo),'status','--porcelain','--','SITE_SOURCE','RUNTIME_ZIP','STABLE_RELEASE_20261230.json'],text=True)
+    dirty=subprocess.check_output(['git','-C',str(repo),'status','--porcelain','--','SITE_SOURCE','RUNTIME','RUNTIME_ZIP','STABLE_RELEASE_20261230.json','TOOLS/SITE_MIRROR/warehouse-lock.json'],text=True)
     if dirty.strip():raise RuntimeError('site input has uncommitted changes')
-    run([sys.executable,str(ROOT/'index_gate.py'),'--repo',str(repo)])
+    from warehouse_mount import mount
+    with mount(repo,committed=True) as view:
+        return build(args,view,out)
+
+def build(args,view,out):
+    repo=view.repo
+    from index_gate import verify_source,verify_built
+    verify_source(repo)
     with tempfile.TemporaryDirectory(prefix='git-site-build-') as tmp:
         root=pathlib.Path(tmp);processes=[];logs=[]
         try:
@@ -82,9 +89,9 @@ def main():
             manifest=out/'mirror-manifest.json'
             data=json.loads(manifest.read_text())
             def revision(ref):return subprocess.check_output(['git','-C',str(repo),'rev-parse',ref],text=True).strip()
-            data['git_source']={'commit':revision('HEAD'),'site_source_tree':revision('HEAD:SITE_SOURCE'),'sites':{s['slug']:revision('HEAD:SITE_SOURCE/'+s['slug']) for s in HOSTS}}
+            data['git_source']={'commit':view.site_commit,'warehouse_commit':view.warehouse_commit,'site_source_tree':revision('HEAD:SITE_SOURCE'),'sites':{s['slug']:revision('HEAD:SITE_SOURCE/'+s['slug']) for s in HOSTS}}
             manifest.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
-            run([sys.executable,str(ROOT/'index_gate.py'),'--repo',str(repo),'--out',str(out)])
+            verify_built(out,repo)
 
         finally:
             for proc in processes:

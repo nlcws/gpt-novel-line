@@ -17,3 +17,7 @@
 ## 記事発信元
 - `SITE_SOURCE/article-library/entries/` は公開記事の正本。原掲載ID・日時・本文SHA・出典を保持する。新規記事は一記事一JSON、非公開・下書きは公開Gitに入れない。
 - 記事・画像・索引・RSS・サイトマップを同じ正本から生成して検査。NOTEの旧掲載や他サイトの既存配布履歴は保持する。
+
+## 倉庫分離後の正本
+- Runtime実体・ZIP・公開用検証資料は https://github.com/nlcws/runtime-public-archive の正本。サイトは warehouse-lock.json のコミット・ツリーSHA・件数・サイズを固定し、ビルド時だけ一時的に配置する。倉庫への変更時はサイト側の固定参照、公開索引、配布チェックサムを同一公開契約として照合する。
+- 旧Runtime実体をSITE_SOURCEやRUNTIME_ZIPに再コピーしてコミットしない。合成した一時コミットは絶対にpushしない。
