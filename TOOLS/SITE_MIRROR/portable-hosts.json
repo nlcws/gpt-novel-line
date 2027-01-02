@@ -37,7 +37,8 @@
       "app/shared-shell.css",
       "app/shared-footer.tsx",
       "app/network-nav.tsx",
-      "app/network-nav.css"
+      "app/network-nav.css",
+      "worker/public-gateway.ts"
     ]
   }
 }

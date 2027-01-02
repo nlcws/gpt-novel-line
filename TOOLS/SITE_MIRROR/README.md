@@ -3,7 +3,7 @@
 **Editing source: SITE_SOURCE in main.** GPT Sites are the public main entrance
 until the owner changes policy. GitHub Pages is the independent standby
 publication. Both use the same React/TypeScript, page content, public files,
-and UI components, with destination URLs in portable-hosts.json. Seven common shell files have a single canonical copy in SITE_SOURCE/ai-agent-operations; build and stage copy these into the other four projects.
+and UI components, with destination URLs in portable-hosts.json. Common shell and gateway probe files have a single canonical copy in SITE_SOURCE/ai-agent-operations; build and stage copy these into the other four projects.
 Never import live GPT Sites back into Git as an automatic update.
 
 - `SITE_SOURCE/<site-slug>/`: canonical editable source. Native provider project
@@ -24,7 +24,7 @@ Never import live GPT Sites back into Git as an automatic update.
   Failed builds do not overwrite it. Runtime archive bytes are checked against
   the published SHA-256 list. No writes to visitor DBs or AI inference routes.
 
-GitHub Actions runs after relevant main changes, weekly, and manually. To
+GitHub Actions runs after relevant main changes, weekly, and manually. The public root is a normal gateway: each of its navigation cards checks the actual destination with an explicit credential-free HEAD probe, and navigates to GPT Sites only on a verified 200 HTML response marker. A timeout, CORS failure, redirect or non-success uses the independent local URL. No background polling: the existing primary remains the main public site. To
 publish native GPT Sites, first ensure the current project/edition/audience
 matches the last published state, stage changed site(s) from the same Git
 commit, run the native tests/build, push through Sites' authorized source

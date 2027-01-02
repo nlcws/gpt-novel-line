@@ -48,7 +48,7 @@ def finish(out):
      layer=next((x for x in by if txt.startswith(x)),None)
      if layer:
       e.tag='a';e.set('href',ROOT+'archive-layer-'+layer+'.html');e.attrib.pop('disabled',None);e.attrib.pop('title',None)
-    aside=doc.xpath('//aside[contains(@class,"mirror-note")]')[0]
+    aside=doc.xpath('//nav[contains(@class,"public-index")]')[0]
     for layer in sorted(by):
      a=etree.SubElement(aside,'a',href=ROOT+'archive-layer-'+layer+'.html');a.text=layer+'本文・ZIP'
    p.write_bytes(etree.tostring(doc,encoding='utf-8',method='html',doctype='<!doctype html>'))
@@ -74,16 +74,13 @@ def finish(out):
   (out/('archive-layer-'+layer+'.html')).write_bytes(page(layer+'公開資料・本文',body+'</ul>'))
  index_pages(out,known,records,LABELS)
  entry=out/'START_HERE_MIRROR.txt'
- entry.write_text('GPT小説執筆ライン｜予備公開ミラーのAI向け入口\n'
-   'このサイトは既存公開サイト群の静的な予備公開先。Runtime正本そのものの変更・再定義は行っていない。\n'
+ entry.write_text('GPT小説執筆ライン｜AI向け入口\n'
+   '公開サイト群の資料参照入口。Runtime正本そのものの変更・再定義は行っていない。\n'
    '参照先: https://nlcws.github.io/gpt-novel-line/mirror-manifest.json\n'
    'original_to_mirror で元の公開URLから mirror_path を正確に解決する。mirror_path は https://nlcws.github.io を先頭に付ける。\n'
    '元TXT・JSON・ZIPは原本のバイトを保持。HTML/CSSは表示用に変換した別物。sha256 は元ファイル、mirror_sha256 はミラー物。\n'
    'ファイルが見つからない場合は推測で補わず不足として示す。版・内部状態・採用条件は原資料のまま確認する。\n'
    '人間向け索引: https://nlcws.github.io/gpt-novel-line/mirror-index.html\n',encoding='utf-8')
- root=out/'index.html';d=html.fromstring(root.read_bytes(),parser=html.HTMLParser(encoding='utf-8'))
- main=d.xpath('//main')[0];note=etree.SubElement(main,'p');a=etree.SubElement(note,'a',href=ROOT+'START_HERE_MIRROR.txt');a.text='AI向けミラー参照入口';a.tail='　';a=etree.SubElement(note,'a',href=ROOT+'mirror-manifest.json');a.text='URL対応・SHA-256索引'
- root.write_bytes(etree.tostring(d,encoding='utf-8',method='html',doctype='<!doctype html>'))
  for u,m in rows.items():
   p=out/relpath(u);m['mirror_sha256']=sha(p.read_bytes())
   if u in records:m['label']=records[u]['label']

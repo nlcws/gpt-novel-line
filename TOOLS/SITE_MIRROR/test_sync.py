@@ -35,7 +35,8 @@ class TestMirror(unittest.TestCase):
             self.assertEqual(config['roots']['ops'],'/gpt-novel-line/ai-agent-operations')
             self.assertEqual(result.xpath('//script[@src]/@src'),['/gpt-novel-line/ai-agent-operations/portable-ui.js?v='+'a'*64,'/gpt-novel-line/runtime-public-archive/portable-archive.js?v='+'b'*64])
             self.assertNotIn('mirror.js',' '.join(result.xpath('//script[@src]/@src')))
-            self.assertEqual(result.xpath('//a[@data-portable-original]/@href'),[url])
+            self.assertEqual(result.xpath('//nav[@class="public-index"]/a/@href'),[sync.ROOT,sync.ROOT+'mirror-index.html'])
+            self.assertNotIn('予備公開ミラー',html.tostring(result,encoding='unicode'))
     def test_write_bytes(self):
         url='https://runtime-public-archive.harmoniets.chatgpt.site/runtime-archive/content/a.txt'
         with tempfile.TemporaryDirectory() as d:
@@ -45,4 +46,15 @@ class TestMirror(unittest.TestCase):
         url='https://ai-agent-operations.harmoniets.chatgpt.site/a%20b.txt'
         self.assertEqual(str(sync.relpath(url)),'ai-agent-operations/a b.txt')
         self.assertEqual(sync.local_url(url),'/gpt-novel-line/ai-agent-operations/a%20b.txt')
+    def test_gateway(self):
+        from gateway import render
+        doc=html.fromstring(render(sync.HOSTS),parser=html.HTMLParser(encoding='utf-8'))
+        links=doc.xpath('//a[@data-primary]')
+        self.assertEqual(len(links),6)
+        self.assertEqual(len(set(a.get('href') for a in links)),6)
+        for a in links:
+            self.assertTrue(a.get('href').startswith(sync.ROOT))
+            self.assertIn(sync.norm(a.get('data-primary')).split('/')[2], {x.split('/')[2] for x in sync.ORIGINS})
+        self.assertEqual(doc.xpath('//a[@data-primary="'+sync.OPS+'/education"]/@href'),[sync.ROOT+'ai-agent-operations/education/'])
+        self.assertNotIn('ミラー',html.tostring(doc,encoding='unicode'))
 if __name__=='__main__':unittest.main()

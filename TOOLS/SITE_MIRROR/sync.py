@@ -145,22 +145,21 @@ def make_html(doc,url,out,known,portable_hashes=None):
                 if nu in known:fields[0]=local_url(target)
                 pieces.append(' '.join(fields))
             e.set('srcset',', '.join(pieces))
-    # Re-establish dependable access to the complete raw distribution index.
-    box=etree.Element('aside',{'class':'mirror-note','role':'note'})
-    box.text='予備公開ミラー（原サイトの公開内容を静的化）。'
-    for label,href in [('ミラー総合入口',ROOT),('公開資料・本文索引',ROOT+'mirror-index.html')]:
-        a=etree.SubElement(box,'a',href=href);a.text=label;a.tail='　'
-    orig=etree.SubElement(box,'a',href=url,**{'data-portable-original':'true'});orig.text='原サイト'
-    body.insert(0,box)
+    # Neutral utility links in the footer; no duplicate/mirror banner.
+    box=etree.Element('nav',{'class':'public-index','aria-label':'総合案内'})
+    for label,href in [('総合玄関',ROOT),('公開資料・本文索引',ROOT+'mirror-index.html')]:
+        a=etree.SubElement(box,'a',href=href);a.text=label
+    footers=body.xpath('.//footer')
+    (footers[-1] if footers else body).append(box)
     for e in doc.xpath('//button'):
         t=''.join(e.itertext()).strip()
         if ('コピー' in t or '共有' in t):continue
         if e.get('type')=='submit':e.set('disabled','disabled');continue
         # Dynamic controls unavailable on a server-free snapshot are explicit.
-        e.set('disabled','disabled');e.set('title','静的ミラーでは操作できません。公開資料・本文索引を利用してください。')
+        e.set('disabled','disabled');e.set('title','この表示では操作できません。公開資料・本文索引を利用してください。')
     for e in doc.xpath('//input|//select|//textarea'):
         e.set('disabled','disabled')
-    style=etree.SubElement(head,'style');style.text='.mirror-note{padding:8px 16px;text-align:center;background:#fff7dc;color:#3a2f16;font:13px/1.65 system-ui,sans-serif;border-bottom:1px solid #eadca7}.mirror-note a{margin-left:12px;color:#1459a0;text-decoration:underline}.mirror-note a:focus{outline:2px solid #1459a0}'
+    style=etree.SubElement(head,'style');style.text='.public-index{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 20px;padding:12px 16px;font-size:14px}.public-index a{text-decoration:underline;text-underline-offset:3px}.public-index a:focus-visible{outline:2px solid currentColor}'
     config=etree.SubElement(body,'script',id='gpt-nl-portable-config',type='application/json')
     config.text=json.dumps(portable_config(url),ensure_ascii=False,separators=(',',':'))
     # The public portable bundle is built from the original Site components.
@@ -181,10 +180,8 @@ def esc(s):
     import html as h
     return h.escape(str(s),quote=True)
 def index_pages(out,known,records,labels):
-    (out/'index.html').write_bytes(page('GPT小説執筆ライン・予備公開ミラー',
-      '<h1>GPT小説執筆ライン・予備公開ミラー</h1><p>原サイト群は現在も本来のURLで運用しています。この予備公開先は公開内容の静的ミラーです。配布資料の現物を保持し、原サイトへ依存せず閲覧できます。本文・絞り込み、教材の検索・コピー、共有には本家と同じソースから製造されたポータブルUIを使用します。</p><ul>'+
-      ''.join(f'<li><a href="{ROOT+s+"/"}">{esc(labels[s])}</a></li>' for s in SLUGS)+
-      f'</ul><p><a href="{ROOT}mirror-index.html">公開資料・本文の横断索引</a>　<a href="https://github.com/nlcws/gpt-novel-line">正本の公開リポジトリ</a></p><p class="muted">検索登録は行わない予備公開先です。</p>'))
+    from gateway import render
+    (out/'index.html').write_bytes(render(HOSTS))
     by={s:[] for s in SLUGS}
     for url in sorted(known):
         p=U.urlsplit(url);s=ORIGINS[f'{p.scheme}://{p.netloc}']
