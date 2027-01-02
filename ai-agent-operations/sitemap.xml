@@ -1,73 +1,54 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/privacy</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/contact</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/education/library</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/education</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url>
-    <loc>https://ai-agent-operations.harmoniets.chatgpt.site/</loc><lastmod>2026-12-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/</loc>
   </url>
   <url>
-    <loc>https://ai-agent-operations.harmoniets.chatgpt.site/continuity-infrastructure</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/ai-split-workbench/</loc>
   </url>
   <url>
-    <loc>https://ai-agent-operations.harmoniets.chatgpt.site/protection-and-custody</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/ai-split-workbench/privacy/</loc>
   </url>
   <url>
-    <loc>https://ai-agent-operations.harmoniets.chatgpt.site/file-lifecycle</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/</loc>
   </url>
   <url>
-    <loc>https://ai-agent-operations.harmoniets.chatgpt.site/patches</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/bottom-up/</loc>
   </url>
   <url>
-    <loc>https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/runtime-factory/</loc>
   </url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/foundations</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-infrastructure</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/continuity-and-evidence</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/ts90-v002</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/human-oversight</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain/pw90</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/ai-adoption</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/ai-as-a-tool</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-principles</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/context-and-state</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/loop-drill-failure-lab</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-runtime-boundary</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/patch-design</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/novel-line-overview</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/ds90-project-zero-start</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/im80-canon-review</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/bl90-information-vault</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-01</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-02</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-03</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-04</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-05</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s01</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s02</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s03</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s04</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/library-file-lifecycle</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/first-novel-guide</loc></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/bottom-up</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json</loc></url>
-<url><loc>https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json</loc></url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/articles/skill-chain/pw90/</loc>
+  </url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/contact/</loc>
+  </url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/continuity-infrastructure/</loc>
+  </url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/</loc>
+  </url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/library/</loc>
+  </url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/file-lifecycle/</loc>
+  </url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/</loc>
+  </url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core/</loc>
+  </url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/protection-and-custody/</loc>
+  </url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/public-release-policy/</loc>
+  </url>
+  <url>
+    <loc>https://nlcws.github.io/gpt-novel-line/ai-agent-operations/terms/</loc>
+  </url>
 </urlset>

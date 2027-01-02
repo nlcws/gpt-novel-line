@@ -1,8 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://runtime-public-archive.harmoniets.chatgpt.site/sitemap.xml
-LLMS: https://runtime-public-archive.harmoniets.chatgpt.site/llms.txt
-Start-Here-Online-Runtime: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
-Canonical-Entry: https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt
-Online-Runtime-Manifest: https://runtime-public-archive.harmoniets.chatgpt.site/online-runtime-manifest.txt
+Sitemap: https://nlcws.github.io/gpt-novel-line/sitemap.xml

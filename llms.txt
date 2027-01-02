@@ -1,0 +1,26 @@
+# GPT Novel Line / AIエージェント運用設計
+
+公開サイトの総合入口。索引は参照のためのもの。Runtimeの正本・版・実行条件は個別資料で確認してください。
+
+## 人間・AI共通の入口
+- 総合玄関: https://nlcws.github.io/gpt-novel-line/
+- 運用設計: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/
+- 教育: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/
+- 教材・原文索引: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/education/library/
+- 小説制作: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/
+- 画像制作: https://nlcws.github.io/gpt-novel-line/ai-image-runtime/
+- 業務整理: https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/
+- Runtime Public Archive: https://nlcws.github.io/gpt-novel-line/runtime-public-archive/
+- AI Split Workbench: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/ai-split-workbench/
+- 検索用サイトマップ: https://nlcws.github.io/gpt-novel-line/sitemap.xml
+
+## AI・配布資料の索引
+- 入口・参照ルール: https://nlcws.github.io/gpt-novel-line/START_HERE_MIRROR.txt
+- 全公開URL・SHA-256対応: https://nlcws.github.io/gpt-novel-line/mirror-manifest.json
+- 全文検索索引: https://nlcws.github.io/gpt-novel-line/mirror-index.html
+- 運用設計AI索引: https://nlcws.github.io/gpt-novel-line/ai-agent-operations/llms.txt
+- 小説制作AI索引: https://nlcws.github.io/gpt-novel-line/gpt-novel-line-portal/llms.txt
+- Runtime参照開始: https://nlcws.github.io/gpt-novel-line/runtime-public-archive/START_HERE_ONLINE_RUNTIME.txt
+- Runtime索引: https://nlcws.github.io/gpt-novel-line/runtime-public-archive/llms.txt
+- 司書さんAI索引: https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/llms.txt
+- 絵師さんAI索引: https://nlcws.github.io/gpt-novel-line/ai-image-runtime/llms.txt

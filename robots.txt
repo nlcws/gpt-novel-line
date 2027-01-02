@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://nlcws.github.io/gpt-novel-line/sitemap.xml
