@@ -84,6 +84,7 @@ AI運用設計は広い概念です。Chat AI Runtime Overlayは、既存のチ�
 - 定義正本: https://note.com/gpt_novel_line/n/n6fe99d66270b （2026-09-15固定。独自に再定義しない）
 - 記事・要綱の本文入口: https://ai-agent-operations.harmoniets.chatgpt.site/articles
 - 構成工房 / KC90 本体の使い方・任意Skill資材庫: https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory
+- 構成工房専用ゼロスタート初期施工セット v001: https://ai-agent-operations.harmoniets.chatgpt.site/kc90/TMP_KC90_ZERO_START_SET_v001.zip （新規Project用5棚、KC90本体別配布、移管・外部接続未設定）
 - 構成工房索引: https://ai-agent-operations.harmoniets.chatgpt.site/construction-index.json （配布実体・Git索引の日時固定スナップショット、採用・実行権限ではない）
 - 独立Skill部品庫: https://github.com/nlcws/skill-chain-registry/blob/main/CATALOG.md
 - Bottom-up全11回の順序付き案内: https://ai-agent-operations.harmoniets.chatgpt.site/articles/bottom-up （各回の本文はnote原典）

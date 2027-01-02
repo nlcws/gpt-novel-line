@@ -1540,5 +1540,24 @@
     "overlay": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay",
     "chainRequirements": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain",
     "historical": "https://note.com/gpt_novel_line/n/nb7dd75d48538"
+  },
+  "zeroStart": {
+    "filename": "TMP_KC90_ZERO_START_SET_v001.zip",
+    "version": "v001",
+    "zip": "https://ai-agent-operations.harmoniets.chatgpt.site/kc90/TMP_KC90_ZERO_START_SET_v001.zip",
+    "bytes": 15099,
+    "sha256": "4fcb6f160be4fbf078cb3641092bed4017c028958b80f9e8aa75e6d8cbb3b146",
+    "status": "INITIAL_ASSEMBLY_INPUT",
+    "requiredRuntime": "KC90_RUNTIME_v001",
+    "shelves": [
+      "000_KC.zip",
+      "021_KG_v001.zip",
+      "022_KB_v001.zip",
+      "024_KV_v001.zip",
+      "028_KH_v001.zip"
+    ],
+    "verification": "STRUCTURAL_PASS_CANDIDATE_ONLY",
+    "optionalTransfer": "NOT_CONFIGURED",
+    "hostBoot": "UNVERIFIED"
   }
 }
