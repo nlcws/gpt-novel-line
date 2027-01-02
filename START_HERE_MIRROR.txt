@@ -1,5 +1,5 @@
-GPT小説執筆ライン｜予備公開ミラーのAI向け入口
-このサイトは既存公開サイト群の静的な予備公開先。Runtime正本そのものの変更・再定義は行っていない。
+GPT小説執筆ライン｜AI向け入口
+公開サイト群の資料参照入口。Runtime正本そのものの変更・再定義は行っていない。
 参照先: https://nlcws.github.io/gpt-novel-line/mirror-manifest.json
 original_to_mirror で元の公開URLから mirror_path を正確に解決する。mirror_path は https://nlcws.github.io を先頭に付ける。
 元TXT・JSON・ZIPは原本のバイトを保持。HTML/CSSは表示用に変換した別物。sha256 は元ファイル、mirror_sha256 はミラー物。

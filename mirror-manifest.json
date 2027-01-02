@@ -2,12 +2,12 @@
   "schema": "GPT_NOVEL_LINE_STATIC_MIRROR_v1",
   "original_to_mirror": {
     "https://ai-agent-operations.harmoniets.chatgpt.site/": {
-      "sha256": "2d7a9eb0a7def95f2afd3b5de06bf01cac1284a212da36537413f6870ce8f6ae",
+      "sha256": "89f5a4416af84f7798873538dfa42aa2507d440c73111b569e4497cdc90ae113",
       "bytes": 79012,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/",
-      "mirror_sha256": "74b2e8eb8d724c616e302225f54ac3f184f58f18f4d84eb358d071150aba4200",
+      "mirror_sha256": "f75af8cb37b973ecde7670e72fe2b85958795c980b5fa889b086d2075ecde441",
       "label": "AIエージェント運用設計｜チャットAIの使い方・業務フロー・教育"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/_asw-assets/workbench-promo.png": {
@@ -19,12 +19,12 @@
       "mirror_sha256": "64ceaff121394717d685cb961a444b6603f522f14c50ca724a4f4ccd15c3915b"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench": {
-      "sha256": "b7950aca24fdf7bd075920fffa786786c81d5cf61fe490e3b0274bbcb49285e5",
+      "sha256": "0d6d85bf3dff1cb162fec12d2dc90e2ba1ee6a9b3d0c32ef4f5e118b4e6f5a5f",
       "bytes": 32025,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/ai-split-workbench/",
-      "mirror_sha256": "2a1f0a3ea1a719ab279993e219b61990bbedaad68caad2f264a9c3e41a1a8911",
+      "mirror_sha256": "dc26e10ed7b6811d03d2d987f0b335226bf85613f70407ca3b733f59010001b2",
       "label": "AI Split Workbench｜複数のAIを隣に呼び出すChrome拡張"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/downloads/ASW_extension_v1.0.2.zip": {
@@ -44,30 +44,30 @@
       "mirror_sha256": "807a2ce72a9ae4770c1f78e4c02d5270981d22beaba8344f72bf3f39186707b3"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/privacy": {
-      "sha256": "a5326284fa9d9788bd1cd4ba44b128d3cdda02ae80fe5365908de1d827e7ab02",
+      "sha256": "f1c43fa454025b762563eb48159917530ff1e8d50b18dfb57c219148ee076e14",
       "bytes": 52460,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/ai-split-workbench/privacy/",
-      "mirror_sha256": "1f2531f7dd913ac654ed50a255e54d0dcee699a4eda309ad6a6dc3f6cb1f863e",
+      "mirror_sha256": "c4731a534b186d11d91231a651e39b360acdaf87d8620ed3e3eb5c315b3ef536",
       "label": "AI Split Workbench｜プライバシーポリシー / Privacy Policy"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles": {
-      "sha256": "a09676a83f614f5d78825021ba70a178dc0a3d4d1804ed731c2cd544b7b197e1",
+      "sha256": "2f24e8de8879a11cdac06663cef0fe54000bc5ca1fb357a4f49efc7790dad3a2",
       "bytes": 62367,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/",
-      "mirror_sha256": "a5d7146000584c554e2afdc3f676ab1a6c74b03bcdea1a2928d893c736a08f52",
+      "mirror_sha256": "dd6f5cf0db993c2aaff61b101b4aa22e0723703bcfe896dcebbf9da921c9a34b",
       "label": "運用設計の記事・要綱 | AIエージェント運用設計"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/ai-adoption": {
-      "sha256": "ca1819943aebcddfe517df1ee6703b3e0e20b16371af1a2ed38cd56160c124ef",
+      "sha256": "8cbae59b8c011270685cb35c699ce2db01079043bb8863dbd9c777298ed1f8bb",
       "bytes": 105553,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/ai-adoption/",
-      "mirror_sha256": "ee84bbadf950dc6570d99cb6d38936ae1688dcfbb0070bab154c76dafa8e0a33",
+      "mirror_sha256": "9037bf2dcfe1445858ca5b45d9b40cf772889d62aafde1e2fd2196f984dcfbed",
       "label": "AI運用設計｜AI導入って、結局なにが変わるの？ | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/ai-adoption.txt": {
@@ -79,12 +79,12 @@
       "mirror_sha256": "85ea0015b3cd47ef9cff9b61e9f6cc13869d1fb67983bd0ad06cfb510ef31bdc"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/ai-as-a-tool": {
-      "sha256": "200e037cbf3adc657b447b916f54469f2dbee7b162915e0ee3ba38faa8fb689f",
+      "sha256": "4673215f4153d50c06f2562b2cbd75765e419695312330a49fbdc81321df1d37",
       "bytes": 77135,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/ai-as-a-tool/",
-      "mirror_sha256": "e823a72c83359c3947a9ddb81521df833afbd809c4d569996adb9b65c2307656",
+      "mirror_sha256": "f82feb772fd839991a8e559f54905071586e2092233caf486540ff725683dd00",
       "label": "AI運用設計｜AIを、人間にしすぎていないか | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/ai-as-a-tool.txt": {
@@ -96,12 +96,12 @@
       "mirror_sha256": "7ab810fe85cb1fb510b7842b0b2096b42e583d07fe3764a5d350d54717054bf2"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/bl90-information-vault": {
-      "sha256": "4246f74c3d268bba7c859fe9166a9f67777a5740821aec147ce9e5e04f529918",
+      "sha256": "36f6b90b513f8e4413621c70fd7dd22592fb1736ee02d14214874ce4a06dd1bb",
       "bytes": 174038,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/bl90-information-vault/",
-      "mirror_sha256": "7e1c609dcfbc5c23dabf454be4a2ba569bb488d9b72e04ba888d03da7fffc72c",
+      "mirror_sha256": "73c2e26cc9a016dc25b06fd884b5272acda1a5506522fcf94fc20d1a19bc7b73",
       "label": "BL90 司書さん｜汎用設計から情報整理とVAULTを分離 | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/bl90-information-vault.txt": {
@@ -113,21 +113,21 @@
       "mirror_sha256": "59600681f53f9d2c085fa64c27d92cdb4762855569c1569bf453b69c704e6bea"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/bottom-up": {
-      "sha256": "a5bae900550fef7f861599ede4e12d240c8f68a96e6be420183e97f1a9bac7f2",
+      "sha256": "7791db577557899fd6d91c774997dd78cf760d1c0185b7708ee1e44b7f3ca841",
       "bytes": 27041,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/bottom-up/",
-      "mirror_sha256": "7561c4908c2c10510c2720949d71e0d445205694466740f9bc22c72b1681e7ed",
+      "mirror_sha256": "37e55a766bef73f550a291750789595b211050f79893a1af24e766aedd08fca1",
       "label": "Bottom-upを第1回から読む | AIエージェント運用設計"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/context-and-state": {
-      "sha256": "bf06826d009127cfb79d5aeafdb66ad5ddbc681ec2a6640bb8d8fead73519aee",
+      "sha256": "190ac319ebd1488c095f70e6b658d0c9feddaef75ac5347d9c5f38d1e8bf1f16",
       "bytes": 90903,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/context-and-state/",
-      "mirror_sha256": "d29d9a45b92f40b969debb6e574184a32c9d42e58ab59acda4f34823101eaea4",
+      "mirror_sha256": "e22bf1ab23ae8d8f8c422907d35dfca9d4cc6a79eb9cbf2bf0d03ce229c0f7b6",
       "label": "AI長期運用｜長いコンテキストと継続状態の違い | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/context-and-state.txt": {
@@ -139,12 +139,12 @@
       "mirror_sha256": "e48006da43c81cf9f13518b621aa556d89d74a33fe1e599d3dc5bfb7da785c46"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/continuity-and-evidence": {
-      "sha256": "d353ce7d81e9e5f5268fa730326811e6aa475098acf62fc472a0279b7a2868f3",
+      "sha256": "e56ed4b6766bdbcfa4f0fe2ecdb022d482ec0cd7b4df1142b9864cc643c457d1",
       "bytes": 43338,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/continuity-and-evidence/",
-      "mirror_sha256": "9d9c9bbad94a4226576cbb212ae138b481fcfa6cce0425c03ca7f5341ac16903",
+      "mirror_sha256": "779b5c80974cfa6ce3f591b26ef1f3ab2c518e90360f27233d5de139527f3e46",
       "label": "AI運用設計｜「続きが分かる」と「続きができる」は違う。Runtimeを実際に動かすということ | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/continuity-and-evidence.txt": {
@@ -156,12 +156,12 @@
       "mirror_sha256": "dea09009091eb77d24166bdc8635090959c9f8ac30284af4db47548b1c46aabe"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/ds90-project-zero-start": {
-      "sha256": "b3bb5e17e46974fb3c222b6fd3b73f8d573aad036fa922b8bf7dc16c43708367",
+      "sha256": "cdbb4bfaa57b17920b9645ae3ce09780319c333b4dfde2d482869f58697579bf",
       "bytes": 89960,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/ds90-project-zero-start/",
-      "mirror_sha256": "e02eb03aa796dd6cb8b57ee87d52d2cba4a78c72ce16af3997c0ac30fe0a1734",
+      "mirror_sha256": "86cf4ac40461e3a0b1c3e4d0bcf79bd89bf106beafbe52c514e90e71b2fe9164",
       "label": "DS90 設計さん｜公開ProjectとZERO STARTの使い方 | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/ds90-project-zero-start.txt": {
@@ -173,12 +173,12 @@
       "mirror_sha256": "17755763796edf526715308db698bdac7094da0a0ccc39594579f3a07a89121c"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/first-novel-guide": {
-      "sha256": "3bed2e7ecdaa399c38ae12fe6516a037a2e7543f14db6fdc03301f393a6aab89",
+      "sha256": "319b43b6aaf1fae09a882ccdd3e7c1dae0022613a6496908a3909bc28434fc74",
       "bytes": 100318,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/first-novel-guide/",
-      "mirror_sha256": "f937b80df385469626197311c535a312f7dc48a669f424da4741e7bdd3e26480",
+      "mirror_sha256": "e245e7a01c50770c815d15bed141652e25a2989d9149881792851bfe3660ac8b",
       "label": "GPT小説執筆ライン｜初めて使う人へ。全部読まなくていい、まず一話書く | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/first-novel-guide.txt": {
@@ -190,12 +190,12 @@
       "mirror_sha256": "a175d8ee39a085d2a26c719bd7be893b5161fe61d30b79d4f9e35667d0a5d1f7"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/foundations": {
-      "sha256": "f7ce28921d018258f96e037a8c6a1c7ba11150be63c38adccdf52991074f63c2",
+      "sha256": "b797dd5dd6c022f0cc13df487abd06cd48d973a33ba8b4788254464de461db4f",
       "bytes": 73300,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/foundations/",
-      "mirror_sha256": "4d01827acadaa0392777a0e0ce9a06101d2dea1b882e33cf1c2e4081952c8302",
+      "mirror_sha256": "7b50a1c86092ebb3a4bc9c341a450cdc4757f51bc39c0a2f83b700c1d57aa511",
       "label": "AI運用設計｜AI初心者は、どこまでできれば卒業なのか | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/foundations.txt": {
@@ -207,12 +207,12 @@
       "mirror_sha256": "e19bccdbfe777d6f86480454752d35a26a9fb850501dde201a0c6d8a0f39cfbf"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/human-oversight": {
-      "sha256": "60b67ad2d0477c1d3625d7277fe4fe27a2abdad589cdcfc51ee5342442e4a0a9",
+      "sha256": "28a245304338c93d9de2c332220bd1e9460ce8a9e65619671219223ddccadfe9",
       "bytes": 46705,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/human-oversight/",
-      "mirror_sha256": "806c91a33cfbdce7d42388abc2c8c2b11b642f4e37960d5ce4a2e1abf4e6c196",
+      "mirror_sha256": "f9d987c418e4a70431183cce53212f8f9f78ce39570596dae91ec6ef5790303b",
       "label": "AI運用設計｜AIに任せることと、AIの判断を信用することは違う。Model Specの更新を読む | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/human-oversight.txt": {
@@ -224,12 +224,12 @@
       "mirror_sha256": "c2f5814093739584ebfdea38bec15fed4f77b04917077060857311d035ad0a31"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/im80-canon-review": {
-      "sha256": "a46eefa488e4732052a4b4cf7a5bb8f6958ce1ed79329b051e498454e034443a",
+      "sha256": "c7a46163f1eb970ae752420e3089e9d188fa570c9739c7d597e389a83a2001f9",
       "bytes": 62653,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/im80-canon-review/",
-      "mirror_sha256": "f4b68b897e39c4768e45f67629235d9cf9033eb6946fd8e9dd2a136fa533f52d",
+      "mirror_sha256": "faca0b0c471c7dffd324efe073672fd5c8235ba46dc4e18d323777b0284bf1ab",
       "label": "IM80 絵師さん｜正本画像・生成前レビュー・検品で画像生成を運用する | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/im80-canon-review.txt": {
@@ -241,12 +241,12 @@
       "mirror_sha256": "074e8c474cac292475d5cfcde85a6af24afd6aa78aa0b4766fafeb85fdd35e82"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-01": {
-      "sha256": "28eed4fedce9c97b1288de57a851f621b8d3a16828a8cdbcc22f16baed5f2872",
+      "sha256": "ccb2eac96459bd6c5f1f405fdb31013adbfbad6a49d97766b4beadb1df06f3f6",
       "bytes": 68010,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/implementation-layers-01/",
-      "mirror_sha256": "c3765891de70176dc59973f99c3d5753e1c212a189cca5f37228f56ee020731a",
+      "mirror_sha256": "b86389254ccb53e0d7070711ec4e31a4d9c430bcddd139f670442550bc7b1669",
       "label": "AI運用設計｜第１回｜AIを増やす前に、実装階層を下げてみろ | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-01.txt": {
@@ -258,12 +258,12 @@
       "mirror_sha256": "1afee66a9d9b9723fc3abd472fa22a0d01dd75b6ac17ae91aed327903334a98e"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-02": {
-      "sha256": "de30609d44048ee3e3d726470fc63142d0b00f8a17c786555450ffa6b74c96be",
+      "sha256": "fa9eed02cc69409c9daadc50382f658bb7ae58e0884458b3705bed285f4d1cc6",
       "bytes": 57849,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/implementation-layers-02/",
-      "mirror_sha256": "0bcfa64a0526656eaca66bf5b5e7e673c957abe7598a15f6f47e9254a3d8d274",
+      "mirror_sha256": "21fd9da7b6f66537a4b44f347d7a5b4ced5b03866408269069bef202cfde60a0",
       "label": "AI運用設計｜第2回｜権限を細かく切ることと、仕事を細かく分断することは違う | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-02.txt": {
@@ -275,12 +275,12 @@
       "mirror_sha256": "e48336feab812aee7f8e966423fc3bb8609a5f68cb155f612d69ce87b9d4796b"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-03": {
-      "sha256": "14601aff1024af88bd7cec4c4a00abcb68187a3167e0e814918d21bae62cad02",
+      "sha256": "cac3f1d60ddf783428594682ac556efa865d315c9c2fefda4f58d8bc40031976",
       "bytes": 67901,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/implementation-layers-03/",
-      "mirror_sha256": "1fd04df697ababe85c7eb5ca4ee5e4ec66728d7ca2372d7e75cb9d2489f50c3b",
+      "mirror_sha256": "25823c9dff1549841bbed31a4f85a4fec0772b18450ec42c76d2d35ddcf4e3ed",
       "label": "AI運用設計｜第3回｜「AならB」はコードでいい。生成AIに全部考えさせるな | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-03.txt": {
@@ -292,12 +292,12 @@
       "mirror_sha256": "c54fddff67c139723e2dc7d3202a743307e5521101fc0c6dfbc7eb94315bd05d"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-04": {
-      "sha256": "3e3921fa2af4f7abc023b51f357b05667084f35073d73499d42a203d2503f38c",
+      "sha256": "934f33cea18b3e79a2bd0b9a63e6437eb9d31a4d9519eec1ff4c975c3135aa9d",
       "bytes": 54637,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/implementation-layers-04/",
-      "mirror_sha256": "7dfd4be2caebfe3ae92248d2d7756730a516a05fa620231670a072ab98c31c6e",
+      "mirror_sha256": "4eeacb86f108514ab0dee4821ef8799bd73165f27de2c571053c5a6dfbc5e0ad",
       "label": "AI運用設計｜第4回｜AIへの移行で、昨日できたことを失わせるな | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-04.txt": {
@@ -309,12 +309,12 @@
       "mirror_sha256": "031d375ac55a1c05c84f906d719ac5bd55821fff749418c9e4147ed45540a11e"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-05": {
-      "sha256": "4f7edc83e640499c13cbc42439d5275c5be0307e678b2f2a97bd9c7fba62e418",
+      "sha256": "ae5178f723e3661ec970b709ec564feba91c4d2d365206dd099b7bb3cdc7e7cd",
       "bytes": 54156,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/implementation-layers-05/",
-      "mirror_sha256": "2e95ee3859c7f8a172278a52fa553fa2424f2f7ebd07351e2baba74279ad1a0f",
+      "mirror_sha256": "2bfd2c31688835ef6a297b5f43e2147db83d1f75409caa7acb58e9ec3a3a770d",
       "label": "AI運用設計｜第5回｜誰が決め、誰が実行するのか。AIとコードの権限設計 | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-05.txt": {
@@ -326,12 +326,12 @@
       "mirror_sha256": "151e7942e16c810e20b6c5f536fd325cf5b62f4ff248e566a60bd3ef25bec614"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s01": {
-      "sha256": "d7a9b52dfe9d63d3398fdfcefb31394aa89e16b53dd5539dbc0dde4f00bea564",
+      "sha256": "5bf878af151b2010694ceaa64f1d749fe36f80b865e89c366a247f1dc966d0fe",
       "bytes": 48390,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s01/",
-      "mirror_sha256": "46c98aeb9da52dd4addce97f065cc5e6a3a047a3f2b03c8dd38efebe9f2bf2dc",
+      "mirror_sha256": "1b23642d2049a528f2421b87ab93201a92f1a28494bb078d9edee70c8b48a284",
       "label": "AI運用設計｜外伝1｜Agentを増やす前に、その判断は本当に必要か | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s01.txt": {
@@ -343,12 +343,12 @@
       "mirror_sha256": "1159cdf2b8e59fc6534e74e68326e354499044dd90b4a0e1f04e27f1f0c879db"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s02": {
-      "sha256": "c3d59b4f4005429368b4ca6bacdc862cf1eddb9f7991fc19d271c36723da3ec2",
+      "sha256": "8d256d90182b735a1c062b7580101429faf00af21a774c9440fae9d2659a6d1b",
       "bytes": 48759,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s02/",
-      "mirror_sha256": "cf1f748021017e94fd71b21b90a11931f9929de58633e6166208d9db441c9301",
+      "mirror_sha256": "deca0bd486358fcf806a94281862af5f82cb5bc11d1cc87d0303c6a26a8604b0",
       "label": "AI運用設計｜外伝2｜自由とは枷がないことではない。その自由は何を選べるのか | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s02.txt": {
@@ -360,12 +360,12 @@
       "mirror_sha256": "dda57e35efb4f51e9c8c27ce772629691cc398401d14a0a134503476801a013a"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s03": {
-      "sha256": "9c6fe4912751c811ecef3cb94db6024048d81d8b13d796951014304e540222b1",
+      "sha256": "a741c3ac4c798c47b5b12df20ef8811b2ce87f5aa9c276210b483ceddbbaeb79",
       "bytes": 50722,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s03/",
-      "mirror_sha256": "b4a0c338eeab5100972a1d379822ea373c1be5b2bd0c89b1063bdbaeb230b99a",
+      "mirror_sha256": "7f7103284e922bb0c1c808673cf751e1c01e47972ce5ffb1065d80149ead01f1",
       "label": "AI運用設計｜外伝3｜AIを置き換える権限は誰が持っているのか | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s03.txt": {
@@ -377,12 +377,12 @@
       "mirror_sha256": "1d012c3350eba2c959697122926e31534c109b45b86913b9942771d35672d16b"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s04": {
-      "sha256": "3829fe6289d9f0a5c22c52449d5f07800a27f6ccef72a97f35939ac860a4fe8c",
+      "sha256": "d591834963a0bba019338451a4dff71d28b7999e7a302d3c3a7875064062b6c6",
       "bytes": 51082,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/implementation-layers-s04/",
-      "mirror_sha256": "81150b85406240c56095cd71d580842038170dae4160fd2dde48fbd9398b18fe",
+      "mirror_sha256": "0b451197caeb44c8e34779b7be4130159881d93c95d22c097b3043e84fe51615",
       "label": "AI運用設計｜外伝4｜AIは賢くなった。では仕事は確実になったのか | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/implementation-layers-s04.txt": {
@@ -402,12 +402,12 @@
       "mirror_sha256": "27c8901962af45844ff1a2ac0dc8b2898d50d9c98d598931cce0c4212fb83e8c"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/library-file-lifecycle": {
-      "sha256": "2632eee3b66d768abb151f4fa1f3042fadffa1e1fe9c23d5c0c83df7ee4fb42f",
+      "sha256": "adf101a04e4b7b22f9571cd178ff157a4f24739565d403358c2ca2402d75a6ac",
       "bytes": 60261,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/library-file-lifecycle/",
-      "mirror_sha256": "cdb9ab1576f147d3d57a71cffa74365da81763ba66693cdf531725b261b838e7",
+      "mirror_sha256": "d02eac2ffc34249addead5b12c99774fde67d71dd9b4e93e998c601f75250760",
       "label": "工房だより｜Libraryを墓場にしない。掃除屋さんとマウント指示文をそのまま公開する | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/library-file-lifecycle.txt": {
@@ -419,12 +419,12 @@
       "mirror_sha256": "9f6c97aa92c4cba25f3a02c62ed7a30beafc79659fe2bbcaf05e5dee9a36789d"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/loop-drill-failure-lab": {
-      "sha256": "6f15e01574ad28f97395705e383010bf3c53a6f567a3adafe79f4ac7a0792be9",
+      "sha256": "d92bd9bd61730ff2a95640693c814fe13e1d9685aa659a6b06d0b7f007be1728",
       "bytes": 79260,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/loop-drill-failure-lab/",
-      "mirror_sha256": "9ae921cf24a043a35bc7b69aad1e441ec51684b1f3912c1ff80e744cfec4732a",
+      "mirror_sha256": "1295a7228c0a95f702b1222af0f4a2fa5437627b88b38d760dac7408bff2355f",
       "label": "AI運用設計｜初心者教材に「終わらないドリル」と「事故訓練」を増やした | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/loop-drill-failure-lab.txt": {
@@ -436,12 +436,12 @@
       "mirror_sha256": "95458158a8a3bdde631f562739d1535d8f7ce6b1a4df6763f62a7f3678867662"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/novel-line-overview": {
-      "sha256": "fa0ce43f67754b8700e4e6bf701a6dc09302e5ecf501d5dc7cedc30ff97d9ace",
+      "sha256": "024fcfd778b9c3790ea40dea38e2acd36876542a98bd8011f79d06707e275123",
       "bytes": 99769,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/novel-line-overview/",
-      "mirror_sha256": "74c2433e9a8082575073d0f4c48ce4ae7afdc47ec25b636a898215e145c50ef2",
+      "mirror_sha256": "29eeebddb8d18c11b504c258208bbbe84bee681e456813eb12fd3625e2c9a0a6",
       "label": "GPT小説執筆ライン｜GPT小説執筆ラインとは | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/novel-line-overview.txt": {
@@ -453,12 +453,12 @@
       "mirror_sha256": "e791fe6d3d307edf70f89d2d0f396afffb8d0c9c2106c1fe3caa208cc8a92508"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-infrastructure": {
-      "sha256": "2fa9c93ec6072e52bf913499854761dec693b0ac61883fde15eb05d27af432bc",
+      "sha256": "5c6c3687adeec31ca305b50128fdfba50ed07309263a32c096f6118a5518dff6",
       "bytes": 84327,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/operations-infrastructure/",
-      "mirror_sha256": "ceb78ff7239d5aaa6e62692dbd3d6d1d7bfd3381edc0940352234b128dc0783c",
+      "mirror_sha256": "0d1eb720b045b8c1b2c90e2ee60278851643861085016889dd255d9d9fb8a9a4",
       "label": "AI運用設計｜チャット型AIに必要なのは、完全自動化ではなく運用基盤である | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-infrastructure.txt": {
@@ -470,12 +470,12 @@
       "mirror_sha256": "84008939cdd7d1f0074e6552dac41ea1a097ac8fc0a41018c64dec53bfc80637"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-principles": {
-      "sha256": "ea44330ac8f9af6650e3343612cf864874fb285d8a7cce5111ad84c16e864b07",
+      "sha256": "6cd41ade1a665d9398b443f60b709b21d0fab040bbbbc3215c96f8f5be999c8b",
       "bytes": 61726,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/operations-principles/",
-      "mirror_sha256": "ce19871c81f71c5fb00c605d60e389897b732fedf9726fe178deebc94fc33e09",
+      "mirror_sha256": "f741c93c9500279270eb99c60d078c4fa37b6782103f9a034636cfbf4736d5fd",
       "label": "AI運用設計｜複数AIを長期運用するための、役割・権限・正本・引き継ぎ・検査 | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/operations-principles.txt": {
@@ -487,12 +487,12 @@
       "mirror_sha256": "bd8b1cb715ce325d1a273cf3744d15b266bd27cb2a839b3ca31d05f9fee85521"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/patch-design": {
-      "sha256": "055a68070353716286cc52413bc3427293c676341c31cac255b7e6ed7987b673",
+      "sha256": "8a97b70d93168d78a3153b67ec3b5de24438c8edff867bdc765ea85adf5481df",
       "bytes": 59645,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/patch-design/",
-      "mirror_sha256": "7a9f3c35dbc2b889f72c68cfbd2073153db2c9146e39e937d5ca4607bc180295",
+      "mirror_sha256": "1f8d778e0017fcb42ec9af542d0e6f263e4e11892763980120846306320f7f65",
       "label": "AIランタイム｜本体を変えずに機能を追加するPatch設計 | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/patch-design.txt": {
@@ -512,21 +512,21 @@
       "mirror_sha256": "521f61985e04c7bde48465b13faffbf2869fcfe30b13acf5d209e03a07c48b8e"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory": {
-      "sha256": "902217723c939115dd6d3863fc43309122d989ef40086adb1fc79c4ea4706e43",
+      "sha256": "f02f325c4ea86b0a5e213b862f006cccf490f5968bdce1f030d1605bda3492b8",
       "bytes": 19480,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/runtime-factory/",
-      "mirror_sha256": "f8d11e51e1a440b731b151153ec15212c6afc91f218b780842b759c8d61dcfc7",
+      "mirror_sha256": "73c4fb56673c0987327d09843e09efb8e3a7b15bbbe95731d2f724e038f3a141",
       "label": "Runtimeを作るRuntime、構成工房 | AIエージェント運用設計"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay": {
-      "sha256": "526545cc9192bd1690b60fcff54f56430f80b142cdbcf805e3863ce3c293f31b",
+      "sha256": "931253d29ceb51cfda9f3141c446eaa75f54ff5e212cdc2d351ab59f6032b796",
       "bytes": 79721,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/runtime-overlay/",
-      "mirror_sha256": "d5e479f86a7afa71be61d52cb5b266679d858c1a720b203267b8bff70c19b2e5",
+      "mirror_sha256": "864545c4e91fb9445c2de512b39fb719f61d95180238bddef27f2b3930c79bfc",
       "label": "AI運用設計｜Chat AI Runtime Overlay 要綱 | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-overlay.txt": {
@@ -538,12 +538,12 @@
       "mirror_sha256": "d347ba47f64bd4b97ff8f93ec7e15d30acf7bb066390af18e3d9ae75407319eb"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain": {
-      "sha256": "146cd3510e7ac2e55e46cb1183ce7d911f9f9d6b9828af59c9efa1dd76f6994f",
+      "sha256": "753fb888d0228b45e9d5d059cead900832b1a91c5f906d0a4dfc05277b1cc589",
       "bytes": 182011,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/skill-chain/",
-      "mirror_sha256": "01e46272bb03dc14d56379c8955c7b557e4bfa33efb22e2d0e28c01bd7074ef0",
+      "mirror_sha256": "f421204c0a784153073a14e8bf2960e290d47655a8564482be5cddfd9506c581",
       "label": "AI運用設計｜複数Skill連鎖運用 最小要綱 | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain.txt": {
@@ -555,21 +555,21 @@
       "mirror_sha256": "8fbf8aebca75b502d161407cbb1fc345df89ef06173870d1fa32b5a3c0dba527"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-chain/pw90": {
-      "sha256": "464a5803a953d903f6817a9ccf3c548134f9eae0997aed83d9f7dcba03591563",
+      "sha256": "e5958567129250a33a3910acd601db242481530db5aa5725a39f8b28f9f895af",
       "bytes": 43218,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/skill-chain/pw90/",
-      "mirror_sha256": "19fb1f15a73910e5eef21dec4740668ff30f69fd94545b37a2e410ae894496e7",
+      "mirror_sha256": "1c50575035bd7ea65fce3ae490edbffeb2c1bc110e052e8cf2a95573decab960",
       "label": "PW90を13のSkillシェルから読む | 複数Skill連鎖の実例"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-runtime-boundary": {
-      "sha256": "39c4f49ab673ed08504b162fb270a5b1151575ef46b58e1ef7602c6fb6b96c9a",
+      "sha256": "69923a8f10294948eb09d7dfb4afa112200bb55d146bf709b5c0edee47a60021",
       "bytes": 147141,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/skill-runtime-boundary/",
-      "mirror_sha256": "b0b7e8a2e236deccfc36963b5b0e4518f5a33dfe403b0d7ee596460a51d4ae88",
+      "mirror_sha256": "d4763719d7015c2b11bc32220df65e23b2b5e6dafe4cfe03709cc1b9798571ce",
       "label": "AIランタイム｜SkillとRuntimeの境界 | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/skill-runtime-boundary.txt": {
@@ -581,12 +581,12 @@
       "mirror_sha256": "96359b9f2207dae32ca8551b2fdc874d2b44371c342210eb9dcf7ad45d88ff01"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/ts90-v002": {
-      "sha256": "e131f767b46bfc3dfc816a48aaa52acf9b501d4d1c2f412ca0a9abb88d291107",
+      "sha256": "d5f510e3b5855c822dd8df09581639e847b47a91b10b3d82f7c08abf1d172430",
       "bytes": 43854,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/articles/ts90-v002/",
-      "mirror_sha256": "e4f772ec27589a7b7b2e89f73c67ce2bff652e674504a43b262c470afcb1fab4",
+      "mirror_sha256": "4f0779b16e2ec7a681e6ec1a0f7c303713a9093059ce52df18a7982509eee397",
       "label": "AI運用設計｜修正刃さま、TS90 v002へ。小説の「直した」と「確かめた」を分けるRuntime | 本文ミラー"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/articles/ts90-v002.txt": {
@@ -606,30 +606,30 @@
       "mirror_sha256": "7d6a8b65181a5f451e97ac62e9a1769cf3e1f7242d3b972803356e3f17150b4b"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/contact": {
-      "sha256": "5e6d7e2b569323ff2b27d8448c2b2d513a066dcc1001231638ed58c1bdacea0d",
+      "sha256": "7d9eba28af8ac5d3412ba44ce0d1e60d79153121405cb0167f7f9186654eb922",
       "bytes": 23028,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/contact/",
-      "mirror_sha256": "4e58f1fa5da749dd28d485fd542286cf188ea08eb92c2b26b0fe666a00b847a9",
+      "mirror_sha256": "25a73b1436bc661b5fb63ce80ca0b5d8b1449e03579b1e61217eef85d355906c",
       "label": "お問い合わせ｜AIエージェント運用設計"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/continuity-infrastructure": {
-      "sha256": "65009f07b1c26cfbde657d3c6807a9ead8c539515cb401c9f42529051321cc4c",
+      "sha256": "3bd64a2d7c12ce3ea001ef0a4d2a74f7de1eba32cc4ce9135926f7193cb80a90",
       "bytes": 25812,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/continuity-infrastructure/",
-      "mirror_sha256": "99883932734a1f7a9fe702610aa801e0763edef581bc7615191c51f4482d9882",
+      "mirror_sha256": "44ec205cf4408417c02e01736ea36bbbe1fb6093482c6987e35088475df43808",
       "label": "継続運用基盤｜AIエージェント運用設計"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/education": {
-      "sha256": "6fa4519bf25c5f4f9b6ec6a64ec4612d24351a7b1cb52de033dffb18a74b1705",
+      "sha256": "81a6b194e17968a84b1852a99629cbea2178f3e3d1ebfb689752c6594f7069d5",
       "bytes": 194233,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/education/",
-      "mirror_sha256": "2a36bcc0ff86364f4a2758569b5531c895b114907cea45189d4a0e6cf39bbaba",
+      "mirror_sha256": "8f371d2ea021245f9df1b6b17a533594f3c0be6bc259ae95563c050bf681b72c",
       "label": "AIの使い方を基礎から学ぶ｜AIと仕事をつくる・教育教材"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json": {
@@ -641,12 +641,12 @@
       "mirror_sha256": "737ee0babab025aaf178242bc08b7bcdf440c7b3541f5fd7c436b01fba30c134"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/education/library": {
-      "sha256": "2a5680aa3fafdc6ba04b82820b2fc91db16771f7404ff8a6005909f962c4bd37",
+      "sha256": "c2f9e127584e36127abdc6a8aef4b50a18e54472eae614c65bb217e0c9681fad",
       "bytes": 353327,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/education/library/",
-      "mirror_sha256": "cda59e9aa4ced94e0f4c0f87ac6b15c9fd2e78f430e943c82e07304fc0d82b79",
+      "mirror_sha256": "124d8d6f5674d8727002f122163367b2959f422c1cb8200d0fff463e24eb5662",
       "label": "AI運用・統治・構築・検証の教材と記事｜AIと仕事をつくる"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/education/materials/ARTICLES/02-02_n4e0556dc1aa7.txt": {
@@ -1610,12 +1610,12 @@
       "mirror_sha256": "e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/file-lifecycle": {
-      "sha256": "90c9d273f6b644b1e69af247e51731e1a2886f35fc000eff25a3fc947a7b9e07",
+      "sha256": "35dc727e7cc260aa23b7bd1612f3f41cd8239d92879326a0fec7e1d921d3bb3d",
       "bytes": 35986,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/file-lifecycle/",
-      "mirror_sha256": "e2e0dc6491debb4114b96b69546b62bcd1f407c8f45a366378f94ef33966320f",
+      "mirror_sha256": "dead1b27912245b0a34e895f31e9bd25c788a00f73b004e975a155b6e9f96969",
       "label": "File Lifecycle｜AIエージェント運用設計"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/llms.txt": {
@@ -1627,21 +1627,21 @@
       "mirror_sha256": "0219e4e09167c85545a4dce38be43246479bee295089ffc0a80b8f042e6c57eb"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/patches": {
-      "sha256": "b3080b5b527e15e024692426d952006d83b46b919320a7b750df7dd8af091fb2",
+      "sha256": "7e07c3bbfa3f56a7b7929c07d9b6f8f9a8b58918ea018c33e6c81e8008086a7f",
       "bytes": 22756,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/patches/",
-      "mirror_sha256": "2df4bfd148638d51d685b8f5f2a03da0d6760f85cf8860c859cb2042a001eb59",
+      "mirror_sha256": "43bf1f1bae36c94e9f115ea76f98d0229af796f5f58514e42470cd50dddb5f86",
       "label": "Patch Extension｜AIエージェント運用設計"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core": {
-      "sha256": "4b137c0b1ee2803a1823645582f7198e4ad4f17184ad2bc827fc3afaf528fbe9",
+      "sha256": "0a00e8621e84b6e05a92ba340db4d3cbe7e211c0dcc40eb3154245c59d4298d0",
       "bytes": 29745,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/patches/ds90-public-writing-core/",
-      "mirror_sha256": "666e13dd05f4cba113198e2a000f147045fd56aef6a6698f4b0f74c2491616a6",
+      "mirror_sha256": "a78b3db70a40c13e4fffe052ce7ac1eb4cf8e3a59d552946d7775f0695b59989",
       "label": "DS90.PUBLIC_WRITING.CORE｜Patch Extension"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/patches/ds90-public-writing-core/CONDITIONS.json": {
@@ -1701,21 +1701,21 @@
       "mirror_sha256": "d24434bbe6f497a25a2a4cd5de83419a06a3f2ca8232a5b74a2a1d31070f0299"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/protection-and-custody": {
-      "sha256": "e1f2ac6599ecf761a10b2f3bed692c746703c781fe5ec84bf047f1c530338f53",
+      "sha256": "f6e7c9aafcfd3e17917ed79a752d7beac413db812f2181a6822f8b400e322026",
       "bytes": 24172,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/protection-and-custody/",
-      "mirror_sha256": "ac15543832473583e413c255c64d85f2aa46e6f7decf2f451f39d4fec6f486c6",
+      "mirror_sha256": "548621744f2fd50da221e279e29648c130a8784196d2de7a430c57ad7756613b",
       "label": "保護・保全サービス｜AIエージェント運用設計"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/public-release-policy": {
-      "sha256": "0d1f68668c816b7a7cd70abb292dd8d952d16447a3a30d61d8dfc2b4ef279d32",
+      "sha256": "89fabaa5564cdb24b15194ee33445c02dfe5de3e309146fa3700dcab428bd3e3",
       "bytes": 38154,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/public-release-policy/",
-      "mirror_sha256": "1d50a430ab6e24135fc972416621504b28498183b0512b6d80445f88dd53031c",
+      "mirror_sha256": "ce573f2bc57aec96bc7a243be66c745c24dc669d954809241ac2416c7a88775f",
       "label": "利用条件・公開方針｜AIエージェント運用設計・公開サイト共通"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json": {
@@ -1751,21 +1751,21 @@
       "mirror_sha256": "b05264f27e144bde9fe1448f1daf5363661c2b552a3db55eb471a22d6a3b7003"
     },
     "https://ai-agent-operations.harmoniets.chatgpt.site/terms": {
-      "sha256": "624be3f147c093a2d67460d21704bfcc141acfc7b94cfc57cd1852ab1e546e3f",
+      "sha256": "aa8a3048e7aae51beb31b107a7cb83b679377b342b0054967cc0986e8b8cc4c8",
       "bytes": 26564,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-agent-operations/terms/",
-      "mirror_sha256": "ffbe6949b14451d961ae5fb6412249bc6c822371d34866507bc24832b9777137",
+      "mirror_sha256": "2790faefec9c0e6cb4aac65972117498e94a8276cf61b55096e63380bb3dc508",
       "label": "AI運用の用語対照表｜AIエージェント運用設計"
     },
     "https://ai-image-runtime.harmoniets.chatgpt.site/": {
-      "sha256": "c19b9176264814ebb62edb53f41d8a73fba15429284a18a4139cf27ae0fa3a01",
+      "sha256": "2a255d706a046008f37463686ed30006a73d6ff69721dc3c4fe661f253016aa4",
       "bytes": 46909,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/ai-image-runtime/",
-      "mirror_sha256": "a9206e7e99fe9a4bef7151b9b4e823a6ec334845310d47bf07db9d7cc122d04e",
+      "mirror_sha256": "9770cf44bac40d9b85288d5e96eab1b0762b2b366293960ed4f40a60f89d3428",
       "label": "AI画像生成・画像編集・キャラクター設定の管理｜絵師さん / IM80"
     },
     "https://ai-image-runtime.harmoniets.chatgpt.site/assets/index-BuApYbie.css": {
@@ -1857,12 +1857,12 @@
       "mirror_sha256": "5edb73e15249a6f4c9b7aefc1b8193583c0eb67868919c95770865fb6f215675"
     },
     "https://business-librarian-runtime.harmoniets.chatgpt.site/": {
-      "sha256": "074b86739ebeb3e026795dec3d952582499c1dd16c885ac0ef966d3fc6eaa5fa",
+      "sha256": "a89e5bd9f7fb9f8787ae7ef1562b1ca0ea3fe6988d59a975879d8ce7a3a8f705",
       "bytes": 58673,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/business-librarian-runtime/",
-      "mirror_sha256": "2a8a53a7b404323843fe0c3c699da7a9fb6eb0f76bdfb1801e718184e6012e10",
+      "mirror_sha256": "30962b1cb4e23c25fbc8396d52f8ab2e82c8d630210d3f300f2e2d8afbb5c87d",
       "label": "AI業務整理・情報検索・資料確認｜司書さん / BL90書棚から必要な資料を探し、書類の内容を確認して分類するイメージ"
     },
     "https://business-librarian-runtime.harmoniets.chatgpt.site/assets/index-CWLBUWdp.css": {
@@ -1962,12 +1962,12 @@
       "mirror_sha256": "ed73cd8845ea93f97ab9d6e3698d75eb3170a343574726882fc1d86339be4bde"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/": {
-      "sha256": "04750d8c22017e9fc7af807a97dbcdfe97b9011100628ad766daf5b7b851ecb0",
+      "sha256": "388ec5ba717ffb6b49697e53b2a5f380189d90fe6e70ef74a26c1f9fd00f7a83",
       "bytes": 71099,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/",
-      "mirror_sha256": "fde1cec2027b9da290e95d54478df2ab42f3aa8269e195990b72c6f48db98a85",
+      "mirror_sha256": "40385f92f9c44eb81864f3e6c716c96661f783d36b11909d609bc96770ecdc66",
       "label": "AIで小説を書く・長編制作の運用設計｜GPT小説執筆ライン ポータル"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/ai.txt": {
@@ -1987,12 +1987,12 @@
       "mirror_sha256": "2e4637fa89562f3dcb4eb0c7e1b90f48cac5bb47f2c269ab5d9b1960a6a0c559"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/en/runtime": {
-      "sha256": "7b55e8c21b5acb9ddb7341db4fa1751595202b855c2e05bf98655480ba97d655",
+      "sha256": "e1af524199edb4462a0fed1902c6e1bc61a03c36a25b632904ad5232177f4acf",
       "bytes": 35428,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/en/runtime/",
-      "mirror_sha256": "b775fc64d6af3f59469175032fff0b46a5b0d5fc24696aa8f360dfe3ff0bae54",
+      "mirror_sha256": "b40486da8630d9594531e987531925581cc99a441c6af47877c19ff94e400da6",
       "label": "GPT Novel Line | English fiction workflow guide"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/favicon.svg": {
@@ -2004,12 +2004,12 @@
       "mirror_sha256": "e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/how-it-works": {
-      "sha256": "ebd9f7fda228d60b9e48d8eff7e18f967807a1b36595ef850cc626299b563498",
+      "sha256": "eb49f0c74b58bdc08d4f94af845cac806910dcb56529f61ed52f8ac79909ba88",
       "bytes": 67435,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/how-it-works/",
-      "mirror_sha256": "4e02e0462e37a1f16e106f3db16e6351f2c38d353c22815bdccb68848789b1eb",
+      "mirror_sha256": "177c0d7e6210ad12bb29a3cc6d3fd8fd0793c7ceffd5dca7ea9fccaed3ab7672",
       "label": "仕組み | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/llms.txt": {
@@ -2037,12 +2037,12 @@
       "mirror_sha256": "a8bcb1fd5625114d9bdf71a8274cfa46912893f34ad4bfc88e95b428b1a85005"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/resources": {
-      "sha256": "e3ea3183a354cf7142b1a1a4b4856d6ed66f94198ce4c38973efcb59ef0889d7",
+      "sha256": "2e1a6c512b4014660b8d095482f4823fda6588148f4ce805a6fbbc2de7d3d94e",
       "bytes": 49758,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/resources/",
-      "mirror_sha256": "5dbc264f0f444aa3f493014578c29721778ef5e89a4cacbebb1b9551cc4cc35c",
+      "mirror_sha256": "119e5d6cce954f4e01382c8173fe3c453bfb5696da998c6d0574a66e879cef9c",
       "label": "資料・公開リンク | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/sitemap.xml": {
@@ -2054,12 +2054,12 @@
       "mirror_sha256": "f979e72035662d132bb2e94e0dc05036cc132efde3bfbe8ab2f52bd28938c8c7"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/start": {
-      "sha256": "e548a4aa4e6a78c527160b199c2536780c18a8b8963a61768b168efc9dea2411",
+      "sha256": "a8a19816dd4603fb1e06ceee2d255a566234cffaf11cd3cb4f880368c934e34f",
       "bytes": 44962,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/start/",
-      "mirror_sha256": "813a9494883f5adbaec6c9ad4e0bd9c7448e37692dfbd0a024e9d3a51f521010",
+      "mirror_sha256": "d72306bed335f4fdd56cddc5dae2d58651135cb28c48122c8c4f191011c8cb5d",
       "label": "使う | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/verification-materials/writing-engine-verification/extracted/ONEECHAN_WRITERPACK_081_130_v0016_NLCORE_NEWGEN_LOCKED/00_README.md": {
@@ -5855,12 +5855,12 @@
       "mirror_sha256": "277c3f577adfb92fa5795052a80f7fc2a082b1b332b2580ede731295fad9ce0a"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works": {
-      "sha256": "e54bde956d3873765ba4cef9f13171ee1e053b2fe14f211db82ca7f6cc894b3e",
+      "sha256": "92b864c133c50405f613014f95d519dce4010a53c444bdb2f92e640eaaedde3b",
       "bytes": 31406,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/",
-      "mirror_sha256": "958b04391fe54ca720a206dcdf1f3c7d8b5c18bad482a8276809599a27a0cd72",
+      "mirror_sha256": "7616b0e03c610cceea61be0a2474a59e8a30935f0fbb081eb35dd12e41c3ab43",
       "label": "作品 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works-index.json": {
@@ -5872,12 +5872,12 @@
       "mirror_sha256": "c5aa3af6190ba089b4412c4215fb86d16dfbc9e7a3c13dbe5c1b1be810908e8e"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/hope-return": {
-      "sha256": "0c4b621a07624cdb0678d3d6616c135fb997b672e1d54cef466f3b93b2a173d6",
+      "sha256": "99456a6d0669dcf47f0e458a8e0cf8306c06a9b812019bce9b82541b4caf16dc",
       "bytes": 27409,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/hope-return/",
-      "mirror_sha256": "92714cd428baffb214dc3d2b83ac447ef286fcf2b4d80c0ee15e0cd2f03d9e1c",
+      "mirror_sha256": "b9df965319d320731eac19024f5ba1d250242d78b567f5df680bbbb9baa211e5",
       "label": "ちゃんと戻る、っていう希望 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/hope-return/index.json": {
@@ -7409,12 +7409,12 @@
       "label": "感想回（編集後記）ドラフト.txt"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/hope-return/texts": {
-      "sha256": "0af0a9c4209aa4ccc33f69ae1c74ed6f01f5fd8d5d2a2cead75e7480ff5581e1",
+      "sha256": "48735a4988fae1977629cd5ecd08e7ce0080bd55b1689372a03b75f48d4c3cc4",
       "bytes": 136660,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/hope-return/texts/",
-      "mirror_sha256": "8bd87419c437e2bd11eb270aac688d80e1651a412314c3434238f1d119f51491",
+      "mirror_sha256": "2c76dba55b9e32ae6597d84af3ec49c7f496d7962c4cfc9043e75fe7f4e44f08",
       "label": "本文本体_INDEX | ちゃんと戻る、っていう希望"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/hope-return/texts-index.json": {
@@ -7434,12 +7434,12 @@
       "mirror_sha256": "6fba6b18f0984a5dff109267311870f3e37dc0f4e57000a038c5861fa81d03d4"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/judgement-series": {
-      "sha256": "334b10a102f81c1327e545d1ea4ff0b7a871d6b09ae89547f36705c86f65330a",
+      "sha256": "f59cafc5841dd45327cad65f7e31eaecbc36b7051153482cb721bc6eb67be501",
       "bytes": 28114,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/judgement-series/",
-      "mirror_sha256": "d56703f83b51a388c9d8eb7ea66b2551c1ee9021bc3edcd282467179a399b7a3",
+      "mirror_sha256": "51f0f2f0542aa3d7e69f8dee2e0e3b93f2eb053fa0f1802880a6414befc8ddb6",
       "label": "判断シリーズ | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/judgement-series/index.json": {
@@ -13723,12 +13723,12 @@
       "label": "街0434（街おまけ）_鍋デカ.txt"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/judgement-series/texts": {
-      "sha256": "ff1e4af93530e94eeacdcb8bf40fe85d991d1e1033798601c3251c1ad9b42e7a",
+      "sha256": "c20ca812931e27287fc48ddd879dcec513a6eb85b904b688d6530f8c1182d771",
       "bytes": 499894,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/judgement-series/texts/",
-      "mirror_sha256": "f4b4b70b10188cd5a9896b8c3520c5b60ebff29180c2ef6f46775bc5d7b291be",
+      "mirror_sha256": "0b0c8fd1bc5a68f47d1f9d06c391b0517fd6c107165061176f2d07e92f476ac8",
       "label": "本文本体_INDEX | 判断シリーズ"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/judgement-series/texts-index.json": {
@@ -13748,21 +13748,21 @@
       "mirror_sha256": "97d9f273b3f90d0a4338a4851cb103c7b34a8d51f99c57fdce44c888f3177332"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/kei": {
-      "sha256": "75f30f89a798653d7c78fb1796f08901202f10393b17becce93ea134ef4f4e4f",
+      "sha256": "328245bd7b5ea6e7da3940d99e282faff38e3dd88a83245e0efeb088172ce25b",
       "bytes": 27618,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/kei/",
-      "mirror_sha256": "3716d31240d250b772edcaf20ec0cfa4f3d780201ca76b12528ce86178339f5e",
+      "mirror_sha256": "73dc34af0bbcd9e2e2e9c0be668633f1b16b87d2112e13ba31271fa32fa46af1",
       "label": "契の外 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/kz-series": {
-      "sha256": "0e8bb7bb3941a18a4be5eae10e281f024bd592ad5d47ca11d0664e5a5fe76bbd",
+      "sha256": "ea88ff78c40e764c6c0deb784ae965bde46183b76c52b12afeaeed15bf9094ad",
       "bytes": 27369,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/kz-series/",
-      "mirror_sha256": "798f93a4489d574d8a8ac6c3e2649db6a8be53bd07104a259c1ff3f84348427f",
+      "mirror_sha256": "333ab13101017bbac3fc7924df357f936d809bf3bafd8fc6082e587daf03bea4",
       "label": "風待町シリーズ | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/kz-series/index.json": {
@@ -14340,12 +14340,12 @@
       "label": "0010_本棚の前.txt"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/kz-series/texts": {
-      "sha256": "afd2eb24c72cbbc6d7eb3c5d005bc2c9cde8a55f56c7f95c83c38837dc9d3119",
+      "sha256": "9a11aef296eba1a06566575ba426412c2960360d88e97e786559abc5a5a5a086",
       "bytes": 68774,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/kz-series/texts/",
-      "mirror_sha256": "f46eb59f54e752ac194b10206b3ec96653b51357ef3b39f209447c12f9e3f140",
+      "mirror_sha256": "3684ad3ba5e84dbd229510101707efe3bdecd26b730c3d170fa0a514d9a70b0c",
       "label": "本文本体_INDEX | 風待町シリーズ"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/kz-series/texts-index.json": {
@@ -14365,57 +14365,57 @@
       "mirror_sha256": "5fdbefe2fbaa6ca5966eccb1499434dce6d54a01a516cfabcb8bad97d0357688"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/nt90-workshop": {
-      "sha256": "90b7036a14c68e3a4012fb5b074742a48a35fbdf07e27a2cccc883bcd54c5eb1",
+      "sha256": "7fa464f796ad2918dfd3c129d5800e6dca6c58b93bda1c433dbedc3867a52d7b",
       "bytes": 27929,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/nt90-workshop/",
-      "mirror_sha256": "f09be3069066f5d131353d37862f9a15ce6663bf5ef0cc36e421625079c9e4bb",
+      "mirror_sha256": "2d7a010bde85f4a420f7340c2817eb39f7fae1395f0fdce379a826f38e916fc7",
       "label": "GPT小説執筆ライン 小説工房 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/other": {
-      "sha256": "9a353b68900bbcfa57e5a3f4989fa11261b04794d520d78d93ff482d719a065c",
+      "sha256": "8049b08422931270fe78aba509ea9dbd45b61a7113e0f8ffe9d45bbcffc2b2a1",
       "bytes": 27636,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/other/",
-      "mirror_sha256": "704d4f800c1f84e9d43352157851b48e22db2967aa1ca998a05721df59d9d71b",
+      "mirror_sha256": "113126ff35c9b1faa40edb5ce5199d91c1edcb30c45fd651770781026df2e6f5",
       "label": "その他作品・未分類棚 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/paradice": {
-      "sha256": "56b611966573e4c0cd18a0bb91f1c3d0c189535b968049d55de2e065220ee0fe",
+      "sha256": "b70f27925d13fd1b457886f910df3b3967aca468db3ad53a998160deb4f5c19d",
       "bytes": 36330,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/paradice/",
-      "mirror_sha256": "d7b74a0dd564fe7d411a0a593e672dffebe015ca6340ce65e9e8f8c98494a94a",
+      "mirror_sha256": "684e995ecdc9c13df3b21b1fa2ff1d6a3821b0531bae24159e4f1ed564e4ab10",
       "label": "PARA:DICE | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/runtime-infra": {
-      "sha256": "f99477105893b2efe58514208a1e4c609363a71759001e6db6b40852595b7e58",
+      "sha256": "85b48906157e7905af777b3398f8f3c46712fdeadd10da5e80b12bbe1f998ff2",
       "bytes": 29149,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/runtime-infra/",
-      "mirror_sha256": "1ce7a64d7b9512852b65302342a660338e9c1d687dd1d14ced4b4e9c5d498292",
+      "mirror_sha256": "356406ff63ddcb2ad1555e9f695f673c093dd260465d86f8108517a9aad4ad19",
       "label": "切り出しインフラ棚 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/short-collection-2": {
-      "sha256": "05f414c27fac9242dea8f1bc9ef8f4f0a04f93f5a6ac13c55e132478987d1411",
+      "sha256": "0ecc35731393a3bcad8e218771ebe58e145c4bfa591687eed1af3eadffac946e",
       "bytes": 28279,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/short-collection-2/",
-      "mirror_sha256": "7f95dd8ea27b06d6aebb0cbd44289f1cd2ca545496d36f8a55f9d53e0a179944",
+      "mirror_sha256": "81b0333241b3740af5e20220e8eb7c450ff3b01d547528f511e4c0b8132d65a5",
       "label": "2027日めくり月号短編集 第二期 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/sis-project": {
-      "sha256": "6d5fe54da9efe3fbee6dbb1905e9f91cf9c3145f68353a271b9e5624dd18968a",
+      "sha256": "5cc3d4f674d0f60ae492ec90019f55d787e16a6fea41400974997ee2b7bb9742",
       "bytes": 27944,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/sis-project/",
-      "mirror_sha256": "753a0582ca9b421e9c7064ef2d4862c4eacb53127980b68aab8644f838524b05",
+      "mirror_sha256": "3422c680f8abdc985e6dfd5fa37d5a88bb6f65d72c90e2712486d73269215248",
       "label": "泣かせない係のおねぇちゃん、世界を盛りすぎる | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/sis-project/index.json": {
@@ -15155,12 +15155,12 @@
       "label": "tensei_F0_20260214_80.txt"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/sis-project/texts": {
-      "sha256": "46b0e6e987b6886650795902ec8abedabf3f93a8ad0229604a542c95af2b959f",
+      "sha256": "1612cca2512d3c39c2d586b02175d017685f2af48dcad075c6f0f2d5b3197854",
       "bytes": 80813,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/sis-project/texts/",
-      "mirror_sha256": "fccc77cf167539ae740452037d724e8499ee55c21fdb7dfd121f96722d1c7496",
+      "mirror_sha256": "b6448308bef240a133050ee9dd62a3d9476e30467f5f594a0fe19f3fd9d37371",
       "label": "本文本体_INDEX | 泣かせない係のおねぇちゃん、世界を盛りすぎる"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/sis-project/texts-index.json": {
@@ -15180,12 +15180,12 @@
       "mirror_sha256": "be370e636808d07f0f585306716a2c32cfe02b14ca69f069034fbc02eaa6b2af"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/ss-collection": {
-      "sha256": "63b7cf89443e01a6817538708d7bcbd246be5e3871b8a83390b3ab43c549462e",
+      "sha256": "5fe11fa2e6bc3842e18679b046912944f7e33e76d10ae69a18aecac8079d55f8",
       "bytes": 27137,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/ss-collection/",
-      "mirror_sha256": "d31ab5270cec5a6e4766ee43793c01234b31330a4b345bf8a5f1122a351f62f7",
+      "mirror_sha256": "4dd8136f2389efb9d2241b73fff156e29c8f48151f405b0423493d5498573837",
       "label": "SS短編集 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/ss-collection/index.json": {
@@ -16708,12 +16708,12 @@
       "label": "0167_『予防線のあとの指先』.txt"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/ss-collection/texts": {
-      "sha256": "8a3e784920af32a17634acfbc0db3529eaca2b7e65fa1a4e156f69131dc15a95",
+      "sha256": "187ba3e509a45f05fc4765ab55500a77ff54f97de48f27301f4ad87901f7cb80",
       "bytes": 137337,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/ss-collection/texts/",
-      "mirror_sha256": "ba52c758ddc35d2a28f164f14826d824a0b57c74ac3e707e5cdd660d01f9ce88",
+      "mirror_sha256": "b0be91371f7b04203a7ca838a8675c2e04876e7dcd131ee2374f01663d095a92",
       "label": "本文本体_INDEX | SS短編集"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/ss-collection/texts-index.json": {
@@ -16733,12 +16733,12 @@
       "mirror_sha256": "54857f7ed9d2a92a6496b090d8b778d7a11e12356d017c68771fc4179d48e5ae"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/still-here-tomorrow": {
-      "sha256": "65d2cc28534201bfe6367462bf4d3690fc5eac2514361c9321108e4079fe2fb5",
+      "sha256": "ac91b5560d8b605405113a322d91b5d66ccda331230b5a0b80541565da9b4a50",
       "bytes": 27385,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/still-here-tomorrow/",
-      "mirror_sha256": "8e6fdd151b6a9624d99bd3c9d9a55ed703f024d86cb594b1af93b27517b2749d",
+      "mirror_sha256": "1c284d3d8323e9f37e6eb1c386bdadaeea4e6b181758959d433e027fbe5e23e9",
       "label": "明日は、まだここにある | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/still-here-tomorrow/index.json": {
@@ -16848,12 +16848,12 @@
       "label": "F0_20260126_10.txt"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/still-here-tomorrow/texts": {
-      "sha256": "152c5e4f12ef8af5dbec77d353ab26454c02b837adc300406c11ff470e2e7ffb",
+      "sha256": "eac4edd7c97ea68d7c7156229627313abeffe03d49db4c768dcba72a5c3de9af",
       "bytes": 38842,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/still-here-tomorrow/texts/",
-      "mirror_sha256": "12f1e2595921f7eea53cea8af81464791fa2abfc21d392fe9a346e9953292837",
+      "mirror_sha256": "1d2d9c62a117d78f12f19cdfccdecbda0656e3f5f24eb7756d1d64f78396681f",
       "label": "本文本体_INDEX | 明日は、まだここにある"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/still-here-tomorrow/texts-index.json": {
@@ -16873,12 +16873,12 @@
       "mirror_sha256": "a2d1be5a5f8e676e010fc5352b9d460339603967d3f177ba4ca6b82732457ee5"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/tension": {
-      "sha256": "8988b3fa4902ffef7e3fea94bef1d6598b49a08c7ab38c05986f99050e77bdcf",
+      "sha256": "518b12c8e272cdec19debf9e7c0cecb1ae6a464a971642cd8183e14726b755aa",
       "bytes": 27601,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/tension/",
-      "mirror_sha256": "40f050efcb1d0df2f6a8e4699fbe6789ed4215d01cb3fd434bcd211ee1e780f6",
+      "mirror_sha256": "3f1a38b936223ded7621d7c1b89e7515d5e3d2ed291d34d34eaa4217124c8fd0",
       "label": "テンション値、未達 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/tension/index.json": {
@@ -17146,12 +17146,12 @@
       "mirror_sha256": "f842617886e5acd27ad66ac0523c1c38d27780ba664c994f646124085dc44a65"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/tension/texts": {
-      "sha256": "61c9896787e5b081f178c679f49874267e38cb6ff080a4a4bd25d04b3fe6f53a",
+      "sha256": "0c62063379e25d28699aada9f0406a5962c5699cdd0813b23682f4af5a494c3c",
       "bytes": 52958,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/tension/texts/",
-      "mirror_sha256": "25dbef41f71f881f16ad146ea9ece5d0c0ba02f03f60389f2121cb7bcd004dae",
+      "mirror_sha256": "c5dc45536d658d2900b414fa649ecb772388fcf4590489dad0b7ad991a73bec3",
       "label": "本文本体_INDEX | テンション値、未達"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/tension/texts-index.json": {
@@ -17171,12 +17171,12 @@
       "mirror_sha256": "be0b99b59f058841cd37d945d66e2775741cb3380bec13ca37f16e5841a8e5bf"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/tsuishin": {
-      "sha256": "5ac7aaa49b4a2ea8bce5923b5d132b04b73db10a216b57bc94a2cc951bf6e046",
+      "sha256": "5819072d6fe243f6ac3e87f8d856d76942ace380f47a91def28d98fb85a1d783",
       "bytes": 27339,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/tsuishin/",
-      "mirror_sha256": "08d3470d287a788357a6ad7885535d3c3cde08bae1861c9b0d5e14d00ea2f07c",
+      "mirror_sha256": "7ae35a15770822028302fdfab2eb6f7b3ae647973e93069a957a8ff5e0a0c567",
       "label": "追伸は必ず。 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/tsuishin/index.json": {
@@ -18285,12 +18285,12 @@
       "label": "F1_20270331_121.txt"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/tsuishin/texts": {
-      "sha256": "4ea56737df29a984d7fb7507918da71b28746953cb655e369a1bde68fac23f9c",
+      "sha256": "12c6f94173e38a5f529ecac863b9bb6fd82f58758d7e97ca2a13dcaf607a5d91",
       "bytes": 102156,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/tsuishin/texts/",
-      "mirror_sha256": "f9e1cd07bcadf0f4bbd72ef06103a27e01b8db1e2d652e6c80842b6dbf0d31ad",
+      "mirror_sha256": "a601c882d8fa0569e2d2bc9932fb2b1c6d5556a0084cd978573c33bb6abe35ed",
       "label": "本文本体_INDEX | 追伸は必ず。"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/tsuishin/texts-index.json": {
@@ -18310,12 +18310,12 @@
       "mirror_sha256": "bfe97038dba36712098d0491038f88e34c9de44335103b7b4cc021b23af93fd2"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials": {
-      "sha256": "08b692a9cdf763d77bde07993fd5b2499b9c1de755196cfa365e7abe22df18e3",
+      "sha256": "14ff21e260f93b9e9ba8cc6ccbecdec3999aa665aadc46016d0cef8aecfcf1b6",
       "bytes": 38553,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/",
-      "mirror_sha256": "10b5a1df1a92dd5b7988d16e0f2cd26809f1ff802330d2b9dbe20dbebc12f42a",
+      "mirror_sha256": "09ebf61e784b318e7f536a9b7b9c5a006fe1523a8f5cc1b24e26a4559230327b",
       "label": "検証素材棚 | GPT小説執筆ライン"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/index.json": {
@@ -20765,12 +20765,12 @@
       "label": "SP00｜話パックさん視点の解説"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts": {
-      "sha256": "61a7b1c81a17cad5f024f4223fc72f3b7f11012f7a7de7ba934c00723e0a2a17",
+      "sha256": "ea7a16a8ca153b8d95350c1cc298d438f4cddbc1cb6dac0b993e4611382a9437",
       "bytes": 324051,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/texts/",
-      "mirror_sha256": "61ee4956b050237ba2f0ed4c3f5589827e0df04311aa72dcf730c39ffac33fa7",
+      "mirror_sha256": "0b3d72cb1295e404162a6f97110d73450664ebc136c963ad161a97b7db6e95ed",
       "label": "検証素材_INDEX | GPT小説執筆ライン ポータル"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/texts-index.json": {
@@ -20790,12 +20790,12 @@
       "mirror_sha256": "bd02bbf7a7becb28c5c4f2d7b0a1a84c7ac813f69366f501a9d9be4610b06cfe"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/works/verification-materials/writing-engine-verification": {
-      "sha256": "83d37f3d30ad6e598f7594e956a8c20c9329ce1c242c171b852530d4a717ed94",
+      "sha256": "6ff25c8b75af59ec396a0121fd070b4072b7b8047d356fda2395b8e54dacba59",
       "bytes": 552394,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/gpt-novel-line-portal/works/verification-materials/writing-engine-verification/",
-      "mirror_sha256": "8def4e004b1b0552896d5f04cb703343c67acdb13115e59488bf776eedda9217",
+      "mirror_sha256": "89b2fd5d9f184eebb72c25733cd1c04aad006711c7a2b025d185ca880ab1acda",
       "label": "執筆エンジン検証 / 展開済み話パック | GPT小説執筆ライン ポータル"
     },
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workshop-desk.svg": {
@@ -20807,12 +20807,12 @@
       "mirror_sha256": "fc3404e3eb8b7d205c24c05d5498a8612659f44034e2222be3ae92c67cc5dccb"
     },
     "https://runtime-public-archive.harmoniets.chatgpt.site/": {
-      "sha256": "4c5f0d87d66858e5ad0315674a48e142b52d65e10e00685a5e9360fed5f7068b",
+      "sha256": "04bccb83acc6cd6013f805b6ed7c5700742d41953828ac8db71028df5a939e23",
       "bytes": 292699,
       "source": "git_local_build",
       "type": "text/html",
       "mirror_path": "/gpt-novel-line/runtime-public-archive/",
-      "mirror_sha256": "0029a87ff101a957d5d1b67db1aa79559d618e5fc650ddd93a8f12da145e5c76",
+      "mirror_sha256": "5be0a457154389f47a70d744dbffe7ecf42ae923496589f6c9c9fee0e31f8ec8",
       "label": "AI Runtimeの配布・仕様・原文資料｜Runtime Public Archive"
     },
     "https://runtime-public-archive.harmoniets.chatgpt.site/START_HERE_ONLINE_RUNTIME.txt": {
@@ -42295,28 +42295,28 @@
     }
   },
   "warnings": {
-    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-0638449e.woff2": "HTTP Error 404: Not Found",
-    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-8ac0455e797f/geist-52306abf.woff2": "HTTP Error 404: Not Found",
-    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-44745446.woff2": "HTTP Error 404: Not Found",
-    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-8ac0455e797f/geist-98bbbccb.woff2": "HTTP Error 404: Not Found",
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-8ac0455e797f/geist-ff2310f5.woff2": "HTTP Error 404: Not Found",
+    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-971fb274.woff2": "HTTP Error 404: Not Found",
+    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-8ac0455e797f/geist-001175b1.woff2": "HTTP Error 404: Not Found",
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-8ac0455e797f/geist-875ccdd4.woff2": "HTTP Error 404: Not Found",
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-8ac0455e797f/geist-001175b1.woff2": "HTTP Error 404: Not Found",
-    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-44e03052.woff2": "HTTP Error 404: Not Found",
-    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-971fb274.woff2": "HTTP Error 404: Not Found",
-    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-f6b33328.woff2": "HTTP Error 404: Not Found",
+    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-0638449e.woff2": "HTTP Error 404: Not Found",
+    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-8ac0455e797f/geist-52306abf.woff2": "HTTP Error 404: Not Found",
     "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-013b2f2f.woff2": "HTTP Error 404: Not Found",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-8ac0455e797f/geist-875ccdd4.woff2": "HTTP Error 404: Not Found",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-8ac0455e797f/geist-001175b1.woff2": "HTTP Error 404: Not Found",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-8ac0455e797f/geist-98bbbccb.woff2": "HTTP Error 404: Not Found",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-44e03052.woff2": "HTTP Error 404: Not Found",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-f6b33328.woff2": "HTTP Error 404: Not Found",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-8ac0455e797f/geist-ff2310f5.woff2": "HTTP Error 404: Not Found",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-0638449e.woff2": "HTTP Error 404: Not Found",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-013b2f2f.woff2": "HTTP Error 404: Not Found",
+    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-8ac0455e797f/geist-98bbbccb.woff2": "HTTP Error 404: Not Found",
+    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-44745446.woff2": "HTTP Error 404: Not Found",
+    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-f6b33328.woff2": "HTTP Error 404: Not Found",
+    "https://gpt-novel-line-portal.harmoniets.chatgpt.site/workspace/sites/gpt-novel-line-portal/.vinext/fonts/geist-mono-00e989178794/geist-mono-44e03052.woff2": "HTTP Error 404: Not Found",
     "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-8ac0455e797f/geist-52306abf.woff2": "HTTP Error 404: Not Found",
+    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-8ac0455e797f/geist-875ccdd4.woff2": "HTTP Error 404: Not Found",
+    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-0638449e.woff2": "HTTP Error 404: Not Found",
+    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-44745446.woff2": "HTTP Error 404: Not Found",
+    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-8ac0455e797f/geist-98bbbccb.woff2": "HTTP Error 404: Not Found",
+    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-013b2f2f.woff2": "HTTP Error 404: Not Found",
+    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-8ac0455e797f/geist-ff2310f5.woff2": "HTTP Error 404: Not Found",
     "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-971fb274.woff2": "HTTP Error 404: Not Found",
-    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-44745446.woff2": "HTTP Error 404: Not Found"
+    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-f6b33328.woff2": "HTTP Error 404: Not Found",
+    "https://runtime-public-archive.harmoniets.chatgpt.site/workspace/sites/runtime-public-archive/.vinext/fonts/geist-mono-00e989178794/geist-mono-44e03052.woff2": "HTTP Error 404: Not Found"
   },
   "counts": {
     "published": 4784,
@@ -42325,14 +42325,14 @@
     "verified_mirror_files": 4784
   },
   "git_source": {
-    "commit": "848e531cb021b0993f8c03b44e0798c5afbeb148",
-    "site_source_tree": "960947007217b9377ac61d94ed496f9892ac101a",
+    "commit": "f50cf31ef9caf7652b0d035de7601f21f7c845fd",
+    "site_source_tree": "47c73e60e95910ffe72203ae10cf1576282ce476",
     "sites": {
-      "ai-agent-operations": "18ddd7e97d926aad0e6ac8cfa5111b7d32020bfd",
-      "gpt-novel-line-portal": "261febb39ad35b0b9b6c699309768b1ce728f6ce",
-      "runtime-public-archive": "ee1d7ea1b6bc9978ed083bef56cc5ce72b0adf5b",
-      "business-librarian-runtime": "e0183832dffd7e8cd1b35d6db9cd567fddcf737a",
-      "ai-image-runtime": "af6e0fb00cb0fa755eb6e05d95d4b464dfacd687"
+      "ai-agent-operations": "b7519dacd8c53fad3a03ef1416864274df1fa4bc",
+      "gpt-novel-line-portal": "4c3f8396ea3f49eb7a7695400744ed589dd91ac1",
+      "runtime-public-archive": "8f36676a82aa6382ae698791f16e1193e925f018",
+      "business-librarian-runtime": "9739be5200c3ddfe958f56993479bc4a7a20fee8",
+      "ai-image-runtime": "97fbedb8cd02d7ce9396b006249ff38fae5ef7b1"
     }
   }
 }
