@@ -3,8 +3,8 @@ import { articles, articleOrigin } from "./articles/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: articleOrigin+"/ai-split-workbench", lastModified: new Date("2027-01-01T00:00:00Z"), changeFrequency:"monthly", priority:0.8 },
-    { url: articleOrigin+"/ai-split-workbench/privacy", lastModified: new Date("2027-01-01T00:00:00Z"), changeFrequency:"yearly", priority:0.4 },
+    { url: articleOrigin+"/ai-split-workbench", lastModified: new Date("2027-01-02T00:00:00Z"), changeFrequency:"monthly", priority:0.8 },
+    { url: articleOrigin+"/ai-split-workbench/privacy", lastModified: new Date("2027-01-02T00:00:00Z"), changeFrequency:"yearly", priority:0.4 },
     { url: articleOrigin+"/terms", lastModified: new Date("2026-12-31T00:00:00Z"), changeFrequency:"yearly", priority:0.75 },
     { url: articleOrigin+"/public-release-policy", lastModified: new Date("2026-12-31T00:00:00Z"), changeFrequency:"yearly", priority:0.7 },
     { url: articleOrigin+"/site-index.json", lastModified: new Date("2026-12-30T00:00:00Z") },

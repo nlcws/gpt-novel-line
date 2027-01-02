@@ -2,7 +2,8 @@
 
 ## 共通AI索引 / Network discovery
 
-- AI Split Workbench（Chrome分割表示・無料配布、Runtimeとは別）: https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench
+- AI Split Workbench（Chrome分割表示・無料配布、v1.1.7ストア公開済み、Runtimeとは別）: https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench
+- Chromeウェブストア（AI Split Workbench v1.1.7）: https://chromewebstore.google.com/detail/ai-split-workbench/gojondaidcbodadogehehoijccapcclm
 - 総合索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/site-index.json
 - 教育・学習コース: https://ai-agent-operations.harmoniets.chatgpt.site/education
 - 教育索引 JSON（00〜02、03以降の解説11本・原文記事98本、冬期講習・従来教材）: https://ai-agent-operations.harmoniets.chatgpt.site/education-index.json

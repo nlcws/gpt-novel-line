@@ -110,13 +110,14 @@
     },
     "browserTool": {
       "human": "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench",
-      "download": "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/downloads/ASW_extension_v1.0.2.zip",
+      "download": "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/downloads/ASW_extension_v1.1.7.zip",
+      "store": "https://chromewebstore.google.com/detail/ai-split-workbench/gojondaidcbodadogehehoijccapcclm",
       "privacy": "https://ai-agent-operations.harmoniets.chatgpt.site/ai-split-workbench/privacy",
       "source": "https://github.com/nlcws/gpt-novel-line/tree/main/TOOLS/AI_SPLIT_WORKBENCH",
-      "version": "1.0.2",
-      "sha256": "8732d24004f6f44f4ea2505821791f882efea42259bccc3819668547094bbfb9",
-      "state": "DIRECT_DISTRIBUTION; CHROME_WEB_STORE_REVIEW_SUBMITTED_2027-01-01",
-      "description": "Chrome拡張。Runtime配布体系とは独立。Chrome 155以降、手動導入、ストア審査提出時点の版。"
+      "version": "1.1.7",
+      "sha256": "807a2ce72a9ae4770c1f78e4c02d5270981d22beaba8344f72bf3f39186707b3",
+      "state": "DIRECT_DISTRIBUTION; CHROME_WEB_STORE_PUBLIC_2027-01-02",
+      "description": "Chrome拡張。Runtime配布体系とは独立。Chrome 155以降、v1.1.7をストアと手動ZIPで配布。"
     },
     "construction": {
       "human": "https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory",

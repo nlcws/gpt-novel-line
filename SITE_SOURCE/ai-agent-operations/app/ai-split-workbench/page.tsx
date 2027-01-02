@@ -4,6 +4,7 @@ const origin = "https://ai-agent-operations.harmoniets.chatgpt.site";
 const canonical = publicCanonical("ai-agent-operations", "/ai-split-workbench");
 const download = "/ai-split-workbench/downloads/ASW_extension_v1.1.7.zip";
 const previousDownload = "/ai-split-workbench/downloads/ASW_extension_v1.0.2.zip";
+const store = "https://chromewebstore.google.com/detail/ai-split-workbench/gojondaidcbodadogehehoijccapcclm";
 const source = "https://github.com/nlcws/gpt-novel-line/tree/main/TOOLS/AI_SPLIT_WORKBENCH";
 const sha = "807a2ce72a9ae4770c1f78e4c02d5270981d22beaba8344f72bf3f39186707b3";
 export const metadata: Metadata = {
@@ -23,9 +24,9 @@ export default function WorkbenchPage() {
      <h1>AI Split Workbench</h1>
      <p className="contact-lead">左に仕事。右に、いま必要なAI。</p>
      <p>調べ物や原稿を開いたまま、隣でGoogle検索、ChatGPT、Dot、Grok、Claude、Geminiなどを切り替える。複数のAIを使い分けるため、自分の作業環境から生まれた小さなブラウザ拡張です。</p>
-     <div className="asw-actions"><a className="contact-primary" href={download} download>v1.1.7 ZIPをダウンロード</a><a className="asw-secondary" href={source}>GitHubでソースを見る</a></div>
+     <div className="asw-actions"><a className="contact-primary" href={store}>Chromeウェブストアから追加</a><a className="asw-secondary" href={download} download>v1.1.7 ZIPをダウンロード</a><a className="asw-secondary" href={source}>GitHubでソースを見る</a></div>
      <p className="contact-small">Chrome 155以降（デスクトップ）・無料・45,545 bytes</p>
-     <p className="asw-status">手動配布版：v1.1.7（2027年1月1日更新）。Chromeウェブストア：v1.0.2を同日審査提出済み。v1.1.7はストア未提出です。</p>
+     <p className="asw-status">Chromeウェブストア：v1.1.7 一般公開済み（2027年1月2日）。手動配布ZIPも同じ版です。</p>
     </div>
     <img className="asw-promo" src="/_asw-assets/workbench-promo.png" alt="左に資料、右にAIを並べるAI Split Workbenchのイメージ" width="440" height="280"/>
    </div>
@@ -40,7 +41,9 @@ export default function WorkbenchPage() {
     </div>
    </section>
    <section className="policy-card">
-    <h2>インストール（ストア公開までの手動導入）</h2>
+    <h2>インストール</h2>
+    <p><a href={store}>Chromeウェブストア</a>から追加する方法が簡単です。追加後はオプションで呼び出し先・許可・キーを確認してください。既存の手動版を使用中の場合は、キー競合を避けるため旧版を無効にしてください。手動版の設定はストア版に自動移行されるとは限りません。</p>
+    <h3>ZIPから手動導入する場合</h3>
     <ol className="asw-steps"><li>上のZIPをダウンロードし、任意のフォルダに解凍します。</li><li>Chromeのアドレス欄で <code>chrome://extensions</code> を開きます。</li><li>「デベロッパー モード」を有効にし、「パッケージ化されていない拡張機能を読み込む」で <code>manifest.json</code> が直下にある解凍先フォルダを選択します。</li><li>拡張機能のオプションを開き、必要なら呼び出し先・キー割り当て・色枠・閉じ方を変更して保存します。URLやテキストの転送、スクリーンショットの取得は、それぞれ情報の取り扱いを確認して許可を有効にし、保存してください。</li></ol>
     <p>既存の手動版とキーが競合しないよう、試す間は旧版を無効にしてください。手動導入版はストアの自動更新対象ではありません。検証・更新は利用者自身で行ってください。信頼できる配布元のファイルだけを読み込んでください。</p>
    </section>
@@ -58,11 +61,11 @@ export default function WorkbenchPage() {
    <aside className="contact-caution"><strong>利用範囲・注意点</strong><p>入力欄へのテキスト転送は対応するGoogle検索・ChatGPT系（Dot等を含む）・Grok・Claude・Geminiの画面に限ります。その他のHTTPS URLは呼び出し専用。入力欄を特定できない場合や追記結果を確認できない場合があります。スクリーンショットの画像はコピーして手動で貼り付けるかPNG保存します。色枠は許可済みサイトで表示し、追加のサイトアクセスは利用者の任意許可が必要です。右クリック4項目・色枠・右タブ閉鎖は初期ONです。閉鎖時は未送信の入力を失う場合があるため保持したい場合はOFFにしてください。データ取得の許可は初期OFFです。開発者独自のサーバー・広告・追跡はありませんが、転送先のサービスは入力内容を各自の規約に沿って処理する場合があります。個人情報・機密情報の取り扱いに注意してください。</p></aside>
    <section className="policy-card">
     <h2>配布物と確認情報</h2>
-    <p><strong>v1.1.7</strong>：手動配布用の現行版。個人専用URLは含みません。</p>
+    <p><strong>v1.1.7</strong>：ストア・手動配布の現行版。手動配布ZIPには個人専用URLを含みません。</p>
     <p>確認範囲：Chrome API等の模擬試験86件PASS。利用者のChromeでGrok・Claude・Geminiの新規入力欄へのタイトルとURLの追記を確認（Claudeは確認表示「CHK」が残る場合あり）。各社の全画面・全操作の実機動作は未検証です。</p>
-    <p>旧版：<a href={previousDownload}>v1.0.2 ZIP（ストア審査提出版、29,396 bytes）</a>も履歴として保持します。</p>
+    <p>旧版：<a href={previousDownload}>v1.0.2 ZIP（初回ストア版、29,396 bytes）</a>も履歴として保持します。</p>
     <p>SHA-256 <code className="asw-hash">{sha}</code></p>
-    <p><a href={download}>拡張機能ZIP</a> ／ <a href={source}>GitHub（ソース・提出準備資料・版履歴）</a> ／ <a href="/ai-split-workbench/privacy">プライバシーポリシー（日英）</a></p>
+    <p><a href={store}>Chromeウェブストア</a> ／ <a href={download}>拡張機能ZIP</a> ／ <a href={source}>GitHub（ソース・提出準備資料・版履歴）</a> ／ <a href="/ai-split-workbench/privacy">プライバシーポリシー（日英）</a></p>
     <p>Google・OpenAI・Anthropic・xAIの公式製品ではありません。各AIサービスの利用条件・利用枠・料金は別です。</p>
     <p><a href="/contact">お問い合わせ</a></p>
    </section>

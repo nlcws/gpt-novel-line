@@ -4,7 +4,7 @@
 
 GitHub Pagesを検索・公開の正規入口とし、GPT Sitesは閲覧用の併設公開先です。Runtimeの採用版・配布原本は下記の現行配布記録を参照してください。
 
-**ブラウザ拡張：** [AI Split Workbench v1.1.7（Chrome分割表示・参照転送・画像確認／手動配布）](TOOLS/AI_SPLIT_WORKBENCH/)
+**ブラウザ拡張：** [AI Split Workbench v1.1.7（Chrome分割表示・参照転送・画像確認／ストア・手動配布）](TOOLS/AI_SPLIT_WORKBENCH/)
 
 ## 2026-12-30 年末安定版（現行配布）
 

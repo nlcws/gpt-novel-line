@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 const canonical = publicCanonical("ai-agent-operations", "/ai-split-workbench/privacy");
 export const metadata: Metadata = {
   title: "AI Split Workbench｜プライバシーポリシー / Privacy Policy",
-  description: "AI Split Workbench v1.1.7（手動配布版）と v1.0.2（ストア審査提出版）が取り扱う情報、保存、転送、削除、限定利用に関する方針。Japanese and English.",
+  description: "AI Split Workbench v1.1.7（現行版）と v1.0.2（旧版）が取り扱う情報、保存、転送、削除、限定利用に関する方針。Japanese and English.",
   alternates: {canonical}
 };
 export default function PrivacyPage() {
@@ -12,13 +12,13 @@ export default function PrivacyPage() {
       <a className="contact-back" href="/">総合玄関へ戻る</a>
       <p className="contact-kicker">AI SPLIT WORKBENCH / PRIVACY POLICY</p>
       <h1>AI Split Workbench プライバシー方針</h1>
-      <p className="contact-lead">対象：AI Split Workbench v1.1.7（手動配布）／ v1.0.2（ストア審査提出版）　｜　2027年1月1日</p>
+      <p className="contact-lead">対象：AI Split Workbench v1.1.7（ストア・手動配布）／ v1.0.2（旧版）　｜　2027年1月1日</p>
       <p><a href="#v117-ja">v1.1.7 日本語</a> ／ <a href="#english">English v1.1.7</a> ／ <a href="#v102-ja">v1.0.2 日本語</a> ／ <a href="#v102-en">English v1.0.2</a></p>
-      <p>適用版は拡張機能のバージョンをご確認ください。ストア審査提出中のv1.0.2の方針も引き続き掲載しています。</p>
+      <p>適用版は拡張機能のバージョンをご確認ください。旧版v1.0.2の方針も引き続き掲載しています。</p>
     </div></header>
     <div className="detail-section policy-content">
       <section className="policy-card" id="v117-ja" lang="ja" aria-label="v1.1.7 プライバシー方針">
-<h2>v1.1.7（手動配布版）</h2>
+<h2>v1.1.7（現行版）</h2>
 <h2>1. 利用目的</h2><p>この拡張機能は、Chromeの分割表示で参照ページと選んだAIを並べ、利用者の明示操作により参照情報を右側の対応サイトの入力欄へ追記するためのものです。独自のAIサーバー、分析、広告、追跡機能はありません。</p>
 <h2>2. 取り扱う情報</h2><ul>
 <li>設定時：登録された呼び出し先の表示名・起動URL・順序・キー割り当て、右クリックの表示項目、右タブ閉鎖設定、テキスト転送・撮影許可の状態、アクティブ側の枠の表示設定・色・太さ。</li>
@@ -42,7 +42,7 @@ export default function PrivacyPage() {
 <h2>Contact</h2><p>Publisher: GPT Novel Line (gpt_novel_line)<br /><a href="mailto:gpt_novel_line@proton.me">gpt_novel_line@proton.me</a></p>
       </section>
       <section className="policy-card" id="v102-ja" lang="ja" aria-label="v1.0.2 プライバシー方針">
-<h2>v1.0.2（ストア審査提出版）</h2>
+<h2>v1.0.2（旧版）</h2>
 
 <h2>1. 利用目的</h2><p>この拡張機能は、Chromeの分割表示で参照ページと選んだAIを並べ、利用者の明示操作により参照情報を右側の対応サイトの入力欄へ追記するためのものです。独自のAIサーバー、分析、広告、追跡機能はありません。</p>
 <h2>2. 取り扱う情報</h2><ul>

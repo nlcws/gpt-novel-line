@@ -26,14 +26,22 @@ test("ASW both versioned downloads preserve exact assets and attachment headers"
   }
  }
 });
-test("ASW download page identifies manual release versus submitted store release",async()=>{
+test("ASW download page links the published store release and manual ZIP",async()=>{
  const r=await worker.fetch(new Request("http://localhost/ai-split-workbench",{headers:{accept:"text/html"}}),env,ctx);
  assert.equal(r.status,200);
  const h=await r.text();
- for(const value of ["ASW_extension_v1.1.7.zip","ASW_extension_v1.0.2.zip",releases["ASW_extension_v1.1.7.zip"],"v1.1.7はストア未提出","Grok","Claude","Gemini","CHK","45,545 bytes","データ取得の許可は初期OFF"])assert(h.includes(value),value);
+ for(const value of ["ASW_extension_v1.1.7.zip","ASW_extension_v1.0.2.zip",releases["ASW_extension_v1.1.7.zip"],"v1.1.7 一般公開済み","Chromeウェブストアから追加","https://chromewebstore.google.com/detail/ai-split-workbench/gojondaidcbodadogehehoijccapcclm","Grok","Claude","Gemini","CHK","45,545 bytes","データ取得の許可は初期OFF"])assert(h.includes(value),value);
 });
 test("ASW privacy page retains both versions and both languages",async()=>{
  const r=await worker.fetch(new Request("http://localhost/ai-split-workbench/privacy",{headers:{accept:"text/html"}}),env,ctx);
  assert.equal(r.status,200);const h=await r.text();
  for(const value of ['id="v117-ja"','id="english"','id="v102-ja"','id="v102-en"',"Version 1.1.7","Version 1.0.2","スクリーンショットには","任意ホスト権限","画像の直接添付・アップロードは行いません","3枠の表示名と起動URL"])assert(h.includes(value),value);
+});
+
+test("ASW discovery index matches current store and direct distribution",async()=>{
+ const data=JSON.parse(await readFile(new URL("../public/site-index.json",import.meta.url),"utf8"));
+ const item=Object.values(data).find(v=>v&&v.browserTool)?.browserTool;
+ assert.equal(item.version,"1.1.7");assert.equal(item.sha256,releases["ASW_extension_v1.1.7.zip"]);
+ assert(item.download.endsWith("/ASW_extension_v1.1.7.zip"));assert.equal(item.store,"https://chromewebstore.google.com/detail/ai-split-workbench/gojondaidcbodadogehehoijccapcclm");
+ assert(item.state.includes("CHROME_WEB_STORE_PUBLIC_2027-01-02"));
 });

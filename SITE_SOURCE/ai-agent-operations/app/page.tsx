@@ -258,7 +258,7 @@ export default function Home() {
           <a href={imagePortalUrl}><span>画像生成・画像正本化</span><strong>絵師さん / IM80 Portal</strong><small>v013 ZERO START、000_IC、011_G、012_CA</small></a>
           <a href={librarianPortalUrl}><span>企業・チームの業務整理</span><strong>司書さん / BL90 Portal</strong><small>月報、比較、引継ぎ、手順、申請、棚卸し</small></a>
         </div>
-        <p style={{marginTop:"1.25rem"}}><a href="/ai-split-workbench" style={{textDecoration:"underline",fontWeight:700}}>AI Split Workbench｜AIを隣に呼び出すChrome拡張・無料配布</a> ／ <a href="/ai-split-workbench/privacy" style={{textDecoration:"underline"}}>プライバシーポリシー</a></p>
+        <p style={{marginTop:"1.25rem"}}><a href="/ai-split-workbench" style={{textDecoration:"underline",fontWeight:700}}>AI Split Workbench｜AIを隣に呼び出すChrome拡張・ストア公開中</a> ／ <a href="/ai-split-workbench/privacy" style={{textDecoration:"underline"}}>プライバシーポリシー</a></p>
       </section>
     </main>
   );
