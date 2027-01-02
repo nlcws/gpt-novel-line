@@ -1,52 +1,53 @@
 {
   "schema": "GPT_NL_GIT_FIRST_PUBLISHED_STATE_V1",
-  "primary_host": "GPT Sites",
-  "mirror_host": "GitHub Pages",
+  "primary_host": "GitHub Pages",
+  "mirror_host": "GPT Sites",
   "sites": [
     {
       "slug": "business-librarian-runtime",
       "url": "https://business-librarian-runtime.harmoniets.chatgpt.site",
-      "site_version": 23,
-      "native_commit": "56424fecee7ba390caf1af85ddb5f37dd06e7a3f",
-      "git_tree": "9739be5200c3ddfe958f56993479bc4a7a20fee8",
-      "shared_digest": "b756befe9450b5714ca1cde2619c7c3a836d6d841147d76bbd687248870354d0",
+      "site_version": 24,
+      "native_commit": "e4466399a91cc5a4e69ffdb310c652736a773a08",
+      "git_tree": "29db1dd1cf57e9de4a3687a40a26aa12cd341838",
+      "shared_digest": "212dbb96bdfc6356722d62a3a16946d65be8206c4026007cb437e7d1b0c93f8c",
       "status": "live_verified"
     },
     {
       "slug": "ai-image-runtime",
       "url": "https://ai-image-runtime.harmoniets.chatgpt.site",
-      "site_version": 22,
-      "native_commit": "5aff565791570118c4b5412db1f4a9877cdd0c11",
-      "git_tree": "97fbedb8cd02d7ce9396b006249ff38fae5ef7b1",
-      "shared_digest": "b756befe9450b5714ca1cde2619c7c3a836d6d841147d76bbd687248870354d0",
+      "site_version": 24,
+      "native_commit": "a896d5a72b3a9664611d9eb4f05f962184278ee6",
+      "git_tree": "e22df1152e2e623994195d157d90489c20dd5ee8",
+      "shared_digest": "212dbb96bdfc6356722d62a3a16946d65be8206c4026007cb437e7d1b0c93f8c",
       "status": "live_verified"
     },
     {
       "slug": "ai-agent-operations",
       "url": "https://ai-agent-operations.harmoniets.chatgpt.site",
-      "site_version": 52,
-      "native_commit": "eac0f0a75eb3cf147bb252f538823a42bbbaae14",
-      "git_tree": "b7519dacd8c53fad3a03ef1416864274df1fa4bc",
-      "shared_digest": "b756befe9450b5714ca1cde2619c7c3a836d6d841147d76bbd687248870354d0",
+      "site_version": 54,
+      "native_commit": "c5bdacb89a1b992239050fa782b404d8788fc7f8",
+      "git_tree": "83e7e0ee793cee1aaf7848fcf7a75c2aa3ce1378",
+      "shared_digest": "212dbb96bdfc6356722d62a3a16946d65be8206c4026007cb437e7d1b0c93f8c",
       "status": "live_verified"
     },
     {
       "slug": "gpt-novel-line-portal",
       "url": "https://gpt-novel-line-portal.harmoniets.chatgpt.site",
-      "site_version": 91,
-      "native_commit": "2510e6c02266efb72b2f0d55c1dc2f84d17fb6ff",
-      "git_tree": "4c3f8396ea3f49eb7a7695400744ed589dd91ac1",
-      "shared_digest": "b756befe9450b5714ca1cde2619c7c3a836d6d841147d76bbd687248870354d0",
+      "site_version": 92,
+      "native_commit": "e4135bf85de90b22485a8e52e143509c4e5dd83b",
+      "git_tree": "a37d88306d9b88cfc0bb4f86aaf60b66f3241cc7",
+      "shared_digest": "212dbb96bdfc6356722d62a3a16946d65be8206c4026007cb437e7d1b0c93f8c",
       "status": "live_verified"
     },
     {
       "slug": "runtime-public-archive",
       "url": "https://runtime-public-archive.harmoniets.chatgpt.site",
-      "site_version": 52,
-      "native_commit": "5e0bf36c7f8bd7e28fe1c72251f6f18c7d3f8501",
-      "git_tree": "8f36676a82aa6382ae698791f16e1193e925f018",
-      "shared_digest": "b756befe9450b5714ca1cde2619c7c3a836d6d841147d76bbd687248870354d0",
+      "site_version": 54,
+      "native_commit": "1374cb753850e132f893cd92dfa00ab35b940237",
+      "git_tree": "6111fd355f6d8370fe42e89a9a2789e1816b10c8",
+      "shared_digest": "212dbb96bdfc6356722d62a3a16946d65be8206c4026007cb437e7d1b0c93f8c",
       "status": "live_verified"
     }
-  ]
+  ],
+  "display_preference": "GPT Sites when healthy"
 }
