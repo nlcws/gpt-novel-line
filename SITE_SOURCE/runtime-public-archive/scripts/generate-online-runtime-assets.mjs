@@ -7,6 +7,7 @@ const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const data = JSON.parse(readFileSync(join(root, "app/runtime-data.json"), "utf8"));
 const outDir = join(root, "public");
 const baseUrl = "https://runtime-public-archive.harmoniets.chatgpt.site";
+const searchBase = "https://nlcws.github.io/gpt-novel-line/";
 const canonicalEntry = "/START_HERE_ONLINE_RUNTIME.txt";
 const defaultLayer = data.defaultLayer ?? "400";
 const layers = data.layers ?? [
@@ -630,36 +631,14 @@ const runtimeFilesJsonl = runtimeIndex.archives
   )
   .join("\n");
 
-const sitemapUrls = [
-  "/",
-  "/runtime-family-catalog.json",
-  "/runtime-family-catalog.txt",
-  "/stable-release-20261230.json",
-  "/llms.txt",
-  "/START_HERE_ONLINE_RUNTIME.txt",
-  "/online-runtime-manifest.txt",
-  "/read-policy.txt",
-  "/runtime-bundle.json",
-  "/active-runtime-set.json",
-  "/content-map.json",
-  "/runtime-index.json",
-  "/runtime-index.txt",
-  "/runtime-files.jsonl",
-  "/runtime-entrypoints.json",
-  "/runtime-entrypoints.txt",
-  "/runtime-checksum.json",
-  ...runtimeIndex.archives.map((archive) => archive.downloadPath),
-  ...runtimeIndex.archives.flatMap((archive) =>
-    archive.files.filter((file) => file.contentPath).map((file) => file.contentPath)
-  ),
-];
-
+// Search indexing lists only the canonical HTML landing page.
+// Runtime assets are discovered through the separate runtime indexes and manifest.
 const sitemap = [
-  '<?xml version="1.0" encoding="UTF-8"?>',
+  "<?xml version='1.0' encoding='utf-8'?>",
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  ...Array.from(new Set(sitemapUrls)).map(
-    (path) => `  <url><loc>${xmlEscape(absolute(path))}</loc></url>`
-  ),
+  "  <url>",
+  `    <loc>${xmlEscape(searchBase + "runtime-public-archive/")}</loc>`,
+  "  </url>",
   "</urlset>",
 ].join("\n");
 
@@ -667,7 +646,7 @@ const robots = [
   "User-agent: *",
   "Allow: /",
   "",
-  `Sitemap: ${baseUrl}/sitemap.xml`,
+  `Sitemap: ${searchBase}sitemap.xml`,
   `LLMS: ${baseUrl}/llms.txt`,
   `Start-Here-Online-Runtime: ${baseUrl}/START_HERE_ONLINE_RUNTIME.txt`,
   `Canonical-Entry: ${absolute(canonicalEntry)}`,
