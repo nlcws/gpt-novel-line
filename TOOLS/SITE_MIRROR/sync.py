@@ -9,6 +9,7 @@ import argparse, concurrent.futures, hashlib, json, mimetypes, os, pathlib
 import re, shutil, sys, subprocess, urllib.parse as U, urllib.request as R, urllib.error as E
 import xml.etree.ElementTree as ET
 from lxml import html, etree
+from index_gate import REQUIRED_INDEXES, discovery_index_targets
 
 HOSTS=json.loads(pathlib.Path(__file__).with_name('portable-hosts.json').read_text(encoding='utf-8'))
 SLUGS=tuple(x['slug'] for x in HOSTS['sites'])
@@ -246,7 +247,8 @@ def main():
             raise RuntimeError('invalid portable manifest '+mu)
         pre[mu]=(mb,mt,None,None)
         expected[origin+asset]=m['sha256']
-    wanted=set(expected)|set(pre)|{checksum_url}
+    required_discovery=set(REQUIRED_INDEXES)
+    wanted=set(expected)|set(pre)|{checksum_url}|required_discovery
     for origin in ORIGINS:
         u=origin+'/sitemap.xml';s,*_=fetch(u);pre[u]=(s,'application/xml',None,None);wanted.add(u)
         wanted.update(sitemap_discovery(origin,s))
@@ -284,6 +286,8 @@ def main():
                     elif ct=='text/css' or u.endswith('.css'):
                         css[u]=b;wanted.update(css_links(b,u))
                     else:write(out,u,b)
+                    targets=discovery_index_targets(u,b)
+                    required_discovery.update(targets);wanted.update(targets)
                     done[u]={'sha256':sha(b),'bytes':len(b),'source':'github' if fromgit else ('git_local_build' if LOCAL_ORIGINS else 'site_or_verified_cache'),'type':ct}
                     gitcount+=int(fromgit);networkcount+=int(not fromgit)
                 except Exception as e:failed[u]=str(e)
@@ -292,7 +296,7 @@ def main():
             if args.limit and len(done)>=args.limit:break
     # Sitemaps/explicit checksums are required. Broken ordinary legacy asset
     # links are not silently relabeled as content; report and retain their origin.
-    required=set(expected)|set(pre)
+    required=set(expected)|set(pre)|required_discovery
     for origin in ORIGINS:
         required.add(origin+'/')
         xml=pre[origin+'/sitemap.xml'][0]

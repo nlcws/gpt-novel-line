@@ -45,6 +45,7 @@ jobs:
       - name: Build and validate static mirror
         run: |
           python source/TOOLS/SITE_MIRROR/test_sync.py
+          python source/TOOLS/SITE_MIRROR/test_index_gate.py
           node source/TOOLS/SITE_MIRROR/test_gateway.mjs
           python source/TOOLS/SITE_MIRROR/build_from_git.py --repo source --previous previous --out output
           test -s output/index.html

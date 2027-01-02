@@ -33,3 +33,6 @@ If GPT Sites becomes unavailable, Git updates and Pages publishing continue;
 only the native deployment gate remains pending. Do not unpublish, redirect,
 or change the canonical primary host unless the owner authorizes withdrawal.
 Do not copy private provider metadata into public Git.
+
+## Mandatory index gate on change
+See repository [AGENTS.md](../../AGENTS.md). A change is not complete until its indexes are checked. `python -B TOOLS/SITE_MIRROR/index_gate.py --repo .` checks current distribution count/absence, release copy and source ZIP SHA-256, archive/index checksums, content map and works-index files. `sync.py` treats declared discovery endpoints and the owned public links they advertise as required (without crawling historical/raw prose). `build_from_git.py` runs source and generated-index gates before publishing; the latter checks public index targets, root/specific sitemaps and canonical/noindex status. New index types must be registered in index_gate.py. Git-only verification does not claim native GPT Sites deployment.

@@ -21,7 +21,7 @@ test("AI indexes route to the common map, retain bytes, declare UTF-8",async()=>
 test("network index separates all five sites and distribution authority",()=>{
  const j=JSON.parse(readFileSync(new URL("../public/site-index.json",import.meta.url),"utf8"));
  assert.equal(j.sites.length,5);assert.equal(j.topics.distribution.defaultLayer,"0000");assert.deepEqual(j.topics.distribution.preservedLayers,["400","300"]);
- assert.equal(j.topics.distribution.count,17);assert.equal(j.topics.distribution.absentCurrentStandalone.length,4);
+ assert.equal(j.topics.distribution.count,18);assert.deepEqual(j.topics.distribution.absentCurrentStandalone,["MT00","SP00","MT00_BOOTSTRAP_EA"]);
  assert.equal(j.topics.business.currentRuntime.archiveId,"bl90-0000");assert.equal(j.topics.images.currentRuntime.archiveId,"im80-0000");
  assert.equal(j.policy.indexRole,"PUBLIC_DISCOVERY_ONLY");
  assert.deepEqual(JSON.parse(readFileSync(new URL("../dist/client/site-index.json",import.meta.url),"utf8")),j);

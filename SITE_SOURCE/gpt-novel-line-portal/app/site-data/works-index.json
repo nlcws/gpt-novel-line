@@ -350,10 +350,10 @@
         "excluded": 68,
         "note": "単体TXT/MD、比較検証ZIP、話レイヤー新版ZIP、単話readyテンプレZIP、検証用(1).zip、NOVEL_OPERATION_MOUNT、短編ガチャ素材、公開棚移管セット、Runtime Commentaryから読めるTXT/MDを反映。ZIP/PDF/diff/jsonは除外記録のみ。"
       },
-      "runtimeCommentaryPage": "/runtime-commentary",
+      "runtimeCommentaryPage": "/works/verification-materials/texts#category-runtime-commentary",
       "runtimeCommentaryCategory": "/works/verification-materials/texts#category-runtime-commentary",
       "runtimeCommentaryRuntimeSpecific": {
-        "page": "/runtime-commentary",
+        "page": "/works/verification-materials/texts#category-runtime-commentary",
         "items": [
           "/works/verification-materials/text/0265.txt",
           "/works/verification-materials/text/0266.txt",
@@ -418,14 +418,14 @@
         },
         {
           "label": "Runtime Commentary",
-          "href": "/runtime-commentary",
+          "href": "/works/verification-materials/texts#category-runtime-commentary",
           "description": "総論と各ランタイム分の補助解説棚へ接続します。"
         }
       ],
       "slotTargets": {
         "mount-transfer-infra": "/works/verification-materials/text/0269.txt",
         "story-pack-cutout-infra": "/works/verification-materials/text/0270.txt",
-        "runtime-boundary": "/runtime-commentary",
+        "runtime-boundary": "/works/verification-materials/texts#category-runtime-commentary",
         "notes": "/works/runtime-infra"
       },
       "runtimeBoundary": {
@@ -453,7 +453,7 @@
       "aka": "寺 / その他"
     }
   ],
-  "runtimeCommentaryPage": "/runtime-commentary",
+  "runtimeCommentaryPage": "/works/verification-materials/texts#category-runtime-commentary",
   "helperRuntimePage": "/works/runtime-infra",
   "helperRuntimes": {
     "nul": {

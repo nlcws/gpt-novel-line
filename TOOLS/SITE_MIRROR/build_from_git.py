@@ -13,6 +13,10 @@ def main():
     ap.add_argument('--repo',required=True);ap.add_argument('--out',required=True);ap.add_argument('--previous')
     args=ap.parse_args();repo=pathlib.Path(args.repo).resolve();out=pathlib.Path(args.out).resolve()
     source=repo/'SITE_SOURCE'
+    # Do not check one working tree then build another committed source.
+    dirty=subprocess.check_output(['git','-C',str(repo),'status','--porcelain','--','SITE_SOURCE','RUNTIME_ZIP','STABLE_RELEASE_20261230.json'],text=True)
+    if dirty.strip():raise RuntimeError('site input has uncommitted changes')
+    run([sys.executable,str(ROOT/'index_gate.py'),'--repo',str(repo)])
     with tempfile.TemporaryDirectory(prefix='git-site-build-') as tmp:
         root=pathlib.Path(tmp);processes=[];logs=[]
         try:
@@ -77,6 +81,7 @@ def main():
             def revision(ref):return subprocess.check_output(['git','-C',str(repo),'rev-parse',ref],text=True).strip()
             data['git_source']={'commit':revision('HEAD'),'site_source_tree':revision('HEAD:SITE_SOURCE'),'sites':{s['slug']:revision('HEAD:SITE_SOURCE/'+s['slug']) for s in HOSTS}}
             manifest.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+            run([sys.executable,str(ROOT/'index_gate.py'),'--repo',str(repo),'--out',str(out)])
 
         finally:
             for proc in processes:
