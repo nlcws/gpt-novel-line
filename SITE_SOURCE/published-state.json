@@ -24,9 +24,9 @@
     {
       "slug": "ai-agent-operations",
       "url": "https://ai-agent-operations.harmoniets.chatgpt.site",
-      "site_version": 56,
-      "native_commit": "4aad1c365a914dea7dd010ed43bbf63c6e2f5161",
-      "git_tree": "279761ec37e27e7f1cac69a749eb1a60788c696f",
+      "site_version": 57,
+      "native_commit": "4b0f7485444e5a5581afc81fbbf9875d8c48457d",
+      "git_tree": "b5dc6948a8eeb45145e1f4a11f808e75c3196f7d",
       "shared_digest": "212dbb96bdfc6356722d62a3a16946d65be8206c4026007cb437e7d1b0c93f8c",
       "status": "live_verified"
     },
