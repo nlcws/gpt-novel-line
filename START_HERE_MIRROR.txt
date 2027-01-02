@@ -6,6 +6,8 @@ original_to_mirror で元の公開URLから mirror_path を正確に解決する
 ファイルが見つからない場合は推測で補わず不足として示す。版・内部状態・採用条件は原資料のまま確認する。
 人間向け索引: https://nlcws.github.io/gpt-novel-line/mirror-index.html
 
+Runtime実体・ZIP・検証資料のGit正本: https://github.com/nlcws/runtime-public-archive
+Skill部品庫: https://github.com/nlcws/skill-chain-registry
 記事・資料庫（Git正本）: https://nlcws.github.io/gpt-novel-line/articles/
 記事索引: https://nlcws.github.io/gpt-novel-line/articles/index.json
 AI向け記事索引: https://nlcws.github.io/gpt-novel-line/articles/llms.txt

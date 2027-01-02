@@ -25,6 +25,8 @@
 - 司書さんAI索引: https://nlcws.github.io/gpt-novel-line/business-librarian-runtime/llms.txt
 - 絵師さんAI索引: https://nlcws.github.io/gpt-novel-line/ai-image-runtime/llms.txt
 
+Runtime実体・ZIP・検証資料のGit正本: https://github.com/nlcws/runtime-public-archive
+Skill部品庫: https://github.com/nlcws/skill-chain-registry
 記事・資料庫（Git正本）: https://nlcws.github.io/gpt-novel-line/articles/
 記事索引: https://nlcws.github.io/gpt-novel-line/articles/index.json
 AI向け記事索引: https://nlcws.github.io/gpt-novel-line/articles/llms.txt
