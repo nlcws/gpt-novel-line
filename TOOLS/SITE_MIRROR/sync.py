@@ -182,6 +182,8 @@ def esc(s):
 def index_pages(out,known,records,labels):
     from gateway import render
     (out/'index.html').write_bytes(render(HOSTS))
+    # Search Console ownership proof supplied by the site owner; preserve exact 53 bytes.
+    (out/'google0745a3033158a745.html').write_bytes(b'google-site-verification: google0745a3033158a745.html')
     by={s:[] for s in SLUGS}
     for url in sorted(known):
         p=U.urlsplit(url);s=ORIGINS[f'{p.scheme}://{p.netloc}']
