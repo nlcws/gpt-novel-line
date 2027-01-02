@@ -68,6 +68,8 @@ def apply(out,rows):
     out=Path(out);known=set(rows)
     pages={s:[] for s in SLUGS}
     exclusions=[]
+    article_index=out/'articles/index.json'
+    article_canonicals={a['origin_url']:a['url'] for a in json.loads(article_index.read_text())['articles'] if a.get('origin_url')} if article_index.is_file() else {}
     for u,row in rows.items():
         if row.get("type")!="text/html":continue
         p=out/relpath(u)
@@ -77,7 +79,7 @@ def apply(out,rows):
         if external:
             # Note is the original for reproduced articles. Do not compete with it.
             assert len(set(external))==1,(u,external)
-            canonical=external[0];index=False;exclusions.append({"page":github_url(u),"canonical":canonical})
+            canonical=article_canonicals.get(external[0],external[0]);index=False;exclusions.append({"page":github_url(u),"canonical":canonical})
         else:
             canonical=github_url(u);index=True;pages[ORIGINS[urlsplit(u).scheme+"://"+urlsplit(u).netloc]].append(canonical)
         write_html(p,edit_meta(doc,canonical,index,known,u))

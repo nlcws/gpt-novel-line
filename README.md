@@ -160,3 +160,10 @@ GPT小説執筆ラインは小説制作を主な実験場にしていますが�
 GPT小説執筆ラインはOpenAI公式のプロジェクトではありません。OpenAI、ChatGPT、GPT各モデルの提供元による承認、監修、保証を受けたものではありません。
 
 確認していないものを確認済みとして扱いません。正本Runtime、解説、作品本文、運用メモ、過去の公開記録は分離して扱います。
+## 記事・資料庫（Git発信元）
+
+- [公開記事一覧・全文検索](https://nlcws.github.io/gpt-novel-line/articles/)
+- [RSS](https://nlcws.github.io/gpt-novel-line/articles/feed.xml) / [AI向け記事索引](https://nlcws.github.io/gpt-novel-line/articles/llms.txt)
+- [記事の編集正本・追加手順](SITE_SOURCE/article-library/README.md)
+
+NOTEの原掲載日・来歴は保持し、新規記事はここを発信元として管理します。

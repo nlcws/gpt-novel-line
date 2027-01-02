@@ -132,6 +132,9 @@ def verify_source(repo):
    if item:
     p=novel/'app/works/index-data'/w['slug']/pathlib.PurePosixPath(item).name
     need(p.is_file(),'work index missing: '+item);n+=1
+ from article_library import read_source
+ article_rows,article_assets=read_source(repo)
+ print(f'ARTICLE_SOURCE_GATE=PASS articles={len(article_rows)} image_refs={len(article_assets)}')
  print(f'SOURCE_INDEX_GATE=PASS release={len(rows)} archives={len(ids)} texts={sum(bool(x.get("isText") and x.get("contentPath")) for x in fs)} work_indexes={n}')
  return len(rows)
 def verify_built(out,repo=None):
@@ -162,6 +165,10 @@ def verify_built(out,repo=None):
     q=out/unquote(urlsplit(u).path[len(PREFIX):]);q=q/'index.html' if q.is_dir() else q
     need(q.is_file(),'root AI index target missing: '+u)
  actual={};excluded=set()
+ article_pages=set()
+ if repo:
+  from article_library import verify_built as verify_articles
+  article_pages=verify_articles(repo,out)
  for u,r in rows.items():
   if r.get('type')!='text/html':continue
   p=path_for(out,u);doc=html.fromstring(p.read_bytes())
@@ -171,13 +178,13 @@ def verify_built(out,repo=None):
    expected=urljoin(BASE,r['mirror_path'])
    need(canon==[expected],'canonical mismatch '+u);actual.setdefault(ORIGINS[urlsplit(u).scheme+'://'+urlsplit(u).netloc],set()).add(expected)
   else:
-   need(robots==['noindex,follow'] and not canon[0].startswith(BASE),'unexpected noindex state '+u);excluded.add(urljoin(BASE,r['mirror_path']))
+   need(robots==['noindex,follow'] and (not canon[0].startswith(BASE) or canon[0] in article_pages),'unexpected noindex state '+u);excluded.add(urljoin(BASE,r['mirror_path']))
  def sitemap(p):
   urls=[x.text for x in ET.parse(p).getroot().findall('.//{*}loc')]
   assert_dateset_unique(urls,'sitemap '+str(p.name));return set(urls)
  rootdoc=html.fromstring((out/'index.html').read_bytes())
  need(rootdoc.xpath('//head//link[@rel="canonical"]/@href')==[BASE] and rootdoc.xpath('//head//meta[@name="robots"]/@content')==['index,follow'],'gateway canonical mismatch')
- all_pages={BASE}|set().union(*actual.values())
+ all_pages={BASE}|set().union(*actual.values())|article_pages
  need(sitemap(out/'sitemap.xml')==all_pages,'root sitemap set mismatch')
  for slug in BY_SLUG:need(sitemap(out/slug/'sitemap.xml')==actual.get(slug,set()),'site sitemap mismatch '+slug)
  need(not excluded.intersection(all_pages),'external canonical page in sitemap')

@@ -13,3 +13,7 @@
 5. 実際のPages公開成功とmirror-manifestのGitコミットを確認してから「公開反映済み」と報告。GPT Sitesへ移植する場合は同じ確定Gitソースをステージし、各サイトのテスト・公開後の実リンクと索引、版を確認してpublished-state更新。Git pushだけでGPT公開済みとはしない。
 
 新しいAI向け公開索引を作る場合は `TOOLS/SITE_MIRROR/index_gate.py` の対象に登録し、必要な参照形式と異常系を追加する。未公開・PENDING・履歴を現行として扱わない。外部サイトや原文の本文を勝手に取得・更新しない。定期のGPT Sites同期処理を追加しない。
+
+## 記事発信元
+- `SITE_SOURCE/article-library/entries/` は公開記事の正本。原掲載ID・日時・本文SHA・出典を保持する。新規記事は一記事一JSON、非公開・下書きは公開Gitに入れない。
+- 記事・画像・索引・RSS・サイトマップを同じ正本から生成して検査。NOTEの旧掲載や他サイトの既存配布履歴は保持する。

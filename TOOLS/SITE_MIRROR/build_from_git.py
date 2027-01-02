@@ -73,7 +73,10 @@ def main():
             command=[sys.executable,str(ROOT/'sync.py'),'--repo',str(repo),'--out',str(out),'--workers','12']
             if args.previous:command+=['--previous',str(pathlib.Path(args.previous).resolve())]
             run(command,env=env)
+            from article_library import build as build_articles, finish as finish_articles
+            article_urls=build_articles(repo,out)
             run([sys.executable,str(ROOT/'enhance.py'),str(out)],env=env)
+            finish_articles(repo,out,article_urls)
             # Bind the verified artifact to the actual immutable Git input, not
             # to the most recent main head at an arbitrary later time.
             manifest=out/'mirror-manifest.json'

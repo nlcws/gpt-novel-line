@@ -43,4 +43,28 @@ class IndexGateTests(unittest.TestCase):
    with self.assertRaisesRegex(g.Invalid,'construction shelf counts mismatch'):g.verify_construction_index(r,net,rows)
  def test_root_generated_path_not_rediscovered(self):
   self.assertIsNone(g.own_source(g.BASE+'mirror-manifest.json',g.BY_KEY['ops']))
+class ArticleGateTests(unittest.TestCase):
+ def test_public_only_and_original_integrity(self):
+  import article_library as a
+  with tempfile.TemporaryDirectory() as d:
+   r=Path(d);src=r/a.SRC;(src/'entries').mkdir(parents=True);(src/'images').mkdir()
+   (src/'assets.json').write_text('{}')
+   x={'id':'n123456789abc','title':'検査記事','series':'01_検査','published_at':'2027-01-02T09:00:00+09:00','status':'publish','origin_url':'https://note.com/gpt_novel_line/n/n123456789abc','body_html':'<p>本文</p>','attachments':[]}
+   x['origin_html_sha256']=a.sha(x['body_html'].encode());f=src/'entries'/f"{x['id']}.json";f.write_text(json.dumps(x))
+   self.assertEqual(len(a.read_source(r)[0]),1)
+   for key,value,reason in [('status','draft','nonpublic'),('body_html','<p>改変</p>','SHA mismatch'),('origin_url','https://example.com','invalid source URL')]:
+    y=dict(x);y[key]=value;f.write_text(json.dumps(y))
+    with self.assertRaisesRegex(ValueError,reason):a.read_source(r)
+   y=dict(x);y['body_html']='<script>alert(1)</script>';y['origin_html_sha256']=a.sha(y['body_html'].encode());f.write_text(json.dumps(y))
+   with self.assertRaisesRegex(ValueError,'unsafe or unknown tag'):a.read_source(r)
+ def test_full_article_publication_index(self):
+  import article_library as a
+  source=Path(__file__).resolve().parents[2]
+  with tempfile.TemporaryDirectory() as d:
+   out=Path(d);urls=a.build(source,out);verified=a.verify_built(source,out)
+   self.assertEqual(urls,verified)
+   self.assertEqual(len(urls),len(a.read_source(source)[0])+1)
+   idx=a.load(out/'articles/index.json');self.assertEqual(idx['count'],len(urls)-1)
+   missing=out/'articles'/idx['articles'][0]['id']/'body.txt';missing.unlink()
+   with self.assertRaisesRegex(ValueError,'TXT missing'):a.verify_built(source,out)
 if __name__=='__main__':unittest.main()

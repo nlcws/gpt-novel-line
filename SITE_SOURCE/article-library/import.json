@@ -1,0 +1,33 @@
+{
+  "source": "note export supplied 2027-01-02 JST",
+  "source_xml_sha256": "97638b8fab7a5300b2bebccd5339303ee7f3d5793a4a31868d9c8b75591ad299",
+  "total_entries": 155,
+  "imported_public": 151,
+  "excluded_nonpublic": 4,
+  "series": {
+    "01_総合案内・索引": 3,
+    "02_GPT小説執筆ライン": 6,
+    "03_AI運用設計・個別記事": 16,
+    "04_AIランタイム・継続運用": 5,
+    "05_AIランタイム解体新書": 21,
+    "06_話レイヤー": 11,
+    "07_記事工房": 2,
+    "08_SS工房・Skills": 3,
+    "09_DS90_設計さん": 1,
+    "10_NW22_野良ちゃん": 1,
+    "11_BL90_汎用設計・司書さん": 3,
+    "12_IM80_絵師さん": 2,
+    "13_AI実装階層シリーズ": 9,
+    "14_設計ちゃんとBottom-up": 11,
+    "15_冬期講習・学習コース": 32,
+    "16_工房だより": 15,
+    "17_工房忘年座談会": 4,
+    "18_おもちゃ箱": 3,
+    "19_PARA-DICE": 2,
+    "20_日捲り短編集": 1
+  },
+  "image_source_count": 228,
+  "unique_webp_count": 223,
+  "image_policy": "WebP max 1200px quality 78 display derivative; original images remain on note. Only images referenced in published article bodies imported.",
+  "attachment_policy": "Only exact-byte matches to existing published distribution paths linked; other historical attachments remain at original note article."
+}
