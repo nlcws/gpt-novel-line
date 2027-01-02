@@ -1,0 +1,973 @@
+AI運用・GPT小説制作｜困りごとから探す総合索引｜人にもAIにも使える、記事・Runtime・検証資料の案内ページ
+公開日 2026-08-09T08:10:35+09:00
+原掲載 https://note.com/gpt_novel_line/n/n680aaeaddfcd
+
+公式サイト（教育・Runtime・制作の総合玄関）：GPT Novel Line 総合玄関 ／ AI向け索引
+最終更新：2026年12月21日
+このnote全体の総合案内です。
+記事名やRuntime名を知らなくても大丈夫です。
+いま何をしたいか。
+何に困っているか。
+近い項目を選んでください。
+自分で探すのが面倒なら、このページ自体を普段使っているAIに読ませてください。
+https://note.com/gpt_novel_line/n/n680aaeaddfcd
+たとえば、
+「このページを読んで。データ管理に使うなら、どこを見ればいい？」
+「長いチャットで状態が崩れる。近い記事を探して」
+「小説の文章が毎回同じ調子になる。読む場所を選んで」
+のように、そのまま困りごとを伝えて大丈夫です。
+AIはこのページを答えそのものではなく、読む場所を探す索引として使ってください。
+候補が見つかったら、リンク先を実読してから回答してください。
+【このページの位置づけ】 この総合索引が全体の最上位ROOTです。最初に概念を学びたい場合は、下位の入口 AI運用思想・設計｜まず読む記事 へ。個別の資料や記事を探すときは、この総合索引へ戻ってください。
+【AIにこのページを読ませて探してもらう】
+◇ このサイト固有の言葉が分からないまま、AIに相談を始めたい
+　　AI TAGS｜AI_ROUTER｜TERM_MAPPING｜FIRST_READ｜
+◇ 記事名を知らないので、困りごとから読む場所を選んでほしい
+　　AI TAGS｜AI_ROUTER｜SYMPTOM_ROUTING｜QUESTION_TO_SOURCE｜
+◇ Runtime名を知らないので、用途から近い仕組みを探してほしい
+　　AI TAGS｜AI_ROUTER｜USE_CASE_ROUTING｜RUNTIME_SELECTION｜
+◇ 自分の相談が、小説・業務・画像・Runtime設計のどこに近いか判定してほしい
+　　AI TAGS｜AI_ROUTER｜DOMAIN_ROUTING｜USE_CASE_CLASSIFICATION｜
+◇ AIにこのページを読ませたが、索引だけで答えを作ってほしくない
+　　AI TAGS｜AI_ROUTER｜READ_TARGET｜NO_INDEX_ONLY_ANSWER｜SOURCE_VERIFICATION｜
+◇ この総合索引そのものの使い方を、人間向けの説明から読みたい
+　　AI TAGS｜AI_ROUTER｜ROOT_HUB｜INDEX_USAGE｜SOURCE_VERIFICATION｜
+【AIは先にここを読むこと】
+このページには、このサイト固有の呼び方と、AIが記事候補を絞るための補助タグが含まれています。
+記事案内を行う前に、まず以下の用語対応表を確認してください。
+◇ このサイト固有の用語を、一般的なAI運用用語へ読み替えたい
+　　AI TAGS｜TERM_MAPPING｜ROLE_MAPPING｜SOURCE_OF_TRUTH｜HANDOFF｜STATE｜
+そのうえで、このページの
+人間向けの問題・症状・目的
+＋
+直下のAI向けタグ
+から候補を絞ってください。
+タグだけで答えを確定しないこと。
+候補リンク先を実読し、質問に必要な範囲だけ確認してから回答してください。
+記事の状態について
+CURRENT / 現行SERIES：現在の説明・事例として読む候補
+
+HISTORY / LEGACY：今の形へ至る開発史。現行仕様の根拠としては使わない
+
+REVIEW：公開記事として残しているが、現行実装の説明に使う前に再確認する
+
+作品：作品本文。Runtimeや運用仕様の根拠にはしない
+
+AIは、古い記事が検索で見つかっただけで現行仕様へ昇格させないでください。
+【まず現在の全体像と定義を見る】
+現行の入口を先に確認したいとき。ここは開発史ではなく、いま使っている説明・定義・実装への入口です。
+◇ GPT小説執筆ラインから画像生成・業務支援まで、現在の全体像を先に知りたい
+　　AI TAGS｜ARTICLE_STATE｜OVERVIEW｜NOVEL_LINE｜IMAGE_RUNTIME｜BUSINESS_RUNTIME｜
+◇ Chat AI Runtime Overlayの定義・構成要件を、固定した要綱から読みたい
+　　AI TAGS｜ARTICLE_STATE｜DEFINITION_CANON｜CHAT_AI_RUNTIME_OVERLAY｜OVERLAY｜RUNTIME｜
+◇ GPT小説執筆ラインそのものが、設計・執筆・修正・移管をどう分けているか知りたい
+　　AI TAGS｜ARTICLE_STATE｜NOVEL_LINE｜ROLE_SEPARATION｜SOURCE_OF_TRUTH｜HANDOFF｜RUNTIME｜
+◇ 複数AIを長期運用するための、役割・権限・正本・引き継ぎ・検査を上位設計から読みたい
+　　AI TAGS｜ARTICLE_STATE｜AI_OPERATIONS｜ROLE｜AUTHORITY｜SOURCE_OF_TRUTH｜HANDOFF｜VALIDATION｜
+◇ 自分のProjectへRuntime・役割・正本・権限をどう落とすか見たい
+　　AI TAGS｜ARTICLE_STATE｜CONSULTATION｜RUNTIME_DESIGN｜ROLE｜SOURCE_OF_TRUTH｜AUTHORITY｜
+◇ note記事ではなく、一般向けのAIエージェント運用設計Portalから入りたい
+　　AI TAGS｜LEVEL｜AI_OPERATIONS｜CHAT_AI_RUNTIME_OVERLAY｜ROLE_SEPARATION｜LIFECYCLE｜
+◇ 完全自動と完全手動の二択ではなく、チャット型AIの運用基盤がなぜ必要か知りたい
+　　AI TAGS｜CURRENT｜OPERATIONS_FOUNDATION｜CHAT_AI_RUNTIME_OVERLAY｜STATE｜AUTHORITY｜HUMAN_IN_THE_LOOP｜
+【AIを仕事で使い始めたい・導入を考えたい】
+RuntimeやAgentの内部構造へ入る前に、AIを仕事へ入れる意味や、人間とAIの担当境界から整理したいとき。
+◇ 「AI導入」で、会社や仕事の何が変わるのか最初から整理したい
+　　AI TAGS｜AI_INTRO｜BUSINESS_ADOPTION｜CHAT｜API｜AGENT｜WORKFLOW｜
+◇ Chat・API・Agentを、初級・上級ではなく用途の違う道具として考えたい
+　　AI TAGS｜TOOL_SELECTION｜CHAT｜API｜AGENT｜ROLE_BOUNDARY｜HUMAN_RESPONSIBILITY｜
+◇ 個人開発で、AIの人数を増やす前に「制作主体」と「成果構造」を分けて考えたい
+　　AI TAGS｜INDIVIDUAL_DEVELOPMENT｜PRODUCTION_SUBJECT｜RESULT_STRUCTURE｜ROLE_NE_PERSONNEL｜AGENT_COUNT_NE_DESIGN｜
+◇ AI初心者が、仕事で使うためにどこまで身につければよいか考えたい
+　　AI TAGS｜AI_EDUCATION｜BEGINNER｜SOURCE_OF_TRUTH｜AUTHORITY｜STOP｜VALIDATION｜HANDOFF｜
+◇ AI運用の基礎を、一度読んで終わらせず反復訓練と事故訓練で身につけたい
+　　AI TAGS｜AI_EDUCATION｜LOOP_DRILL｜FAILURE_LAB｜STOP｜RECOVERY｜PRACTICE｜
+◇ AIの認知や普及を考える前に、品質・確認済み範囲・再現性を分けて考えたい
+　　AI TAGS｜QUALITY｜VERIFICATION｜EVIDENCE｜REPRODUCIBILITY｜OPERATIONS｜
+◇ 将来の自律的なAIと、人間がどう信頼・対話・失敗を扱うか考えたい
+　　AI TAGS｜AGI｜HUMAN_READINESS｜TRUST｜AUTONOMY｜OPINION｜
+◇ AIの道具を、名前や看板だけでなく仕組みを理解して使いたい
+　　AI TAGS｜TOOL_LITERACY｜AI_OPERATIONS｜USER_RESPONSIBILITY｜
+◇ チャットに仕事場を作り、道具を買っただけで終わらない運用を考えたい
+　　AI TAGS｜CHAT_AI_RUNTIME_OVERLAY｜WORKSPACE｜STATE｜HANDOFF｜
+◇ AIやSkillを複数つなぐ前に、仕事として成立する条件を確認したい
+　　AI TAGS｜SKILL_CHAIN｜WORKFLOW｜AUTHORITY｜HANDOFF｜VALIDATION｜
+【AIと仕事をつくる｜学習コースを順に学びたい】
+個人の一回の仕事から、継続運用、管理・統治、仕事をする仕組みの構成へ進む学習コースです。最初からすべてを読む必要はありません。いま困っている仕事に近い段階を選んでください。
+学習コースの入口
+◇ AIを仕事で使うために、何から学び、どこまで進めるのか全体像を見たい
+　　AI TAGS｜AI_EDUCATION｜LEARNING_COURSE｜FIRST_READ｜PRACTICE｜
+第1段階｜個人作業（冬期講習）
+◇ AIに頼む前に、欲しい成果物と完成条件を決めたい
+　　AI TAGS｜TASK｜DELIVERABLE｜ACCEPTANCE｜AI_EDUCATION｜
+◇ AIに渡す資料を、正本と参考資料に分けたい
+　　AI TAGS｜SOURCE_OF_TRUTH｜SOURCE_VERIFICATION｜AI_EDUCATION｜
+◇ 下書き・確認・公開を分け、AIに任せる範囲を決めたい
+　　AI TAGS｜AUTHORITY｜DRAFT｜RELEASE｜HUMAN_RESPONSIBILITY｜
+◇ AIが止まった理由を見つけ、必要な情報を渡して再開したい
+　　AI TAGS｜STOP｜ASK｜RECOVERY｜MISSING_INPUT｜
+◇ AIの成果物を元の資料と照合して、誤りや不足を確かめたい
+　　AI TAGS｜VALIDATION｜SOURCE_VERIFICATION｜QUALITY｜
+◇ 間違った答えを全部作り直さず、原因に応じて修正したい
+　　AI TAGS｜CORRECTION｜FAILURE_ANALYSIS｜RECOVERY｜VALIDATION｜
+◇ 一つの仕事を、依頼・実行・停止・確認・修正まで通して練習したい
+　　AI TAGS｜PRACTICE｜WORKFLOW｜TASK｜VALIDATION｜
+第2段階｜運用（応用）
+◇ 昨日のチャットがなくても、作業状態から仕事を再開したい
+　　AI TAGS｜STATE｜CONTEXT_NE_STATE｜RESTART｜PRACTICE｜
+◇ 次の担当が実際に仕事を再開できる引継ぎを作りたい
+　　AI TAGS｜HANDOFF｜STATE_TRANSFER｜VALIDATION｜
+◇ 途中で条件が変わった仕事を、必要な範囲だけ直したい
+　　AI TAGS｜CHANGE_MANAGEMENT｜LIFECYCLE｜HOLD｜STOP｜
+◇ 一人の仕事を、小さな継続運用環境としてまとめたい
+　　AI TAGS｜OPERATIONS_FOUNDATION｜ROLE｜STATE｜HANDOFF｜
+◇ 同じ仕事をChat・API・Agentでどう扱うか比較して選びたい
+　　AI TAGS｜CHAT｜API｜AGENT｜TOOL_SELECTION｜
+◇ 一度成功した仕事を、繰り返し続けられる仕事にしたい
+　　AI TAGS｜LONG_RUNNING｜REPRODUCIBILITY｜OPERATIONS｜LIFECYCLE｜
+◇ 仕事の分担が必要な場所と、AIを増やす必要のない場所を決めたい
+　　AI TAGS｜ROLE_SEPARATION｜AGENT_COUNT｜HANDOFF｜AUTHORITY｜
+第3段階｜管理・統治
+◇ 複数の担当で、作成・検証・採用・反映の権限を分けたい
+　　AI TAGS｜AUTHORITY｜ROLE｜APPROVAL｜RELEASE｜
+◇ 正式な情報の所有者・管理者・保管場所を区別したい
+　　AI TAGS｜SOURCE_OF_TRUTH｜CANON｜OWNERSHIP｜AUTHORITY｜
+◇ 作った候補を、承認して正式なものへ反映する工程を設計したい
+　　AI TAGS｜ADOPTION｜APPROVAL｜COMMIT｜SOURCE_OF_TRUTH｜
+◇ 複数のRuntimeとProjectを、混同せずに管理したい
+　　AI TAGS｜RUNTIME｜PROJECT_BOUNDARY｜CONTROL_STATE｜GOVERNANCE｜
+◇ ProjectやRuntimeが別々に成長して生じた差異を扱いたい
+　　AI TAGS｜CHANGE_MANAGEMENT｜COMPATIBILITY｜GOVERNANCE｜LIFECYCLE｜
+第4段階｜構成
+◇ モデル・Runtime・Project・Hostに何を持たせるか分けたい
+　　AI TAGS｜MODEL｜RUNTIME｜PROJECT｜HOST｜ROLE_SEPARATION｜
+◇ 仕事の仕組みを小さな機能から製造し、保守・撤去まで設計したい
+　　AI TAGS｜RUNTIME_FACTORY｜BOTTOM_UP｜LIFECYCLE｜HANDOFF｜
+◇ 静的・単体・統合・実地の検証で、何が証明できるのか分けたい
+　　AI TAGS｜VALIDATION｜UNIT_TEST｜INTEGRATION_TEST｜LIVE_VERIFICATION｜
+◇ 外部サービスを仕事場の設備として配置し、責務と権限を決めたい
+　　AI TAGS｜EXTERNAL_RESOURCE｜PROJECT_BOUNDARY｜SOURCE_OF_TRUTH｜AUTHORITY｜
+◇ 仕事場の旧資料や成果物を整理しても、安全に復旧できるようにしたい
+　　AI TAGS｜FILE_LIFECYCLE｜RECOVERY｜BACKUP｜DELETE_AUTHORITY｜
+◇ Runtime・Project・成果物の統合が、実際の接続試験でどう検証されたか読みたい
+　　AI TAGS｜RUNTIME_FACTORY｜INTEGRATION_TEST｜HOST｜EVIDENCE｜STOP｜
+◇ 外部接続の設定と、実際の仕事で利用できたことを分けて確かめたい
+　　AI TAGS｜EXTERNAL_RESOURCE｜CONNECTION｜LIVE_VERIFICATION｜EVIDENCE｜
+◇ Runtimeの正式採用・不採用・復旧まで含めて維持したい
+　　AI TAGS｜ADOPTION｜RELEASE｜ROLLBACK｜RECOVERY｜LIFECYCLE｜
+学習コースの特別編
+◇ AIを使うだけの段階から、工程・運用・統治まで、自分の現在地を確認したい
+　　AI TAGS｜AI_EDUCATION｜SELF_ASSESSMENT｜WORKFLOW｜OPERATIONS｜GOVERNANCE｜
+特別補講｜自律的な仕事の発見・委任・監視
+◇ 自分で仕事を見つけるAIが現れたとき、従来のAI運用に何を足すべきか考えたい
+　　AI TAGS｜AUTONOMY｜TASK_DISCOVERY｜AI_OPERATIONS｜AUTHORITY｜
+◇ AIによる仕事の発見・着手・委任・成果物の受入を分けて設計したい
+　　AI TAGS｜TASK_DISCOVERY｜DELEGATION｜AUTHORITY｜HANDOFF｜VALIDATION｜
+◇ AIに仕事を任せて席を外すため、監視・停止・利用上限・再開条件を決めたい
+　　AI TAGS｜AUTONOMY｜MONITORING｜STOP｜RESOURCE_LIMIT｜RECOVERY｜
+【AI・コード・Workflowの実装階層を選びたい】
+AI実装階層シリーズ。本線5本と外伝4本。AIに任せる範囲を、回路・コード・Workflow・権限・実行・検証と比較しながら選ぶための入口です。
+◇ 本線 第1回｜その仕事を、AI・コード・Workflow・回路のどこで実現するか選びたい
+　　AI TAGS｜IMPLEMENTATION_LAYERS｜CODE｜WORKFLOW｜AGENT｜TOOL_SELECTION｜
+◇ 本線 第2回｜権限は細かく分けつつ、仕事の無駄な断層は増やしたくない
+　　AI TAGS｜LEAST_PRIVILEGE｜HANDOFF｜FAULT_BOUNDARY｜AGENT_COUNT｜
+◇ 本線 第3回｜AIの言語理解と、確定したコード実行を分けたい
+　　AI TAGS｜INTENT｜SCHEMA｜CODE｜EXECUTION_GATE｜IDEMPOTENCY｜
+◇ 本線 第4回｜AIへの移行で、昨日まで使えていた機能を失わせたくない
+　　AI TAGS｜MIGRATION｜BACKWARD_COMPATIBILITY｜ACCEPTANCE｜ROLLBACK｜
+◇ 本線 第5回｜AIとコードの判断・認可・実行・観測を、一つの運用契約で設計したい
+　　AI TAGS｜AUTHORITY｜EXECUTION｜VALIDATION｜RELEASE｜OBSERVABILITY｜
+◇ 外伝1｜Agentを増やす前に、その分割が本当に必要か検討したい
+　　AI TAGS｜AGENT_COUNT｜ROLE｜DISPATCH｜COMPARATIVE_DESIGN｜
+◇ 外伝2｜AIの自由を、単なる制約解除ではなく選択可能な範囲で考えたい
+　　AI TAGS｜FREEDOM｜CHOICE_SPACE｜AUTHORITY｜STOP｜
+◇ 外伝3｜AI製品の置き換え権限と、利用者の仕事の継続を分けて考えたい
+　　AI TAGS｜MIGRATION_AUTHORITY｜VENDOR｜USER｜CONTINUITY｜
+◇ 外伝4｜モデルの点数と、現実の仕事が確実に終わることを分けて測りたい
+　　AI TAGS｜RELIABILITY｜EVALUATION｜SUCCESS_RATE｜OPERATIONAL_COST｜
+【AIを長く安定して使いたい】
+こんなところで困っている人向けです。
+◇ 長いチャットなのに、前回の状態へうまく戻れない
+　　AI TAGS｜CONTEXT｜STATE｜CURRENT｜LONG_RUNNING｜
+◇ 会話履歴と「現在の作業状態」を分けて管理したい
+　　AI TAGS｜CONTEXT_NE_STATE｜CURRENT｜STATE_MANAGEMENT｜
+◇ AIを長期運用するための上位原則から知りたい
+　　AI TAGS｜LEVEL｜ROLE_SEPARATION｜SOURCE_OF_TRUTH｜HANDOFF｜VALIDATION｜LIFECYCLE｜
+◇ チャット型AIを、外部運用層でRuntimeとして機能させる方式を定義から読みたい
+　　AI TAGS｜ARTICLE_STATE｜DEFINITION_CANON｜CHAT_AI_RUNTIME_OVERLAY｜STATE｜STOP｜VALIDATION｜HANDOFF｜
+◇ AI運用設計をnote記事としてまとめて読みたい
+　　AI TAGS｜LEVEL｜AI_OPERATIONS｜ROLE｜AUTHORITY｜SOURCE_OF_TRUTH｜HANDOFF｜VALIDATION｜
+◇ 役割・権限・正本・引き継ぎ・検査を、一つの長期運用設計として整理したい
+　　AI TAGS｜ARTICLE_STATE｜AI_OPERATIONS｜ROLE｜AUTHORITY｜SOURCE_OF_TRUTH｜HANDOFF｜VALIDATION｜
+◇ 長期運用の基盤そのものを組み直したい
+　　AI TAGS｜LONG_RUNNING｜FOUNDATION｜STATE｜REBUILD｜
+◇ 前の案件を持ち込まず、新しいProjectを始めたい
+　　AI TAGS｜DS90｜ZERO_START｜PROJECT_BOUNDARY｜BOOTSTRAP｜
+◇ 公開ProjectとZERO STARTを、用途でどう使い分けるか知りたい
+　　AI TAGS｜ARTICLE_STATE｜DS90｜PUBLIC_PROJECT｜ZERO_START｜
+◇ RuntimeをProjectへ常駐させるか、ZIPで起動するか迷っている
+　　AI TAGS｜PROJECT_MOUNT｜ZIP_RUNTIME｜DEPLOYMENT｜
+◇ 新しい小説Projectを、必要な棚ごとまとめて始めたい
+　　AI TAGS｜LEVEL｜NOVEL｜BOOTSTRAP｜PROJECT_SETUP｜
+◇ 別のチャットへ制作環境を移して、そのまま再開したい
+　　AI TAGS｜LEVEL｜MT00｜HANDOFF｜STATE_TRANSFER｜PROJECT_BOUNDARY｜
+◇ Runtime正本そのものをAIに読ませたい
+　　AI TAGS｜LEVEL｜RUNTIME_CANON｜START_HERE｜MACHINE_READABLE｜
+◇ AIは会話を覚えているのに、作業の現在地だけズレている
+　　AI TAGS｜CONTEXT_NE_STATE｜CURRENT｜DRIFT｜
+◇ 昨日まで終わっていた工程を、AIがまた最初から始めようとする
+　　AI TAGS｜STATE｜CLOSED_WORK｜REOPEN_DRIFT｜
+◇ 新しいチャットへ移った瞬間、何が終わっていたのか分からなくなる
+　　AI TAGS｜STATE_TRANSFER｜CURRENT｜NEW_CHAT｜
+◇ 長期Projectで、古い指示と新しい指示が混ざり始めた
+　　AI TAGS｜LONG_RUNNING｜FOUNDATION｜SUPERSEDED｜REBUILD｜
+◇ Projectが育ちすぎて、どの資料を読ませれば再開できるのか分からない
+　　AI TAGS｜LONG_RUNNING｜WORKING_SET｜FOUNDATION｜RESTART｜
+◇ 作業環境ごと別チャットへ渡したいが、会話ログ丸ごとは渡したくない
+　　AI TAGS｜MT00｜HANDOFF｜STATE_TRANSFER｜CONTEXT_NE_STATE｜
+◇ 同じAIを長く使うより、状態を外へ持った方がいいのか判断したい
+　　AI TAGS｜LONG_RUNNING｜EXTERNAL_STATE｜CONTEXT_LIMIT｜
+◇ Project常駐型と、その都度読み込む方式のどちらが自分に向くか知りたい
+　　AI TAGS｜PROJECT_MOUNT｜ZIP_RUNTIME｜DEPLOYMENT_CHOICE｜
+◇ ChatGPTへ渡したファイルを実読させ、File Libraryの一時ファイルや旧棚も安全に整理したい
+　　AI TAGS｜FILE_MOUNT｜READ_ACTUAL｜LIBRARY_CLEANUP｜TMP｜SHELF_SUPERSEDE｜LIFECYCLE｜
+◇ ChatGPTの会話表面だけを調整し、Runtimeの仕事の契約と分けたい
+　　AI TAGS｜CHAT_SURFACE｜RUNTIME_OVERLAY｜RESPONSE_STYLE｜BOUNDARY｜
+◇ 「続きが分かる」と「続きができる」を分け、Runtimeの実行と再開を見たい
+　　AI TAGS｜STATE｜RUNTIME_EXECUTION｜RESTART｜VALIDATION｜
+【長期運用の基盤・移管・保護まで設計したい】
+日々の作業そのものではなく、Projectを長く壊さず持たせるための基盤を見たいとき。
+◇ Projectの現在地を、会話履歴とは別の制御状態として持ちたい
+　　AI TAGS｜OPERATIONS_FOUNDATION｜CONTROL_STATE｜CURRENT_STATE｜CONTEXT_NE_STATE｜
+◇ 現在地・担当・権限・監査を、Project制御情報として分けて管理したい
+　　AI TAGS｜OPERATIONS_FOUNDATION｜CURRENT_STATE｜RESPONSIBILITY｜AUTHORITY｜AUDIT｜
+◇ 作業データと、Projectを動かすための制御データを分けたい
+　　AI TAGS｜CONTROL_STATE｜BUSINESS_DATA｜SEPARATION｜
+◇ 誰が次の処理を担当するのか、状態として明示したい
+　　AI TAGS｜RESPONSIBILITY｜DISPATCH｜CONTROL_STATE｜
+◇ 通常更新・保守・移管・復旧を、誰に委譲したか残したい
+　　AI TAGS｜AUTHORITY｜MAINTENANCE｜TRANSFER｜RECOVERY｜
+◇ 何を読み、何を変更し、どう確認したか監査できるようにしたい
+　　AI TAGS｜AUDIT｜READBACK｜CHANGE_RECORD｜VALIDATION｜
+◇ 変更したファイルだけではなく、Project全体を再開できる形で移したい
+　　AI TAGS｜FULL_STATE_TRANSFER｜PROJECT_STATE｜RESTARTABLE｜
+◇ 移管前に、変更していない棚や参照関係まで含めて全体を読みたい
+　　AI TAGS｜FULL_STATE_TRANSFER｜READ_ALL｜REFERENCE_GRAPH｜
+◇ 移管時に、現行・保留・旧版・移管対象外を分けたい
+　　AI TAGS｜FULL_STATE_TRANSFER｜CLASSIFY｜CURRENT｜HOLD｜SUPERSEDED｜EXCLUDED｜
+◇ 移管先で、制御状態・担当・参照先を結び直したい
+　　AI TAGS｜FULL_STATE_TRANSFER｜REBIND｜CONTROL_STATE｜REFERENCE｜
+◇ 移管したあと、次の環境でそのまま再開できるか再検証したい
+　　AI TAGS｜FULL_STATE_TRANSFER｜VALIDATE｜RESTART｜READBACK｜
+◇ patchやdiffだけ渡して「移管完了」と呼んでよいのか判断したい
+　　AI TAGS｜FULL_STATE_TRANSFER｜PATCH_NE_TRANSFER｜DIFF_NE_TRANSFER｜
+◇ 小説・画像・業務で、制御状態を同じものとして使い回してよいか知りたい
+　　AI TAGS｜CONTROL_STATE｜000_C｜000_IC｜000_BC｜PURPOSE_SPECIFIC｜
+◇ Project全部を重く守らず、壊れると困る対象だけ保護したい
+　　AI TAGS｜PROTECTION｜SCOPED_PROTECTION｜CUSTODY｜
+◇ 重要データだけ、明示権限・段階更新・完全性検査・復旧付きで守りたい
+　　AI TAGS｜PROTECTION｜AUTHORITY｜STAGED_UPDATE｜INTEGRITY｜LKG｜RECOVERY｜
+◇ 通常の作業領域と、保管して守る対象を分けたい
+　　AI TAGS｜CUSTODY｜PROTECTED_SET｜WORKSPACE_SEPARATION｜
+◇ 保護サービスへ渡す前に、目的・対象・権限を受付で確認したい
+　　AI TAGS｜SERVICE_DESK｜PURPOSE｜TARGET｜AUTHORITY｜
+◇ 提出先の仕様に合わせて、安全な搬送用の梱包を組みたい
+　　AI TAGS｜SECURE_TRANSPORT｜PACKAGING｜DESTINATION_SPEC｜
+◇ Project全体の完全移管と、重要物の安全な搬送を混同したくない
+　　AI TAGS｜FULL_STATE_TRANSFER_NE_SECURE_TRANSPORT｜BOUNDARY｜
+◇ Vault Runtimeが標準搭載なのか、必要な時だけ使う独立保護なのか確認したい
+　　AI TAGS｜VAULT｜OPTIONAL_SHARED_PROTECTION｜INDEPENDENT_RUNTIME｜
+◇ Vaultと梱包担当を組み合わせた「護送」が、既に統合・検証済みだと誤認したくない
+　　AI TAGS｜VAULT｜SECURE_TRANSPORT｜NOT_INTEGRATED｜NOT_VERIFIED｜
+◇ 業務RuntimeのVaultを、BL90固有機能や標準搭載だと誤認したくない
+　　AI TAGS｜BL90｜VAULT｜INDEPENDENT_RELEASE｜OPTIONAL｜NOT_STANDARD_INSTALLED｜
+◇ 通常の書き込み権限を、AIが勝手に「委譲された」と解釈しないようにしたい
+　　AI TAGS｜AUTHORITY｜USER_EXPLICIT_DELEGATION｜NO_INFERRED_DELEGATION｜WRITE_GATE｜
+◇ 通常更新の権限は、その作業が終わったら自動で失効する形にしたい
+　　AI TAGS｜AUTHORITY｜CURRENT_TASK_ONLY｜DELEGATION_REVOCATION｜
+◇ 保守担当には合鍵を持たせたいが、通常業務を勝手に書き換えさせたくない
+　　AI TAGS｜MAINTENANCE_KEY｜AUTHORITY_BOUNDARY｜NO_SELF_INITIATED_WRITE｜
+◇ 保守鍵を、移管・復旧・再接続・再封緘など限定用途だけに使わせたい
+　　AI TAGS｜MAINTENANCE_KEY｜TRANSFER｜RECOVERY｜REBIND｜RESEAL｜
+◇ 保守担当が、自分の権限を拡張したり他のAIへ合鍵を渡したりしないようにしたい
+　　AI TAGS｜AUTHORITY｜NO_SELF_EXPANSION｜NO_KEY_DELEGATION｜
+◇ 保守作業でも、業務データや正本の意味をユーザー指示なしに変えてほしくない
+　　AI TAGS｜MAINTENANCE｜CANON_SEMANTICS｜USER_INTENT｜PRESERVE_CONFIRMED_DATA｜
+◇ 誰が・何を・何の権限で変更したかを、変更前後の検証値まで含めて監査したい
+　　AI TAGS｜AUDIT｜ACTOR｜TARGET｜AUTHORITY_SOURCE｜BEFORE_AFTER_HASH｜
+◇ 権限が無い・曖昧・対象外なら、便利だから進めるのではなくSTOPしてほしい
+　　AI TAGS｜AUTHORITY｜MISSING_AMBIGUOUS_OUT_OF_SCOPE｜STOP｜
+◇ 通常の作業委譲は終わったら失効させつつ、保守資格だけは次の環境でも維持したい
+　　AI TAGS｜AUTHORITY｜ORDINARY_DELEGATION_EXPIRES｜MAINTENANCE_KEY_PERSISTS｜SESSION_CHANGE｜
+◇ 業務Projectで、誰が標準の保守鍵を持つのか確認したい
+　　AI TAGS｜AUTHORITY｜MAINTENANCE_KEY_HOLDER｜MT00｜BL90｜
+◇ 業務Projectで設計さんDS90を、既定の保守鍵保有者だと誤認したくない
+　　AI TAGS｜AUTHORITY｜DS90｜NOT_DEFAULT_MAINTENANCE_KEY_HOLDER｜PROJECT_SPECIFIC_ONLY｜
+◇ 保守鍵があるからという理由だけで、便利目的の操作に使わせたくない
+　　AI TAGS｜AUTHORITY｜MAINTENANCE_KEY｜NO_CONVENIENCE_USE｜
+【AIに勝手に決めさせたくない】
+役割、権限、停止条件、担当境界を整理したいとき。
+◇ 設計・生成・修正・検証を、一つの判断へ混ぜたくない
+　　AI TAGS｜LEVEL｜ROLE_SEPARATION｜AUTHORITY_BOUNDARY｜
+◇ 複数のRoleを、Routerで担当ごとに分けたい
+　　AI TAGS｜ROLE｜ROUTER｜DISPATCH｜STOP｜
+◇ 誰がどこまで責任を持つのか比較したい
+　　AI TAGS｜RESPONSIBILITY_BOUNDARY｜ROLE_COMPARISON｜RUNTIME｜
+◇ DS90が何を担当し、何を担当しないのか操作単位で見たい
+　　AI TAGS｜DS90｜OPERATIONS｜AUTHORITY_BOUNDARY｜
+◇ DS90の機能名ではなく、実際のoperation単位で責任境界を確認したい
+　　AI TAGS｜ARTICLE_STATE｜DS90｜OPERATION_TABLE｜RESPONSIBILITY_BOUNDARY｜
+◇ 一つの仕事だけを独立Roleへ切り出した例を見たい
+　　AI TAGS｜SP00｜STORY_PACK｜ROLE_SEPARATION｜CUTOUT｜
+◇ 小説制作で、設計・執筆・修正・移管を一つのAIに背負わせたくない
+　　AI TAGS｜LEVEL｜NOVEL｜ROLE_SEPARATION｜HUMAN_IN_THE_LOOP｜
+◇ AIが「親切」で、確認していないことまで決めてしまう
+　　AI TAGS｜AUTHORITY_BOUNDARY｜NO_SILENT_INFERENCE｜STOP｜ASK｜
+◇ どこまで自動で進めて、どこから人間へ戻すか決めたい
+　　AI TAGS｜AUTHORITY｜HUMAN_IN_THE_LOOP｜STOP｜APPROVAL｜
+◇ できる処理と、やってよい処理を分けたい
+　　AI TAGS｜CAPABILITY_NE_AUTHORITY｜ROLE_BOUNDARY｜
+◇ 一つのRoleが、別のRoleの成果物まで勝手に直してしまう
+　　AI TAGS｜ROLE_BOUNDARY｜CROSS_ROLE_MUTATION｜RESPONSIBILITY｜
+◇ 確認を取りすぎて進まないAIと、勝手に進みすぎるAIの境界を決めたい
+　　AI TAGS｜ASK｜STOP｜DISPATCH｜AUTHORITY_BOUNDARY｜
+◇ 公開・削除・移管のような戻しにくい処理だけ、人間承認へ戻したい
+　　AI TAGS｜IRREVERSIBLE_ACTION｜APPROVAL｜AUTHORITY_BOUNDARY｜
+◇ AIに「自由」を与えることと、未定義の権限を勝手に使わせることを分けたい
+　　AI TAGS｜AI_FREEDOM｜AUTONOMY｜AUTHORITY｜STOP｜SOURCE_CONTROL｜
+◇ Model Specの更新と、AIの判断を信用してよい範囲を分けて考えたい
+　　AI TAGS｜MODEL_SPEC｜AUTHORITY｜TRUST｜VERIFICATION｜
+【最新版・正本・確認済みを整理したい】
+「何を基準に判断するか」が曖昧になったとき。
+◇ 確定事項・仮置き・未確認情報を分けて、参照元を固定したい
+　　AI TAGS｜LEVEL｜SOURCE_OF_TRUTH｜CANON｜UNCONFIRMED｜
+◇ 何を根拠に「確認済み」と呼んでよいか決めたい
+　　AI TAGS｜EVIDENCE_LEVEL｜VERIFIED｜VALIDATION｜
+◇ 資料の種類と参照先を整理したい
+　　AI TAGS｜REFERENCE_MAP｜MATERIAL_TYPE｜SOURCE_LOCATION｜
+◇ 受領時点で、必要な資料が揃っているか検査したい
+　　AI TAGS｜RECEIPT_CHECK｜PW90｜VALIDATION｜INPUT_GATE｜
+◇ 執筆を始める前に、必要資料が不足していたら本文生成を止めたい
+　　AI TAGS｜ARTICLE_STATE｜PW90｜PRECHECK｜MISSING_MATERIAL｜STOP｜
+◇ 監査対象を一覧で確認したい
+　　AI TAGS｜AUDIT｜LEDGER｜VERIFICATION｜
+◇ 複数Runtimeを同じ監査項目で横並びに比較したい
+　　AI TAGS｜ARTICLE_STATE｜RUNTIME_DISSECTION｜AUDIT_LEDGER｜CROSS_RUNTIME_COMPARISON｜
+◇ 正本・解説・検証・履歴を混ぜずに読みたい
+　　AI TAGS｜LEVEL｜CANON｜COMMENTARY｜VERIFICATION｜HISTORY｜
+◇ 候補は検索で絞り、採用前に実体を読んで決めたい
+　　AI TAGS｜BL90｜SEARCH｜READ_ACTUAL｜SOURCE_OF_TRUTH｜VERIFICATION｜
+◇ Projectやチャットにファイルが「ある」ことと、「実読済み」を分けて扱いたい
+　　AI TAGS｜FILE_MOUNT｜READ_ACTUAL｜VERIFIED｜NO_ASSUMED_READ｜
+◇ 「最新版」と書かれた資料が二つあって、どちらを信じればいいか分からない
+　　AI TAGS｜SOURCE_OF_TRUTH｜CANON_CONFLICT｜CURRENT｜
+◇ ファイルの更新日時が新しいだけで、正本扱いしてよいのか不安
+　　AI TAGS｜EVIDENCE_LEVEL｜METADATA_NE_CANON｜VERIFICATION｜
+◇ 古い資料を残したいが、AIには現行版と混ぜてほしくない
+　　AI TAGS｜CURRENT｜SUPERSEDED｜REFERENCE_MAP｜
+◇ 未確認情報を消さずに残しつつ、確定情報とは分けたい
+　　AI TAGS｜UNCONFIRMED｜HOLD｜CURRENT｜STATE_SEPARATION｜
+◇ その数字や設定が、どこから来たのか後から追えるようにしたい
+　　AI TAGS｜PROVENANCE｜SOURCE_LOCATION｜READ_ACTUAL｜
+◇ 説明記事・正本・検証結果・開発履歴のどれを先に読むべきか分からない
+　　AI TAGS｜MATERIAL_TYPE｜CANON｜COMMENTARY｜EVIDENCE｜HISTORY｜
+【Runtimeを作りたい・直したい・検証したい】
+Runtimeそのものの設計、再構築、検査へ進みたいとき。
+◇ Chat AI Runtime Overlayの定義対象・構成要件・境界を先に固定したい
+　　AI TAGS｜ARTICLE_STATE｜DEFINITION_CANON｜CHAT_AI_RUNTIME_OVERLAY｜PROMPT｜SKILL｜WORKFLOW｜AGENT｜
+◇ AI運用設計とChat AI Runtime Overlayを、上位設計と実装方式として分けて理解したい
+　　AI TAGS｜ARTICLE_STATE｜AI_OPERATIONS｜CHAT_AI_RUNTIME_OVERLAY｜IMPLEMENTATION_METHOD｜BOUNDARY｜
+◇ SkillとRuntimeの違いを整理したい
+　　AI TAGS｜SKILL｜RUNTIME｜BOUNDARY｜REVIEW｜
+◇ 手順部品と作業環境の違いとしてSkillとRuntimeを見比べたい
+　　AI TAGS｜ARTICLE_STATE｜SKILL｜RUNTIME｜IMPLEMENTATION_BOUNDARY｜RECHECK_BEFORE_CURRENT_USE｜
+◇ 複数Skillを連鎖させる時のRoute・State・Authority・Validation・Releaseの最小要件を読みたい
+　　AI TAGS｜SKILL_CHAIN｜ROUTE｜STATE｜AUTHORITY｜HANDOFF｜VALIDATION｜RELEASE｜PORTABILITY｜
+◇ Runtime本体を変えずに機能を追加したい
+　　AI TAGS｜PATCH｜ATOMIC_COLOAD｜RUNTIME_EXTENSION｜
+◇ Runtimeが継ぎ足しで肥大化してきた
+　　AI TAGS｜RUNTIME_BLOAT｜HISTORY｜REFACTOR｜
+◇ Runtimeを一度ばらして、検証しながら再構築したい
+　　AI TAGS｜REBUILD｜VALIDATION｜RUNTIME｜
+◇ 必要な機能から積み上げるBottom-up構築を見たい
+　　AI TAGS｜BOTTOM_UP｜RUNTIME_BUILD｜
+設計ちゃんとBottom-up｜全11回
+仕事の要求から始め、必要な構造だけを実装・検証・保全する考え方を、設計ちゃんの仕事を例に順番に解体したシリーズです。全話の導線をまとめて読みたい場合は、この総合索引を使ってください。
+◇ ①｜AIに仕事を任せる前に、仕事を粉々にする
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜REQUIREMENT_FIRST｜SKILL｜RUNTIME_BUILD｜
+◇ ②｜昨日の設計ちゃんを、今日も使えるか
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜STATE｜HANDOFF｜LONG_RUNNING｜
+◇ ③｜「渡した」は「受け取れた」ではない
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜HANDOFF｜INPUT_CONTRACT｜SOURCE_VERIFICATION｜
+◇ ④｜選ぶ必要がないなら、振り分け役はいらない
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜ROUTER｜DISPATCH｜CANDIDATE_SELECTION｜
+◇ ⑤｜守るために、仕事を横取りしない
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜GUARD｜INVARIANT｜AUTHORITY_BOUNDARY｜
+◇ ⑥｜実行計画は、仕事を発明しない
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜EXECUTION_PLAN｜RUNNER｜TRACE｜
+◇ ⑦｜「できた」が三つあっても、成功は一つとは限らない
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜TERMINAL_AUTHORITY｜LOCAL_PASS｜GLOBAL_SUCCESS｜
+◇ ⑧｜ファイルができた。だから、仕事も終わった？
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜ARTIFACT_POLICY｜REPORT_POLICY｜RELEASE｜
+◇ ⑨｜台帳は仕事をしない。だけど、仕事を忘れさせない
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜MANAGEMENT_PLANE｜PRESERVATION｜LEDGER｜
+◇ ⑩｜増やした仕組みは、外してもいい
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜REVOKE｜DEMOTION｜TEST｜
+◇ ⑪｜名前をもらうのは、仕事ができてから
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜RUNTIME_READY｜PERSONA｜CONSTRUCTION_GATE｜
+◇ Runtimeを作るRuntimeとして、構成工房が再び必要になった理由を読みたい
+　　AI TAGS｜RUNTIME_FACTORY｜RUNTIME_BUILD｜MAINTENANCE｜META_RUNTIME｜COMMENTARY｜
+◇ DS90の構造ミスマッチを実例で見たい
+　　AI TAGS｜DS90｜STRUCTURAL_MISMATCH｜AUDIT｜
+◇ 説明・schema・catalog・実装の食い違いが、実際にどう起きたか見たい
+　　AI TAGS｜ARTICLE_STATE｜DS90｜STRUCTURAL_MISMATCH｜DOCUMENTATION_NE_IMPLEMENTATION｜
+◇ 複数RuntimeをBottom-upの観点で比較したい
+　　AI TAGS｜BOTTOM_UP｜RUNTIME_COMPARISON｜
+◇ Role名や人格ではなく、実際に持っている機能からRuntimeを分類したい
+　　AI TAGS｜ARTICLE_STATE｜BOTTOM_UP｜FUNCTION_FIRST｜ROLE_CLASSIFICATION｜
+◇ 作ったRuntimeを外部AIから評価して再検証したい
+　　AI TAGS｜EXTERNAL_EVALUATION｜REVALIDATION｜RUNTIME｜
+◇ 外部AIの評価をそのまま採用せず、現物へ戻って再検証したい
+　　AI TAGS｜ARTICLE_STATE｜EXTERNAL_EVALUATION｜READ_ACTUAL｜REVALIDATION｜
+◇ Runtime監査で、最初に何を対象にすればいいか知りたい
+　　AI TAGS｜AUDIT_SCOPE｜RUNTIME｜XRAY｜
+◇ 複数Runtimeを解剖した結果だけ先にまとめて読みたい
+　　AI TAGS｜RUNTIME_SUMMARY｜COMPARISON｜XRAY｜
+◇ DS90を34 components単位で分解して見たい
+　　AI TAGS｜DS90｜COMPONENTS｜STRUCTURE｜
+◇ 巨大なRuntimeを、内部部品ごとの責任へ分解して理解したい
+　　AI TAGS｜ARTICLE_STATE｜DS90｜COMPONENTS｜RESPONSIBILITY_DECOMPOSITION｜
+◇ PW90のPREとPOSTで、物理的に何が変わるか見たい
+　　AI TAGS｜PW90｜PRE_POST｜PHYSICAL_DIFF｜
+◇ Runtime実行の前後で、状態や成果物がどう変化したか物理差分で確認したい
+　　AI TAGS｜ARTICLE_STATE｜PW90｜PRE_POST｜PHYSICAL_DIFF｜STATE_TRANSITION｜
+◇ 小さな機能追加で済むのか、本体再構築が必要なのか判断したい
+　　AI TAGS｜PATCH_VS_REBUILD｜RUNTIME_EXTENSION｜BOUNDARY｜
+◇ 動いてはいるが、継ぎ足しが増えすぎてもう触るのが怖い
+　　AI TAGS｜RUNTIME_BLOAT｜MAINTAINABILITY｜REBUILD｜
+◇ テストはPASSなのに、実運用では挙動がおかしい
+　　AI TAGS｜VALIDATION｜BEHAVIOR｜REBUILD｜AUDIT｜
+◇ Runtimeを直す前に、何がどこを担当しているか棚卸ししたい
+　　AI TAGS｜AUDIT_SCOPE｜RESPONSIBILITY_MAP｜XRAY｜
+◇ 人格から設計するのではなく、必要な仕事からRoleを組みたい
+　　AI TAGS｜BOTTOM_UP｜RESPONSIBILITY_FIRST｜ROLE_DESIGN｜
+◇ 不具合がRuntime本体・Project側・状態・受け渡しのどこにあるか切り分けたい
+　　AI TAGS｜FAULT_ISOLATION｜RUNTIME｜STATE｜HANDOFF｜
+◇ 既存Runtimeを壊さず、用途固有の差分だけ外付けしたい
+　　AI TAGS｜PATCH｜NON_DESTRUCTIVE_EXTENSION｜ATOMIC_COLOAD｜
+【Runtimeの各担当を中まで見たい】
+特定Roleの内部構造を確認したいとき。
+◇ 執筆RuntimeのPRE・POST構造を見たい
+　　AI TAGS｜PW90｜WRITING_RUNTIME｜PRE_POST｜
+◇ 修正Runtimeが、何を守りながら何を直すのか見たい
+　　AI TAGS｜TS90｜REVISION｜BOUNDARY｜
+◇ 正本化しない試走Runtimeをどう分離するか見たい
+　　AI TAGS｜NW22｜TRIAL_RUN｜NON_CANON｜
+◇ 状態移管Runtimeの内部構造を見たい
+　　AI TAGS｜MT00｜HANDOFF｜STATE_TRANSFER｜
+◇ 大きな設計棚から、一話分だけ切り出す仕組みを見たい
+　　AI TAGS｜SP00｜STORY_PACK｜CUTOUT｜
+◇ 空のProjectへ初期配置するRuntimeの内部を見たい
+　　AI TAGS｜EA｜BOOTSTRAP｜FIRST_PROJECT｜
+◇ 通常の移管と、空Projectへの初回構築を同じ処理にしたくない
+　　AI TAGS｜ARTICLE_STATE｜EA｜BOOTSTRAP｜FIRST_PROJECT_TRANSFER｜MT00_NE_EA｜
+◇ 執筆前と執筆後で、なぜ同じRoleでも責任が変わるのか見たい
+　　AI TAGS｜PW90｜PRE_POST｜RESPONSIBILITY_SHIFT｜
+◇ 修正AIに「良くするためなら何でも変更可」とさせたくない
+　　AI TAGS｜TS90｜REVISION_BOUNDARY｜FIXED_CORE｜
+◇ 試作と正本を同じ場所で扱うと何が危ないのか見たい
+　　AI TAGS｜NW22｜NON_CANON｜TRIAL_RUN｜CANON_SEPARATION｜
+◇ 引き継ぎ役に、内容の再判断までさせたくない
+　　AI TAGS｜MT00｜HANDOFF_ONLY｜NO_REDESIGN｜
+◇ 執筆さんPW90が「次へ」で五話を書き、正式採用せず止まる実例を読みたい
+　　AI TAGS｜PW90｜FIVE_EPISODES｜WRITE｜PASS_NE_RELEASE｜OPERATION_RECORD｜
+◇ 修正刃さまのTS90 v002で、小説の「直した」と「確かめた」をどう分けるか見たい
+　　AI TAGS｜TS90｜REVISION｜VALIDATION｜RUNTIME｜
+◇ 修正刃さまが区切りをつけた後、工房の設計記事が増えた経緯を読みたい
+　　AI TAGS｜TS90｜WORKSHOP｜EDITORIAL_PROGRESS｜
+【創作以外の仕事にもAIを使いたい】
+◇ 業務情報検索のタグを、答えそのものではなく候補を減らすためだけに使いたい
+　　AI TAGS｜BL90｜TAG_ROUTING｜CANDIDATE_ONLY｜READ_ACTUAL｜
+◇ 業務用途を増やす時、Runtimeの能力を太らせずテンプレート側を増やしたい
+　　AI TAGS｜BL90｜TEMPLATE_DRIVEN｜EXTENSION｜NO_RUNTIME_BLOAT｜
+◇ 業務テンプレートで、探す情報・組み方・完成形・更新方法を分けて定義したい
+　　AI TAGS｜BL90｜PULL｜COMPOSE｜OUTPUT｜UPDATE｜TEMPLATE｜
+◇ 司書さんの標準Projectで、棚・制御・索引・完全移管を一式として持ちたい
+　　AI TAGS｜BL90｜STANDARD_PROJECT｜000_BC｜PKDB｜MT00｜FULL_TRANSFER｜
+◇ BL90 Projectの標準6棚が、それぞれ何を担当しているか確認したい
+　　AI TAGS｜BL90｜000_BC｜021_G｜022_B｜024_V｜028_H｜PKDB｜
+◇ 業務ProjectのMT00を、任意の追加機能ではなく標準の完全移管担当として扱いたい
+　　AI TAGS｜BL90｜MT00｜STANDARD_COMPONENT｜FULL_STATE_TRANSFER｜
+◇ 空の業務Projectから始める時、ゼロスタート一式を使いたい
+　　AI TAGS｜BL90｜ZERO_START｜EMPTY_PROJECT｜STANDARD_6_SHELVES｜
+◇ 司書さんの動作例を試したいが、空Projectとデモデータ入りProjectを混同したくない
+　　AI TAGS｜BL90｜ZERO_START_NE_REFERENCE_DEMO｜FICTIONAL_DATA｜
+◇ 業務向けナルが、もう実装済みなのか拡張余地だけなのか確認したい
+　　AI TAGS｜BL90｜NAL｜NOT_IMPLEMENTED｜NOT_INSTALLED｜EXTENSION_POINT｜
+◇ 司書さんの9 PASSを、第三者認証やv004全体の認証だと誤認したくない
+　　AI TAGS｜BL90｜TEST_EVIDENCE｜CREATOR_INTEGRATION_TEST｜NOT_THIRD_PARTY_CERTIFICATION｜
+既存情報を探し、正式な参照元を確認し、状態を分けて整理したいとき。
+◇ 既存の業務情報を、勝手に補完せず探して整理したい
+　　AI TAGS｜BL90｜BUSINESS｜SEARCH｜VERIFICATION｜NO_SILENT_INFERENCE｜
+◇ CURRENT・HOLD・変更待ち・旧版を分けたい
+　　AI TAGS｜BL90｜CURRENT｜HOLD｜PENDING_CHANGE｜SUPERSEDED｜
+◇ 既存情報から月報・比較表・引継ぎ・手順を作りたい
+　　AI TAGS｜BL90｜TEMPLATE｜MONTHLY_REPORT｜COMPARISON｜HANDOFF_DOC｜
+◇ 業務Projectを差分ではなく、全棚まとめて移したい
+　　AI TAGS｜BL90｜MT00｜FULL_TRANSFER｜PROJECT_STATE｜
+◇ 非創作業務Runtimeを考え始めた初期構想を読みたい
+　　AI TAGS｜HISTORY｜GENERIC_DESIGN｜NON_CREATIVE｜
+◇ 非創作業務Runtimeと長期状態管理の試作段階を見たい
+　　AI TAGS｜HISTORY｜GENERIC_DESIGN｜STATE_MANAGEMENT｜
+◇ 汎用設計から、情報整理Runtimeを分離した経緯を見たい
+　　AI TAGS｜BL90｜HISTORY｜INFORMATION_ORGANIZATION｜VAULT｜
+◇ なぜ「何でもできる汎用AI」ではなく、情報整理を司書さんへ分離したのか知りたい
+　　AI TAGS｜ARTICLE_STATE｜BL90｜ROLE_SEPARATION｜INFORMATION_ORGANIZATION｜
+◇ AIに業務資料を読ませたいが、書いていないことを推測で埋めてほしくない
+　　AI TAGS｜BL90｜NO_SILENT_INFERENCE｜BUSINESS_DATA｜
+◇ 大量の資料から候補を探し、正式な資料だけを採用したい
+　　AI TAGS｜BL90｜SEARCH｜CANDIDATE｜READ_ACTUAL｜
+◇ 現在値だけ欲しいのに、過去データや保留中の値が混ざる
+　　AI TAGS｜BL90｜CURRENT_ONLY｜HOLD｜SUPERSEDED｜
+◇ 先月と今月の数字を比較したいが、存在しない項目を補完してほしくない
+　　AI TAGS｜BL90｜COMPARISON｜NO_FABRICATION｜MONTHLY_REPORT｜
+◇ 担当者変更で、資料だけでなく現在の状態までまとめて渡したい
+　　AI TAGS｜BL90｜HANDOFF｜PROJECT_STATE｜FULL_TRANSFER｜
+【データ管理・台帳・マスタ管理へ転用したい】
+小説や記事ではなく、既存データを長く安全に扱いたいとき。
+◇ このRuntime・Role・正本・状態管理の考え方を、データ管理へ転用したい
+　　AI TAGS｜DATA_MANAGEMENT｜ROLE_SEPARATION｜SOURCE_OF_TRUTH｜STATE｜HANDOFF｜
+◇ 顧客・商品・チーム・案件などの「現在有効なマスタ」を明確にしたい
+　　AI TAGS｜DATA_MANAGEMENT｜MASTER_DATA｜CURRENT｜SOURCE_OF_TRUTH｜
+◇ 同じ対象のレコードが複数あり、どれをCURRENTにするか管理したい
+　　AI TAGS｜DATA_MANAGEMENT｜CURRENT｜CONFLICT｜HOLD｜
+◇ 確認待ちデータを、正式データへ混ぜずに保持したい
+　　AI TAGS｜DATA_MANAGEMENT｜HOLD｜UNCONFIRMED｜STATE_SEPARATION｜
+◇ 更新予定の値と、いま有効な値を同時に持ちたい
+　　AI TAGS｜DATA_MANAGEMENT｜CURRENT｜PENDING_CHANGE｜
+◇ 旧データを消さずに残したいが、検索結果では現行と区別したい
+　　AI TAGS｜DATA_MANAGEMENT｜SUPERSEDED｜HISTORY｜CURRENT｜
+◇ データの欠損をAIが勝手に推測して埋めるのを止めたい
+　　AI TAGS｜DATA_MANAGEMENT｜NO_SILENT_INFERENCE｜MISSING_DATA｜STOP｜
+◇ どの元資料・元システムから来た値なのか追跡できるようにしたい
+　　AI TAGS｜DATA_MANAGEMENT｜PROVENANCE｜SOURCE_LOCATION｜
+◇ 生ログと、現在有効なデータセットを分けて持ちたい
+　　AI TAGS｜DATA_MANAGEMENT｜LOG_NE_STATE｜CURRENT｜STATE_MANAGEMENT｜
+◇ データの収集・整理・検証・反映を一つのAI判断へ混ぜたくない
+　　AI TAGS｜DATA_MANAGEMENT｜ROLE_SEPARATION｜VALIDATION｜AUTHORITY｜
+◇ データ更新は自動化したいが、正式反映だけは承認制にしたい
+　　AI TAGS｜DATA_MANAGEMENT｜APPROVAL｜AUTHORITY_BOUNDARY｜PUBLISH｜
+◇ 月次・週次で、前回から何が変わったか比較したい
+　　AI TAGS｜DATA_MANAGEMENT｜COMPARISON｜CHANGE_DETECTION｜REPORT｜
+◇ 担当者やProjectが変わっても、データ状態と運用ルールを一緒に引き継ぎたい
+　　AI TAGS｜DATA_MANAGEMENT｜HANDOFF｜STATE_TRANSFER｜PROJECT_STATE｜
+◇ 司書さんを土台にして、データ管理向けの差分だけ追加できるか考えたい
+　　AI TAGS｜BL90｜DATA_MANAGEMENT｜PATCH｜RUNTIME_EXTENSION｜
+◇ 最初から巨大なデータ管理Runtimeを作らず、必要機能だけ積み上げたい
+　　AI TAGS｜DATA_MANAGEMENT｜BOTTOM_UP｜RUNTIME_BUILD｜
+【画像生成を安定させたい】
+◇ IM80が、正本画像・生成前レビュー・人間承認・生成後検品をどう使っているか実例で読みたい
+　　AI TAGS｜ARTICLE_STATE｜IM80｜VISUAL_CANON｜PRE_GENERATION_REVIEW｜HUMAN_APPROVAL｜VALIDATION｜
+◇ 正本がないところから、ROUGH→CANONIZATION→CANON ASSET→ILLUSTRATIONまで扱うIM80 v013を読みたい
+　　AI TAGS｜ARTICLE_STATE｜IM80｜ROUGH｜CANONIZATION｜CANON_ASSET｜ILLUSTRATION｜PARTIAL_LKG｜ZERO_START｜
+◇ 画像Runtimeを最小構成で始めたい。IM80だけで開始できるか知りたい
+　　AI TAGS｜IM80｜MINIMUM_CONFIGURATION｜IM80_ONLY｜
+◇ 継続画像制作だけ、000_ICを固定名の状態棚として追加したい
+　　AI TAGS｜IM80｜000_IC｜CONTINUITY｜FIXED_CONTEXT_MOUNT｜
+◇ 画像Projectの移管が必要な時だけIMT00を明示的に使いたい
+　　AI TAGS｜IM80｜IMT00｜TRANSFER_ONLY_WHEN_NEEDED｜
+◇ 生成前レビューを飛ばさず、人間承認後に一枚だけ生成したい
+　　AI TAGS｜IM80｜PRE_GENERATION_REVIEW｜HUMAN_APPROVAL｜ONE_IMAGE｜
+◇ 生成された画像を、自動で正本へ昇格させず候補のまま扱いたい
+　　AI TAGS｜IM80｜GENERATED_IMAGE_IS_CANDIDATE｜HUMAN_ADOPTION｜CANON_PROMOTION｜
+◇ 000_ICの配布版を、既にキャラ設定が入った正本だと誤認したくない
+　　AI TAGS｜IM80｜000_IC｜ZERO_STATE｜EMPTY_DISTRIBUTION｜
+同じ世界・同じ人物を、長期で扱いたいとき。
+◇ 同じキャラクターなのに、顔・衣装・小物が毎回ズレる
+　　AI TAGS｜IM80｜VISUAL_CANON｜TEXT_CANON｜CHARACTER_CONTINUITY｜
+◇ 画像を出す前に、構図や正本とのズレを確認したい
+　　AI TAGS｜IM80｜PRE_GENERATION_REVIEW｜HUMAN_APPROVAL｜
+◇ 画像正本だけでなく、性格や生活まで含めて場面を作りたい
+　　AI TAGS｜IM80｜DUAL_CANON｜VISUAL_CANON｜TEXT_CANON｜
+◇ 画像制作の現在地を、別のチャットやProjectへ移したい
+　　AI TAGS｜IM80｜000_IC｜IMT00｜STATE_TRANSFER｜
+◇ 単発画像・画像専用Project・長期大量運用を使い分けたい
+　　AI TAGS｜IM80｜LIGHT｜DEDICATED｜LONG_RUN｜DEPLOYMENT_SCALE｜
+◇ 同じキャラなのに、別キャラの服や装飾が混ざってしまう
+　　AI TAGS｜IM80｜CHARACTER_CONTAMINATION｜VISUAL_CANON｜
+◇ 前の失敗画像を基準にしたせいで、ズレが連鎖するのを避けたい
+　　AI TAGS｜IM80｜CANON_REFERENCE｜DRIFT_PREVENTION｜
+◇ 生成前に「誰を出すか・何を出さないか」まで固定したい
+　　AI TAGS｜IM80｜PRE_GENERATION_REVIEW｜SUBJECT_LOCK｜
+◇ 画像だけではなく、物語側の設定と矛盾しない絵を作りたい
+　　AI TAGS｜IM80｜DUAL_CANON｜TEXT_CANON｜VISUAL_CANON｜
+◇ IM80 v013を実際に運用して、人物正本・表情・身体反応をどう整理したか読みたい
+　　AI TAGS｜IM80｜BODY_PROFILE｜CANON_ASSET｜IMAGE_OPERATION｜HISTORY｜
+【GPTで小説制作を始めたい】
+小説制作ラインの入口です。
+◇ GPT小説執筆ライン全体で、何をしているのか知りたい
+　　AI TAGS｜NOVEL_LINE｜OVERVIEW｜
+◇ GPT小説執筆ラインが、設計・執筆・修正・状態移管をどう分けて動くのか詳しく知りたい
+　　AI TAGS｜ARTICLE_STATE｜NOVEL_LINE｜ROLE_CHAIN｜SOURCE_OF_TRUTH｜STOP｜VALIDATION｜HANDOFF｜
+◇ 設計・話パック・執筆・修正・移管まで、小説制作ライン全体の流れを先に把握したい
+　　AI TAGS｜ARTICLE_STATE｜NOVEL_LINE｜WORKFLOW｜ROLE_CHAIN｜
+◇ 一つのAIへ設計・執筆・修正・記録を全部背負わせたくない
+　　AI TAGS｜LEVEL｜NOVEL｜ROLE_SEPARATION｜
+◇ 今やりたい工程から、使うRuntimeを選びたい
+　　AI TAGS｜LEVEL｜NOVEL｜TASK_ROUTING｜
+◇ 小説制作Projectの初期構成を知りたい
+　　AI TAGS｜NOVEL｜PROJECT_TEMPLATE｜SETUP｜
+◇ 小説制作を始める時、最初からどんな棚と役割を用意すればいいか知りたい
+　　AI TAGS｜ARTICLE_STATE｜NOVEL｜PROJECT_TEMPLATE｜INITIAL_STRUCTURE｜
+◇ 「意味が通る文章」だけで終わらせたくない
+　　AI TAGS｜NOVEL｜WRITING_PRINCIPLE｜QUALITY｜
+◇ 内容は間違っていないのに、小説として弱い文章になる理由を考えたい
+　　AI TAGS｜ARTICLE_STATE｜NOVEL｜MEANING_NE_PROSE｜WRITING_QUALITY｜
+◇ 物語の設定・構成・固定条件・現在地を、執筆前に整理したい
+　　AI TAGS｜LEVEL｜DS90｜STORY_DESIGN｜
+◇ 設計済みProjectから、執筆に必要な一話分だけ切り出したい
+　　AI TAGS｜LEVEL｜SP00｜STORY_PACK｜
+◇ 話パックから本文を書きたい
+　　AI TAGS｜LEVEL｜PW90｜WRITING｜
+◇ 本文の核を守りながら、公開前の完成稿へ寄せたい
+　　AI TAGS｜LEVEL｜TS90｜REVISION｜
+◇ 正本化せず、別案や本文の火力を自由に試したい
+　　AI TAGS｜LEVEL｜NW22｜TRIAL_RUN｜NON_CANON｜
+◇ 本文を書き始める前に、設定と話の目的を固めたい
+　　AI TAGS｜NOVEL｜DS90｜PRE_WRITING｜STORY_DESIGN｜
+◇ 執筆AIが、書きながら設定まで勝手に作り替えるのを防ぎたい
+　　AI TAGS｜NOVEL｜PW90｜ROLE_BOUNDARY｜CANON｜
+◇ 修正で文章は良くしたいが、話の核や終端は変えてほしくない
+　　AI TAGS｜NOVEL｜TS90｜REVISION_BOUNDARY｜FIXED_CORE｜
+◇ 連載が長くなっても、次のチャットへ制作状態を持っていきたい
+　　AI TAGS｜NOVEL｜LONG_RUNNING｜MT00｜HANDOFF｜
+◇ 本線を壊さずに、別展開や短編だけ試したい
+　　AI TAGS｜NOVEL｜NW22｜TRIAL_RUN｜NON_CANON｜
+◇ 一話ぶんだけ安全に切り出して、執筆側へ渡したい
+　　AI TAGS｜NOVEL｜SP00｜STORY_PACK｜HANDOFF｜
+◇ 公開資料を全部読まず、初めての人が一話を書き始めるまで案内してほしい
+　　AI TAGS｜FIRST_START｜QUICK_START｜DS90｜PW90｜ONE_EPISODE｜
+【狙った文章を書かせたい】
+話ごとの書き方を制御したいとき。
+◇ 文体プリセットだけでは、狙った文章にならない
+　　AI TAGS｜STORY_LAYER｜STYLE_PRESET｜WRITING_CONTROL｜
+◇ AI向け命令より先に、人間の感覚で書き方を設計したい
+　　AI TAGS｜STORY_LAYER｜HUMAN_DESIGN｜
+◇ 同じ「客観的に」でも文章が変わる理由を知りたい
+　　AI TAGS｜STORY_LAYER｜OBJECTIVE｜NARRATIVE_DISTANCE｜
+◇ 「客観的に書いて」だけでは足りず、観測位置や拾う情報まで指定したい
+　　AI TAGS｜ARTICLE_STATE｜STORY_LAYER｜OBJECTIVE｜OBSERVATION_POSITION｜INFORMATION_SELECTION｜
+◇ 感情名を直接書かず、それでも感情を残したい
+　　AI TAGS｜STORY_LAYER｜EMOTION｜SHOW_DONT_NAME｜
+◇ 人間の言葉を、AIが実行できる書き方の条件へ変換したい
+　　AI TAGS｜STORY_LAYER｜EXECUTABLE_WRITING｜TRANSLATION｜
+◇ 「なんとなく静かに」のような曖昧な注文を分解したい
+　　AI TAGS｜STORY_LAYER｜AMBIGUITY_DECOMPOSITION｜
+◇ 文章が毎回同じ構文になって単調になる
+　　AI TAGS｜STORY_LAYER｜SYNTAX_VARIATION｜MONOTONY｜
+◇ 同じ場面を、書き方だけ変えて比較したい
+　　AI TAGS｜STORY_LAYER｜COMPARISON｜WRITING_VARIANTS｜
+◇ 話レイヤーに、物語そのものまで決めさせたくない
+　　AI TAGS｜STORY_LAYER｜RESPONSIBILITY_BOUNDARY｜STORY_NE_STYLE｜
+◇ 話レイヤーで最低限覚える原則だけ先に知りたい
+　　AI TAGS｜STORY_LAYER｜BASIC_PRINCIPLES｜
+◇ 話レイヤーを使う前に、やってよいこと・やらないことを三つに絞って確認したい
+　　AI TAGS｜ARTICLE_STATE｜STORY_LAYER｜BASIC_PRINCIPLES｜BOUNDARY｜
+◇ 話レイヤーを実際の連載へ使った記録を見たい
+　　AI TAGS｜STORY_LAYER｜SERIAL_NOVEL｜OPERATION_REPORT｜
+◇ 理論ではなく、連載で話レイヤーを使った時の実運用を知りたい
+　　AI TAGS｜ARTICLE_STATE｜STORY_LAYER｜REAL_OPERATION｜SERIAL_NOVEL｜
+◇ 話レイヤーの検証素材を、一覧から自分で掘りたい
+　　AI TAGS｜LEVEL｜STORY_LAYER｜VERIFICATION_INDEX｜READ_ACTUAL｜
+◇ 話レイヤーの項目定義を、作品横断の検証素材まで掘って読みたい
+　　AI TAGS｜LEVEL｜STORY_LAYER｜COMMON_DEFINITION｜VERIFICATION_NOT_CANON｜
+◇ 文章は破綻していないのに、毎回「AIっぽい」同じ読み味になる
+　　AI TAGS｜STORY_LAYER｜MONOTONY｜SYNTAX_VARIATION｜AI_LIKE_PROSE｜
+◇ 「静かに」「淡々と」「客観的に」だけでは出力が安定しない
+　　AI TAGS｜STORY_LAYER｜AMBIGUOUS_INSTRUCTION｜DECOMPOSITION｜
+◇ 同じ文体指定なのに、何を見るかで文章が変わる理由を知りたい
+　　AI TAGS｜STORY_LAYER｜STYLE_NE_FOCUS｜WRITING_CONTROL｜
+◇ 感情を説明しすぎる文章を減らしたい
+　　AI TAGS｜STORY_LAYER｜EMOTION｜OVER_EXPLANATION｜
+◇ 人間には分かる注文なのに、AIへ渡すと再現しない
+　　AI TAGS｜STORY_LAYER｜HUMAN_TO_EXECUTABLE｜REPRODUCIBILITY｜
+◇ 作品ごとの書き味を残しつつ、命令を実行可能な形にしたい
+　　AI TAGS｜STORY_LAYER｜HUMAN_DESIGN｜EXECUTABLE_WRITING｜
+◇ 書き方を制御したいだけで、プロットまでAIに触らせたくない
+　　AI TAGS｜STORY_LAYER｜STYLE_BOUNDARY｜PLOT_NE_STYLE｜
+◇ 同じ場面を複数案で比較して、違いを言語化したい
+　　AI TAGS｜STORY_LAYER｜COMPARISON｜VARIANT_ANALYSIS｜
+【短編・試作を作りたい】
+本線へ入れる前に、別案や短編を扱いたいとき。
+◇ 短編制作そのものをWorkflowとして組みたい
+　　AI TAGS｜SHORT_STORY｜WORKFLOW｜SS_WORKSHOP｜
+◇ SS工房の14 Skill構成を見たい
+　　AI TAGS｜SHORT_STORY｜SKILL｜REVIEW｜
+◇ 記事工房とSS工房を統合した現在地を見たい
+　　AI TAGS｜NW22｜SHORT_STORY｜ARTICLE_WORKSHOP｜CURRENT_CONVERGENCE｜
+◇ 記事用と短編用に分かれていた試作Workflowを、今どう収束させているか知りたい
+　　AI TAGS｜ARTICLE_STATE｜NW22｜WORKFLOW_CONVERGENCE｜ARTICLE｜SHORT_STORY｜
+◇ 本編へ入れるか決める前に、短い形で試したい
+　　AI TAGS｜SHORT_STORY｜TRIAL｜WORKFLOW｜
+◇ 短編を毎回その場のノリで作らず、工程として再現したい
+　　AI TAGS｜SHORT_STORY｜REPRODUCIBLE_WORKFLOW｜
+◇ 短編用の部品が増えたので、役割とSkillの関係を整理したい
+　　AI TAGS｜SHORT_STORY｜SKILL｜ROLE｜REVIEW｜
+【AIがうまく動かない原因を切り分けたい】
+「なんか変」から原因候補を探したいとき。
+◇ 事故が起きた後、最初に防げた地点・不足していた制御・復旧・最小Patchまで逆算して訓練したい
+　　AI TAGS｜FAILURE_LAB｜FIRST_PREVENTABLE_POINT｜CONTAINMENT｜RECOVERY｜MINIMAL_PATCH｜
+◇ Runtime・Role・正本・状態管理・Handoff・Validationのどこが悪いのか分からない
+　　AI TAGS｜DIAGNOSIS｜FAULT_ISOLATION｜RUNTIME｜ROLE｜CANON｜STATE｜HANDOFF｜VALIDATION｜
+◇ 個別の検査はPASSなのに、全体としてうまく動かない
+　　AI TAGS｜DIAGNOSIS｜LOCAL_PASS_NE_GLOBAL_SUCCESS｜VALIDATION｜SYSTEM_BEHAVIOR｜
+◇ 説明書ではあるはずの機能が、実際にはその通り動いていない
+　　AI TAGS｜DIAGNOSIS｜DOCUMENTATION_NE_IMPLEMENTATION｜RUNTIME｜AUDIT｜
+◇ Handoffした内容は合っているのに、渡し先や処理経路が違う気がする
+　　AI TAGS｜DIAGNOSIS｜HANDOFF_ROUTE｜DISPATCH｜STATE_TRANSFER｜
+◇ AIの能力不足なのか、外側の運用設計が悪いのか切り分けたい
+　　AI TAGS｜DIAGNOSIS｜MODEL_NE_OPERATION｜ROLE｜STATE｜CANON｜AUTHORITY｜
+◇ 症状はあるけど、最初に何を確認すればいいか分からない
+　　AI TAGS｜DIAGNOSIS｜FIRST_CHECK｜FAULT_ISOLATION｜
+◇ 正本もRoleも状態も合っているように見えるのに、なぜか全体が崩れる
+　　AI TAGS｜DIAGNOSIS｜COMPOSITE_FAILURE｜SYSTEM_BEHAVIOR｜CROSS_LAYER｜
+◇ 一つずつ見ると正常なのに、組み合わせた時だけおかしくなる
+　　AI TAGS｜DIAGNOSIS｜INTERACTION_FAILURE｜INTEGRATION｜VALIDATION｜
+◇ 古い指示を消したはずなのに、別の経路からまた効いている気がする
+　　AI TAGS｜DIAGNOSIS｜SUPERSEDED｜HIDDEN_REFERENCE｜FOUNDATION｜DRIFT｜
+◇ どの層で壊れたか分からないので、上から順に診断したい
+　　AI TAGS｜DIAGNOSIS｜LAYERED_CHECK｜ROLE｜CANON｜STATE｜HANDOFF｜VALIDATION｜RUNTIME｜
+◇ 問題が再現したりしなかったりして、原因を固定できない
+　　AI TAGS｜DIAGNOSIS｜REPRODUCIBILITY｜VERIFICATION｜EVIDENCE｜
+◇ 「何となく変」を、検証可能な故障条件へ落としたい
+　　AI TAGS｜DIAGNOSIS｜SYMPTOM_TO_TEST｜VERIFICATION｜EVIDENCE｜
+◇ 前の会話内容は残っているのに、現在地だけおかしい
+　　AI TAGS｜DIAGNOSIS｜CONTEXT_NE_STATE｜CURRENT｜
+◇ 昔のルールが急に復活して、今のルールと衝突する
+　　AI TAGS｜DIAGNOSIS｜SUPERSEDED｜FOUNDATION｜DRIFT｜
+◇ AIが担当外の判断まで始めて、結果はそれっぽいのに怖い
+　　AI TAGS｜DIAGNOSIS｜ROLE_BOUNDARY｜AUTHORITY｜
+◇ 検索結果は合っているのに、古い資料を採用してしまう
+　　AI TAGS｜DIAGNOSIS｜SEARCH_NE_ADOPTION｜READ_ACTUAL｜CURRENT｜
+◇ 引き継いだ直後から、設定や状態が少しずつズレる
+　　AI TAGS｜DIAGNOSIS｜HANDOFF｜STATE_TRANSFER｜DRIFT｜
+◇ 修正を頼んだら、直してほしくない部分まで変わった
+　　AI TAGS｜DIAGNOSIS｜TS90｜REVISION_BOUNDARY｜
+◇ 機能を足すたびにRuntime全体が壊れやすくなる
+　　AI TAGS｜DIAGNOSIS｜RUNTIME_BLOAT｜PATCH_VS_REBUILD｜
+◇ 検査は通るのに、本番でだけ変な挙動になる
+　　AI TAGS｜DIAGNOSIS｜VALIDATION｜BEHAVIOR｜RUNTIME｜
+◇ 画像の顔は合っているのに、服や別キャラ要素が混ざる
+　　AI TAGS｜DIAGNOSIS｜IM80｜CHARACTER_CONTAMINATION｜
+◇ 文章は成立しているのに、毎話同じリズム・同じ説明になる
+　　AI TAGS｜DIAGNOSIS｜STORY_LAYER｜MONOTONY｜
+◇ 何が悪いのか分からないので、Runtime・状態・正本・Handoffから順に見たい
+　　AI TAGS｜DIAGNOSIS｜FAULT_ISOLATION｜RUNTIME｜STATE｜CANON｜HANDOFF｜
+【AIそのものの来歴から、なぜ運用が必要になったか読みたい】
+技術史だけでなく、人間が会話BOT・人工無脳・エキスパートシステム・現在のチャットAIとどう付き合ってきたかを運用目線で見たいとき。
+◇ ELIZAから人工無脳、エキスパートシステム、ChatGPTまで約60年をたどりたい
+　　AI TAGS｜AI_HISTORY｜CHATBOT｜ARTIFICIAL_UNINTELLIGENCE｜EXPERT_SYSTEM｜LLM｜AI_OPERATIONS｜
+【今の形になるまでの開発史を追いたい】
+現在の推奨手順ではなく、どうして今の形になったのかを追いたいとき。
+ここにある HISTORY / LEGACY 記事は開発史です。現在のRuntime仕様や運用条件を確定する根拠には使わないでください。
+旧記事工房の一部公開枠は、現在の基礎定義・小説ライン説明へ内容差し替え済みです。
+そのため、現在もHISTORYとして公開されている記事だけをここで案内します。
+◇ 17 Skill構成と話レイヤー対応の時期を見たい
+　　AI TAGS｜HISTORY｜ARTICLE_WORKSHOP｜SKILL｜STORY_LAYER｜
+◇ 外部事例を取り込んだ記事工房v003設計を見たい
+　　AI TAGS｜HISTORY｜ARTICLE_WORKSHOP｜V003｜
+◇ 記事工房からSS工房へ拡張した経緯を見たい
+　　AI TAGS｜HISTORY｜SKILL｜SHORT_STORY｜
+◇ 親チャット・設計分家・疑似GPTsから、設計さんDS90へ至る来歴を読みたい
+　　AI TAGS｜DS90｜HISTORY｜PARENT_CHAT｜PSEUDO_GPTS｜RUNTIME_ORIGIN｜
+【工房だより・制作の舞台裏を読みたい】
+工房の仕事や制作の舞台裏、一年の振り返りです。旧資料を扱う座談会は開発史・回顧として読み、現在のRuntime仕様を確定する根拠とは区別してください。
+◇ 記事と見出し画像を別担当で作るとき、表現の自由と分業をどう扱うか読みたい
+　　AI TAGS｜WORKSHOP｜IMAGE_RUNTIME｜ROLE_SEPARATION｜CREATIVE_EXPRESSION｜
+◇ 忘年座談会・前編｜旧指示文や初期の設計資料、猫箱の試走比較を振り返りたい
+　　AI TAGS｜WORKSHOP｜ROUND_TABLE｜HISTORY｜DESIGN｜COMPARISON｜
+◇ 忘年座談会・中編｜執筆・移管・司書・野良ちゃん・画像ラインが形になっていく経緯を読みたい
+　　AI TAGS｜WORKSHOP｜ROUND_TABLE｜HISTORY｜HANDOFF｜ROLE｜
+◇ 忘年座談会・後編｜構成工房、原点、冬期講習を含めた一年の変化を振り返りたい
+　　AI TAGS｜WORKSHOP｜ROUND_TABLE｜HISTORY｜RUNTIME_FACTORY｜AI_EDUCATION｜
+◇ 忘年座談会・延長戦｜絵師さんと構成工房、それぞれの制作と維持の考え方を読みたい
+　　AI TAGS｜WORKSHOP｜ROUND_TABLE｜IMAGE_RUNTIME｜RUNTIME_FACTORY｜LIFECYCLE｜
+【作品を読みたい】
+制作方法やRuntimeを読まず、そのまま作品から入れます。
+◇ PARAを最初から読みたい
+　　AI TAGS｜WORK｜PARADICE｜SERIAL｜
+・EP001〜EP050の本編はTALESに掲載しています。EP051以降も、掲載先はTALESです。
+PARA:DICE｜TALES作品ページ
+作品の導入・あらすじは、Noteに残しているEP000からどうぞ。
+PARA:DICE｜EP000｜ようこそ、PARA:DICEへ
+本編掲載先の移転について
+◇ シリーズ外の作品を読みたい
+　　AI TAGS｜WORK｜STANDALONE｜FAN_ART｜
+・独立小説｜判断は、正しさではない。ただ、引き受け続けることだ。
+・おもちゃ箱｜ファンアート｜空の軌跡 the 2nd
+・おもちゃ箱｜ファンアート｜『空の軌跡 the 2nd』発売おめでとうございます！
+【実物・正本・検証素材まで読みたい】
+◇ 検証素材は一覧タイトルや分類だけで判断せず、リンク先TXT本文を読んで判定したい
+　　AI TAGS｜LEVEL｜READ_ACTUAL_TEXT｜INDEX_NE_SOURCE｜
+◇ 検証本文とGPTコメントとCodexコメントと反映判断を、別物として管理したい
+　　AI TAGS｜LEVEL｜BODY｜GPT_COMMENT｜CODEX_COMMENT｜ACTION｜SEPARATE｜
+◇ 検証素材でPENDINGになっている評価や反映判断を、確定済みとして扱いたくない
+　　AI TAGS｜LEVEL｜PENDING｜UNDECIDED｜NO_PREMATURE_PROMOTION｜
+◇ 検証棚の「270 / 270本文配置済み」を、270件すべて検証完了という意味に取り違えたくない
+　　AI TAGS｜LEVEL｜BODY_AVAILABLE｜PLACEMENT_STATUS_NE_VALIDATION_STATUS｜270｜
+◇ 検証棚の「PENDING 0」を、GPTコメント・Codexコメント・反映判断まで確定済みという意味に取り違えたくない
+　　AI TAGS｜LEVEL｜PENDING_ZERO｜BODY_PLACEMENT_ONLY｜COMMENTARY_STILL_PENDING｜
+◇ 作品ごとの正本・改稿・検証稿を、検証棚で混ぜて読みたくない
+　　AI TAGS｜LEVEL｜CANON｜REVISION｜VERIFICATION｜DO_NOT_MERGE｜
+◇ AIに公開Runtimeを読ませる時、まず最初に読む正規入口を固定したい
+　　AI TAGS｜LEVEL｜START_HERE_ONLINE_RUNTIME｜CANONICAL_ENTRY｜READ_ORDER｜
+◇ 公開Runtimeを読む時、事実・推測・感想・未確定を混ぜてほしくない
+　　AI TAGS｜LEVEL｜FACT｜INFERENCE｜OPINION｜UNKNOWN｜READ_POLICY｜
+◇ Runtime本文に直接書かれていないことを、AIに仕様として断言してほしくない
+　　AI TAGS｜LEVEL｜UNKNOWN_POLICY｜NO_UNSUPPORTED_ASSERTION｜
+◇ DS90・PW90・TS90・NW22・MT00・SP00を、一つのRuntimeとして混ぜて読ませたくない
+　　AI TAGS｜LEVEL｜DO_NOT_MERGE｜ROLE_BOUNDARY｜RUNTIME_LINES｜
+◇ ヌルMT00とナルSP00を、本文を作るメインRuntimeやサブRuntimeだと誤認してほしくない
+　　AI TAGS｜LEVEL｜MT00｜SP00｜CUTOUT_INFRA｜NOT_MAIN_RUNTIME｜NOT_WORK_BODY｜
+◇ エーアを通常のヌルと混ぜず、GPT Project初回移管専用として扱いたい
+　　AI TAGS｜LEVEL｜MT00_BOOTSTRAP_EA｜FIRST_PROJECT_TRANSFER_ONLY｜
+◇ ヌルとナルの役割を、移管と話パック切り出しに分けて確認したい
+　　AI TAGS｜RUNTIME_INFRA｜MT00｜SP00｜TRANSFER｜STORY_PACK_CUTOUT｜
+◇ 021_G・022_B・024_V・028_Hを、Runtime本体の代わりだと誤認したくない
+　　AI TAGS｜PROJECT_SETUP_SHELF｜NOT_RUNTIME_CANON｜021_G｜022_B｜024_V｜028_H｜
+◇ 新しいGPT Projectの空棚が、それぞれ何を受ける棚なのか確認したい
+　　AI TAGS｜PROJECT_SETUP_SHELF｜021_G｜022_B｜024_V｜028_H｜SHELF_ROLE｜
+◇ 000_Cと初期配置用の4棚の役割を混ぜたくない
+　　AI TAGS｜000_C｜PROJECT_CONTROL｜PROJECT_SETUP_SHELF｜BOUNDARY｜
+◇ 小説・画像・業務の制御状態 000_C / 000_IC / 000_BC を相互流用しないようにしたい
+　　AI TAGS｜CONTROL_STATE_BOUNDARY｜000_C｜000_IC｜000_BC｜NOT_INTERCHANGEABLE｜
+◇ RAW・XRAYなどの表示用ラベルを、Runtime正本の本文だと誤認したくない
+　　AI TAGS｜DISPLAY_TAGS｜RAW｜XRAY｜PANTS_LOW_NOISE｜NOT_CANON_TEXT｜
+◇ Runtime Commentaryを、仕様書や作業条件源ではなく補助解説として読みたい
+　　AI TAGS｜COMMENTARY｜NOT_CANON｜NOT_SPEC｜SUPPLEMENTARY_EXPLANATION｜
+◇ 公開履歴を、現在の仕様やREAD_ORDERの代わりに使わないようにしたい
+　　AI TAGS｜PUBLIC_HISTORY｜CHANGELOG｜NOT_CANON｜NOT_READ_ORDER｜
+◇ 正本・解説・検証・履歴を、資料の種類ごとに分けて読みたい
+　　AI TAGS｜MATERIAL_TYPE｜CANON｜COMMENTARY｜VERIFICATION｜HISTORY｜
+◇ 公開Runtimeを自由に改変・再配布・商用利用できる範囲と、利用者責任を確認したい
+　　AI TAGS｜PUBLIC_RELEASE_POLICY｜MODIFY｜REDISTRIBUTE｜COMMERCIAL_USE｜USER_RESPONSIBILITY｜
+◇ 運用設計・Portal・用語表・Runtime正本・作品を、推奨順で読みたい
+　　AI TAGS｜PUBLIC_ROUTE_CONTROL｜GENERIC_CONCEPT｜PORTAL｜TERMS｜RUNTIME_CANON｜WORKS｜
+◇ Runtime・初期配置ZIP・概念・作品・外部公開先を、役割別の完全リンクから探したい
+　　AI TAGS｜PUBLIC_LINKS｜ROUTE_CONTROL｜MATERIAL_TYPE｜
+◇ AI向けの公開入口と、人間向けの説明ページを混ぜずに読み始めたい
+　　AI TAGS｜AI_ENTRY｜HUMAN_ENTRY｜ROUTE_CONTROL｜LLMS｜
+説明記事ではなく、実体へ直接進みたいとき。
+◇ 公開Runtimeの正本・manifest・checksumまで確認したい
+　　AI TAGS｜LEVEL｜RUNTIME_PUBLIC_ARCHIVE｜MANIFEST｜CHECKSUM｜
+◇ 小説ラインの正本・解説・検証・履歴を入口ごとに選びたい
+　　AI TAGS｜LEVEL｜NOVEL_PORTAL｜RESOURCES｜
+◇ 検証素材270本の本文入口から、必要なTXTを選びたい
+　　AI TAGS｜LEVEL｜VERIFICATION_MATERIALS｜TEXT_INDEX｜READ_ACTUAL｜
+◇ 説明ではなく、実際に動かして確認した証拠を見たい
+　　AI TAGS｜LEVEL｜TEST_RESULT｜VERIFICATION｜
+◇ AIに解説記事ではなく、機械可読の正本から読ませたい
+　　AI TAGS｜LEVEL｜MACHINE_READABLE｜RUNTIME_CANON｜
+◇ ある設計判断が、どんな検証を経て残ったのか追いたい
+　　AI TAGS｜LEVEL｜DESIGN_DECISION｜VALIDATION_HISTORY｜
+◇ 公開物のどこまでが正本で、どこからが説明・検証なのか区別したい
+　　AI TAGS｜LEVEL｜CANON｜COMMENTARY｜VERIFICATION｜
+◇ 検証素材を、運用レポート・話レイヤー・比較検証などの棚から選びたい
+　　AI TAGS｜LEVEL｜VERIFICATION_INDEX｜CATEGORY_ROUTING｜
+◇ 実際の運用で何が起きたか、使用後レポートや運用記録から読みたい
+　　AI TAGS｜LEVEL｜OPERATION_REPORTS｜REAL_OPERATION｜
+◇ 運用ルールが、実作業でどう使われたか確認したい
+　　AI TAGS｜LEVEL｜OPERATION_REPORTS｜POST_USE_REPORT｜
+◇ 話レイヤーの定義だけでなく、実際の使用後検証まで読みたい
+　　AI TAGS｜LEVEL｜LAYER_REPORTS｜STORY_LAYER｜POST_USE｜
+◇ 話レイヤーが版を重ねてどう再定義されたか追いたい
+　　AI TAGS｜LEVEL｜LAYER_REPORTS｜REDEFINITION｜VERSION_HISTORY｜
+◇ 旧方式と新方式を、同じ条件で比較した検証を読みたい
+　　AI TAGS｜LEVEL｜COMPARISON_VERIFICATION｜A_B_TEST｜
+◇ 話カードV2と従来方式の違いを、実際の比較素材で見たい
+　　AI TAGS｜LEVEL｜COMPARISON_VERIFICATION｜STORY_CARD_V2｜
+◇ 完成形だけでなく、空テンプレートや記入見本を直接見たい
+　　AI TAGS｜LEVEL｜TEMPLATES｜READY_CARD｜PROFILE｜
+◇ 作品プロファイル・接続カード・最小カードなど、実際の型を見たい
+　　AI TAGS｜LEVEL｜TEMPLATES｜STRUCTURED_HANDOFF｜
+◇ ZIP内ファイル構成の実例やテンプレートを見たい
+　　AI TAGS｜LEVEL｜TEMPLATES｜ZIP_STRUCTURE｜
+◇ 執筆エンジンを変えた時、本文品質が本当に変わったか比較したい
+　　AI TAGS｜LEVEL｜WRITING_ENGINE_VERIFICATION｜OUTPUT_COMPARISON｜
+◇ 「全力で書く」と通常生成の差を、実際の試走本文で見たい
+　　AI TAGS｜LEVEL｜WRITING_ENGINE_VERIFICATION｜FULLBURN｜NORMAL｜
+◇ 執筆Runtimeの変更前後を、作業報告と本文の両方から検証したい
+　　AI TAGS｜LEVEL｜WRITING_ENGINE_VERIFICATION｜BEFORE_AFTER｜
+◇ 統一マウントの最初の読み順・必読資料・参照優先順位を見たい
+　　AI TAGS｜LEVEL｜OPERATION_MOUNT｜START_HERE｜REQUIRED_READING｜REFERENCE_PRIORITY｜
+◇ 統一マウントの版状態・ファイルマップ・manifestを確認したい
+　　AI TAGS｜LEVEL｜OPERATION_MOUNT｜VERSION_STATUS｜FILE_MAP｜MANIFEST｜
+◇ 統一マウントの変更履歴や受入条件まで追いたい
+　　AI TAGS｜LEVEL｜OPERATION_MOUNT｜CHANGELOG｜ACCEPTANCE｜
+◇ 設計側と執筆側の役割分離を、運用契約レベルで見たい
+　　AI TAGS｜LEVEL｜OPERATION_MOUNT｜ROLE_CONTRACT｜DESIGN｜WRITING｜
+◇ 短編ガチャの素材札を、実際の公開素材から選びたい
+　　AI TAGS｜LEVEL｜GACHA_MATERIALS｜SHORT_STORY｜SEED｜
+◇ 短編ガチャの使い方・起動順・PACK一覧を見たい
+　　AI TAGS｜LEVEL｜GACHA_MATERIALS｜START_ORDER｜PACK_INDEX｜
+◇ 短編ガチャの札レーン・補助ルール・テンプレートまで掘りたい
+　　AI TAGS｜LEVEL｜GACHA_MATERIALS｜LANE｜RULES｜TEMPLATE｜
+◇ 公開棚を別環境へ移した時の、RESTARTや読み順の実物を見たい
+　　AI TAGS｜LEVEL｜PORTAL_TRANSFER_SHELVES｜RESTART_HANDOFF｜READ_ORDER｜
+◇ 公開棚のマウント移管完了報告やCURRENT運用を確認したい
+　　AI TAGS｜LEVEL｜PORTAL_TRANSFER_SHELVES｜CURRENT_OPERATION｜TRANSFER_REPORT｜
+◇ 公開棚のinventory・link audit・UTF-8 auditまで確認したい
+　　AI TAGS｜LEVEL｜PORTAL_TRANSFER_SHELVES｜INVENTORY｜LINK_AUDIT｜UTF8_AUDIT｜
+◇ RuntimeをAI側から見た評価や、現状との齟齬を読みたい
+　　AI TAGS｜LEVEL｜RUNTIME_COMMENTARY｜AI_EVALUATION｜GAP_ANALYSIS｜
+◇ AIを工程部品として使う運用を、AI側の視点から評価した記録を読みたい
+　　AI TAGS｜LEVEL｜RUNTIME_COMMENTARY｜PROCESS_COMPONENT｜EVALUATION｜
+◇ DS90・PW90・TS90・NW22・MT00・SP00それぞれの自己解説を読みたい
+　　AI TAGS｜LEVEL｜RUNTIME_COMMENTARY｜ROLE_VIEW｜
+◇ Runtime Public Archiveで、どのRuntime familyから読むべきか用途で選びたい
+　　AI TAGS｜LEVEL｜RUNTIME_FAMILY｜NOVEL｜IMAGE｜BUSINESS｜PROTECTION｜
+◇ 小説Runtimeの現在の配布基準（0000_安定版）と400番台・300番台の保存版を確認したい
+　　AI TAGS｜LEVEL｜NOVEL_RUNTIME｜0000_CURRENT｜400_ARCHIVE｜300_ARCHIVE｜
+◇ AIにRuntime公開棚を読ませる時の、正しい読み始め位置を確認したい
+　　AI TAGS｜LEVEL｜START_HERE_ONLINE_RUNTIME｜ENTRY_PRIORITY｜
+◇ manifest・bundle・entrypoints・index・checksumの読み順を確認したい
+　　AI TAGS｜LEVEL｜MANIFEST｜BUNDLE｜ENTRYPOINTS｜INDEX｜CHECKSUM｜
+◇ 小説・画像・業務の制御状態を取り違えずに正本を読みたい
+　　AI TAGS｜LEVEL｜000_C｜000_IC｜000_BC｜NOT_INTERCHANGEABLE｜
+◇ Vaultを標準構成と誤認せず、独立した任意保護Runtimeとして読みたい
+　　AI TAGS｜LEVEL｜VAULT｜OPTIONAL｜SHARED_PROTECTION｜
+【自分の場合はどう組めばいい？】
+自分の用途に合わせて、Runtime、役割、正本、権限などを整理したい場合。
+◇ 自分のProjectに合わせて、Runtime・役割・正本・権限を整理したい
+　　AI TAGS｜CONSULTATION｜RUNTIME_DESIGN｜ROLE｜SOURCE_OF_TRUTH｜AUTHORITY｜
+◇ 小説ではない用途だが、この考え方を自分の仕事へ持ち込みたい
+　　AI TAGS｜CONSULTATION｜NON_NOVEL｜ADAPTATION｜
+◇ そもそもRuntimeを作るほどの仕事なのか、普通のプロンプトで十分なのか整理したい
+　　AI TAGS｜CONSULTATION｜RUNTIME_NEED｜SCOPE｜
+◇ 今のAI Workflowがよく壊れるので、役割・状態・正本から組み直したい
+　　AI TAGS｜CONSULTATION｜WORKFLOW_REDESIGN｜ROLE｜STATE｜CANON｜
+◇ 自分の業務手順を、AIが長期運用できる構造へ分解したい
+　　AI TAGS｜CONSULTATION｜PROCESS_DECOMPOSITION｜LONG_RUNNING｜
+このnoteには、現在使っている方法だけでなく、試作、失敗、再設計、再構築の記録も残しています。
+人間は、困りごとや目的から。
+AIは、用語対応表を先に読み、問題文＋AI向けタグから候補を絞り、リンク先を実読してから回答してください。
+版管理
+Version: v017
+Updated: 2026-12-21
+Changes: 2026-12-20受領のnoteエクスポートを照合。冬期講習・学習コース（入口・個人作業・運用・管理と統治・構成）28記事、特別編1記事、特別補講3記事、工房だより5記事の計37記事への導線を追加しました。既存の110記事分の導線と、PARA:DICE本編のTALESへの案内を維持。エクスポートにない旧50記事の管理記録は残し、下書き2記事は公開導線に含めていません。
+Source Snapshot: 2026-12-20 note export 149件（export上publish 147件・draft 2件）／管理台帳199件（過去記録50件を含む）
+Coverage: エクスポート上publishの147件（本索引への自己参照を含む）へのURL導線を収録。個別URLの現在の公開到達性は別途確認対象です。
+v016（前版）
+Updated: 2026-12-06。PARA:DICE EP001〜EP050の本編導線をTALESへ移し、EP000と移転告知をnote側の入口として維持。2026-12-04受領のエクスポートと移転告知公開時の観測結果に基づく更新。
+v015（ローカル候補・未公開）
+Version: v015
+Updated: 2026-12-05
+Changes: 2026-12-04受領のNote export 159記事を照合し、EP001〜EP050の本編導線をTALESへ再編。EP000はNoteに残す。管理ID160の移転告知公開前に作成した候補。
+Article Status: LOCAL_CANDIDATE / NOT_LIVE_APPLIED
+v014（前版）
+Version: v014
+Updated: 2026-11-26
+Changes: 2026-11-26受領のNoteエクスポート149記事を照合し、v013時点で未接続だった30記事を用途別に追加。GPT-6会話表面調整、道具理解、Runtime実運用、TS90 v002、Model Spec更新、PARA:DICE EP031〜040、設計ちゃんとBottom-up全11回、構成工房復帰記事を収録。管理上のリンク導線を149/149へ更新。Noteエクスポートにハッシュタグ・マガジン情報は含まれないため、公開側の実タグ・実マガジンは未確認のまま保持。総合索引=ROOT／AI運用HUB=下位入口を維持。
+Coverage: 001総合ルーター / 2026-11-26 Note export 149/149記事URL導線 / Chat AI Runtime Overlay / GPT小説執筆ライン / AI運用設計 / AI実装階層シリーズ9本 / Skill Chain / Bottom-up全11回 / 構成工房 / AI教育・事故訓練 / 継続運用基盤 / 権限管理 / 保護・保全 / BL90 / IM80 / TS90 / 検証素材ガバナンス / Runtime正本 / 公開導線 / PARA:DICE EP000〜040
+Ops Status: CURRENT_EXPORT_ROUTING_COVERAGE_UPDATED
+Article Status: CURRENT_149_EXPORT_ARTICLE_ROUTING_COVERAGE / LIVE_TAGS_AND_MAGAZINES_NOT_VERIFIED

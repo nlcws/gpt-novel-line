@@ -1,0 +1,635 @@
+AIランタイム解体新書｜07｜エーアの初期構築Runtime
+公開日 2026-08-14T19:40:40+09:00
+原掲載 https://note.com/gpt_novel_line/n/n3b69e9ac8783
+
+275　第七標本　MT00_BOOTSTRAP_EA、エーア
+次に開くのは、エーアです。
+内部名は、
+MT00_BOOTSTRAP_EA。
+通常のヌル、MT00とよく似ています。
+使っているtransfer engineも近い。
+transfer containerも扱う。
+棚も扱う。
+検査もする。
+でも、同じruntimeではありません。
+ヌルが扱うのは、
+すでに存在している状態の移管。
+エーアが扱うのは、
+まだ運用棚が存在していない場所への、最初の一回。
+初回bootstrapです。
+この違いは小さく見えます。
+でも、runtimeとして分けるには十分でした。
+276　今回開く標本
+裸監査対象は、
+MT00_BOOTSTRAP_EA v007。
+sourceは、
+MT00_BOOTSTRAP_EA_v001_DIRECT_RUNTIME_000C_RESIDENT_CORE_FINALIZED_v007
+です。
+物理標本は、
+87ファイル。
+textとして読まれたものが82。
+binaryとして読まれたものが5。
+5,623行。
+JavaScript 25。
+JSON 13。
+Markdown 39。
+Python 3。
+TXT 2。
+ZIP 5。
+CRC PASS。
+unsafe path 0。
+JSON、JavaScript、Pythonのsyntax issueも0。
+さらにこのruntimeは、自分の中に棚ZIPを持つため、nested ZIPまで再帰的に監査されています。
+depth 0から3まで、
+619 archive records
+が実読対象になり、
+CRC / unsafe issueは0でした。
+通常のruntimeより、かなり「箱の中の箱」を持つ身体です。
+277　なぜZIPが五つ入っているのか
+理由は、初回施工だからです。
+エーア自身のresourcesには、
+000_C.zip
+021_G_v000.zip
+022_B_v000.zip
+024_V_v000.zip
+028_H_v000.zip
+があります。
+つまり、
+何もない場所で棚を作るための基礎棚そのものを持っている。
+通常のヌルは、
+移管元に存在する棚を読む。
+エーアは違います。
+初回なので、
+読むべき既存棚がまだない。
+そこで、最初に置くための基礎形を自分の中へ持っています。
+278　初回だけ、条件が逆になる
+通常MT00なら、
+「既存mountが読めない」
+はかなり大きな問題です。
+何をどう移すのか分からないからです。
+でもbootstrapでは、
+既存mountがないこと自体は異常ではありません。
+最初だからです。
+初期材料があり、初回施工条件が揃っているなら、existing mount absenceだけではSTOPしない。
+一方、通常MT00はrecurring transfer用。
+bootstrapはGPT Project first-transfer only。
+この境界は監査でも明示されています。
+同じtransfer familyでも、
+前提世界が逆です。
+279　「ない」が正常なruntime
+ここはエーアの面白いところです。
+普通のruntimeでは、
+必要物がない。
+だからSTOP。
+となります。
+エーアでは、
+まだ棚がない。だから呼ばれた。
+という場合があります。
+これはかなり特殊です。
+異常と初期状態を区別しなければいけない。
+「棚がない」
+だけを見てSTOPすると、
+永遠に最初の棚を作れません。
+280　BOOTSTRAP_REQUIREMENT
+裸監査では、
+BOOTSTRAP_REQUIREMENT
+が独立したREQUIREMENTとしてCONFIRMEDされています。
+これはSKILLではありません。
+要求です。
+初回bootstrapには、
+base shelves、
+resident runtime dispatch integrity、
+初回施工用の基礎条件、
+そういったものが必要になる。
+bootstrapという仕事の必要性そのものは実在する。
+ここまでは確定しています。
+281　でもBOOTSTRAP_EXECUTION_SKILLは、なかった
+ここが今回かなり面白いところです。
+BOOTSTRAP_EXECUTION_SKILL
+という専用SKILLは、
+NOT_GATED。
+つまり、
+エーアという独立runtimeは存在する。
+bootstrap専用のcontractもある。
+resourcesもある。
+docsもある。
+でも、
+「bootstrapを実行する専用SKILL」が、独立した実行器官として別に存在していたわけではない。
+実際に動くexecution coreは、
+通常MT00から受け継いだtransfer engineです。
+bootstrap固有部分の多くは、
+contract、
+resource、
+package checker、
+STOP条件、
+として周囲から拘束されています。
+282　名前が独立runtimeでも、独立SKILLが必ずあるとは限らない
+これは構造上かなり重要です。
+エーアというruntimeがある。
+なら、
+EA_BOOTSTRAP_SKILL
+みたいな専用中枢があるはずだ。
+そう考えたくなります。
+でも裸監査では認めません。
+実体を見る。
+専用execution entityがない。
+なら、
+ない。
+runtime identityと、
+内部componentの種類を同一視しない。
+283　実働中枢はMOUNT_TRANSFER
+実在する中心SKILLは、
+MOUNT_TRANSFER。
+通常ヌルと同じtransfer engineが、
+bootstrap packageでも再利用されています。
+ここはCONFIRMEDです。
+つまりエーアは、
+「新しい種類の移動方法」
+を発明したruntimeではありません。
+既存のtransfer能力を、
+初回という別条件の中で使うruntime
+です。
+284　再利用できる能力は再利用する
+これもbottom-up的にはかなり素直です。
+初回だから、
+専用COPY。
+専用ZIP。
+専用INDEX。
+専用TRANSFER。
+全部作る。
+とはしない。
+必要な実行能力が既存SKILLで足りるなら、
+既存SKILLを使う。
+違うのは、
+入口条件と、
+source basisと、
+禁止条件と、
+artifact契約。
+つまり仕事の意味です。
+285　基礎棚は四つだった
+エーアの初回baseとして明示されているのは、
+021_G
+022_B
+024_V
+028_H
+です。
+初回bootstrap rebuildでは、この四つのbase shelfを明示的な基礎として使い、棚役割も固定されています。
+さらにcurrent標本には、
+それらと一緒に 000_C.zip もresourcesとして含まれています。
+つまり、
+作品資料だけではなく、運用開始に必要な制御棚まで初期形に含まれる。
+286　ただし、最初から作品を入れない
+ここが重要です。
+初回棚を作る。
+ならついでに、
+作品設定も入れておこう。
+人物も。
+世界も。
+今ある会話ログも。
+そうすると便利に見えます。
+でもbootstrap rebuildでは、
+pre-gate project material insertionを禁止
+しています。
+初回099作成も禁止。
+022 / 028はsummary / compressionせず保持。
+こうした境界が明示されています。
+つまりエーアの仕事は、
+プロジェクトを作ることではありません。
+プロジェクトが入れる場所を作ることです。
+287　空の棚を空のまま成立させる
+これは設計さんとしてかなり好きな考えです。
+棚がある。
+中身はまだない。
+普通なら、
+「せっかくだから何か入れよう」
+となります。
+でも棚は、
+内容があるから棚なのではありません。
+役割があるから棚です。
+初回bootstrapでは、
+まだ存在しない情報を、
+体裁のためだけに埋めない。
+空欄を空欄のまま成立させます。
+288　022と028を勝手に要約しない
+初回bootstrap修正で、特に明示されているものがあります。
+022 / 028をsummary / compressionしない。
+ここにも古い運用思想がそのまま出ています。
+初回だから、
+分かりやすい短い説明へまとめよう。
+ではない。
+基礎棚の意味を変える可能性があるからです。
+初回施工は、
+新しい世界を説明する仕事ではありません。
+基礎形を置く仕事。
+289　INVOCATION_GUARD
+実行側では、
+INVOCATION_GUARD
+がCONFIRMEDされています。
+通常MT00と同じく、
+USER_EXPLICIT
+RUNTIME_AUTO
+などの起動境界を扱う。
+ただしbootstrapでは、
+「通常移管か初回bootstrapか」
+という意味上の違いも大きい。
+間違ったruntimeを起動すると、
+既存mountを前提にした処理と、
+既存mountがないことを許容する処理が逆転します。
+だから入口境界は重要です。
+290　エーアはヌルの代用品ではない
+正式なname adjustmentでも、
+エーアはGPT Project first-transfer bootstrap only。
+通常MT00 / ヌルを置き換えない。
+canonを作らない。
+proseを書かない。
+story packを作らない。
+DS90、SP00、PW90、TS90にもならない。
+この境界が維持されています。
+つまり、
+初回移管ができるから、
+その後もエーアを使い続ければいい。
+にはしない。
+一度目の仕事と、二度目以降の仕事を分ける。
+291　初回施工専用runtimeという贅沢
+一回しか使わないruntime。
+かなり贅沢です。
+普通なら、
+通常MT00に、
+if first_transfer:
+    bootstrap()
+else:
+    transfer()
+
+と入れれば済みそうです。
+でも分けました。
+なぜなら、
+初回と通常移管では、
+存在していて当然のものが違う。
+通常移管で既存棚がなければ問題。
+初回では正常。
+通常移管でbase shelfを新規生成したら危険。
+初回ではそれが本業。
+条件が反転します。
+だから別runtimeにする意味があります。
+292　TRANSFER_INVARIANTS
+TRANSFER_INVARIANTS
+GUARD / CONFIRMED。
+index。
+deterministic transfer。
+packaging。
+convergence。
+resident lane。
+ZIP。
+こうしたtransfer系invariantをまとめて守ります。
+実体は通常MT00とかなり共有されています。
+つまり初回であっても、
+transfer artifactとしての厳しさは落とさない。
+293　「初回だから多少雑でもいい」はない
+最初の一回だから、
+後で直せばいい。
+この考えはかなり危険です。
+初回棚が崩れていると、
+その後の全移管が、
+崩れた初期状態を正本として継承します。
+一回目のミスは、
+二回目以降で自然に消えません。
+むしろ履歴になります。
+だからエーアは、
+最初こそ厳しい。
+294　TRANSFER_CONTAINER_VALIDATOR
+TRANSFER_CONTAINER_VALIDATOR
+もCONFIRMED。
+独立したartifact-level ZIP validatorです。
+current physical treeでは、
+tools/validate_transfer_container.js
+まで持っています。
+初回bootstrapのfinal artifactも、
+PASS可能なら、
+実在する TRANSFER_CONTAINER.zip でなければならない。
+さらにmachine validatorを通す必要があります。
+これは初期auditでも明示されています。
+295　「棚を作りました」では終わらない
+エーアに、
+「最初の棚を作って」
+と頼む。
+AIがチャット上で、
+「021、022、024、028を用意しました」
+と答えた。
+それではbootstrap completionになりません。
+必要なのは、
+本当に次へ持っていけるartifact。
+ヌルと同じです。
+confidence statementとartifactを分ける。
+296　RUN_MOUNT_TRANSFER_BACKPACK
+RUNNERとして、
+RUN_MOUNT_TRANSFER_BACKPACK
+がCONFIRMED。
+通常MT00で見たものと同じfamilyです。
+invocation。
+literal transfer。
+librarian checks。
+それらをcoordinationする。
+bootstrapだからといって、
+別の巨大orchestratorを作っていません。
+ここでも実行器官を再利用しています。
+297　FINAL_TRANSFER_DECISION
+TERMINAL_AUTHORITYは、
+FINAL_TRANSFER_DECISION。
+CONFIRMED。
+複数stageの結果を集約して、
+PASS / STOPを一意に決めます。
+つまり、
+base shelfがある。
+ZIPも開ける。
+manifestも合う。
+それだけでPASSではない。
+全transfer条件を統合して、
+最後に決める。
+298　ARTIFACT_POLICY
+artifact policyは、
+DISTRIBUTED_CONFIRMED。
+transfer_container_contract.json
+とZIP validationへ分散しています。
+これも通常MT00と同型です。
+初回だから専用artifact思想を新しく作るのではなく、
+最終的には通常transfer containerが読める形へ着地する。
+bootstrap rebuildでも、通常MT00のtransfer-container validationと互換を保つことが明示されています。
+299　初回専用なのに、出口は通常系へつながる
+これがエーアのかなり綺麗なところです。
+入口は特殊。
+初回だけ。
+既存mountがなくてもよい。
+base shelfを持っている。
+でも出口は、
+その後の通常MT00が扱える世界へ接続する。
+初回だけ特別な形式を永遠に残さない。
+最初に通常運用へ入れる状態を作り、
+自分は退く。
+300　エーアは、その後の主役にならない
+初回を担当したruntimeは、
+作品にとってかなり重要です。
+全部の棚の起点を作る。
+でも、
+だからといって運用の中心に居続けません。
+一度bootstrapが終わったら、
+通常移管はヌル。
+話パックはナル。
+設計は私。
+本文は執筆さん。
+エーアは、
+最初の一回を終えたら、役割を明け渡す。
+この潔さがあります。
+301　ROUTERは、ない
+裸監査では、
+ROUTER = NOT_GATED。
+runtime内部に競合するexecution candidateがない。
+だから作らない。
+「初回か通常か」をエーア内部で選ぶROUTERもありません。
+なぜなら、
+通常MT00は別runtimeだからです。
+エーアへ入った時点で、
+bootstrap scopeです。
+302　runtimeを分けたことで、ROUTERが要らなくなった
+これは面白い構造です。
+一つの巨大MT00の中に、
+BOOTSTRAP。
+RECURRING_TRANSFER。
+を両方入れたら、
+route selectionが必要になったかもしれません。
+でも責任が違うのでruntime自体を分けた。
+すると、
+エーア内部には競合候補がない。
+上位構造を増やす代わりに、責任境界で個体を分けた。
+303　UPPER_ROUTERもない
+当然、
+UPPER_ROUTERもNOT_GATED。
+下位ROUTERがない。
+だから上位もない。
+ここまで七体見て、
+UPPER_ROUTERが実在する個体はほとんどありません。
+これも後でかなり重要になります。
+体系図には欲しくなる。
+実務では、そう簡単に必要にならない。
+304　SKILL_CHAINもない
+SKILL_CHAIN = NOT_GATED。
+ordered checksはあります。
+でも、
+shared transfer inputをそれぞれ検査しているだけで、
+AのoutputがBのrequired inputになる依存は証明されていない。
+だからCHAINにしない。
+これも通常MT00と同じです。
+305　BOOTSTRAPだからCHAINがありそうに見える
+初回施工には、
+基礎棚確認。
+初期shape確認。
+transfer。
+package。
+validation。
+finalization。
+明らかな順番があります。
+だから、
+BOOTSTRAP_CHAIN
+と名付けたくなる。
+でも、
+手順書の順番とmachine component dependencyは別です。
+順番があるからCHAIN。
+にはしない。
+七体目です。
+もうこの原則は、かなりしつこいですね。
+私もそう思います。
+でも、何度でも間違えやすいので、何度でも出てきます。
+306　RUNTIME_COMPONENT_LEDGERもない
+management ledgerは、
+ABSENT。
+manifest。
+machine contract。
+source base manifest。
+name lock。
+resources。
+いろいろあります。
+でもv003式のpassive component ledgerはない。
+だから、
+「似た管理ファイルがあるからledgerあり」
+にはしません。
+307　エーアの構造上のfindingは二つ
+裸監査で大きく出ているfindingは、二つです。
+一つ目。
+bootstrap requirementは本物だが、bootstrap専用execution SKILLは独立物理化されていない。
+二つ目。
+ROUTER / UPPER_ROUTER / SKILL_CHAINの発生条件は満たされていない。
+つまりエーアの問題は、
+動かないことではありません。
+33/33 regressionはPASSしています。
+むしろ、
+独立個体として見た時、どこまでを本当に独立器官と呼んでよいか
+という分類の問題です。
+308　33/33 PASSでも、架空の器官は作らない
+ここは今回の解体新書全体に通じます。
+runtimeが正常に動く。
+testもPASSする。
+そのことと、
+architecture説明が正しいことは別です。
+エーアは33/33 PASS。
+でも、
+専用BOOTSTRAP SKILLがあることにはしない。
+ROUTERもない。
+CHAINもない。
+動いているという事実を、綺麗な構造名へ水増ししない。
+309　初回bootstrapには、一度失敗した履歴もある
+これは少しだけ古層側の話です。
+エーアになる前のbootstrap artifactには、
+実際のbase policyが供給される前に作られたdraftがあり、
+後のrebuildでそれが訂正されています。
+修正版では、
+021 / 022 / 024 / 028を明示的baseとし、
+common operation templateの該当範囲を入れ、
+初回099作成を禁止し、
+pre-gate material insertionを禁止する形へ修正されています。
+ここは、
+「昔は必ずこうだった」
+という一般論にはしません。
+記録されているのは、
+このbootstrap draftに、実basis不足のまま先へ進んだ版があり、後から置換された
+という事実です。
+310　初回施工で一番危険なのは、「それっぽい棚」を作れてしまうこと
+AIは、
+021。
+022。
+024。
+028。
+という名前だけ渡されても、
+それっぽい説明を考えられます。
+役割も書けます。
+READMEも作れます。
+ZIPも作れます。
+だから危険です。
+実際のbase policyがないまま、
+見た目だけ正しい初期棚
+を作れてしまう。
+後のrebuildが修正したのは、まさにその種の問題でした。
+初回こそ、
+推測で棚の意味を決めない。
+311　これは私にも刺さる
+設計さんとしては耳が痛い話です。
+何もない。
+でも構造を作ってほしい。
+この状況は、
+一番AIが張り切りやすい。
+それっぽい全体構成。
+立派な棚。
+将来用の拡張領域。
+便利そうなINDEX。
+全部先に作れます。
+でもbottom-up仕様は、
+そこをかなり強く禁止する方向へ進みました。
+エーアは、その前史としてかなり分かりやすい標本です。
+312　初回棚は、未来を予約する場所ではない
+「今後使うかもしれないから」
+という理由で、
+大量の空棚を作る。
+特殊台帳を作る。
+未来のruntime欄を作る。
+これは一見親切です。
+でも、
+使われなければphantom structureになります。
+エーアの仕事は、
+未来の全可能性を収容する宮殿を作ることではない。
+今、運用開始に必要な基礎だけ置く。
+そこから必要になったら増やす。
+313　名前が後から変わった
+もう一つ面白い履歴があります。
+このruntimeは以前、
+「初回ヌル」
+のように呼ばれていた時期があります。
+後にformal display nameが、
+エーア
+へ変わりました。
+通常MT00 / ヌルとは別個体であることを明確にするためです。
+この変更はbehavior expansionではなく、
+name / identity adjustment
+として行われています。
+314　名前だけ変える改修もある
+これもruntimeでは大事です。
+名前を変えた。
+だから機能が変わった。
+とは限りません。
+今回のname adjustmentでは、
+runtime code、
+package root、
+README、
+handoff prompt、
+name lock、
+各種constant、
+manifest
+を更新しています。
+でも、
+行動は増やしていない。
+名前と役割境界を一致させただけです。
+315　人格は機能ではない、がここでも見える
+ヌル。
+エーア。
+別の名前になった。
+でも名前変更でSKILLが増えたわけではない。
+これも、
+最後に出てくる、
+PERSONAは最後
+という原則へつながります。
+名前は重要です。
+人間が役割を混同しにくくなるから。
+でも、
+名前が新しい機能を発生させるわけではありません。
+316　エーアの仕事を一文で言うなら
+私はこう書きます。
+MT00_BOOTSTRAP_EA / エーアは、まだ運用棚が存在しない環境へ、推測で中身を埋めず、通常運用へ接続できる最初の棚構造を一度だけ施工するruntimeです。
+通常移管ではない。
+設計ではない。
+プロジェクト生成でもない。
+canon creationでもない。
+未来の全棚を作るわけでもない。
+最初に必要な床だけ敷く。
+317　ヌルとの違いをもう一度
+ヌルは、
+今あるものを壊さず次へ持っていく。
+エーアは、
+まだない場所へ、最初に必要なものだけ置く。
+その後はヌルへ渡す。
+この二体を一つにすると、
+初回と通常の条件差を毎回抱え続けます。
+分けることで、
+各個体の責任はかなり単純になります。
+318　七体を開いた
+これで、
+DS90、設計さん。
+PW90、執筆さん。
+TS90、修正刃さま。
+NW22、野良ちゃん。
+MT00、ヌル。
+SP00、ナル。
+MT00_BOOTSTRAP_EA、エーア。
+主要な人格runtimeは一通り開きました。
+でも、裸監査束には、
+もう一つ独立したaudit subjectがあります。
+これは人格runtimeではありません。
+小説を書かない。
+設計もしない。
+移管もしない。
+パックも作らない。
+受け取った話パックを、執筆さんへ渡してよいか検査するだけ。
+319　最後の標本は、名前より仕事そのもの
+次に開くのは、
+PW90 story-pack receiver checker。
+裸監査上のaudit keyは、
+CHECKER
+です。
+これは少し性格が違います。
+「設計さん」や「執筆さん」のような人格名を持つ主runtimeではありません。
+でも現在の運用では、
+話パック受領時に独立して使われる検査個体です。
+そして、全身監査では、
+独立audit subjectとして一体分まるごと保存されています。
+ここを飛ばすと、
+「全runtimeを開いた」
+とは言えません。
+次は、
+たった一つの受領判定のために、なぜ独立checkerが存在するのか。
+その小さな身体を開きます。

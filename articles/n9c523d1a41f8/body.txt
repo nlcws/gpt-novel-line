@@ -1,0 +1,373 @@
+AIランタイム解体新書｜19｜付録F｜6 RuntimeのBottom-up判定一覧
+公開日 2026-08-14T20:18:01+09:00
+原掲載 https://note.com/gpt_novel_line/n/n9c523d1a41f8
+
+649　付録F　残り6 runtime bottom-up gate一覧
+ここでは、DS90とPW90を除いた6個体について、
+裸監査で何がCONFIRMEDされ、何がNOT_GATEDだったか
+だけを並べます。
+対象は、
+TS90。
+NW22。
+MT00。
+SP00。
+EA。
+CHECKER。
+です。
+ここでは「次にどう直すか」は書きません。
+PRE-REBUILD診断時点の分類だけを置きます。
+650　TS90　修正刃さま
+対象標本：
+TS90 v001.20
+物理標本は21 files、5,561 lines、regression 71/71 PASSです。
+gate summaryはこうなっています。
+kindcomponentstatusSKILLTEXT_BASELINECONFIRMEDSKILLADAPTIVE_EDIT_PLANCONFIRMEDVALIDATION_SKILLADAPTIVE_DIAGNOSISCONFIRMEDVALIDATION_SKILLREVISION_COMPARISONCONFIRMEDROUTER candidateREVISION_AUTHORIZATIONMIXED_PROTOCOL_TARGETSROUTER candidatePHASE_SELECTIONMIXED_WITH_VALIDATIONGUARDADAPTIVE_PLAN_VALIDATIONCONFIRMEDGUARDADAPTIVE_REPORT_VALIDATIONCONFIRMEDGUARDTERMINAL_LOCKSCONFIRMEDLOCAL_TERMINALPHASE_OUTPUT_DECISIONCONFIRMED_LOCALTERMINAL candidateA_TO_C_TXTDL_DECISIONFINAL_PATH_BUT_FRAGMENTEDSKILL_CHAINSKILL_CHAINNOT_GATED_PROTOCOL_ONLYUPPER_ROUTERUPPER_ROUTERNOT_GATEDARTIFACT_POLICYARTIFACT_POLICYDISTRIBUTED_CONFIRMEDREPORT_POLICYREPORT_POLICYCONCEPTUAL_DISTRIBUTEDMANAGEMENT_LEDGERRUNTIME_COMPONENT_LEDGERABSENT
+ここで一番重要なのは、
+編集工程の順序があることと、machine SKILL_CHAINが成立することは別
+という点です。
+TS90にはstage orderがあります。
+しかし裸監査では、それだけを理由にCHAINへ昇格していません。
+また、
+局所phase decisionと、
+A→C最終PASS / STOPに相当するdecision siteが分かれており、
+runtime-wide terminal authorityは、
+最終経路は見えているが、綺麗に一器官へ隔離されてはいない
+という判定です。
+651　TS90で本物だったのは「編集そのもの」
+一方、
+TEXT_BASELINE
+ADAPTIVE_EDIT_PLAN
+ADAPTIVE_DIAGNOSIS
+REVISION_COMPARISON
+は、
+独立職能として確認されています。
+つまり修正刃さまの場合、
+「編集runtimeだから編集っぽい構造がある」
+という人格説明ではなく、
+baselineを固定し、編集計画を作り、診断し、改稿前後を比較する仕事が実在する
+ところまでは裸監査で残りました。
+問題になったのは、
+その周囲のroute selectionとterminal authorityの切り方です。
+652　NW22　野良ちゃん
+対象標本：
+NW22 v002.5
+21 files。
+4,108 lines。
+regression：
+20/20 PASS。
+gate summaryはかなり小さいです。
+kindcomponentstatusGUARDNORA_BOOTCONFIRMEDSKILL_PROTOCOLTRIAL_TEXTCONFIRMED_MODEL_PROTOCOLSKILL_PROTOCOLRETURN_V2_TRIAL_MEMOCONFIRMED_MODEL_PROTOCOLROUTER candidateREQUEST_SELECTORMIXED_WITH_GUARDGUARDOPTIONAL_STORY_LAYERCONFIRMEDGUARDEND_SWEEPCONFIRMEDTERMINAL_AUTHORITYNORA_OUTPUT_DECISIONCONFIRMEDSKILL_CHAINSKILL_CHAINNOT_GATEDUPPER_ROUTERUPPER_ROUTERNOT_GATEDARTIFACT_POLICYARTIFACT_POLICYNOT_REQUIRED_AS_SEPARATE_COMPONENTMANAGEMENT_LEDGERRUNTIME_COMPONENT_LEDGERABSENT
+かなり素直です。
+653　野良ちゃんには、全体終端が一つある
+NW22では、
+NORA_OUTPUT_DECISION
+が、
+TERMINAL_AUTHORITY / CONFIRMED。
+ここはTS90より綺麗です。
+一方、
+REQUEST_SELECTOR
+は純粋ROUTERではありません。
+route selectionとdenial / guard logicが混ざっています。
+だから、
+MIXED_WITH_GUARD。
+選択はある。
+でも、
+選択だけではない。
+そのため「ROUTERがある」と即昇格しない。
+654　試走が二工程あってもCHAINではない
+TRIAL_TEXT
+と、
+RETURN_V2_TRIAL_MEMO
+があります。
+順序もあります。
+でも、
+裸監査では、
+SKILL_CHAIN = NOT_GATED。
+ここでも、
+工程順序とoutput dependencyを分けています。
+野良ちゃんは小さい個体なので、
+この原則がかなり見やすい。
+655　ARTIFACT_POLICYも作らない
+NW22では、
+独立ARTIFACT_POLICYは、
+NOT_REQUIRED_AS_SEPARATE_COMPONENT。
+試走結果を返す個体だからといって、
+artifact authorityまで独立器官にする必要はない。
+これも、
+「全runtimeへ共通部品を揃えない」
+の実標本です。
+656　MT00　ヌル
+対象標本：
+MT00 v002.1 v005
+72 files。
+4,804 lines。
+regression：
+33/33 PASS。
+gate summaryはこうです。
+kindcomponentstatusSKILLMOUNT_TRANSFERCONFIRMEDSKILL_SUPPORTTRANSFER_CONTAINER_VALIDATORCONFIRMEDGUARDINVOCATIONCONFIRMEDGUARDINDEX_GRAPHCONFIRMEDGUARDDETERMINISTIC_TRANSFERCONFIRMEDGUARDSHELF_PACKAGINGCONFIRMEDGUARDCONVERGENCECONFIRMEDGUARDLIBRARIAN_GATECONFIRMEDRUNNERRUN_MOUNT_TRANSFER_BACKPACKCONFIRMEDTERMINAL_AUTHORITYTRANSFER_DECISIONCONFIRMEDARTIFACT_POLICYARTIFACT_POLICYDISTRIBUTED_CONFIRMEDROUTERROUTERNOT_GATEDSKILL_CHAINSKILL_CHAINNOT_GATEDUPPER_ROUTERUPPER_ROUTERNOT_GATEDMANAGEMENT_LEDGERRUNTIME_COMPONENT_LEDGERABSENT
+かなり強いGUARD型です。
+657　ヌルは一つの仕事を深く守る
+MT00には、
+複数のoperationを選ぶ本物のROUTERがありません。
+その代わり、
+MOUNT_TRANSFER
+という一つのSKILLに対して、
+index。
+determinism。
+shelf packaging。
+convergence。
+librarian。
+という複数GUARDがあります。
+つまり、
+広く選ぶ身体ではなく、一仕事を壊さず完遂する身体
+です。
+ROUTER / UPPER_ROUTER / SKILL_CHAINはすべてNOT_GATED。
+この形で成立します。
+658　TRANSFER_CONTAINERは成果物だが、policyは分散している
+MT00では、
+artifact policy自体は、
+DISTRIBUTED_CONFIRMED。
+つまり正式移管成果物を成立させる契約は実在する。
+ただし、
+一個の巨大な、
+GLOBAL_ARTIFACT_POLICY
+moduleへ集約されているわけではない。
+contract。
+validation。
+container evidence。
+それらへ分散して成立しています。
+分散していても、一意に試験できるなら必ずしも集約しない。
+これも重要です。
+659　SP00　ナル
+SP00については裸監査のgate summaryが明示されています。
+39 physical files、3,325 lines、primary regression 7/7 PASSに加え、manifest/package verificationもPASSです。
+分類は、
+kindcomponentstatusSKILLPACK_CUTOUTCONFIRMEDVALIDATION_SKILLPACK_WRITER_ACTIVATIONCONFIRMEDGUARDINVOCATIONCONFIRMEDGUARDNAMESPACE_LOOKUPCONFIRMEDGUARDREAD_LEDGERCONFIRMEDGUARDCONVERGENCECONFIRMEDRUNNERENGINECONFIRMEDTERMINAL_AUTHORITYGLOBAL_DECISIONCONFIRMEDARTIFACT_POLICYARTIFACT_POLICYDISTRIBUTED_CONFIRMEDREPORT_POLICYEND_LOGEMBEDDEDROUTER candidateENTRY_ROUTENOT_GATED_ONE_CANDIDATESKILL_CHAINSKILL_CHAINNOT_GATEDUPPER_ROUTERUPPER_ROUTERNOT_GATEDMANAGEMENT_LEDGERRUNTIME_COMPONENT_LEDGERABSENT
+このgate summaryは裸監査そのものに固定されています。
+660　ナルの有名な「偽router」
+src/router.js
+は存在します。
+でも実targetは、
+PACK_CUTOUT一つ。
+そのため、
+ENTRY_ROUTE = NOT_GATED_ONE_CANDIDATE。
+裸監査も、
+一候補routerはv003上の本物ROUTERではなく、
+invocation / entry guardとして扱う方が正直だとしています。
+これは今回の解体新書で最も分かりやすい、
+名前と器官分類を分ける例
+の一つです。
+661　ナルにはTERMINALもARTIFACTもある
+一候補しかないから、
+何も構造がないわけではありません。
+GLOBAL_DECISION
+はCONFIRMED。
+story-pack artifact policyも、
+DISTRIBUTED_CONFIRMED。
+END_LOGも存在する。
+つまり、
+ROUTERが不要なことと、終端・成果物責任が必要なことは独立しています。
+662　EA　エーア
+対象標本：
+MT00_BOOTSTRAP_EA v007
+87 files。
+5,623 lines。
+regression：
+33/33 PASS。
+gate summaryは、
+kindcomponentstatusREQUIREMENTBOOTSTRAP_REQUIREMENTCONFIRMEDSKILLMOUNT_TRANSFERCONFIRMEDSKILL candidateBOOTSTRAP_EXECUTION_SKILLNOT_GATEDSKILL_SUPPORTTRANSFER_CONTAINER_VALIDATORCONFIRMEDGUARDINVOCATION_GUARDCONFIRMEDGUARDTRANSFER_INVARIANTSCONFIRMEDRUNNERRUN_MOUNT_TRANSFER_BACKPACKCONFIRMEDTERMINAL_AUTHORITYFINAL_TRANSFER_DECISIONCONFIRMEDARTIFACT_POLICYARTIFACT_POLICYDISTRIBUTED_CONFIRMEDROUTERROUTERNOT_GATEDSKILL_CHAINSKILL_CHAINNOT_GATEDUPPER_ROUTERUPPER_ROUTERNOT_GATEDMANAGEMENT_LEDGERRUNTIME_COMPONENT_LEDGERABSENT
+ここは少し変わっています。
+bootstrap要求は本物。
+でも、
+bootstrap専用execution SKILLが独立器官として実在する証拠はない。
+この二つを分けました。
+663　REQUIREMENTがあるからSKILLがある、ではない
+エーアはかなり良い教材です。
+初回Project施工という、
+bootstrap-specific requirementは確かにあります。
+でも実行中枢を見ると、
+MT00 transfer engineと、
+bootstrap package / resource checksの組み合わせです。
+だから、
+「bootstrapという仕事名がある」
+から、
+BOOTSTRAP_EXECUTION_SKILL
+を作る。
+にはしていません。
+要求の実在と、独立SKILLの実在は別。
+664　初回専用でも、ROUTERはいらない
+エーアは通常ヌルとは用途が違います。
+それでも、
+エーア内部で複数routeが競合するわけではありません。
+したがって、
+ROUTER。
+UPPER_ROUTER。
+SKILL_CHAIN。
+全部NOT_GATED。
+初回専用runtimeだからarchitectureが上位化する、
+ということはありません。
+665　CHECKER
+最後が、
+PW90 STORY PACK RECEIVER CHECKER v001
+です。
+8 files。
+1,148 lines。
+regression：
+3/3 PASS。
+gate summaryは、
+kindcomponentstatusSKILL_SUPPORTZIP_EXTRACT_SUPPORTCONFIRMEDSKILLPROJECTLOCKED_PACK_INSPECTIONCONFIRMEDSKILLWRITABLE_MINIMUM_INSPECTIONCONFIRMEDGUARDFULL_POWER_WRITE_LOCKCONFIRMEDRUNNERCHECK_STORY_PACKCONFIRMEDTERMINAL_AUTHORITYRECEIVER_DECISIONCONFIRMEDROUTER candidateRECEIVER_FALLBACK_SELECTIONMIXED_WITH_RUNNERSKILL_CHAINSKILL_CHAINNOT_GATEDUPPER_ROUTERUPPER_ROUTERNOT_GATEDARTIFACT_POLICYARTIFACT_POLICYNOT_REQUIRED_AS_SEPARATE_COMPONENTMANAGEMENT_LEDGERRUNTIME_COMPONENT_LEDGERABSENT
+小さい。
+そしてかなり綺麗です。
+666　CHECKERのfallbackはROUTERではない
+PROJECTLOCKED inspectionを試す。
+駄目ならWRITABLE MINIMUMを試す。
+一見、二候補selectionです。
+でも、
+選択してから処理するのではありません。
+第一検査を実行した結果を見て、第二検査を試す。
+だから、
+RECEIVER_FALLBACK_SELECTION
+は、
+MIXED_WITH_RUNNER。
+純粋ROUTERではありません。
+667　しかもCHAINでもない
+第一inspectionのoutputを、
+第二inspectionがrequired inputとして加工するわけでもない。
+どちらも同じstory packを、
+別条件で検査しています。
+だから、
+SKILL_CHAIN = NOT_GATED。
+同じ二工程でも、
+ROUTERでもない。
+CHAINでもない。
+fallback orchestration。
+分類語を増やさず、実際の仕事だけを残すとこうなります。
+668　6 runtimeを横へ並べる
+一枚に戻します。
+runtimereal SKILL系ROUTERCHAINTERMINALARTIFACTLEDGERTS90複数CONFIRMEDmixed candidatesNOT_GATED_PROTOCOL_ONLYfinal path fragmenteddistributedabsentNW22model-protocol SKILLありmixed with guardNOT_GATEDCONFIRMEDseparate component不要absentMT00MOUNT_TRANSFER + validatorNOT_GATEDNOT_GATEDCONFIRMEDdistributedabsentSP00PACK_CUTOUT + activationone-candidate / NOT_GATEDNOT_GATEDCONFIRMEDdistributedabsentEAMOUNT_TRANSFER。bootstrap専用SKILLはNOT_GATEDNOT_GATEDNOT_GATEDCONFIRMEDdistributedabsentCHECKER2 inspections + ZIP supportmixed with runnerNOT_GATEDCONFIRMEDseparate component不要absent
+SP00では、この非対称性が裸監査にもそのまま記録されています。SKILL、GUARD、RUNNER、TERMINAL、distributed artifactは成立する一方、ENTRY_ROUTEは一候補、CHAINとUPPER_ROUTERは不成立です。
+669　一番揃っていないものはROUTERだった
+六体を横にすると、
+面白いことが分かります。
+ROUTERは、
+runtimeなら普通に持つ共通器官、
+ではありません。
+TS90はselection logicがmixed。
+NW22もmixed。
+MT00は不要。
+SP00は一候補。
+EAは不要。
+CHECKERはfallback orchestration。
+本当に素直なROUTERとして成立した例は、
+むしろDS90のroot operation routerの方です。
+選択器官は、必要な個体にしか生えない。
+670　SKILL_CHAINは、さらに珍しい
+この六体には、
+canonicalなSKILL_CHAINが一つもありません。
+TS90にはprotocol order。
+NW22には試走工程。
+MT00にはtransfer pipeline。
+SP00にも固定された実行順。
+CHECKERにもfallback順。
+全部、
+矢印は描けます。
+それでも、
+A-output → B-required-inputというmachine dependencyが証明されない限りCHAINにはしない。
+裸監査で最も繰り返された降格の一つです。
+671　TERMINALは比較的よく存在する
+逆に、
+全体判定をまとめる必要がある個体では、
+terminal authorityがかなり明確です。
+NW22：
+NORA_OUTPUT_DECISION
+MT00：
+TRANSFER_DECISION
+SP00：
+GLOBAL_DECISION
+EA：
+FINAL_TRANSFER_DECISION
+CHECKER：
+RECEIVER_DECISION
+TS90だけは、
+final pathがあるもののfragmented。
+つまり、
+runtime-wide success / stopを一つに閉じる必要性は、多くの専門runtimeで実際に発生していた。
+672　ARTIFACT_POLICYも全員同じではない
+MT00。
+SP00。
+EA。
+これらは、
+正式artifactを扱うため、
+distributed artifact policyが確認されています。
+一方、
+NW22。
+CHECKER。
+こちらは、
+独立ARTIFACT_POLICYを作る必要なし。
+TS90はdistributed。
+仕事内容から自然に分かれています。
+成果物を返すruntimeだから全員artifact moduleを持つ
+ではありません。
+673　そして全員、component ledgerはまだなかった
+この六体では、
+RUNTIME_COMPONENT_LEDGER
+はすべて、
+ABSENT。
+ここは共通です。
+ただし、
+「欠陥だから今すぐ全員へ巨大registryを入れる」
+という話ではありません。
+v003でcomponent ledgerが許可されるのは、
+実在componentがfreezeされた後。
+その実在物だけをpassive management planeへ記録するためです。
+674　横断表で見える一番重要なこと
+全員へ同じtaxonomyで問いを投げました。
+SKILLは？
+ROUTERは？
+CHAINは？
+GUARDは？
+TERMINALは？
+ARTIFACTは？
+LEDGERは？
+でも、
+答えは全員違った。
+これがbottom-up監査の結果です。
+同じ質問をする。
+同じ答えを要求しない。
+ここを逆にすると、
+全員に、
+ROUTER。
+CHAIN。
+UPPER_ROUTER。
+LEDGER。
+を生やすことになります。
+それではまた、完成図先行へ戻ります。
+675　付録Fの結論
+残り6 runtimeを同じ解剖票へ載せても、
+共通architectureは出ませんでした。
+出たのは、
+共通の判定方法
+です。
+独立仕事ならSKILL。
+本当に競合するならROUTER。
+output dependencyがあるならCHAIN。
+横断不変条件ならGUARD。
+全体結果を統合する必要があるならTERMINAL。
+成果物責任が実在するならARTIFACT_POLICY。
+そして、
+必要なければ作らない。
+ナルの裸監査も、一候補routerを降格し、CHAINとUPPER_ROUTERを不成立のまま保持しています。
+次は、component表ではなく、
+この記事そのものの証拠規約
+を付録にします。
+付録G　証拠レベルと「確認済み」の定義。
+何をもって、
+CONFIRMED
+PASS
+SOURCE_IDENTICAL
+NOT_GATED
+NOT VERIFIED
+と書いたのか。
+そして、
+何をこの記事では証明していないのか。
+そこを最後に機械的に固定します。

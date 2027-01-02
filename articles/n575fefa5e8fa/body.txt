@@ -1,0 +1,451 @@
+AIランタイム解体新書｜21｜付録H｜資料種別と参照地図
+公開日 2026-08-14T20:34:43+09:00
+原掲載 https://note.com/gpt_novel_line/n/n575fefa5e8fa
+
+724　付録H　標本・診断書・構築仕様・歴史資料の参照地図
+最後に、
+この記事で何をどの証拠として使ったか
+を一枚へ戻します。
+長い記事では、
+資料名が同じ地面へ並び始めるだけで危険です。
+古い運用文書。
+PRE-REBUILD監査。
+POST標本。
+比較資料。
+再構築仕様。
+次期共通仕様。
+全部「参考資料」と呼べます。
+でも、
+証明できるものは違います。
+725　この記事の資料は、四層に分けた
+今回使った資料は、大きく四層です。
+A　現在標本の解剖証拠
+裸監査。
+B　同一runtime内の比較証拠
+主にPW90 PRE / POST。
+C　思想の地層
+古い共通運用雛型や整理レポート、旧LOCK群。
+D　これからの構築原則
+RUNTIME_COMMON_BOTTOM_UP_CONSTRUCTION_SPEC v003 DUAL-PLANE
+です。
+この四つを横断して記事を書きました。
+ただし、
+相互代用はしません。
+726　A　現在標本の解剖証拠
+現在標本、と言っても、
+この記事でいう「現在」は、
+裸監査を実施した標本時点
+です。
+全身監査masterは、
+RUNTIME_NAKED_AUDIT_ALL_v001_ASCII_PATHS.zip
+SHA-256：
+e7ccf83085335173c13f48905ccc5c1ed7d7671b7381361e6c6fd72a1bbb034b
+CRC PASS。
+duplicate paths 0。
+source runtime byte identity 9/9 PASS。
+9 audit subjects / 8 runtime shelves。
+と固定されています。
+これが解体新書の標本箱です。
+727　一体ごとにsource identityを持つ
+たとえばDS90には、
+SOURCE_IDENTITY
+として、
+display：
+DS90 v0301 v008
+original filename：
+DS90_v0301_CLEAN_BASELINE_CURRENT_MOUNT_000C_ROUTE_FINALIZED_v008(2).zip
+SHA-256：
+4f7a5b...e497f
+そして、
+SOURCE_RUNTIME_MODIFIED: NO
+が残っています。
+つまり、
+裸監査のためにsource runtimeそのものを書き換えてから、
+その書き換えたものを「元の身体」と呼んだ、
+という構造ではありません。
+728　解剖本文の正本は三点
+各runtimeの現在標本を説明する時、
+私は基本的に、
+FULL_AUDIT
+FULL_FILE_INVENTORY
+RUNTIME_COMPONENT_CLASSIFICATION
+の三点を使いました。
+役割は別です。
+FULL_AUDIT
+は、
+physical baseline。
+machine behavior。
+operation。
+structural finding。
+boundary。
+を読む。
+FULL_FILE_INVENTORY
+は、
+身体の物理所在を読む。
+RUNTIME_COMPONENT_CLASSIFICATION
+は、
+独立componentとして何が確認されたかを読む。
+729　FULL_AUDITは「全能診断書」ではない
+たとえばDS90のFULL_AUDITは、
+341 files。
+70,505 lines。
+52 JS。
+30 JSON。
+140/140 test。
+manifest 340/340。
+router sweep 131/131。
+まで確認しています。
+同じ診断書で、
+current 000_C lane invocationは未検証、
+とも書いてあります。
+つまり、
+FULL_AUDITという名前だから、
+runtime外部まで全て証明済み、
+ではありません。
+730　FULL_FILE_INVENTORYは「意味一覧」ではない
+inventoryが341 filesを列挙しても、
+341機能あるとは言いません。
+inventoryが証明するのは、
+何が物理的に存在したか。
+どのpathにあったか。
+どの種別だったか。
+どのbytesだったか。
+そこです。
+そのfileが、
+SKILLなのか。
+GUARDなのか。
+referenceなのか。
+historyなのか。
+それは次の分類です。
+731　RUNTIME_COMPONENT_CLASSIFICATIONは「全潜在挙動一覧」でもない
+DS90では、
+34 independently classified componentsが出ました。
+でも、
+34でruntimeの意味を完全列挙した、
+とはしません。
+独立componentとして分類できたものを、
+bottom-up taxonomyへ載せた。
+そこまでです。
+たとえば、
+ROUTERは二つ成立。
+UPPER_ROUTERは不成立。
+SKILL_CHAINも不成立。
+TERMINAL_AUTHORITYとREPORT_POLICYは成立。
+runtime-wide ARTIFACT_POLICYはまだ不成立、
+というように、
+昇格と降格を同じ表で扱っています。
+732　現在標本の説明に使わないもの
+現在標本の解剖では、
+後の再構築仕様を証拠にして、
+「PRE個体にもこの機能があった」
+とはしません。
+古い思想資料を使って、
+「current runtimeはこの思想を実装している」
+とも言いません。
+比較本文が良かったから、
+「runtime内部にこの器官がある」
+とも言いません。
+標本の身体は、標本の診断書で読む。
+ここを固定しました。
+733　B　同一runtime内の比較証拠
+この層で最も明確なのが、
+PW90 PRE / POSTです。
+物理diffは、
+PRE：
+43 files。
+POST：
+55 files。
+added 12。
+removed 0。
+changed existing 11。
+byte-identical existing 32。
+test：
+82/82 → 117/117 PASS。
+です。
+これは、
+一つの身体が二時点でどう変わったか
+を見るための資料です。
+734　比較資料でも、POSTからPREを上書きしない
+PW90 PREのFULL_AUDITでは、
+explicit runtime-wide UPPER_ROUTERは観測されず、
+write-mode selectorとsecond-draft selectorは別々のROUTER candidate、
+v2-folder-restore-contract.jsには複数責任が混在していた、
+と記録されています。
+一方POSTでは、
+explicit four-layer architectureやmachine-readable execution filesが追加されています。
+だからといって、
+PREを説明する時に、
+POSTのarchitectureを遡って載せません。
+比較できることと、過去を書き換えられることは違います。
+735　POSTの宣言も、比較しただけでは事実へ昇格しない
+PW90 POSTには、
+canonical-runtime-route.js
+や、
+runtime-skill-chain.js
+があります。
+でもPOST監査自身が、
+declared UPPER_ROUTERは競合gateを別に証明する必要がある。
+declared SKILL_CHAINもdependencyを別に証明する必要がある、
+としています。
+つまり比較層でも、
+新しく書いてあるものを無条件に正しいarchitectureとは扱わない。
+736　C　思想の地層
+次が、
+現在実装の証拠ではない資料です。
+たとえば、
+新規プロジェクト流し込み用_共通運用雛型_v_1
+には、
+未確認を確認済みとして扱わないこと。
+後で残す情報を要約・圧縮せず原情報ベースで保持すること。
+一次製品と整理・派生側を分けること。
+といった旧運用原則が残っています。
+この記事では、
+こうした文書を、
+current runtime仕様
+としてではなく、
+古い判断原則の記録として読みました。
+737　設計参考レポートも、自己申告で「参考資料」
+運用txt整理版_設計参考レポート
+自身が、
+既存運用知見を新規立ち上げへ再利用しやすく整理したもので、
+設計側が、
+何を輸入し、
+何を最初から入れすぎないか、
+判断するための参考資料だと書いています。
+同じ資料は、
+停止条件。
+執筆入口一本化。
+正本と参照順位。
+設計 / 運用 / 執筆の分離。
+を共通骨として整理しています。
+だから私は、
+思想の地層
+として使いました。
+738　この資料を、そのまま新runtimeへコピーするわけではない
+同じ整理レポートには、
+最初から入れてよいものと、
+入れすぎない方がいいもの、
+が分けてあります。
+後者には、
+フル話者札。
+大規模全文相互リンク。
+フル装備の二段階検閲。
+毎案件フル装備の箱増設。
+重すぎるproject instruction。
+などが並びます。
+さらに文書自身が、
+全部コピーするものではなく、
+今の案件に必要な骨だけ抜くための資料
+だとしています。
+歴史資料自身が、
+先回り移植を警戒しているわけです。
+739　旧FULL_CONVERGENCEも思想資料
+旧 ALL_LINE_FULL_CONVERGENCE_SWEEP_LOCK では、
+「若干の埃が残っているが、まあ通る」
+を禁止し、
+未分類の工程残渣を残さない方向が定義されていました。
+この記事では、
+これを、
+現在全runtimeに同じcomponentが実装済みだ、
+という証拠にはしていません。
+未分類のものを放置しないという古い判断思想
+の証拠として使っています。
+740　旧END_USER_HEAT_DELIVERYも同じ
+旧 END_USER_HEAT_DELIVERY_LOCK は、
+ユーザーが求めたvision / core / heatを、
+一般論や工程都合で冷やさず届けることを目的に置いていました。
+またSTOPも、
+「冷やすこと」ではなく、
+誤配送防止として扱っています。
+これも、
+現行runtime anatomyの器官証明ではありません。
+古い運用思想を読む資料です。
+741　古い棚番号や旧50話単位は復活させない
+歴史資料には、
+当然、
+その時点の具体運用も入っています。
+021。
+022。
+028。
+50話単位。
+旧カード形式。
+旧起動手順。
+それらまで、
+「思想が連続しているからcurrentでも正規仕様」
+とはしません。
+残すのは、
+その時に何を守ろうとしていたか。
+具体的な旧運用形は、
+旧運用形として止めます。
+742　D　これからの構築原則
+最後が、
+RUNTIME_COMMON_BOTTOM_UP_CONSTRUCTION_SPEC v003 DUAL-PLANE
+です。
+この資料は冒頭で、
+かなり明確に自己定義しています。
+新しいruntimeを、
+何もない状態からどう構築するかを定める。
+既存runtimeの説明仕様ではない。
+DS90 / PW90 / TS90 / MT00 / SP00等へ依存しない。
+対象は、
+名前・役割・人格が付く前の機能構築物。
+としています。
+だから、
+この資料をPRE-REBUILD anatomyの証明には使いません。
+743　v003で説明できるのは「次にどう作るか」
+v003のcore principleは、
+上位は下位が実在して初めて生まれる。
+下位を上位都合で先回りして作らない。
+実行構造は必要になるまで作らない。
+実在したものの記録・版・根拠・履歴は、その瞬間から失わない。
+です。
+さらに、
+execution planeと、
+management / preservation planeを分離し、
+管理面はrouteを選ばず、
+SKILLを実行せず、
+SUCCESSを作らず、
+入出力を書き換えない、
+とします。
+これは、
+次の身体の発生規則
+です。
+744　四層を一枚にするとこうなる
+層主資料記事内での用途証明してはいけないものA 現在標本裸監査3点＋source identityPRE-REBUILD時点の物理・挙動・component分類後の再構築結果、未検証E2EB 比較PW90 PRE / POST audits・physical diff同一runtimeの二時点比較POSTからPREへの逆輸入C 思想の地層共通運用雛型・設計参考レポート・旧LOCK群過去に繰り返された判断原則current implementationD 構築原則Bottom-up v003 DUAL-PLANE今後runtimeを生やすためのgate規則PRE標本が最初からv003準拠だったという主張
+これがこの記事の資料地図です。
+745　再構築仕様は、この四層の間に置く
+もう一種類あります。
+各runtime用の、
+RUNTIME_REBUILD_CONVERGENCE_SPEC
+です。
+これは少し特殊です。
+現在標本そのものでもない。
+一般未来原則だけでもない。
+監査で見つけた現在状態を、どう壊さず次へ移すか
+を定める橋です。
+たとえばDS90再構築仕様は、
+baseline SHAが違う。
+audit factを再現できない。
+存在しないtargetへrouterが向く。
+実競合なしでUPPER_ROUTERを作る。
+output dependencyなしでSKILL_CHAINを作る。
+などをSTOP条件にしています。
+746　だから再構築仕様も、現在標本の証拠には使わない
+再構築仕様に、
+「このcomponentを分離する」
+と書いてある。
+だからPRE標本では、
+すでに独立componentだった。
+とはしません。
+逆に、
+「このrouteへ直す」
+と書いてあるなら、
+PREではそのrouteが完成していた証拠にもなりません。
+再構築仕様は、
+観測済み状態 → 目標状態
+の橋。
+その橋の存在を、
+川の両岸の証拠へすり替えない。
+747　文章比較資料も別棚
+話レイヤー。
+猫001。
+契P1F-198。
+修正刃さまのA/B比較。
+これらも、
+runtime anatomyの直接証拠にはしません。
+文章挙動を比較し、
+不足候補を探し、
+設計契約を見直すための検証材料です。
+比較素材からproject factを作らない。
+比較素材からcurrent componentを発明しない。
+この境界も維持します。
+748　記事中で一つの資料を複数用途に使う場合
+同じ資料が、
+複数の意味を持つことはあります。
+たとえばPW90 POST FULL_AUDITは、
+POST標本のanatomy証拠。
+同時にPREとの比較材料。
+両方に使えます。
+ただし、
+その都度、
+今は何の証拠として読んでいるか
+を変えます。
+資料そのものに万能資格が付くわけではありません。
+749　資料が新しいほど強い、でもない
+これも重要です。
+v003は新しい。
+だからPRE裸監査より「正しい」。
+ではありません。
+問いが違います。
+「PRE DS90に何があった？」
+なら、
+PRE DS90 auditが強い。
+「次のruntimeをどう構築する？」
+なら、
+v003が強い。
+「昔どんな設計思想を使っていた？」
+なら、
+旧運用資料が強い。
+新旧ではなく、問いと証拠を合わせる。
+750　資料が詳しいほど強い、でもない
+source codeの方が行数は多い。
+古いoperation mountには大量の資料がある。
+再構築仕様も細かい。
+でも、
+記事の問いが、
+「裸監査で何が独立componentとして確認されたか」
+なら、
+classification sheetの方が直接証拠です。
+情報量と証拠適合度は違います。
+751　この地図を付ける理由
+記事が長くなると、
+読者だけでなく、
+書いた側も時間差で混ざります。
+「あれ、これはPREの話だったか？」
+「これはv003だったか？」
+「旧LOCKに書いてあっただけか？」
+「実コードで確認したのか？」
+その混線を防ぐため、
+最後に資料を地図化しました。
+解剖図の凡例と同じです。
+752　付録Hの結論
+この記事の証拠構造は、
+かなり単純です。
+身体は診断書で読む。
+変化は比較資料で読む。
+昔の考え方は歴史資料で読む。
+次の作り方はv003で読む。
+そして、
+再構築仕様は、その間を渡す橋として読む。
+全身監査masterは9 audit subjects / 8 runtime shelvesを固定し、source runtime byte identity 9/9 PASSを持っています。
+v003は、自身を既存runtime説明書ではなく、何もない状態からの共通構築仕様だと明記しています。
+この二つを同じ用途で読まない。
+それだけでも、
+かなり多くの時間軸事故を防げます。
+753　資料付録はここで閉じる
+これで、
+本編。
+全標本監査台帳。
+DS90 13 operation。
+DS90 34 component。
+DS90 M01〜M07。
+PW90 PRE / POST diff。
+残り6 runtime gate。
+証拠語凡例。
+資料参照地図。
+まで揃いました。
+解剖資料として必要なものは、ここで一度閉じます。
+残るのは技術内容ではありません。
+公開物としての最後の外装です。
+タイトル。
+冒頭注記。
+図版位置。
+「これは現行仕様書ではない」という短い注意書き。
+末尾の公開情報。
+タグ。
+つまり次は、
+付録I　note公開版の外装・最終配置
+へ進みます。
+見せられないものに、引き作るんじゃないよｗ
+行かないよ！！！！！！　行ってもいいけど　載せない！
+疲れたよｗ後で見とく

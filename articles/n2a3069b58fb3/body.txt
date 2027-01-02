@@ -1,0 +1,446 @@
+AIランタイム解体新書｜09｜8 Runtimeの責任境界比較
+公開日 2026-08-14T19:50:53+09:00
+原掲載 https://note.com/gpt_novel_line/n/n2a3069b58fb3
+
+356　第九部　横断解剖　八体を同じ解剖台へ並べる
+ここまで、一体ずつ見てきました。
+設計さんには設計さんの身体があり、執筆さんには執筆さんの身体がある。
+ナルは話パックを作り、ヌルは移管を担当し、エーアは初回施工を担当する。CHECKERは受領可否だけを見る。
+仕事内容が違う以上、内部構造も違います。
+ここでやってはいけないことがあります。
+八体を、同じruntime構成図へ無理やり押し込むことです。
+全身裸監査は、9 audit subjects、8 runtime shelvesを同じ監査束へ入れています。PW90だけPRE / POSTの二標本があるためsubject数が一つ多く、source runtime byte identityは9/9 PASSとして固定されています。
+しかし、
+同じ監査方法で見た。
+だから同じ身体である。
+とはなりません。
+357　最初に見えたのは「共通部品」ではなかった
+八体を並べて最初に探したくなるのは、
+ROUTER。
+SKILL。
+SKILL_CHAIN。
+GUARD。
+RUNNER。
+TERMINAL。
+ARTIFACT。
+REPORT。
+といった共通部品です。
+でも監査結果を見ると、むしろ逆でした。
+ないものが普通にある。
+これが重要です。
+358　設計さんには、本物のROUTERがある
+DS90には、
+ROOT_OPERATION_ROUTER
+があります。
+13個の実operation候補から処理を選び、
+曖昧入力、unknown、consult-onlyをSTOPする。
+しかもbusiness artifactは生成しません。
+監査では明確に、
+ROUTER / CONFIRMED
+です。
+さらに、
+SPECIALIST_TARGET_ROUTER
+もあります。
+これはSPECIALIST_HANDOFF内で、
+MT00、SP00、PW90 receiver、Ea、PW90、TS90
+から対象を選ぶ処理として確認されています。
+設計さんには、
+本当に選択が必要だからrouterがある。
+359　ナルには、本物のROUTERがない
+一方、SP00。
+入口に src/router.js は存在します。
+名前だけ見ればrouterです。
+でも実際の行き先は、
+PACK_CUTOUT一つ。
+裸監査では、
+ENTRY_ROUTE = NOT_GATED_ONE_CANDIDATE
+です。
+つまり、
+一候補しかない。
+それは選択ではありません。
+SP00監査は、これをrouterとして昇格させていません。
+同じ router.js という名前でも、
+DS90では本物のROUTER。
+SP00では一候補入口。
+ファイル名ではなく、実際に何をしているかで身体分類が変わる。
+360　ここで、かなり大きなものが崩れる
+よくあるruntime設計なら、
+最初に完成図を描きます。
+ENTRY
+↓
+ROUTER
+↓
+SKILL
+↓
+CHAIN
+↓
+UPPER ROUTER
+↓
+RUNNER
+↓
+TERMINAL
+↓
+ARTIFACT
+↓
+REPORT
+
+きれいです。
+しかし、実物を解剖すると、この図にはならない。
+設計さんにはROUTERがいる。
+ナルにはいらない。
+CHECKERには二つの検査先があるのに、純粋なROUTERにはならなかった。
+つまり、
+部品名を先に用意してはいけない。
+361　SKILL_CHAINも、順番があるだけでは生えない
+これも全身監査で何度も出てきました。
+Aをやる。
+次にBをやる。
+その次にCをやる。
+人間が図を書くと、
+すぐ、
+A → B → C
+と描きたくなります。
+そして、
+「これはCHAINですね」
+と言いたくなる。
+しかし、設計さんの裸監査では、
+現在のtop-level flowに対するSKILL_CHAIN gateは、
+NOT SATISFIED。
+ordered checksの多くは同じinputを独立して検査しており、
+AのoutputがBのrequired inputになる証拠がない
+とされています。
+362　並んでいることと、依存していることは違う
+この違いはかなり重要です。
+A
+↓
+B
+
+と実行されていても、
+BがAの成果物を必要としていなければ、
+それは、
+隣り合っているだけ
+かもしれません。
+実際、DS90のPACK_CUTOUT再構築過程でも、
+複数のvalidationが順番に呼ばれていても、
+前段のoutputを次段がrequired inputとして消費していないため、
+SKILL_CHAINには昇格させていません。
+この判定は再構築中にも繰り返し維持されています。たとえばD09A-Jのvalidation群も、同じhandoff objectをそれぞれ独立検査するためCHAINではないと確認されています。
+363　つまり「矢印」は証拠ではない
+これは図解すると忘れやすい。
+矢印を書くと、
+そこに因果関係があるように見えます。
+でもruntimeでは、
+実行順序
+と、
+データ依存
+と、
+判断依存
+は別です。
+この三つを混ぜると、
+存在しないCHAINが大量に生まれます。
+364　UPPER_ROUTERは、さらに生えにくい
+設計さんには二つのlower router候補があります。
+ROOT_OPERATION_ROUTER。
+SPECIALIST_TARGET_ROUTER。
+なら、
+その上にUPPER_ROUTERを置けばきれいです。
+でも裸監査は、
+置いていません。
+理由は、
+その二つが同じexternal inputを奪い合っていないからです。
+root routerがoperationを選ぶ。
+specialist routerは、specialist scopeへ入った後にだけ動く。
+同じ入力に対して競合していない。
+だから、
+UPPER_ROUTER = NOT_GATED。
+365　「階層化できる」と「階層化が必要」は違う
+ソフトウェアは、いくらでも階層化できます。
+routerの上にrouterを置ける。
+chainを束ねられる。
+managerを置ける。
+registryを作れる。
+でも、
+作れることは、必要であることの証明ではない。
+ここは八体を並べた時にかなり強く見えるところです。
+366　ナルは39ファイルで仕事を閉じる
+SP00は39 physical files、3,325 lines。
+その中で確認された主な実行構造は、
+PACK_CUTOUT。
+PACK_WRITER_ACTIVATION。
+INVOCATION。
+NAMESPACE_LOOKUP。
+READ_LEDGER。
+CONVERGENCE。
+ENGINE。
+GLOBAL_DECISION。
+そして分散したstory-pack artifact policyです。
+一方で、
+UPPER_ROUTERもSKILL_CHAINも成立していません。
+必要なものだけで閉じている。
+367　設計さんは341ファイルある
+DS90は、
+341 files。
+97 directories。
+70,505 decoded lines。
+52 JavaScript。
+30 JSON。
+215 Markdown。
+3 Python。
+4 TSV。
+37 TXT。
+同じruntimeという言葉で括っていても、
+SP00とは桁が違います。
+しかし、
+大きいから上等。
+小さいから簡易。
+ではありません。
+368　仕事の広さが、身体の広さになる
+設計さんには13 operationがあります。
+BOOT。
+CHECK。
+TAG_SEARCH。
+CARD。
+CARD_TEST。
+LOG。
+MOUNT_TRANSFER。
+MOUNT_ZIP_BOOTSTRAP。
+SPECIALIST_HANDOFF。
+ARCHIVE。
+SINGLE_EPISODE_PROFILE_GATE。
+EPISODE_PACK。
+PACK_CUTOUT。
+ナルは、
+ほぼPACK_CUTOUTの専門家です。
+CHECKERはさらに小さい。
+これは機能不足ではなく、
+責任範囲の違いです。
+369　小さい方が、正しい場合がある
+ここはかなり大事です。
+runtime architectureを見ていると、
+つい、
+部品数が多い。
+階層が深い。
+routerがある。
+managerがある。
+registryがある。
+そういうものを「進んだ設計」と見たくなります。
+裸監査は、その評価をほぼ壊しました。
+仕事が一つなら、
+一つでよい。
+候補が一つなら、
+routerはいらない。
+output dependencyがなければ、
+chainはいらない。
+全体artifact policyが不要なら、
+作らなくていい。
+370　実際、設計さんにも「ない器官」がある
+341ファイルあるDS90ですら、
+すべてを持っているわけではありません。
+監査時点で、
+UPPER_ROUTERは成立していない。
+SKILL_CHAINも成立していない。
+runtime-wide GLOBAL_ARTIFACT_POLICYもgate未成立。
+component ledgerもcurrentにはない。
+監査はこれらを、
+不足として自動補完していません。
+341ファイルあっても、
+不要な臓器は生やさない。
+371　PW90では、逆の事故も見える
+執筆さんPOST標本、v004.22には、
+architecture registry、
+execution plan、
+route contract、
+skill-chain registry、
+runtime vocabulary、
+terminology audit
+などが追加されています。
+PRE 43 filesからPOST 55 filesへ増え、
+12 files追加。
+testsも82/82から117/117へ増えています。
+ただし裸監査は、
+名前が付いたから成立したとは扱っていません。
+372　宣言されたUPPER_ROUTERでも、もう一度疑う
+PW90 POSTには、
+UPPER_ROUTERを名乗るarchitecture declarationがあります。
+でも監査は、
+「宣言名がある」
+と、
+「v003 gateを満たしている」
+を分けました。
+real lower routersが同じexternal inputで競合している証拠がなければ、
+UPPER_ROUTERという名称は降格対象です。
+同じようにskill-chain registryがあっても、
+A-output → B-required-inputが証明されなければ、
+canonical SKILL_CHAINとは扱いません。
+373　ここで「設計図先行」の弱点が見える
+名前を先に作る。
+構造図を先に作る。
+それに実装を当てはめる。
+この順番だと、
+構造名が現実を追い越します。
+PW90 POST監査が面白いのは、
+実走して117/117 PASSしている個体に対しても、
+「動いているからarchitecture declarationも全部正しい」
+とはしていないことです。
+動くことと、
+分類が正しいことも、
+別です。
+374　PASSは、万能証明ではない
+これは全体を通して何度も出ています。
+test PASS。
+manifest PASS。
+CRC PASS。
+runtime checker PASS。
+だから、
+何でも正しい。
+ではありません。
+DS90自身のpackage checkerにも、
+story quality、
+canon correctness、
+MT00 completion、
+SP00 completion、
+context capacity safety
+までは証明しないと明記されています。
+375　証明には、必ず射程がある
+これをruntime横断で言い換えると、
+PASSには所有者と射程があります。
+ナルのPASSは、
+話パック側のPASS。
+ヌルのPASSは、
+移管側のPASS。
+CHECKERのPASSは、
+受領可能性のPASS。
+執筆さんのSUCCESSは、
+執筆さんの全体収束。
+設計さんが横から、
+「たぶん全部通っています」
+と一個に丸めることはできません。
+376　専門runtimeを分けた理由が、ここで一本につながる
+DS90のdirect runtime側では、
+selected runtimeが、
+自分自身のSTOP / PASS / artifactを所有する
+という境界が置かれています。
+したがってDS90は、
+resolve、verify、dispatchはできても、
+selected specialist runtimeのexecutionを代行して、そのruntimeのPASSを作ってはいけません。
+この線を横から見ると、
+個体分離は単なるキャラクター分けではありません。
+最終判断権の分離です。
+377　「設計さんが全部できる」は、むしろ危険になる
+DS90が、
+話パックも作る。
+移管も完了扱いにする。
+執筆可否も決める。
+本文も書く。
+修正もする。
+そうすると一体で済みます。
+便利です。
+しかし、その瞬間、
+誰が何を証明したのか分からなくなる。
+設計判断のPASSなのか。
+梱包のPASSなのか。
+移管のPASSなのか。
+執筆のSUCCESSなのか。
+全部同じ口から返ってくる。
+だから分ける。
+378　分ける目的は、人間っぽくするためではない
+設計さん。
+執筆さん。
+修正刃さま。
+野良ちゃん。
+ヌル。
+ナル。
+エーア。
+名前があります。
+人格もあります。
+でも、この解体結果だけを見れば、
+分離の核心はそこではありません。
+責任境界です。
+誰が読むか。
+誰が変更できるか。
+誰がSTOPできるか。
+誰がPASSを作れるか。
+誰がartifactを作れるか。
+誰が次へ渡すか。
+この境界を混ぜないために、身体が分かれている。
+379　人格を全部剥がしても、runtimeは残る
+これが「裸監査」をやった意味でもあります。
+名前を消す。
+口調を消す。
+キャラクター性を消す。
+服も髪も全部なくす。
+残るのは、
+input。
+output。
+validation。
+selection。
+execution。
+STOP。
+SUCCESS。
+artifact。
+handoff。
+です。
+つまり、
+人格を剥がした後にも仕事が残る。
+それなら、それは本当にruntimeです。
+380　逆なら危ない
+もし人格を取ったら、
+何をする個体なのか分からなくなる。
+「慎重な子です」
+「元気な子です」
+「梱包が好きです」
+だけになる。
+それはruntime architectureではありません。
+少なくとも今回監査した八体は、
+名前を剥がした後に、
+それぞれ別の実仕事が残りました。
+381　同じ形ではないのに、同じ癖がある
+ここから次の層へ入ります。
+身体は違う。
+必要な器官も違う。
+大きさも違う。
+ROUTERの有無も違う。
+artifact policyの形も違う。
+それでも、八体を横へ並べると、
+繰り返し現れる判断の癖
+があります。
+分からないものを勝手に埋めない。
+他runtimeの成功を横取りしない。
+順番だけでCHAINを作らない。
+候補が一つしかないのにROUTERを作らない。
+報告書に成功判定をさせない。
+成果物があるだけでSUCCESSにしない。
+古いものを、古いという理由だけで消さない。
+逆に、古いという理由だけで現役扱いもしない。
+ここまで来ると、
+個別runtimeの話だけでは説明しにくくなります。
+382　これは「共通アーキテクチャ」では、まだない
+注意が必要です。
+八体に似た判断が出た。
+だから、
+「最初から全runtime共通アーキテクチャが存在した」
+とは言えません。
+裸監査が証明しているのは、
+各個体の実装と、その時点の構造。
+そこから共通原則を取り出すのは、
+次の分析です。
+ここで事実と解釈を分けます。
+383　次に掘るのは、身体ではなく地層
+ここまで見てきたのは、
+当時そこにあった身体。
+次に見るのは、
+もっと古い資料です。
+現在仕様としては、すでに消費期限が切れている文書。
+昔の共通運用雛型。
+STOP規則。
+収束規則。
+熱をどう渡すか。
+原文をどう扱うか。
+設計と執筆をなぜ分けるか。
+そこを遡ります。
+目的は、
+「昔の仕様を復活させる」
+ことではありません。
+この八体に残った判断原則が、どこまで昔から繰り返し現れていたのかを見る。
+ここから、
+身体の解剖から、思想の地層調査へ移ります。

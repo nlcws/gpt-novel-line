@@ -1,0 +1,194 @@
+# GPT Novel Line 記事・資料庫
+公開記事のみ。索引は根拠本文ではありません。必要な記事を実読し、原掲載日・記録時点と現行仕様を区別してください。
+
+## 総合案内・索引
+- AI運用思想・設計｜まず読む記事 (2026-08-10): https://nlcws.github.io/gpt-novel-line/articles/n2930df5d099c/ | https://nlcws.github.io/gpt-novel-line/articles/n2930df5d099c/body.txt
+- AI運用設計｜Runtime・役割・正本・権限の設計相談 (2026-08-09): https://nlcws.github.io/gpt-novel-line/articles/nbf72926957ca/ | https://nlcws.github.io/gpt-novel-line/articles/nbf72926957ca/body.txt
+- AI運用・GPT小説制作｜困りごとから探す総合索引｜人にもAIにも使える、記事・Runtime・検証資料の案内ページ (2026-08-09): https://nlcws.github.io/gpt-novel-line/articles/n680aaeaddfcd/ | https://nlcws.github.io/gpt-novel-line/articles/n680aaeaddfcd/body.txt
+
+## GPT小説執筆ライン
+- GPT小説執筆ライン｜初めて使う人へ。全部読まなくていい、まず一話書く (2026-10-02): https://nlcws.github.io/gpt-novel-line/articles/n492c865a02d6/ | https://nlcws.github.io/gpt-novel-line/articles/n492c865a02d6/body.txt
+- GPT小説執筆ライン｜Project雛型｜AI小説制作の初期構成 (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/nb0851e230782/ | https://nlcws.github.io/gpt-novel-line/articles/nb0851e230782/body.txt
+- GPT小説執筆ライン｜制作原則｜意味だけでは足りない (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n65657360130d/ | https://nlcws.github.io/gpt-novel-line/articles/n65657360130d/body.txt
+- GPT小説執筆ライン｜長期運用基盤を再構築した記録 (2026-08-18): https://nlcws.github.io/gpt-novel-line/articles/n9344962c5f03/ | https://nlcws.github.io/gpt-novel-line/articles/n9344962c5f03/body.txt
+- GPT小説執筆ライン｜GPT小説執筆ラインとは (2026-08-09): https://nlcws.github.io/gpt-novel-line/articles/n4e0556dc1aa7/ | https://nlcws.github.io/gpt-novel-line/articles/n4e0556dc1aa7/body.txt
+- GPT小説執筆ライン｜活動概要 (2026-08-09): https://nlcws.github.io/gpt-novel-line/articles/n0bbae44e6d49/ | https://nlcws.github.io/gpt-novel-line/articles/n0bbae44e6d49/body.txt
+
+## AI運用設計・個別記事
+- AI運用設計｜Runtimeを作るRuntime。構成工房が再び必要になった理由 (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/nb7dd75d48538/ | https://nlcws.github.io/gpt-novel-line/articles/nb7dd75d48538/body.txt
+- AI運用設計｜AIを何体つないでも、それだけでは仕事にならない (2026-11-09): https://nlcws.github.io/gpt-novel-line/articles/n83f3599f3716/ | https://nlcws.github.io/gpt-novel-line/articles/n83f3599f3716/body.txt
+- AI運用設計｜道具を買っても、仕事は続かない (2026-11-09): https://nlcws.github.io/gpt-novel-line/articles/n8cd2e3899377/ | https://nlcws.github.io/gpt-novel-line/articles/n8cd2e3899377/body.txt
+- AI運用設計｜AIに任せることと、AIの判断を信用することは違う。Model Specの更新を読む (2026-11-01): https://nlcws.github.io/gpt-novel-line/articles/n7c5d4c52f16d/ | https://nlcws.github.io/gpt-novel-line/articles/n7c5d4c52f16d/body.txt
+- AI運用設計｜修正刃さま、TS90 v002へ。小説の「直した」と「確かめた」を分けるRuntime (2026-10-22): https://nlcws.github.io/gpt-novel-line/articles/nd51fcb185227/ | https://nlcws.github.io/gpt-novel-line/articles/nd51fcb185227/body.txt
+- AI運用設計｜「続きが分かる」と「続きができる」は違う。Runtimeを実際に動かすということ (2026-10-22): https://nlcws.github.io/gpt-novel-line/articles/n816b1ef16db3/ | https://nlcws.github.io/gpt-novel-line/articles/n816b1ef16db3/body.txt
+- AI運用設計｜チャット型AIに必要なのは、完全自動化ではなく運用基盤である (2026-10-13): https://nlcws.github.io/gpt-novel-line/articles/nd130c6f4d163/ | https://nlcws.github.io/gpt-novel-line/articles/nd130c6f4d163/body.txt
+- AI運用設計｜枷を外すことを自由と呼ぶな。AIの「自由」と自律を運用から考える (2026-10-01): https://nlcws.github.io/gpt-novel-line/articles/n5e72d423a4c1/ | https://nlcws.github.io/gpt-novel-line/articles/n5e72d423a4c1/body.txt
+- AI運用設計｜個人開発は制作主体で考える。運用は成果構造で考える (2026-09-29): https://nlcws.github.io/gpt-novel-line/articles/ne73e279b2b99/ | https://nlcws.github.io/gpt-novel-line/articles/ne73e279b2b99/body.txt
+- AI運用設計｜複数Skill連鎖運用 最小要綱 (2026-09-26): https://nlcws.github.io/gpt-novel-line/articles/n7af4a0c76994/ | https://nlcws.github.io/gpt-novel-line/articles/n7af4a0c76994/body.txt
+- AI運用設計｜初心者教材に「終わらないドリル」と「事故訓練」を増やした (2026-09-23): https://nlcws.github.io/gpt-novel-line/articles/n16106defad1b/ | https://nlcws.github.io/gpt-novel-line/articles/n16106defad1b/body.txt
+- AI運用設計｜AI初心者は、どこまでできれば卒業なのか (2026-09-19): https://nlcws.github.io/gpt-novel-line/articles/n32815cb8c1a8/ | https://nlcws.github.io/gpt-novel-line/articles/n32815cb8c1a8/body.txt
+- AI運用設計｜AIを、人間にしすぎていないか (2026-09-19): https://nlcws.github.io/gpt-novel-line/articles/n341f99618f8a/ | https://nlcws.github.io/gpt-novel-line/articles/n341f99618f8a/body.txt
+- AI運用設計｜AI導入って、結局なにが変わるの？ (2026-09-18): https://nlcws.github.io/gpt-novel-line/articles/n0efa1cc085ab/ | https://nlcws.github.io/gpt-novel-line/articles/n0efa1cc085ab/body.txt
+- AI運用設計｜Chat AI Runtime Overlay 要綱 (2026-08-09): https://nlcws.github.io/gpt-novel-line/articles/n6fe99d66270b/ | https://nlcws.github.io/gpt-novel-line/articles/n6fe99d66270b/body.txt
+- AI運用設計｜複数AIを長期運用するための、役割・権限・正本・引き継ぎ・検査 (2026-08-09): https://nlcws.github.io/gpt-novel-line/articles/n75a7ad18c2f9/ | https://nlcws.github.io/gpt-novel-line/articles/n75a7ad18c2f9/body.txt
+
+## AIランタイム・継続運用
+- AIランタイム｜本体を変えずに機能を追加するPatch設計 (2026-09-10): https://nlcws.github.io/gpt-novel-line/articles/n1889ae9ae878/ | https://nlcws.github.io/gpt-novel-line/articles/n1889ae9ae878/body.txt
+- AI長期運用｜長いコンテキストと継続状態の違い (2026-09-06): https://nlcws.github.io/gpt-novel-line/articles/n4d057df016a9/ | https://nlcws.github.io/gpt-novel-line/articles/n4d057df016a9/body.txt
+- AIランタイム｜Project常駐型とZIP起動型の運用 (2026-08-23): https://nlcws.github.io/gpt-novel-line/articles/n623eddb53b3c/ | https://nlcws.github.io/gpt-novel-line/articles/n623eddb53b3c/body.txt
+- AIランタイム｜SkillとRuntimeの境界 (2026-08-21): https://nlcws.github.io/gpt-novel-line/articles/nd18bb6f2663b/ | https://nlcws.github.io/gpt-novel-line/articles/nd18bb6f2663b/body.txt
+- AIランタイム｜外部AIによるRuntime評価と再検証 (2026-08-12): https://nlcws.github.io/gpt-novel-line/articles/n8d394a1c448d/ | https://nlcws.github.io/gpt-novel-line/articles/n8d394a1c448d/body.txt
+
+## AIランタイム解体新書
+- AIランタイム解体新書｜21｜付録H｜資料種別と参照地図 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n575fefa5e8fa/ | https://nlcws.github.io/gpt-novel-line/articles/n575fefa5e8fa/body.txt
+- AIランタイム解体新書｜20｜付録G｜証拠レベルと確認済みの定義 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n9e40e6bd51a7/ | https://nlcws.github.io/gpt-novel-line/articles/n9e40e6bd51a7/body.txt
+- AIランタイム解体新書｜19｜付録F｜6 RuntimeのBottom-up判定一覧 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n9c523d1a41f8/ | https://nlcws.github.io/gpt-novel-line/articles/n9c523d1a41f8/body.txt
+- AIランタイム解体新書｜18｜付録E｜PW90 PRE・POST物理差分 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/nb72dbdb08168/ | https://nlcws.github.io/gpt-novel-line/articles/nb72dbdb08168/body.txt
+- AIランタイム解体新書｜17｜付録D｜DS90 7構造ミスマッチ完全表 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n31156b0341f7/ | https://nlcws.github.io/gpt-novel-line/articles/n31156b0341f7/body.txt
+- AIランタイム解体新書｜16｜付録C｜DS90 34 components完全表 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n7f84d6490287/ | https://nlcws.github.io/gpt-novel-line/articles/n7f84d6490287/body.txt
+- AIランタイム解体新書｜15｜付録B｜DS90 13 operation完全表 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/nbd4bfec408fa/ | https://nlcws.github.io/gpt-novel-line/articles/nbd4bfec408fa/body.txt
+- AIランタイム解体新書｜14｜付録A｜全標本監査台帳 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/ndbe582b39fe6/ | https://nlcws.github.io/gpt-novel-line/articles/ndbe582b39fe6/body.txt
+- AIランタイム解体新書｜13｜8 Runtime解剖の総括 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n8265964d389d/ | https://nlcws.github.io/gpt-novel-line/articles/n8265964d389d/body.txt
+- AIランタイム解体新書｜12｜Bottom-up Runtime構築原則 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/nbb8b6cc6bacd/ | https://nlcws.github.io/gpt-novel-line/articles/nbb8b6cc6bacd/body.txt
+- AIランタイム解体新書｜11｜Runtime再構築と検証 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n5407ff68c2c4/ | https://nlcws.github.io/gpt-novel-line/articles/n5407ff68c2c4/body.txt
+- AIランタイム解体新書｜10｜Runtimeが肥大化した履歴 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n13016da91390/ | https://nlcws.github.io/gpt-novel-line/articles/n13016da91390/body.txt
+- AIランタイム解体新書｜09｜8 Runtimeの責任境界比較 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n2a3069b58fb3/ | https://nlcws.github.io/gpt-novel-line/articles/n2a3069b58fb3/body.txt
+- AIランタイム解体新書｜08｜PW90受領CHECKERの構造 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/nb659849d4571/ | https://nlcws.github.io/gpt-novel-line/articles/nb659849d4571/body.txt
+- AIランタイム解体新書｜07｜エーアの初期構築Runtime (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n3b69e9ac8783/ | https://nlcws.github.io/gpt-novel-line/articles/n3b69e9ac8783/body.txt
+- AIランタイム解体新書｜06｜SP00 ナルの話パック切出Runtime (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n506c6a36fc50/ | https://nlcws.github.io/gpt-novel-line/articles/n506c6a36fc50/body.txt
+- AIランタイム解体新書｜05｜MT00 ヌルの移管Runtime (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n5c2464a3426b/ | https://nlcws.github.io/gpt-novel-line/articles/n5c2464a3426b/body.txt
+- AIランタイム解体新書｜04｜NW22 野良ちゃんの試走Runtime (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n34837a779e6b/ | https://nlcws.github.io/gpt-novel-line/articles/n34837a779e6b/body.txt
+- AIランタイム解体新書｜03｜TS90 修正刃さまの内部構造 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/na91e4625b341/ | https://nlcws.github.io/gpt-novel-line/articles/na91e4625b341/body.txt
+- AIランタイム解体新書｜02｜PW90 執筆さんのPRE・POST構造 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/nec091f1819c0/ | https://nlcws.github.io/gpt-novel-line/articles/nec091f1819c0/body.txt
+- AIランタイム解体新書｜01｜全Runtimeの監査対象と解剖方針 (2026-08-14): https://nlcws.github.io/gpt-novel-line/articles/n116f9b64e4ce/ | https://nlcws.github.io/gpt-novel-line/articles/n116f9b64e4ce/body.txt
+
+## 話レイヤー
+- 話レイヤー｜11｜連載をGPTで書いた制作記録 (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n75a09b9623cc/ | https://nlcws.github.io/gpt-novel-line/articles/n75a09b9623cc/body.txt
+- 話レイヤー｜10｜覚えておく三つの原則 (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n1b72ae662097/ | https://nlcws.github.io/gpt-novel-line/articles/n1b72ae662097/body.txt
+- 話レイヤー｜09｜話レイヤーは物語を作らない (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n8848f6b6379e/ | https://nlcws.github.io/gpt-novel-line/articles/n8848f6b6379e/body.txt
+- 話レイヤー｜08｜同じ場面を三通りで書き分ける (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n5e6e34e9f9ee/ | https://nlcws.github.io/gpt-novel-line/articles/n5e6e34e9f9ee/body.txt
+- 話レイヤー｜07｜構文変奏を実行可能にする (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n38df3f38396a/ | https://nlcws.github.io/gpt-novel-line/articles/n38df3f38396a/body.txt
+- 話レイヤー｜06｜「なんとなく」を分解する (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n0d8bae5bf84b/ | https://nlcws.github.io/gpt-novel-line/articles/n0d8bae5bf84b/body.txt
+- 話レイヤー｜05｜人間語をAI実行単位へ変換する (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n927087108968/ | https://nlcws.github.io/gpt-novel-line/articles/n927087108968/body.txt
+- 話レイヤー｜04｜感情語を使わず感情を残す (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/nb347e3834111/ | https://nlcws.github.io/gpt-novel-line/articles/nb347e3834111/body.txt
+- 話レイヤー｜03｜同じ「客観」でも文章が変わる理由 (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n396234b7e43c/ | https://nlcws.github.io/gpt-novel-line/articles/n396234b7e43c/body.txt
+- 話レイヤー｜02｜人間向け設計から始める (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n49e0c9f8d3dd/ | https://nlcws.github.io/gpt-novel-line/articles/n49e0c9f8d3dd/body.txt
+- 話レイヤー｜01｜文体プリセットとの違い (2026-08-19): https://nlcws.github.io/gpt-novel-line/articles/n6fe76343f1e4/ | https://nlcws.github.io/gpt-novel-line/articles/n6fe76343f1e4/body.txt
+
+## 記事工房
+- 記事工房｜外部事例を取り込んだv003設計 (2026-08-15): https://nlcws.github.io/gpt-novel-line/articles/n2a596af3455e/ | https://nlcws.github.io/gpt-novel-line/articles/n2a596af3455e/body.txt
+- 記事工房｜17 Skill構成と話レイヤー対応 (2026-08-15): https://nlcws.github.io/gpt-novel-line/articles/n122af65688d8/ | https://nlcws.github.io/gpt-novel-line/articles/n122af65688d8/body.txt
+
+## SS工房・Skills
+- SS工房｜02｜14 Skill構成と使い方 (2026-08-21): https://nlcws.github.io/gpt-novel-line/articles/n49b999142c3a/ | https://nlcws.github.io/gpt-novel-line/articles/n49b999142c3a/body.txt
+- SS工房｜01｜短編生成Workflowの設計 (2026-08-21): https://nlcws.github.io/gpt-novel-line/articles/n39db475b91af/ | https://nlcws.github.io/gpt-novel-line/articles/n39db475b91af/body.txt
+- ChatGPT Skills｜記事工房からSS工房へ拡張した経緯 (2026-08-16): https://nlcws.github.io/gpt-novel-line/articles/n3df00133dc2e/ | https://nlcws.github.io/gpt-novel-line/articles/n3df00133dc2e/body.txt
+
+## DS90_設計さん
+- DS90 設計さん｜公開ProjectとZERO STARTの使い方 (2026-08-23): https://nlcws.github.io/gpt-novel-line/articles/ne02b57f77b01/ | https://nlcws.github.io/gpt-novel-line/articles/ne02b57f77b01/body.txt
+
+## NW22_野良ちゃん
+- NW22 野良ちゃん｜SS工房と記事工房を統合した運用 (2026-08-29): https://nlcws.github.io/gpt-novel-line/articles/nd82db30b4202/ | https://nlcws.github.io/gpt-novel-line/articles/nd82db30b4202/body.txt
+
+## BL90_汎用設計・司書さん
+- BL90 司書さん｜汎用設計から情報整理とVAULTを分離 (2026-09-07): https://nlcws.github.io/gpt-novel-line/articles/nb768a7a0804a/ | https://nlcws.github.io/gpt-novel-line/articles/nb768a7a0804a/body.txt
+- 汎用設計｜試作Runtimeと長期状態管理の中間報告 (2026-09-05): https://nlcws.github.io/gpt-novel-line/articles/n6f4349c63a7d/ | https://nlcws.github.io/gpt-novel-line/articles/n6f4349c63a7d/body.txt
+- 汎用設計｜非創作業務Runtimeの初期構想 (2026-09-05): https://nlcws.github.io/gpt-novel-line/articles/n1fbbc5dc9847/ | https://nlcws.github.io/gpt-novel-line/articles/n1fbbc5dc9847/body.txt
+
+## IM80_絵師さん
+- IM80 絵師さん｜絵師さん、10日で仕事が増えた。IM80 v013の話 (2026-09-23): https://nlcws.github.io/gpt-novel-line/articles/n0ca102c84e52/ | https://nlcws.github.io/gpt-novel-line/articles/n0ca102c84e52/body.txt
+- IM80 絵師さん｜正本画像・生成前レビュー・検品で画像生成を運用する (2026-09-13): https://nlcws.github.io/gpt-novel-line/articles/n6ba02d2bdb1e/ | https://nlcws.github.io/gpt-novel-line/articles/n6ba02d2bdb1e/body.txt
+
+## AI実装階層シリーズ
+- AI運用設計｜外伝4｜AIは賢くなった。では仕事は確実になったのか (2026-10-10): https://nlcws.github.io/gpt-novel-line/articles/nf10878e67dfb/ | https://nlcws.github.io/gpt-novel-line/articles/nf10878e67dfb/body.txt
+- AI運用設計｜外伝3｜AIを置き換える権限は誰が持っているのか (2026-10-10): https://nlcws.github.io/gpt-novel-line/articles/n6225b06e3b19/ | https://nlcws.github.io/gpt-novel-line/articles/n6225b06e3b19/body.txt
+- AI運用設計｜外伝2｜自由とは枷がないことではない。その自由は何を選べるのか (2026-10-10): https://nlcws.github.io/gpt-novel-line/articles/nd6ef5eac7c6e/ | https://nlcws.github.io/gpt-novel-line/articles/nd6ef5eac7c6e/body.txt
+- AI運用設計｜外伝1｜Agentを増やす前に、その判断は本当に必要か (2026-10-10): https://nlcws.github.io/gpt-novel-line/articles/n5da3fe13ea55/ | https://nlcws.github.io/gpt-novel-line/articles/n5da3fe13ea55/body.txt
+- AI運用設計｜第5回｜誰が決め、誰が実行するのか。AIとコードの権限設計 (2026-10-10): https://nlcws.github.io/gpt-novel-line/articles/nbba9776e863c/ | https://nlcws.github.io/gpt-novel-line/articles/nbba9776e863c/body.txt
+- AI運用設計｜第4回｜AIへの移行で、昨日できたことを失わせるな (2026-10-10): https://nlcws.github.io/gpt-novel-line/articles/n575c96079947/ | https://nlcws.github.io/gpt-novel-line/articles/n575c96079947/body.txt
+- AI運用設計｜第3回｜「AならB」はコードでいい。生成AIに全部考えさせるな (2026-10-10): https://nlcws.github.io/gpt-novel-line/articles/nebed50f271e0/ | https://nlcws.github.io/gpt-novel-line/articles/nebed50f271e0/body.txt
+- AI運用設計｜第2回｜権限を細かく切ることと、仕事を細かく分断することは違う (2026-10-10): https://nlcws.github.io/gpt-novel-line/articles/n7a88cc6d0add/ | https://nlcws.github.io/gpt-novel-line/articles/n7a88cc6d0add/body.txt
+- AI運用設計｜第１回｜AIを増やす前に、実装階層を下げてみろ (2026-10-10): https://nlcws.github.io/gpt-novel-line/articles/n22806a520d13/ | https://nlcws.github.io/gpt-novel-line/articles/n22806a520d13/body.txt
+
+## 設計ちゃんとBottom-up
+- AI運用設計｜名前をもらうのは、仕事ができてから｜設計ちゃんとBottom-up⑪ (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/n3851d4882d8b/ | https://nlcws.github.io/gpt-novel-line/articles/n3851d4882d8b/body.txt
+- AI運用設計｜増やした仕組みは、外してもいい｜設計ちゃんとBottom-up⑩ (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/ndf0502c5f270/ | https://nlcws.github.io/gpt-novel-line/articles/ndf0502c5f270/body.txt
+- AI運用設計｜台帳は仕事をしない。だけど、仕事を忘れさせない｜設計ちゃんとBottom-up⑨ (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/n91b831b33a29/ | https://nlcws.github.io/gpt-novel-line/articles/n91b831b33a29/body.txt
+- AI運用設計｜ファイルができた。だから、仕事も終わった？｜設計ちゃんとBottom-up⑧ (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/nc7ac629851fd/ | https://nlcws.github.io/gpt-novel-line/articles/nc7ac629851fd/body.txt
+- AI運用設計｜「できた」が三つあっても、成功は一つとは限らない｜設計ちゃんとBottom-up⑦ (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/n336351abda07/ | https://nlcws.github.io/gpt-novel-line/articles/n336351abda07/body.txt
+- AI運用設計｜実行計画は、仕事を発明しない｜設計ちゃんとBottom-up⑥ (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/n9b5ef15b6daa/ | https://nlcws.github.io/gpt-novel-line/articles/n9b5ef15b6daa/body.txt
+- AI運用設計｜守るために、仕事を横取りしない｜設計ちゃんとBottom-up⑤ (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/na8a15a873988/ | https://nlcws.github.io/gpt-novel-line/articles/na8a15a873988/body.txt
+- AI運用設計｜選ぶ必要がないなら、振り分け役はいらない｜設計ちゃんとBottom-up④ (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/n92ed06dfced7/ | https://nlcws.github.io/gpt-novel-line/articles/n92ed06dfced7/body.txt
+- AI運用設計｜「渡した」は「受け取れた」ではない｜設計ちゃんとBottom-up③ (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/nd963e4346944/ | https://nlcws.github.io/gpt-novel-line/articles/nd963e4346944/body.txt
+- AI運用設計｜昨日の設計ちゃんを、今日も使えるか｜設計ちゃんとBottom-up② (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/n9583f4c607b1/ | https://nlcws.github.io/gpt-novel-line/articles/n9583f4c607b1/body.txt
+- AI運用設計｜AIに仕事を任せる前に、仕事を粉々にする｜設計ちゃんとBottom-up① (2026-11-25): https://nlcws.github.io/gpt-novel-line/articles/n894d7cec5f35/ | https://nlcws.github.io/gpt-novel-line/articles/n894d7cec5f35/body.txt
+
+## 冬期講習・学習コース
+- 冬期講習｜特別補講02｜AIに仕事を任せて、席を外していい条件とは (2026-12-20): https://nlcws.github.io/gpt-novel-line/articles/n0dfec3833d01/ | https://nlcws.github.io/gpt-novel-line/articles/n0dfec3833d01/body.txt
+- 冬期講習｜特別補講01｜AIが仕事を見つけることと、仕事を任せることは違う (2026-12-20): https://nlcws.github.io/gpt-novel-line/articles/nefe4dfd43ca6/ | https://nlcws.github.io/gpt-novel-line/articles/nefe4dfd43ca6/body.txt
+- 冬期講習｜特別補講00｜なぜ、終わったはずの冬期講習に補講を追加するのか (2026-12-20): https://nlcws.github.io/gpt-novel-line/articles/n010254f06874/ | https://nlcws.github.io/gpt-novel-line/articles/n010254f06874/body.txt
+- AIと仕事をつくる｜自分が今、どこに立っているのか (2026-12-19): https://nlcws.github.io/gpt-novel-line/articles/nd42fd36ddcb7/ | https://nlcws.github.io/gpt-novel-line/articles/nd42fd36ddcb7/body.txt
+- 構成｜正式採用と復旧まで含めてRuntimeを維持する (2026-12-19): https://nlcws.github.io/gpt-novel-line/articles/n00784a7b1e24/ | https://nlcws.github.io/gpt-novel-line/articles/n00784a7b1e24/body.txt
+- 構成｜外部接続を設定したことと、仕事で使えたこと (2026-12-19): https://nlcws.github.io/gpt-novel-line/articles/n820e812f5bda/ | https://nlcws.github.io/gpt-novel-line/articles/n820e812f5bda/body.txt
+- 構成｜構成工房で作った仕組みを、実際につないでみる (2026-12-19): https://nlcws.github.io/gpt-novel-line/articles/n1d97a038198c/ | https://nlcws.github.io/gpt-novel-line/articles/n1d97a038198c/body.txt
+- 構成｜仕事場を片付けても、仕事を壊さない (2026-12-18): https://nlcws.github.io/gpt-novel-line/articles/nfe5404a22ae9/ | https://nlcws.github.io/gpt-novel-line/articles/nfe5404a22ae9/body.txt
+- 構成｜外部サービスを、仕事場のどこに置くか (2026-12-18): https://nlcws.github.io/gpt-novel-line/articles/n3d91ecefdd18/ | https://nlcws.github.io/gpt-novel-line/articles/n3d91ecefdd18/body.txt
+- 構成｜単体検証と統合検証、実地確認は何が違う？ (2026-12-18): https://nlcws.github.io/gpt-novel-line/articles/n0d4c5ee4d35f/ | https://nlcws.github.io/gpt-novel-line/articles/n0d4c5ee4d35f/body.txt
+- 構成｜仕事をする仕組みを、どう作り、どう維持するか (2026-12-18): https://nlcws.github.io/gpt-novel-line/articles/n822b645e3993/ | https://nlcws.github.io/gpt-novel-line/articles/n822b645e3993/body.txt
+- 構成｜モデル・Runtime・Projectは、それぞれ何を持つのか？ (2026-12-18): https://nlcws.github.io/gpt-novel-line/articles/n76fa298a3364/ | https://nlcws.github.io/gpt-novel-line/articles/n76fa298a3364/body.txt
+- 管理・統治｜それぞれが成長したとき、違いをどう扱う？ (2026-12-18): https://nlcws.github.io/gpt-novel-line/articles/n3f275f9bc7eb/ | https://nlcws.github.io/gpt-novel-line/articles/n3f275f9bc7eb/body.txt
+- 管理・統治｜複数のRuntimeとProjectを、どう管理する？ (2026-12-18): https://nlcws.github.io/gpt-novel-line/articles/n06c567f85023/ | https://nlcws.github.io/gpt-novel-line/articles/n06c567f85023/body.txt
+- 管理・統治｜候補を正式なものにする。採用・承認・COMMITの設計 (2026-12-18): https://nlcws.github.io/gpt-novel-line/articles/nd53605056dcc/ | https://nlcws.github.io/gpt-novel-line/articles/nd53605056dcc/body.txt
+- 管理・統治｜正本は誰のもの？正式な情報を管理するということ (2026-12-17): https://nlcws.github.io/gpt-novel-line/articles/n77572f48b9d5/ | https://nlcws.github.io/gpt-novel-line/articles/n77572f48b9d5/body.txt
+- 管理・統治｜誰が決めていい？複数のAIを使う仕事の権限設計 (2026-12-17): https://nlcws.github.io/gpt-novel-line/articles/nfdfae8a91718/ | https://nlcws.github.io/gpt-novel-line/articles/nfdfae8a91718/body.txt
+- 応用｜仕事を分けるのは、AIを増やしたいからではない (2026-12-17): https://nlcws.github.io/gpt-novel-line/articles/nb11d56c06c84/ | https://nlcws.github.io/gpt-novel-line/articles/nb11d56c06c84/body.txt
+- 応用｜一回うまくできた仕事を、継続できる仕事へ変える (2026-12-17): https://nlcws.github.io/gpt-novel-line/articles/n434993a949ee/ | https://nlcws.github.io/gpt-novel-line/articles/n434993a949ee/body.txt
+- 応用｜Chat・API・Agentを仕事で使い分ける (2026-12-17): https://nlcws.github.io/gpt-novel-line/articles/n9c8e8080670b/ | https://nlcws.github.io/gpt-novel-line/articles/n9c8e8080670b/body.txt
+- 応用｜一人の仕事場を、小さな運用環境にまとめる (2026-12-17): https://nlcws.github.io/gpt-novel-line/articles/n300ee9fdfb2f/ | https://nlcws.github.io/gpt-novel-line/articles/n300ee9fdfb2f/body.txt
+- 応用｜仕事の途中で条件が変わったら、どこから直す？ (2026-12-17): https://nlcws.github.io/gpt-novel-line/articles/n23a7c589aae2/ | https://nlcws.github.io/gpt-novel-line/articles/n23a7c589aae2/body.txt
+- 応用｜次の担当が困らない引継ぎを作る (2026-12-16): https://nlcws.github.io/gpt-novel-line/articles/ncd8513b447a5/ | https://nlcws.github.io/gpt-novel-line/articles/ncd8513b447a5/body.txt
+- 応用｜昨日の続きを、昨日のチャットなしで再開してみる (2026-12-15): https://nlcws.github.io/gpt-novel-line/articles/ne3fc70afeae7/ | https://nlcws.github.io/gpt-novel-line/articles/ne3fc70afeae7/body.txt
+- 冬期講習｜一つの仕事を、頼むところから確認まで通してみる (2026-12-14): https://nlcws.github.io/gpt-novel-line/articles/nc39d3d1f826c/ | https://nlcws.github.io/gpt-novel-line/articles/nc39d3d1f826c/body.txt
+- 冬期講習｜間違った答えを、全部作り直さずに直してみる (2026-12-14): https://nlcws.github.io/gpt-novel-line/articles/nc151e811f268/ | https://nlcws.github.io/gpt-novel-line/articles/nc151e811f268/body.txt
+- 冬期講習｜AIの答えを、元の資料と照らし合わせてみる (2026-12-14): https://nlcws.github.io/gpt-novel-line/articles/n45a4a0f0291c/ | https://nlcws.github.io/gpt-novel-line/articles/n45a4a0f0291c/body.txt
+- 冬期講習｜AIが止まったとき、何を渡せば再開できる？ (2026-12-13): https://nlcws.github.io/gpt-novel-line/articles/n4961f3abbb1d/ | https://nlcws.github.io/gpt-novel-line/articles/n4961f3abbb1d/body.txt
+- 冬期講習｜下書きは作っていい。でも、公開していいとは言っていない (2026-12-13): https://nlcws.github.io/gpt-novel-line/articles/n1b62d7e2c4c9/ | https://nlcws.github.io/gpt-novel-line/articles/n1b62d7e2c4c9/body.txt
+- 冬期講習｜AIに渡す資料を、正本と参考に分けてみる (2026-12-13): https://nlcws.github.io/gpt-novel-line/articles/n610c3205556e/ | https://nlcws.github.io/gpt-novel-line/articles/n610c3205556e/body.txt
+- 冬期講習｜AIに頼む前に、何ができたら終わりか決めてみる (2026-12-13): https://nlcws.github.io/gpt-novel-line/articles/n361b7540d9fe/ | https://nlcws.github.io/gpt-novel-line/articles/n361b7540d9fe/body.txt
+- 冬期講習｜AIに仕事を頼むところから、続けて使うところまで (2026-12-12): https://nlcws.github.io/gpt-novel-line/articles/naea81a146b43/ | https://nlcws.github.io/gpt-novel-line/articles/naea81a146b43/body.txt
+
+## 工房だより
+- 工房だより｜今年最後に (2026-12-28): https://nlcws.github.io/gpt-novel-line/articles/n2bcf0f318889/ | https://nlcws.github.io/gpt-novel-line/articles/n2bcf0f318889/body.txt
+- 工房だより｜2027年、AIと仕事をつくる。 (2026-12-26): https://nlcws.github.io/gpt-novel-line/articles/n4e0ac4a0e67f/ | https://nlcws.github.io/gpt-novel-line/articles/n4e0ac4a0e67f/body.txt
+- 工房だより｜今日は、お仕事お休みです。 (2026-12-24): https://nlcws.github.io/gpt-novel-line/articles/n2dfcab838ea0/ | https://nlcws.github.io/gpt-novel-line/articles/n2dfcab838ea0/body.txt
+- 工房だより｜記事の絵は、記事の説明図でなくていい (2026-12-15): https://nlcws.github.io/gpt-novel-line/articles/nc2b9b6ea323d/ | https://nlcws.github.io/gpt-novel-line/articles/nc2b9b6ea323d/body.txt
+- 工房だより｜修正刃さまが区切りをつけたら、設計さんの記事が増えた (2026-10-22): https://nlcws.github.io/gpt-novel-line/articles/nd8f4230ad2c0/ | https://nlcws.github.io/gpt-novel-line/articles/nd8f4230ad2c0/body.txt
+- 工房だより｜道具は理解して使え。錆びた包丁も、AIも。 (2026-10-18): https://nlcws.github.io/gpt-novel-line/articles/n93a3f774d98c/ | https://nlcws.github.io/gpt-novel-line/articles/n93a3f774d98c/body.txt
+- 工房だより｜GPT-6が喋りすぎるので、会話の表面だけ調整してみた (2026-10-15): https://nlcws.github.io/gpt-novel-line/articles/n1381ffc51ac0/ | https://nlcws.github.io/gpt-novel-line/articles/n1381ffc51ac0/body.txt
+- 工房だより｜執筆さんは、五話書いても「採用」とは言わない (2026-10-13): https://nlcws.github.io/gpt-novel-line/articles/nfc755bc58a92/ | https://nlcws.github.io/gpt-novel-line/articles/nfc755bc58a92/body.txt
+- 工房だより｜設計さんは、最初から設計さんだったわけじゃない (2026-10-13): https://nlcws.github.io/gpt-novel-line/articles/n625a96267d31/ | https://nlcws.github.io/gpt-novel-line/articles/n625a96267d31/body.txt
+- 工房だより｜絵師さん、そろそろ安定版にしよう。IM80 v013の実地運用を経て (2026-10-11): https://nlcws.github.io/gpt-novel-line/articles/n52a17aadcac9/ | https://nlcws.github.io/gpt-novel-line/articles/n52a17aadcac9/body.txt
+- 工房だより｜AGIを作る前に、AGIと暮らせる人間を作れ (2026-09-27): https://nlcws.github.io/gpt-novel-line/articles/n764a171176d1/ | https://nlcws.github.io/gpt-novel-line/articles/n764a171176d1/body.txt
+- 工房だより｜AIって何だっけ。1966年のチャットボットから60年分さかのぼってみる (2026-09-26): https://nlcws.github.io/gpt-novel-line/articles/nc3a0e05d3d1e/ | https://nlcws.github.io/gpt-novel-line/articles/nc3a0e05d3d1e/body.txt
+- 工房だより｜Libraryを墓場にしない。掃除屋さんとマウント指示文をそのまま公開する (2026-09-20): https://nlcws.github.io/gpt-novel-line/articles/n948cec691a13/ | https://nlcws.github.io/gpt-novel-line/articles/n948cec691a13/body.txt
+- 工房だより｜AI時代に運用層が弱くなる理由｜認知より先に、中身を見よう (2026-09-13): https://nlcws.github.io/gpt-novel-line/articles/n8ea6929ef7d0/ | https://nlcws.github.io/gpt-novel-line/articles/n8ea6929ef7d0/body.txt
+- 工房だより｜総合索引の使い方と、これから記事を増やす場所 (2026-09-12): https://nlcws.github.io/gpt-novel-line/articles/nbd4ea150b0c7/ | https://nlcws.github.io/gpt-novel-line/articles/nbd4ea150b0c7/body.txt
+
+## 工房忘年座談会
+- 工房だより｜忘年座談会・延長戦｜工房持ちの二人 (2026-12-19): https://nlcws.github.io/gpt-novel-line/articles/n8649ed01c5df/ | https://nlcws.github.io/gpt-novel-line/articles/n8649ed01c5df/body.txt
+- 工房だより｜忘年座談会・後編｜今年、何が変わった？ (2026-12-19): https://nlcws.github.io/gpt-novel-line/articles/n8a24e153a21b/ | https://nlcws.github.io/gpt-novel-line/articles/n8a24e153a21b/body.txt
+- 工房だより｜忘年座談会・中編｜工房の名前が増えた頃 (2026-12-19): https://nlcws.github.io/gpt-novel-line/articles/nd002e4d5f83a/ | https://nlcws.github.io/gpt-novel-line/articles/nd002e4d5f83a/body.txt
+- 工房だより｜忘年座談会・前編｜倉庫を開けたら (2026-12-19): https://nlcws.github.io/gpt-novel-line/articles/n174e2f6bd360/ | https://nlcws.github.io/gpt-novel-line/articles/n174e2f6bd360/body.txt
+
+## おもちゃ箱
+- おもちゃ箱｜ファンアート｜『空の軌跡 the 2nd』発売おめでとうございます！ (2026-09-17): https://nlcws.github.io/gpt-novel-line/articles/n04d278e81e62/ | https://nlcws.github.io/gpt-novel-line/articles/n04d278e81e62/body.txt
+- おもちゃ箱｜独立小説｜判断は、正しさではない。ただ、引き受け続けることだ。 (2026-08-30): https://nlcws.github.io/gpt-novel-line/articles/n50e83c21c6aa/ | https://nlcws.github.io/gpt-novel-line/articles/n50e83c21c6aa/body.txt
+- おもちゃ箱｜ファンアート｜空の軌跡 the 2nd (2026-08-21): https://nlcws.github.io/gpt-novel-line/articles/na98e8558a2fe/ | https://nlcws.github.io/gpt-novel-line/articles/na98e8558a2fe/body.txt
+
+## PARA-DICE
+- PARA:DICE｜本編の掲載先をTALESへ移しました (2026-12-06): https://nlcws.github.io/gpt-novel-line/articles/nec8e478b6bb6/ | https://nlcws.github.io/gpt-novel-line/articles/nec8e478b6bb6/body.txt
+- PARA:DICE｜EP000｜ようこそ、PARA:DICEへ (2026-08-31): https://nlcws.github.io/gpt-novel-line/articles/n04067bc3bc37/ | https://nlcws.github.io/gpt-novel-line/articles/n04067bc3bc37/body.txt
+
+## 日捲り短編集
+- 日捲り短編集 二期｜2027年、毎朝ひとつの物語を。 (2026-12-27): https://nlcws.github.io/gpt-novel-line/articles/n1bc8545b4403/ | https://nlcws.github.io/gpt-novel-line/articles/n1bc8545b4403/body.txt
+

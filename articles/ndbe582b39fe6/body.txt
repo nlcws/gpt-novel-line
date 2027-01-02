@@ -1,0 +1,181 @@
+AIランタイム解体新書｜14｜付録A｜全標本監査台帳
+公開日 2026-08-14T20:06:38+09:00
+原掲載 https://note.com/gpt_novel_line/n/ndbe582b39fe6
+
+561　付録A　全標本監査台帳
+ここからは、本編で畳んだ数字をそのまま置きます。
+全身裸監査束は、
+9 audit subjects / 8 runtime shelves。
+PW90だけPRE / POSTの二標本があるため、標本数が一つ多い。
+master ZIPはCRC PASS、duplicate path 0、そしてsource runtime byte identityは9/9 PASSです。
+以下は、裸監査束内の MASTER_SUMMARY.tsv に固定された値です。
+audit key標本filestextbinarytext linesruntime testZIPEAMT00_BOOTSTRAP_EA v007878255,62333/33 PASSPASSCHECKERPW90 STORY PACK RECEIVER CHECKER v0018801,1483/3 PASSPASSSP00SP00 v002393903,3257/7 PASS + manifest/package verification PASSPASSMT00MT00 v002.1 v005727204,80433/33 PASSPASSPW90_PREPW90 v004.21c PRE434307,62282/82 PASSPASSPW90_POSTPW90 v004.22 POST5555010,318117/117 PASSPASSTS90TS90 v001.20212105,56171/71 PASSPASSDS90DS90 v0301 v008341341070,505140/140 PASSPASSNW22NW22 v002.5212104,10820/20 PASSPASS
+ここでいうfilesとlinesは、
+裸監査側のphysical inventory集計。
+testは、
+各標本で実際に監査時に確認されたbaseline regression。
+同じ種類の数字ではありません。
+562　監査対象ZIPそのものも固定してある
+全身監査masterのSHA-256は、
+e7ccf83085335173c13f48905ccc5c1ed7d7671b7381361e6c6fd72a1bbb034b
+です。
+個別裸監査束も、それぞれSHAが固定されています。
+つまり、
+この記事で、
+「どの設計さんを見たのか」
+「どの執筆さんを見たのか」
+が後から曖昧にならない。
+runtime名だけではなく、
+監査標本そのものにも住所があります。
+563　source runtimeのSHAも別に持つ
+さらに、裸監査bundleのSHAと、
+監査対象source runtimeのSHA
+は別です。
+たとえばDS90標本は、
+DS90_v0301_CLEAN_BASELINE_CURRENT_MOUNT_000C_ROUTE_FINALIZED_v008(2).zip
+SHA-256、
+4f7a5b246cafa8a0b7f44d5ec7ea5bbd20674d75f9f62c22cb31f8b74b0e497f
+です。
+SP00は、
+SP00_v002_CLEAN_BASELINE_STORY_PACK_FINALIZED_v001(4).zip
+SHA-256、
+95081b42cf95a48e679d7e7648d74b83a2b2e8d5c539753e6336f68c8462eecf。
+つまり二重です。
+標本本体のidentity。
+その標本を入れた監査bundleのidentity。
+両方を分けています。
+564　PW90 PRE / POSTだけは、同一個体の二時点標本
+PW90だけは扱いが特殊です。
+PRE、
+PW90 v004.21c
+43 files。
+POST、
+PW90 v004.22
+55 files。
+これは別runtime二体ではありません。
+執筆さんの再構築前後を並べた二標本
+です。
+物理diffでは、
+12 files added。
+0 removed。
+既存43 filesのうち11 changed。
+32 byte-identical。
+testは82/82から117/117へ増えています。
+だから全体は、
+8 runtime shelvesですが、
+audit subjectsは9になります。
+565　ここで本文の数値を一箇所訂正する
+付録を作ったことで、一つ集計差を拾いました。
+本文のPW90章では、
+PREを7,579行、
+POSTを10,263行
+と書きました。
+これは再構築仕様側に記録されたbaseline値です。PRE再構築仕様にも 7579+ decoded audit lines とあります。
+しかし、今回の記事の標本基準にしている**裸監査 MASTER_SUMMARY.tsv**では、
+PREは、
+7,622 lines。
+POSTは、
+10,318 lines。
+です。
+公開版では、
+裸監査値の7,622 / 10,318へ統一します。
+この種の差を、丸めて「だいたい同じ」にしない。
+付録を付ける意味の一つです。
+566　DS90だけ、物理量がかなり異常
+全体を横にすると、
+DS90の大きさがよく分かります。
+341 files。
+70,505 lines。
+他の個体と単純比較して性能を論じる数字ではありません。
+ただ、
+責任面積が物理量へかなり露骨に出ている
+ことは分かります。
+DS90裸監査では、
+52 JavaScript、
+30 JSON、
+215 Markdown、
+3 Python、
+4 TSV、
+37 TXT。
+97 directories。
+全341 filesのUTF-8 decode PASS。
+JS syntax 52/52。
+JSON parse 30/30。
+npm test 140/140。
+router trigger sweep 131/131まで確認されています。
+567　そして、341ファイル全部が「設計機能」ではない
+この数字を見て、
+「設計さんには341機能ある」
+とはしません。
+physical inventoryには、
+実行コード。
+契約。
+reference。
+history。
+sample。
+test。
+tool。
+document。
+が一緒に入っています。
+独立componentとして分類されたものは別です。
+ここを分けなければ、
+file countがarchitecture diagramになってしまいます。
+568　SP00は39ファイルでも、仕事はかなり明確
+対照的なのがSP00です。
+39 files。
+3,325 lines。
+17 JavaScript。
+6 JSON。
+13 Markdown。
+3 Python。
+primary regressionは7/7 PASSで、manifest/package verificationもPASS。
+しかし中心仕事は、
+PACK_CUTOUT。
+そこへ、
+PACK_WRITER_ACTIVATION、
+INVOCATION、
+NAMESPACE_LOOKUP、
+READ_LEDGER、
+CONVERGENCE、
+ENGINE、
+GLOBAL_DECISION
+などが付く。
+小さいから仕事が曖昧なのではなく、
+仕事が狭いから身体を狭くできる。
+この標本は、その例です。
+569　テスト数はランキングではない
+140 testsあるDS90が、
+3 testsのCHECKERより「九十倍くらい立派」
+という意味ではありません。
+v003でも、
+testは実在構造に追従して生やすものです。
+SKILLがあるならskill test。
+ROUTERがあるならrouter test。
+TERMINALがあるならterminal test。
+存在しない構造のtestは、最初から要求しません。
+だから、
+3/3 PASSは3しかないから弱い
+ではない。
+責任範囲が小さい個体なら、それで閉じることがあります。
+570　この付録で固定するのは「大きさ」ではなく「標本位置」
+この表の目的は、
+runtimeの大小を競うことではありません。
+後から、
+「この記事のTS90ってどれ？」
+「PW90はPREなのかPOSTなのか？」
+「エーアはどの時点？」
+となった時、
+戻れるようにすることです。
+全身監査masterではsource runtime byte identityも9/9 PASSです。
+つまり、この付録の一行一行は、
+解剖した身体への座標
+です。
+次は、この中で一番巨大だったDS90について、
+本編では説明文へ崩したものを、
+監査票の形へ戻します。
+付録B。DS90 13 operation完全表。
+その次に、
+34 independently classified components完全表。
+さらに、
+7 structural findings。
+ここから先は、本当に検査票になります。

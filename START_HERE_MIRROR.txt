@@ -5,3 +5,8 @@ original_to_mirror で元の公開URLから mirror_path を正確に解決する
 元TXT・JSON・ZIPは原本のバイトを保持。HTML/CSSは表示用に変換した別物。sha256 は元ファイル、mirror_sha256 はミラー物。
 ファイルが見つからない場合は推測で補わず不足として示す。版・内部状態・採用条件は原資料のまま確認する。
 人間向け索引: https://nlcws.github.io/gpt-novel-line/mirror-index.html
+
+記事・資料庫（Git正本）: https://nlcws.github.io/gpt-novel-line/articles/
+記事索引: https://nlcws.github.io/gpt-novel-line/articles/index.json
+AI向け記事索引: https://nlcws.github.io/gpt-novel-line/articles/llms.txt
+RSS: https://nlcws.github.io/gpt-novel-line/articles/feed.xml
