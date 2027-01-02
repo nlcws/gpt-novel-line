@@ -1,10 +1,51 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIと仕事をつくる。運用設計、教育、小説制作、画像制作、業務整理、Runtime公開資料の総合案内。"><title>GPT Novel Line｜総合玄関</title><style>:root{color-scheme:light;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif;color:#172c32;background:#f7f9f7;font-size:16px}
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AIと仕事をつくる。運用設計、教育、小説制作、画像制作、業務整理、Runtime公開資料の総合案内。"><title>GPT Novel Line｜総合玄関</title><link rel="icon" type="image/svg+xml" sizes="any" href="/gpt-novel-line/gateway-icon.svg"><style>:root{color-scheme:light;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif;color:#172c32;background:#f7f9f7;font-size:16px}
 *{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #236d8a;outline-offset:4px}.shell{width:min(1200px,calc(100% - 48px));margin-inline:auto}.head{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #d5dfda}.brand{font-size:.88rem;font-weight:800;letter-spacing:.08em}.brand span{margin-left:14px;font-weight:500;letter-spacing:.02em;color:#49605b}.head nav,.footer nav{display:flex;flex-wrap:wrap;gap:20px;font-size:.875rem;color:#3b5651}.head nav a:hover,.footer a:hover{text-decoration:underline}.hero{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;min-height:334px;gap:24px;margin:30px 0 36px;border-radius:26px;padding:44px 56px;background:#163e43;color:#fff;overflow:hidden;position:relative}.eyebrow{font-size:.88rem;letter-spacing:.15em;font-weight:700;color:#c1e2cc;margin:0 0 12px}.hero h1{font-size:clamp(2.6rem,5.2vw,4.5rem);line-height:1.13;letter-spacing:-.045em;margin:0;font-weight:800}.lead{font-size:1.02rem;line-height:1.85;color:#d6e5e2;margin:20px 0 0}.hero-art{position:relative;min-height:230px;aspect-ratio:1.25;display:grid;place-items:center}.ring{position:absolute;inset:8%;border:1px solid #87b3a1;border-radius:50%;transform:rotate(-22deg);opacity:.58}.r2{inset:16% -3%;transform:rotate(36deg);border-color:#b5d6ad}.r3{inset:2% 22%;transform:rotate(65deg);border-color:#79a4c0}.hero-mark{width:112px;height:112px;display:grid;place-content:center;text-align:center;border-radius:24px;background:#e5efcf;color:#234547;box-shadow:0 18px 40px #09292c66;font-size:2.8rem;font-weight:800;line-height:1}.hero-mark span{font-size:.65rem;letter-spacing:.1em;margin-top:6px}.dot{position:absolute;width:16px;height:16px;border-radius:100%;background:#f4d190}.d1{top:16%;left:23%}.d2{right:12%;bottom:23%;background:#9bc4d6}.d3{left:9%;bottom:30%;background:#c7e9b2}.section-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}.section-title h2,.resources h2{font-size:1.35rem;margin:0}.section-title p{margin:0;color:#536c68;font-size:.875rem}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:white;border:1px solid #dae3df;border-top:4px solid var(--accent);border-radius:16px;padding:23px 24px 20px;display:flex;flex-direction:column;min-height:220px;transition:box-shadow .18s,transform .18s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #163e4315}.icon{width:48px;height:48px;border-radius:12px;background:color-mix(in srgb,var(--accent) 10%,white);color:var(--accent);display:grid;place-items:center;margin-bottom:13px}.icon svg{width:26px;height:26px}.category{font-size:.88rem;font-weight:700;color:var(--accent);margin-bottom:6px}.card h2{font-size:1.15rem;line-height:1.45;margin:0;overflow-wrap:anywhere}.card p{color:#53635f;line-height:1.65;margin:8px 0 18px;font-size:1rem}.open{align-self:flex-start;margin-top:auto;font-weight:700;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 40%,white);border-radius:8px;padding:7px 20px;font-size:.9rem}.card[aria-busy=true]{opacity:.8}.resources{border-top:1px solid #d5dfda;margin-top:40px;padding:28px 0 32px;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.resources p{color:#53635f;margin:10px 0 0;line-height:1.6}.resources>div:last-child{display:grid;grid-template-columns:1fr 1fr;gap:12px}.resources a{font-size:.9rem;text-decoration:underline;text-underline-offset:4px;color:#315d62}.footer{border-top:1px solid #d5dfda;display:flex;justify-content:space-between;gap:18px;padding:24px 0 40px;font-size:.875rem;color:#53635f}.footer span{font-weight:700;letter-spacing:.05em}
 @media(max-width:850px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:36px}.hero-art{min-height:170px}}@media(max-width:600px){.shell{width:calc(100% - 28px)}.head{min-height:70px;align-items:flex-start;justify-content:center;flex-direction:column;gap:8px;padding:12px 0}.head nav,.footer nav{gap:14px}.hero{margin:18px 0 26px;padding:28px 23px;grid-template-columns:1fr;gap:0;min-height:unset;border-radius:18px}.hero-art{display:none}.hero h1{font-size:2.65rem}.lead{font-size:1rem}.section-title{display:block}.section-title p{min-height:20px;margin-top:4px}.cards{grid-template-columns:1fr;gap:12px}.card{min-height:0;padding:18px}.card h2{font-size:1.13rem}.card p{margin-bottom:13px}.resources{grid-template-columns:1fr;margin-top:26px;padding:22px 0}.footer{flex-direction:column}.resources>div:last-child{gap:16px 12px}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+/* The gateway has the same visual rhythm as the site's common shell.
+   Keep all six destination cards and the per-click recovery path unchanged. */
+.head-wrap{position:sticky;top:0;z-index:30;background:#f7f9f7;border-bottom:1px solid #d5dfda;box-shadow:0 3px 12px #163e4308}
+.head{height:76px;min-height:76px;border:0;gap:18px}
+.head .brand{display:inline-flex;align-items:center;gap:10px;flex-shrink:0;line-height:1.3}
+.head .brand img{display:block;border-radius:9px;width:38px;height:38px}
+.head .brand .brand-text{margin:0;font-weight:800;letter-spacing:.065em;color:#172c32;white-space:nowrap}
+.head .brand .brand-text span{display:inline;margin-left:10px;font-weight:500;letter-spacing:0;color:#49605b}
+.head .desktop-nav{margin-left:auto;align-items:center;gap:16px}
+.header-share,.mobile-nav{position:relative;flex-shrink:0}
+.header-share summary,.mobile-nav summary{display:flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:7px 13px;border:1px solid #8ea9a2;border-radius:8px;background:white;color:#254c4d;font-weight:700;font-size:.875rem;cursor:pointer;list-style:none;white-space:nowrap}
+.header-share summary::-webkit-details-marker,.mobile-nav summary::-webkit-details-marker{display:none}
+.header-share summary svg{width:18px;height:18px}
+.header-share[open] summary,.mobile-nav[open] summary{background:#e1ebe3}
+.share-popover,.mobile-nav nav{position:absolute;right:0;top:calc(100% + 9px);width:min(330px,calc(100vw - 28px));border:1px solid #c9d8d0;background:white;border-radius:12px;padding:14px;box-shadow:0 12px 28px #163e4322;z-index:35}
+.share-title{margin:0 0 10px;font-weight:700;font-size:.95rem}
+.share-options{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.share-options a,.share-options button{min-height:42px;padding:8px 5px;display:grid;place-items:center;font:inherit;font-size:.81rem;font-weight:600;color:#254c4d;background:#f5f8f5;border:1px solid #c9d8d0;border-radius:7px;text-align:center;cursor:pointer}
+.share-options a:hover,.share-options button:not(:disabled):hover{background:#e1ebe3}
+.share-options button:disabled{opacity:.5;cursor:not-allowed}
+.share-note,#share-notice{font-size:.75rem;line-height:1.5;color:#53635f;margin:9px 0 0}
+#share-notice:empty{display:none}
+#share-manual{margin-top:8px;width:100%;font:inherit;font-size:.8rem;resize:vertical;border:1px solid #c9d8d0;border-radius:5px;padding:7px}
+.head summary:focus-visible,.head button:focus-visible,.head textarea:focus-visible{outline:3px solid #236d8a;outline-offset:2px}
+.mobile-nav{display:none}
+@media(max-width:740px){
+ .head{height:64px;min-height:64px;flex-direction:row;align-items:center;justify-content:flex-start;padding:0;gap:8px}
+ .head .brand img{width:32px;height:32px;border-radius:7px}
+ .head .brand{gap:7px}
+ .head .brand .brand-text{font-size:.76rem}
+ .head .brand .brand-text span{display:block;margin-left:0;font-size:.7rem;line-height:1.4}
+ .head .desktop-nav{display:none}
+ .mobile-nav{display:block;margin-left:auto}
+ .mobile-nav nav{display:grid;width:180px;gap:0}
+ .mobile-nav nav a{padding:9px 5px}
+ .header-share summary,.mobile-nav summary{padding:7px 9px}
+}
 </style><link rel="canonical" href="https://nlcws.github.io/gpt-novel-line/"><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:title" content="GPT Novel Line｜総合玄関"><meta property="og:description" content="AIと仕事をつくる。運用設計、教育、小説制作、画像制作、業務整理、Runtime公開資料の総合案内。"><meta property="og:url" content="https://nlcws.github.io/gpt-novel-line/"><meta property="og:site_name" content="GPT Novel Line"><meta property="og:image" content="https://nlcws.github.io/gpt-novel-line/ai-agent-operations/social/operations-og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://nlcws.github.io/gpt-novel-line/ai-agent-operations/social/operations-og.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "GPT Novel Line", "url": "https://nlcws.github.io/gpt-novel-line/"}</script></head><body>
-    <header class="shell head"><a class="brand" href="/gpt-novel-line/">GPT NOVEL LINE <span>総合玄関</span></a><nav aria-label="補助ナビ"><a href="/gpt-novel-line/mirror-index.html">資料を探す</a><a href="/gpt-novel-line/ai-agent-operations/contact/">お問い合わせ</a></nav></header>
+    <header class="head-wrap"><div class="shell head"><a class="brand" href="/gpt-novel-line/"><img src="/gpt-novel-line/gateway-icon.svg" width="38" height="38" alt=""><span class="brand-text">GPT NOVEL LINE <span>総合玄関</span></span></a>
+    <nav class="desktop-nav" aria-label="補助ナビ"><a href="/gpt-novel-line/mirror-index.html">資料を探す</a><a href="/gpt-novel-line/llms.txt">AI向け索引</a><a href="/gpt-novel-line/ai-agent-operations/contact/">お問い合わせ</a></nav>
+    <details class="mobile-nav"><summary>案内</summary><nav aria-label="補助ナビ"><a href="/gpt-novel-line/mirror-index.html">資料を探す</a><a href="/gpt-novel-line/llms.txt">AI向け索引</a><a href="/gpt-novel-line/ai-agent-operations/contact/">お問い合わせ</a></nav></details>
+    <details class="header-share" id="gateway-share" data-title="GPT Novel Line｜総合玄関" data-url="https://nlcws.github.io/gpt-novel-line/"><summary><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 12v8h14v-8"></path></svg><span>共有</span></summary><div class="share-popover"><p class="share-title">総合玄関を共有</p><div class="share-options"><a href="https://x.com/intent/tweet?text=GPT+Novel+Line%EF%BD%9C%E7%B7%8F%E5%90%88%E7%8E%84%E9%96%A2&amp;url=https%3A%2F%2Fnlcws.github.io%2Fgpt-novel-line%2F" target="_blank" rel="noopener noreferrer">Xで紹介する</a><button type="button" data-share="native" disabled>端末共有（非対応）</button><button type="button" data-share="intro" disabled>紹介文をコピー</button><button type="button" data-share="link" disabled>リンクをコピー</button></div><p class="share-note">投稿はご自身で確認して行ってください。</p><p id="share-notice" role="status" aria-live="polite"></p><textarea id="share-manual" aria-label="共有用テキスト" readonly rows="3" hidden></textarea></div></details>
+    </div></header>
     <main class="shell"><section class="hero"><div><p class="eyebrow">AI × WORK × CREATION</p><h1>AIと、<br>仕事をつくる。</h1><p class="lead">学ぶ。つくる。使いこなす。<br>目的に合わせて、行きたい場所を選んでください。</p></div><div class="hero-art" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="hero-mark">AI<span>WORKSHOP</span></div><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i></div></section>
     <div class="section-title"><h2>行き先を選ぶ</h2><p id="route-status" role="status" aria-live="polite"></p></div>
     <section class="cards" aria-label="公開コンテンツ"><a class="card" style="--accent:#14656a" href="/gpt-novel-line/ai-agent-operations/" data-primary="https://ai-agent-operations.harmoniets.chatgpt.site/"><span class="icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h7v7H3z M14 4h7v7h-7z M3 15h7v5H3z M14 15h7v5h-7z"></path></svg></span><span class="category">運用設計</span><h2>AIエージェント運用設計</h2><p>考え方・仕事の組み方・公開資料の入口</p><span class="open">開く</span></a><a class="card" style="--accent:#44733c" href="/gpt-novel-line/ai-agent-operations/education/" data-primary="https://ai-agent-operations.harmoniets.chatgpt.site/education"><span class="icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9 M12 15C3 15 3 7 3 5c6 0 9 3 9 10z M12 12c0-6 3-9 9-9 0 6-3 9-9 9z"></path></svg></span><span class="category">学ぶ</span><h2>AIと仕事をつくる</h2><p>井戸から始めるAIの基礎。解説・実習・教材。</p><span class="open">開く</span></a><a class="card" style="--accent:#884d47" href="/gpt-novel-line/gpt-novel-line-portal/" data-primary="https://gpt-novel-line-portal.harmoniets.chatgpt.site/"><span class="icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1z M12 6v14"></path></svg></span><span class="category">小説制作</span><h2>GPT小説執筆ライン</h2><p>設計・執筆・修正。制作の仕組みと使い方。</p><span class="open">開く</span></a><a class="card" style="--accent:#97563d" href="/gpt-novel-line/ai-image-runtime/" data-primary="https://ai-image-runtime.harmoniets.chatgpt.site/"><span class="icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v16H3z M3 16l5-5 4 4 3-3 6 6 M16 8h.01"></path></svg></span><span class="category">画像制作</span><h2>AI画像生成・画像編集Runtime</h2><p>絵師さんと、画像の制作・修正・検査。</p><span class="open">開く</span></a><a class="card" style="--accent:#49674a" href="/gpt-novel-line/business-librarian-runtime/" data-primary="https://business-librarian-runtime.harmoniets.chatgpt.site/"><span class="icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h7l2 3h9v11H3z M3 6V4h7l2 2h7v3"></path></svg></span><span class="category">業務整理</span><h2>司書さん / BL90</h2><p>資料を整理し、判断できる仕事の土台へ。</p><span class="open">開く</span></a><a class="card" style="--accent:#2859a3" href="/gpt-novel-line/runtime-public-archive/" data-primary="https://runtime-public-archive.harmoniets.chatgpt.site/"><span class="icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v5H3z M5 9v11h14V9 M9 13h6"></path></svg></span><span class="category">公開資料</span><h2>Runtime Public Archive</h2><p>現行版・過去版・正本・配布ファイル。</p><span class="open">開く</span></a></section>
@@ -46,5 +87,56 @@
       open(card);
     });
   }
+})();
+</script><script>/* All shares target the exact canonical gateway. Never post on the user's behalf. */
+(function () {
+  "use strict";
+  const panel = document.getElementById("gateway-share");
+  if (!panel) return;
+  const { title, url } = panel.dataset;
+  const native = panel.querySelector('[data-share="native"]');
+  const intro = panel.querySelector('[data-share="intro"]');
+  const link = panel.querySelector('[data-share="link"]');
+  const notice = document.getElementById("share-notice");
+  const manual = document.getElementById("share-manual");
+  const nav = document.querySelector(".mobile-nav");
+  function clear() { notice.textContent = ""; manual.hidden = true; manual.value = ""; }
+  async function copy(linkOnly) {
+    clear();
+    const text = linkOnly ? url : title + "\n" + url;
+    try {
+      if (!navigator.clipboard?.writeText) throw Error("clipboard");
+      await navigator.clipboard.writeText(text);
+      notice.textContent = linkOnly ? "リンクをコピーしました。" : "紹介文とリンクをコピーしました。";
+    } catch (_) {
+      manual.value = text;
+      manual.hidden = false;
+      notice.textContent = "自動コピーできませんでした。下の文字を選択してコピーしてください。";
+      manual.focus();
+      manual.select();
+    }
+  }
+  intro.disabled = link.disabled = false;
+  intro.addEventListener("click", () => copy(false));
+  link.addEventListener("click", () => copy(true));
+  manual.addEventListener("focus", () => manual.select());
+  if (typeof navigator.share === "function") {
+    native.disabled = false;
+    native.textContent = "端末で共有";
+    native.addEventListener("click", async () => {
+      clear();
+      try { await navigator.share({title, text: title, url}); }
+      catch (e) { if (e?.name !== "AbortError") notice.textContent = "端末共有が使えませんでした。コピーをお使いください。"; }
+    });
+  }
+  panel.addEventListener("toggle", () => { if (panel.open && nav) nav.open = false; });
+  nav?.addEventListener("toggle", () => { if (nav.open) panel.open = false; });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    for (const item of [panel, nav]) if (item?.open) {
+      item.open = false;
+      item.querySelector("summary").focus();
+    }
+  });
 })();
 </script></body></html>
