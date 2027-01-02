@@ -83,8 +83,11 @@ AI運用設計は広い概念です。Chat AI Runtime Overlayは、既存のチ�
 
 - 定義正本: https://note.com/gpt_novel_line/n/n6fe99d66270b （2026-09-15固定。独自に再定義しない）
 - 記事・要綱の本文入口: https://ai-agent-operations.harmoniets.chatgpt.site/articles
+- 構成工房 / KC90 本体の使い方・任意Skill資材庫: https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory
+- 構成工房索引: https://ai-agent-operations.harmoniets.chatgpt.site/construction-index.json （配布実体・Git索引の日時固定スナップショット、採用・実行権限ではない）
+- 独立Skill部品庫: https://github.com/nlcws/skill-chain-registry/blob/main/CATALOG.md
 - Bottom-up全11回の順序付き案内: https://ai-agent-operations.harmoniets.chatgpt.site/articles/bottom-up （各回の本文はnote原典）
-- 構成工房の公開記事案内: https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory （内部Runtimeの配布先ではない）
+- 構成工房特設入口 KC90: https://ai-agent-operations.harmoniets.chatgpt.site/articles/runtime-factory （公開本体・任意のスキル資材庫・構築原則）
 - AI運用思想・設計HUB: https://note.com/gpt_novel_line/n/n2930df5d099c
 - note総合索引: https://note.com/gpt_novel_line/n/n680aaeaddfcd
 - 出典・本文索引 JSON: https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json
@@ -122,7 +125,7 @@ Skill ChainはDraft v0.1で、業界標準ではありません。記事の実�
 
 ## 追加記事の本文 / 目的別索引
 
-- [分類別の記事一覧](https://ai-agent-operations.harmoniets.chatgpt.site/articles): note本文29本、PW90構造解説、Bottom-upと構成工房の読書案内。
+- [分類別の記事一覧](https://ai-agent-operations.harmoniets.chatgpt.site/articles): note本文29本、PW90構造解説、Bottom-up読書案内と構成工房の公開入口。
 - [出典・時点・図の参照URLを含む索引 JSON](https://ai-agent-operations.harmoniets.chatgpt.site/articles/index.json)
 
 ### 入り口と学習
