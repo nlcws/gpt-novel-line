@@ -73,6 +73,9 @@ def verify_construction_index(repo,net,rows):
  release=next((x for x in rows if x['series']=='KC90'),None)
  need(release and (k['archiveId'],k['filename'],k['sha256'],k['bytes'])==(release['id'],release['filename'],release['sha256'],release['bytes']),'KC90 distribution mismatch')
  need(net['topics']['construction']['index']==BY_KEY['ops']+'/construction-index.json','missing construction discovery')
+ zero=c['zeroStart'];zp=ops/'kc90'/zero['filename']
+ need(zero['zip']==BY_KEY['ops']+'/kc90/'+zero['filename'] and net['topics']['construction']['zeroStart']==zero['zip'],'KC90 zero start discovery mismatch')
+ need(zp.is_file() and zp.stat().st_size==zero['bytes'] and hashlib.sha256(zp.read_bytes()).hexdigest()==zero['sha256'],'KC90 zero start ZIP mismatch')
  items=shelf['items'];need(shelf['total']==len(items),'construction item count mismatch')
  assert_dateset_unique([a['id'] for a in items],'construction ID')
  assert_dateset_unique([a['execution_label'] for a in items],'construction label')

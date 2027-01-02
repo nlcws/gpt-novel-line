@@ -123,7 +123,8 @@
       "index": "https://ai-agent-operations.harmoniets.chatgpt.site/construction-index.json",
       "runtime": "KC90 v001 FORMAL_RELEASE",
       "skillRegistry": "https://github.com/nlcws/skill-chain-registry",
-      "scope": "構成工房の公開本体・任意資材庫・構築原則。Git部品庫が管理正本。登録と実動を分離。"
+      "scope": "構成工房の公開本体・任意資材庫・構築原則。Git部品庫が管理正本。登録と実動を分離。",
+      "zeroStart": "https://ai-agent-operations.harmoniets.chatgpt.site/kc90/TMP_KC90_ZERO_START_SET_v001.zip"
     }
   },
   "sites": [

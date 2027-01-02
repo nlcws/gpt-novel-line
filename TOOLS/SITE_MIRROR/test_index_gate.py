@@ -34,7 +34,11 @@ class IndexGateTests(unittest.TestCase):
   net=g.load(source/'SITE_SOURCE/ai-agent-operations/public/site-index.json')
   with tempfile.TemporaryDirectory() as d:
    r=Path(d);p=r/'SITE_SOURCE/ai-agent-operations/public/construction-index.json';p.parent.mkdir(parents=True)
+   zero=complete['zeroStart'];zp=p.parent/'kc90'/zero['filename'];zp.parent.mkdir();zp.write_bytes((source/'SITE_SOURCE/ai-agent-operations/public/kc90'/zero['filename']).read_bytes())
    p.write_text(json.dumps(complete));g.verify_construction_index(r,net,rows)
+   good=zp.read_bytes();zp.write_bytes(b'bad')
+   with self.assertRaisesRegex(g.Invalid,'KC90 zero start ZIP mismatch'):g.verify_construction_index(r,net,rows)
+   zp.write_bytes(good)
    broken=deepcopy(complete);broken['skillRegistry']['counts']['part']+=1;p.write_text(json.dumps(broken))
    with self.assertRaisesRegex(g.Invalid,'construction shelf counts mismatch'):g.verify_construction_index(r,net,rows)
  def test_root_generated_path_not_rediscovered(self):

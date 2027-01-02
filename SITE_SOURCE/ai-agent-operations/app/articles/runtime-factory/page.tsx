@@ -4,6 +4,7 @@ import registry from "../../../public/construction-index.json";
 import "./workshop.css";
 
 const factory = registry.runtime;
+const zero = registry.zeroStart;
 const shelf = registry.skillRegistry;
 const kinds = [
   {key:"line",letter:"L",name:"ライン",desc:"目的に近い一連の工程から探す"},
@@ -28,7 +29,7 @@ export default function RuntimeFactoryPage() {
   <header className="workshop-hero"><div className="workshop-shell workshop-hero-grid">
    <div><a className="workshop-back" href="/#destinations">AIエージェント運用設計</a><p className="workshop-eyebrow">構成工房 / KC90</p>
    <h1>仕事のために、<br/>仕組みをつくる。</h1><p className="workshop-lead">AI Runtimeの製造・改修・検証・保守を担う構成工房。<br/>必要な仕事から組み立て、できることを増やしすぎない。</p>
-   <div className="workshop-actions"><a className="workshop-primary" href={factory.zip}>構成工房 Runtime を入手</a><a className="workshop-secondary" href="#materials">任意のスキル資材庫</a></div>
+   <div className="workshop-actions"><a className="workshop-primary" href={factory.zip}>構成工房 Runtime を入手</a><a className="workshop-secondary" href="#zero-start">ゼロスタート初期棚</a><a className="workshop-secondary" href="#materials">任意のスキル資材庫</a></div>
    <p className="workshop-small">KC90 {factory.version} ／ {factory.status} ／ 公開配布版</p></div>
    <div className="workshop-diagram" aria-label="要求から必要な処理だけを組む構成工房の考え方">
     <div className="workshop-sheet"><small>01 REQUIREMENT</small><strong>何をしたいのか</strong><p>目的・入力・成果・禁止</p></div><div className="workshop-connector" aria-hidden="true"/>
@@ -40,8 +41,9 @@ export default function RuntimeFactoryPage() {
    <p className="workshop-note">構成工房はモデルの判断を固定手順に置き換える道具ではありません。目的や必要性は人間とAIが判断し、明確に決まった処理はコードで実行・検査します。Project固有の正本や権限は外部に保持します。</p>
   </section>
   <section className="workshop-shell workshop-section" id="use"><p className="workshop-eyebrow">START HERE</p><h2>まずは構成工房本体から。</h2>
-   <ol className="workshop-steps"><li><strong>ZIPを入手</strong><p>公開選定版のKC90 Runtime本体。既存Projectの棚や個別資料は自動で変更しません。</p></li><li><strong>使っているAIに渡す</strong><p>ZIPを添付し「構成工房を起動して」と伝える。起動入口・必要資料・利用できる実行環境を確かめます。</p></li><li><strong>新規製造・修正・検証の目的を伝える</strong><p>成果物と確認基準を相談して、必要な作業だけ進める。実装と正式採用・外部操作は別です。</p></li></ol>
+   <ol className="workshop-steps"><li><strong>ZIPを入手</strong><p>公開選定版のKC90 Runtime本体。新規Projectで継続運用する場合は専用ゼロスタート初期棚も入手します。既存Projectは上書きしません。</p></li><li><strong>使っているAIに渡す</strong><p>ZIPを添付し「構成工房を起動して」と伝える。起動入口・必要資料・利用できる実行環境を確かめます。</p></li><li><strong>新規製造・修正・検証の目的を伝える</strong><p>成果物と確認基準を相談して、必要な作業だけ進める。実装と正式採用・外部操作は別です。</p></li></ol>
    <div className="workshop-download"><div><h3>KC90 {factory.version} 本体</h3><p>{factory.filename} ／ {Math.round(factory.bytes/1024)} KB</p><details><summary>SHA-256・配布台帳</summary><code>{factory.sha256}</code><p><a href={factory.releaseManifest}>安定版配布台帳を確認</a></p></details></div><a className="workshop-primary" href={factory.zip}>ZIPを入手</a></div>
+   <div id="zero-start" className="workshop-download"><div><h3>KC90 専用ゼロスタート v001</h3><p>新規Project用のKC・KG・KB・KV・KH初期棚。対象Volumeは0件。旧案件や外部接続情報を含みません。</p><p>本体と、ZIP内の INITIAL_SHELVES 5本を個別に添付します。移管レーン・外部連携は未設定。</p><details><summary>SHA-256・検証範囲</summary><code>{zero.sha256}</code><p>構造接続検査PASS。実Projectへの登録・起動は未検証。</p></details></div><a className="workshop-primary" href={zero.zip}>初期棚ZIPを入手</a></div>
    <p className="workshop-small">AI環境のファイル読取・コード実行・権限により、検証できる範囲は異なります。不足は不足として扱い、起動・採用・実動成功を保証しません。</p>
   </section>
   <section className="workshop-material-bg" id="materials"><div className="workshop-shell workshop-section">
